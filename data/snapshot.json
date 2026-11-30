@@ -1,0 +1,1006 @@
+{
+  "version": 1,
+  "reviewedOn": "2026-11-30",
+  "factsCheckedOn": "2026-11-30",
+  "provenance": {
+    "directoryUrl": "https://viewsocial.net/v2/public/accounts?limit=100&offset=0",
+    "observedAt": "2026-11-30T14:49:37.101464+00:00",
+    "selection": "Editorial selection of public accounts; findings checked against saved original post text.",
+    "referenceRepository": "https://github.com/yihui-dev/how-profitable-startups-grow",
+    "referenceCommit": "5418935aaf50aa17ce514887dd46e70c8c080a0a"
+  },
+  "categories": [
+    {
+      "key": "design-productivity",
+      "name": {
+        "en": "Design & productivity",
+        "zh-CN": "设计与效率"
+      },
+      "description": {
+        "en": "Product demos, templates, and everyday work.",
+        "zh-CN": "产品演示、模板与日常工作场景。"
+      }
+    },
+    {
+      "key": "marketing-social",
+      "name": {
+        "en": "Marketing & social",
+        "zh-CN": "营销与社媒"
+      },
+      "description": {
+        "en": "Research, practical education, and industry commentary.",
+        "zh-CN": "数据研究、实用教程与行业观察。"
+      }
+    },
+    {
+      "key": "consumer-lifestyle",
+      "name": {
+        "en": "Consumer & lifestyle",
+        "zh-CN": "消费与生活"
+      },
+      "description": {
+        "en": "Creator stories, cultural moments, and real-world experiences.",
+        "zh-CN": "创作者故事、文化热点与真实体验。"
+      }
+    },
+    {
+      "key": "developer-ai",
+      "name": {
+        "en": "Developer & AI",
+        "zh-CN": "开发与 AI"
+      },
+      "description": {
+        "en": "Engineering education, workflows, and customer examples.",
+        "zh-CN": "工程知识、工作流与客户案例。"
+      }
+    }
+  ],
+  "accounts": [
+    {
+      "key": "instagram-gopro",
+      "name": "GoPro",
+      "username": "gopro",
+      "platform": "instagram",
+      "platformAccountId": "28902942",
+      "category": "consumer-lifestyle",
+      "featured": true,
+      "finding": {
+        "en": "Turn credited customer photos into daily picks and themed Friday collections.",
+        "zh-CN": "把署名用户作品组织成每日精选和周五主题合集。"
+      },
+      "takeaway": {
+        "en": "A named series gives contributors a recognizable place to appear. GoPro pairs its daily photo feature with an award and credits several creators in its Friday collection.",
+        "zh-CN": "固定栏目让投稿者知道作品会出现在哪里。GoPro 的每日精选配有奖励，周五合集则集中署名多位创作者。"
+      },
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Df0uk_mAoch/",
+          "platformPostId": "instagram:4032052418727544609",
+          "publishedAt": "2026-11-17T14:30:05Z",
+          "label": {
+            "en": "Photo of the Day",
+            "zh-CN": "每日照片精选"
+          },
+          "excerpt": "Photo of the Day: Taking the scenic route with @giorgioghezzi + beanorci ⛰️ 🏆 $100 GoPro Award @goproit"
+        },
+        {
+          "url": "https://www.instagram.com/p/DfsYw7zm_9M/",
+          "platformPostId": "instagram:4029704682457530188",
+          "publishedAt": "2026-11-13T19:30:00Z",
+          "label": {
+            "en": "Photo Dump Friday",
+            "zh-CN": "周五照片合集"
+          },
+          "excerpt": "Photo Dump Friday: Fall is in the air 🍁 🌳 @k_wicksy 🛻 @brookscurran 🛹 @tornestam 🐴 @alivertakesphotos 🍂"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 204,
+        "followersCount": "19955156"
+      }
+    },
+    {
+      "key": "instagram-duolingo",
+      "name": "Duolingo",
+      "username": "duolingo",
+      "platform": "instagram",
+      "platformAccountId": "231373492",
+      "category": "consumer-lifestyle",
+      "featured": true,
+      "finding": {
+        "en": "Bring lesson reminders into topical jokes and the brand character’s voice.",
+        "zh-CN": "把课程提醒融入热点梗与品牌角色的口吻。"
+      },
+      "takeaway": {
+        "en": "The GTA joke and the math-lesson reminder both keep the learning action inside a playful caption. Start with a familiar product action and find a natural cultural connection.",
+        "zh-CN": "GTA 玩笑与数学课提醒都把学习动作放进轻松的文案里。可借鉴的是从产品中的熟悉动作出发，寻找自然的文化连接。"
+      },
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Df23GrgFFHF/",
+          "platformPostId": "instagram:4032652867940929989",
+          "publishedAt": "2026-11-17T21:08:25Z",
+          "label": {
+            "en": "GTA lesson joke",
+            "zh-CN": "GTA 课程梗"
+          },
+          "excerpt": "we got a GTA lesson before GTA 6"
+        },
+        {
+          "url": "https://www.instagram.com/p/DfpwjIlheuV/",
+          "platformPostId": "instagram:4028964862293306261",
+          "publishedAt": "2026-11-12T19:01:42Z",
+          "label": {
+            "en": "Math lesson reminder",
+            "zh-CN": "数学课提醒"
+          },
+          "excerpt": "zhe onkey says you’re late for your math lesson credit: @nobey.one"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 204,
+        "followersCount": "5432805"
+      }
+    },
+    {
+      "key": "x-figma",
+      "name": "Figma",
+      "username": "figma",
+      "platform": "x",
+      "platformAccountId": "3181020308",
+      "category": "design-productivity",
+      "featured": true,
+      "finding": {
+        "en": "Extend Config events into product announcements and community-made work.",
+        "zh-CN": "把 Config 事件延展为功能发布与社区作品系列。"
+      },
+      "takeaway": {
+        "en": "The Config India roundup explains new capabilities, while the community post shows work made for the event. Plan separate stories for what changed and what people created.",
+        "zh-CN": "Config India 功能合集说明产品变化，社区作品帖展示参与者的创作。可以分别策划“更新了什么”和“大家做出了什么”。"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/figma/status/2110618179982749940",
+          "platformPostId": "2110618179982749940",
+          "publishedAt": "2026-10-15T06:26:02Z",
+          "label": {
+            "en": "Config India feature roundup",
+            "zh-CN": "Config India 功能合集"
+          },
+          "excerpt": "Today at Config India, we announced new ways of building in Figma → Collab with code on the"
+        },
+        {
+          "url": "https://x.com/figma/status/2110740219335188512",
+          "platformPostId": "2110740219335188512",
+          "publishedAt": "2026-10-15T14:30:58Z",
+          "label": {
+            "en": "Made in Figma for Config India",
+            "zh-CN": "Config India 社区作品"
+          },
+          "excerpt": "Made in Figma for Config India By: Abhiraj Solanki, Anuj Istwal Kumar, @ash_uxi, Jhanvi Bhatia, Kailash Saravanan, @realvjy,"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 210,
+        "followersCount": "580658"
+      }
+    },
+    {
+      "key": "x-buffer",
+      "name": "Buffer",
+      "username": "buffer",
+      "platform": "x",
+      "platformAccountId": "197962366",
+      "category": "marketing-social",
+      "featured": true,
+      "finding": {
+        "en": "Share research findings directly in the feed, then offer a deeper explanation.",
+        "zh-CN": "先在信息流里给出研究发现，再引导读者深入阅读。"
+      },
+      "takeaway": {
+        "en": "Buffer presents its Reels length findings as a readable summary and a follow-up breakdown. A useful research post can give the reader an answer before asking for a click.",
+        "zh-CN": "Buffer 将 Reels 时长研究写成可直接阅读的摘要和后续拆解。研究型帖子可以先让读者得到一个答案，再提供深入阅读入口。"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/buffer/status/2123463542133117424",
+          "platformPostId": "2123463542133117424",
+          "publishedAt": "2026-11-19T17:08:55Z",
+          "label": {
+            "en": "Reels length research summary",
+            "zh-CN": "Reels 时长研究摘要"
+          },
+          "excerpt": "Instagram Reels between 90 seconds and 3 minutes tend to get the most reach — but they don't"
+        },
+        {
+          "url": "https://x.com/buffer/status/2120895078084292637",
+          "platformPostId": "2120895078084292637",
+          "publishedAt": "2026-11-12T15:02:45Z",
+          "label": {
+            "en": "Follow-up research breakdown",
+            "zh-CN": "研究结果后续拆解"
+          },
+          "excerpt": "What did data from 2.7 million Instagram Reels tell us about length vs. performance? 👀 → 90 sec"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 200,
+        "followersCount": "913397"
+      }
+    },
+    {
+      "key": "instagram-canva",
+      "name": "Canva",
+      "username": "canva",
+      "platform": "instagram",
+      "platformAccountId": "538713927",
+      "category": "design-productivity",
+      "featured": false,
+      "finding": {
+        "en": "Show templates and editing tools through recognizable creative tasks.",
+        "zh-CN": "用熟悉的创作任务展示模板与编辑工具。"
+      },
+      "takeaway": {
+        "en": "A Hot Wheels template challenge and a creator’s product-photo workflow make two features concrete. Demonstrate an output readers can picture making themselves.",
+        "zh-CN": "Hot Wheels 模板挑战和创作者的商品图工作流，把功能放进具体任务。演示读者也能想象自己动手完成的作品。"
+      },
+      "sources": [
+        {
+          "url": "https://www.instagram.com/reel/Df2aupPgSbi/",
+          "platformPostId": "instagram:4032528070945613538",
+          "publishedAt": "2026-11-17T17:01:27Z",
+          "label": {
+            "en": "Hot Wheels template challenge",
+            "zh-CN": "Hot Wheels 模板挑战"
+          },
+          "excerpt": "Which design wins this round? Now it’s your turn! Take one of the newly released @hotwheelsofficial templates across"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DfVFN-dN-iN/",
+          "platformPostId": "instagram:4023144792773355661",
+          "publishedAt": "2026-11-04T18:21:17Z",
+          "label": {
+            "en": "Product photo editing example",
+            "zh-CN": "商品图编辑案例"
+          },
+          "excerpt": "Shout out to @canva and background remover for making product photos easy to edit and upload directly from"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 204,
+        "followersCount": "2652736"
+      }
+    },
+    {
+      "key": "instagram-adobeexpress",
+      "name": "Adobe Express",
+      "username": "adobeexpress",
+      "platform": "instagram",
+      "platformAccountId": "2131004076",
+      "category": "design-productivity",
+      "featured": false,
+      "finding": {
+        "en": "Teach seasonal campaigns and Reels ads as step-by-step design tasks.",
+        "zh-CN": "把季节营销与 Reels 广告拆成逐步设计任务。"
+      },
+      "takeaway": {
+        "en": "Both captions walk through templates and brand customization. Structure a tutorial around the task a small business needs to finish, with the product steps inside it.",
+        "zh-CN": "两条文案都逐步介绍模板和品牌定制。可以围绕小企业要完成的任务组织教程，把工具操作放在任务内部。"
+      },
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Df5BOZnpX9N/",
+          "platformPostId": "instagram:4033260328914878285",
+          "publishedAt": "2026-11-18T17:15:20Z",
+          "label": {
+            "en": "Seasonal campaign walkthrough",
+            "zh-CN": "季节营销设计步骤"
+          },
+          "excerpt": "Our Style Server’s back to serve up end-of-year shortcuts. Keep swiping to learn how to quickly create a"
+        },
+        {
+          "url": "https://www.instagram.com/p/Df2d_4ppS50/",
+          "platformPostId": "instagram:4032542449860947572",
+          "publishedAt": "2026-11-17T17:29:02Z",
+          "label": {
+            "en": "Meta Reels ad walkthrough",
+            "zh-CN": "Meta Reels 广告设计步骤"
+          },
+          "excerpt": "Make a Meta Reels Ad so hot, you’ll be begging for milk. Keep swiping to learn how to"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 204,
+        "followersCount": "692821"
+      }
+    },
+    {
+      "key": "instagram-grammarly",
+      "name": "Grammarly",
+      "username": "grammarly",
+      "platform": "instagram",
+      "platformAccountId": "540212300",
+      "category": "design-productivity",
+      "featured": false,
+      "finding": {
+        "en": "Use everyday writing habits as prompts for relatable humor and interaction.",
+        "zh-CN": "把日常写作习惯变成容易共鸣的幽默和互动话题。"
+      },
+      "takeaway": {
+        "en": "Email sign-offs and a writing-habits Halloween post give the audience something personal to react to. Mine small, familiar moments from the work your product serves.",
+        "zh-CN": "邮件落款与“写作习惯万圣节装扮”都让受众能代入自己。可从产品服务的工作中寻找细小而熟悉的时刻。"
+      },
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/DfsHl5Jlz44/",
+          "platformPostId": "instagram:4029629156900159032",
+          "publishedAt": "2026-11-13T17:01:00Z",
+          "label": {
+            "en": "Email sign-off prompt",
+            "zh-CN": "邮件落款互动"
+          },
+          "excerpt": "where do you fall on the sign-off spectrum?"
+        },
+        {
+          "url": "https://www.instagram.com/p/DfFXq2SG1kl/",
+          "platformPostId": "instagram:4018722342071654693",
+          "publishedAt": "2026-10-29T15:50:57Z",
+          "label": {
+            "en": "Writing habits at Halloween",
+            "zh-CN": "万圣节写作习惯话题"
+          },
+          "excerpt": "POV: your writing habits are your halloween costume"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 204,
+        "followersCount": "589423"
+      }
+    },
+    {
+      "key": "x-notionhq",
+      "name": "Notion",
+      "username": "NotionHQ",
+      "platform": "x",
+      "platformAccountId": "708915428454576128",
+      "category": "design-productivity",
+      "featured": false,
+      "finding": {
+        "en": "Explain product updates through the work people can do in a familiar setting.",
+        "zh-CN": "通过用户在熟悉场景里能完成的工作解释产品更新。"
+      },
+      "takeaway": {
+        "en": "The ChatGPT plugin post describes editing a page in conversation; the calendar post lists mobile and offline tasks. Lead with a recognizable workflow, then show the capabilities.",
+        "zh-CN": "ChatGPT 插件帖描述对话中编辑页面，日历帖列出移动端和离线操作。先讲熟悉的工作流，再说明产品能力。"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/NotionHQ/status/2118753617637409000",
+          "platformPostId": "2118753617637409000",
+          "publishedAt": "2026-11-06T17:13:21Z",
+          "label": {
+            "en": "Notion inside ChatGPT",
+            "zh-CN": "在 ChatGPT 中使用 Notion"
+          },
+          "excerpt": "We made a Notion plugin for @ChatGPT! Use the real Notion editor, right inside ChatGPT. Create a page,"
+        },
+        {
+          "url": "https://x.com/NotionHQ/status/2118407963723567512",
+          "platformPostId": "2118407963723567512",
+          "publishedAt": "2026-11-05T18:19:51Z",
+          "label": {
+            "en": "Calendar workflow update",
+            "zh-CN": "日历工作流更新"
+          },
+          "excerpt": "Meet the new @NotionCalendar for iOS, rebuilt from the ground up. It’s faster, native, and full of your"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 210,
+        "followersCount": "537314"
+      }
+    },
+    {
+      "key": "x-framer",
+      "name": "Framer",
+      "username": "framer",
+      "platform": "x",
+      "platformAccountId": "1056838028",
+      "category": "design-productivity",
+      "featured": false,
+      "finding": {
+        "en": "Pair a creator workflow with a small, actionable product tip.",
+        "zh-CN": "将创作者工作流与小而具体的产品技巧搭配发布。"
+      },
+      "takeaway": {
+        "en": "One post describes a creator moving from exported video to coded animations; another shares an accessibility-check command. Mix examples of finished work with a next step readers can try.",
+        "zh-CN": "一条帖子介绍创作者从导出视频转向代码动画，另一条给出无障碍检查命令。可以把完成作品的案例与读者能尝试的下一步搭配。"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/framer/status/2123157136351904114",
+          "platformPostId": "2123157136351904114",
+          "publishedAt": "2026-11-18T20:51:22Z",
+          "label": {
+            "en": "Creator animation workflow",
+            "zh-CN": "创作者动画工作流"
+          },
+          "excerpt": "How @bbel_ledd from @plainsupport went from MP4 exports to fully responsive coded animations using Claude and the Framer"
+        },
+        {
+          "url": "https://x.com/framer/status/2122445096562143621",
+          "platformPostId": "2122445096562143621",
+          "publishedAt": "2026-11-16T21:41:58Z",
+          "label": {
+            "en": "Accessibility check tip",
+            "zh-CN": "无障碍检查技巧"
+          },
+          "excerpt": "Make your site more accessible with one prompt. Run /accessibility-check and let your Framer Agent find and fix"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 200,
+        "followersCount": "203458"
+      }
+    },
+    {
+      "key": "instagram-latermedia",
+      "name": "Later",
+      "username": "latermedia",
+      "platform": "instagram",
+      "platformAccountId": "975798655",
+      "category": "marketing-social",
+      "featured": false,
+      "finding": {
+        "en": "Turn creator-brand collaborations into case breakdowns and recurring roundups.",
+        "zh-CN": "把创作者与品牌合作整理成案例拆解和定期合集。"
+      },
+      "takeaway": {
+        "en": "Later breaks down one collaboration and groups several creator-brand moves in a weekly post. Pair a close read with a broader roundup to serve two reading depths.",
+        "zh-CN": "Later 既拆解单个合作，也在周度帖子中归纳多个创作者与品牌动作。单案细读和行业合集可以满足不同阅读深度。"
+      },
+      "sources": [
+        {
+          "url": "https://www.instagram.com/reel/Df5nT5klFya/",
+          "platformPostId": "instagram:4033427832587967642",
+          "publishedAt": "2026-11-18T22:51:07Z",
+          "label": {
+            "en": "Creator partnership breakdown",
+            "zh-CN": "创作者合作拆解"
+          },
+          "excerpt": "@alixearle might’ve just made the best creator partnership of the year, and @Bumble barely says a word.⁠ ⁠"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dfue84TgkrM/",
+          "platformPostId": "instagram:4030294841563957964",
+          "publishedAt": "2026-11-14T15:03:42Z",
+          "label": {
+            "en": "Weekly creator-brand roundup",
+            "zh-CN": "创作者与品牌周度合集"
+          },
+          "excerpt": "This week’s top creator-brand moves:⁠ ⁠ → @smoothieking x @fibula turned a viral moment into a product fans"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 204,
+        "followersCount": "498032"
+      }
+    },
+    {
+      "key": "x-hootsuite",
+      "name": "Hootsuite",
+      "username": "hootsuite",
+      "platform": "x",
+      "platformAccountId": "17093617",
+      "category": "marketing-social",
+      "featured": false,
+      "finding": {
+        "en": "Frame educational content around a specific social team workflow problem.",
+        "zh-CN": "围绕社媒团队的具体工作流问题组织教育内容。"
+      },
+      "takeaway": {
+        "en": "A flagged customer conversation and an empty content calendar each become the starting point for guidance. Open with a problem the reader recognizes before introducing the workflow.",
+        "zh-CN": "被标记却无人跟进的客户对话、空白内容日历，都被用作教程的起点。先提出读者熟悉的问题，再介绍工作流。"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/hootsuite/status/2098069666522349887",
+          "platformPostId": "2098069666522349887",
+          "publishedAt": "2026-09-10T15:22:43Z",
+          "label": {
+            "en": "Customer conversation workflow",
+            "zh-CN": "客户对话工作流"
+          },
+          "excerpt": "What happens after you flag a customer conversation? For most teams: Nothing. The insight gets buried. In our"
+        },
+        {
+          "url": "https://x.com/hootsuite/status/2097377097387786561",
+          "platformPostId": "2097377097387786561",
+          "publishedAt": "2026-09-08T17:30:42Z",
+          "label": {
+            "en": "Content calendar workflow",
+            "zh-CN": "内容日历工作流"
+          },
+          "excerpt": "We asked \"what slows you down most in your day-to-day?\" You answered: content creation came out on top."
+        }
+      ],
+      "savedFacts": {
+        "postCount": 210,
+        "followersCount": "6135912"
+      }
+    },
+    {
+      "key": "x-sproutsocial",
+      "name": "Sprout Social",
+      "username": "SproutSocial",
+      "platform": "x",
+      "platformAccountId": "42793960",
+      "category": "marketing-social",
+      "featured": false,
+      "finding": {
+        "en": "Use major cultural events as subjects for social listening breakdowns.",
+        "zh-CN": "把大型文化事件作为社媒舆情拆解的对象。"
+      },
+      "takeaway": {
+        "en": "World Cup trend tracking and a Coachella recap give an industry tool a timely editorial subject. Choose an event your readers follow and show the signals you can examine.",
+        "zh-CN": "世界杯趋势跟踪与 Coachella 复盘，让行业工具有了及时的选题。可选择读者关注的事件，展示能够观察的信号。"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/SproutSocial/status/2065194035581460659",
+          "platformPostId": "2065194035581460659",
+          "publishedAt": "2026-06-11T22:06:42Z",
+          "label": {
+            "en": "World Cup trend tracking",
+            "zh-CN": "世界杯趋势跟踪"
+          },
+          "excerpt": "It's not just your algorithm. @FreddyLA7 is taking over everyone's timeline during the #WorldCup, with his top post"
+        },
+        {
+          "url": "https://x.com/SproutSocial/status/2043757868730503604",
+          "platformPostId": "2043757868730503604",
+          "publishedAt": "2026-04-13T18:27:01Z",
+          "label": {
+            "en": "Coachella social deep dive",
+            "zh-CN": "Coachella 社媒拆解"
+          },
+          "excerpt": "The ultimate #Coachella weekend one social media deep dive. 🎶 https://t.co/cG9tl6TNax"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 200,
+        "followersCount": "115846"
+      }
+    },
+    {
+      "key": "x-semrush",
+      "name": "Semrush",
+      "username": "semrush",
+      "platform": "x",
+      "platformAccountId": "21896072",
+      "category": "marketing-social",
+      "featured": false,
+      "finding": {
+        "en": "Publish research observations alongside practical, numbered content workflows.",
+        "zh-CN": "将研究观察与分步骤的内容工作流搭配发布。"
+      },
+      "takeaway": {
+        "en": "One post summarizes a local-search study; another offers an AI-assisted writing sequence. Let research answer what is changing and a tutorial answer what to do next.",
+        "zh-CN": "一条帖子概括本地搜索研究，另一条提供 AI 辅助写作步骤。研究回答“在发生什么变化”，教程回答“下一步怎么做”。"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/semrush/status/2123511643095048700",
+          "platformPostId": "2123511643095048700",
+          "publishedAt": "2026-11-19T20:20:03Z",
+          "label": {
+            "en": "Local search research post",
+            "zh-CN": "本地搜索研究帖"
+          },
+          "excerpt": "After manually analyzing 480 high-intent local searches across 12 US markets, we found that AI Overviews appeared in"
+        },
+        {
+          "url": "https://x.com/semrush/status/2123393860873134169",
+          "platformPostId": "2123393860873134169",
+          "publishedAt": "2026-11-19T12:32:01Z",
+          "label": {
+            "en": "AI writing workflow",
+            "zh-CN": "AI 写作步骤"
+          },
+          "excerpt": "Follow these 7 steps to take your content from initial research and ideation to a polished, optimized final"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 200,
+        "followersCount": "314882"
+      }
+    },
+    {
+      "key": "x-ahrefs",
+      "name": "Ahrefs",
+      "username": "ahrefs",
+      "platform": "x",
+      "platformAccountId": "256999501",
+      "category": "marketing-social",
+      "featured": false,
+      "finding": {
+        "en": "Format feature releases as short lists of questions the tool can answer.",
+        "zh-CN": "把功能发布写成工具能回答哪些问题的短清单。"
+      },
+      "takeaway": {
+        "en": "Site Audit and Social Media Manager updates both connect new controls to diagnostic tasks. Introduce the reader’s question before listing the feature.",
+        "zh-CN": "Site Audit 和 Social Media Manager 的更新都把新功能接到诊断任务上。介绍功能时，可先说明读者要回答的问题。"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/ahrefs/status/2123340548442300676",
+          "platformPostId": "2123340548442300676",
+          "publishedAt": "2026-11-19T09:00:11Z",
+          "label": {
+            "en": "Site Audit update",
+            "zh-CN": "Site Audit 更新"
+          },
+          "excerpt": "🛠️ NEW in Site Audit: More AI Discoverability issues Find out why ChatGPT and other AI models skip"
+        },
+        {
+          "url": "https://x.com/ahrefs/status/2122993250633933137",
+          "platformPostId": "2122993250633933137",
+          "publishedAt": "2026-11-18T10:00:08Z",
+          "label": {
+            "en": "Social performance update",
+            "zh-CN": "社媒表现功能更新"
+          },
+          "excerpt": "💬 NEW in Social Media Manager: Performance breakdown Plan social media posts based on data, not hunches. →"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 210,
+        "followersCount": "173788"
+      }
+    },
+    {
+      "key": "instagram-lego",
+      "name": "LEGO",
+      "username": "lego",
+      "platform": "instagram",
+      "platformAccountId": "196743444",
+      "category": "consumer-lifestyle",
+      "featured": false,
+      "finding": {
+        "en": "Connect product details to a sports moment and its recognizable personalities.",
+        "zh-CN": "把产品细节接到体育事件与熟悉的人物上。"
+      },
+      "takeaway": {
+        "en": "The Las Vegas Grand Prix posts show both set details and drivers as minifigures. A shared event gives several product-focused posts a coherent subject.",
+        "zh-CN": "拉斯维加斯大奖赛相关帖子既展示套装细节，也把车手做成迷你人仔。同一个事件为多条产品内容提供连贯主题。"
+      },
+      "sources": [
+        {
+          "url": "https://www.instagram.com/p/Df75YSwEqpu/",
+          "platformPostId": "instagram:4034070249292868206",
+          "publishedAt": "2026-11-19T20:04:30Z",
+          "label": {
+            "en": "F1 set details",
+            "zh-CN": "F1 套装细节"
+          },
+          "excerpt": "Every detail is *chef’s kiss*🤌 #LEGO #F1 #LEGOF1 #LasVegasGP"
+        },
+        {
+          "url": "https://www.instagram.com/reel/Df52Y1GNgYZ/",
+          "platformPostId": "instagram:4033494142078551577",
+          "publishedAt": "2026-11-19T01:00:37Z",
+          "label": {
+            "en": "Drivers as minifigures",
+            "zh-CN": "车手迷你人仔"
+          },
+          "excerpt": "F1 drivers, but make them LEGO minifigures 🤏🤩 Coming to you as part of the Speed Champions sets"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 204,
+        "followersCount": "14165854"
+      }
+    },
+    {
+      "key": "instagram-redbull",
+      "name": "Red Bull",
+      "username": "redbull",
+      "platform": "instagram",
+      "platformAccountId": "476322",
+      "category": "consumer-lifestyle",
+      "featured": false,
+      "finding": {
+        "en": "Lead with athlete action and keep the caption brief and conversational.",
+        "zh-CN": "让运动员动作成为主角，文案保持简短口语化。"
+      },
+      "takeaway": {
+        "en": "A Rampage bike run and a drifting clip foreground the athlete, with credit and a short reaction in the caption. Let the central moment carry the story.",
+        "zh-CN": "Rampage 骑行和漂移短片都以运动员为主角，文案用简短反应配上署名。可以让核心瞬间承担故事表达。"
+      },
+      "sources": [
+        {
+          "url": "https://www.instagram.com/reel/Df7W_ohtr32/",
+          "platformPostId": "instagram:4033919021105987062",
+          "publishedAt": "2026-11-20T08:17:31Z",
+          "label": {
+            "en": "Rampage bike run",
+            "zh-CN": "Rampage 骑行"
+          },
+          "excerpt": "the kind of run you can feel through the screen 😮‍💨 🚲: @jaxsonriddle #redbull #givesyouwiiings #energydrink #redbullrampage #bike"
+        },
+        {
+          "url": "https://www.instagram.com/reel/Df4xzJ8hZQe/",
+          "platformPostId": "instagram:4033192485961700382",
+          "publishedAt": "2026-11-18T15:00:06Z",
+          "label": {
+            "en": "Drifting clip",
+            "zh-CN": "漂移短片"
+          },
+          "excerpt": "yes he did 🙂‍↕️ 🛞: @samkeliso_samsam #redbull #givesyouwiiings #energydrink #drifting #motorsports"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 204,
+        "followersCount": "34734672"
+      }
+    },
+    {
+      "key": "instagram-airbnb",
+      "name": "Airbnb",
+      "username": "airbnb",
+      "platform": "instagram",
+      "platformAccountId": "639837",
+      "category": "consumer-lifestyle",
+      "featured": false,
+      "finding": {
+        "en": "Combine a bookable place with a destination guide people can use.",
+        "zh-CN": "把可预订房源与读者能使用的目的地指南结合。"
+      },
+      "takeaway": {
+        "en": "An Edinburgh stay has a direct booking cue, while a separate post lists local places to visit. Help readers picture both where they will stay and what they will do.",
+        "zh-CN": "爱丁堡房源帖提供预订入口，另一条帖子列出当地值得去的地点。既帮助读者想象住在哪里，也帮助想象可以做什么。"
+      },
+      "sources": [
+        {
+          "url": "https://www.instagram.com/reel/Df8Gqyth9-t/",
+          "platformPostId": "instagram:4034128695165181869",
+          "publishedAt": "2026-11-19T22:00:05Z",
+          "label": {
+            "en": "Edinburgh stay",
+            "zh-CN": "爱丁堡房源"
+          },
+          "excerpt": "Try and explain this feeling to an extrovert. 📍 Book New Town Splendour in Edinburgh, Scotland at the"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DfxlvVChZB-/",
+          "platformPostId": "instagram:4031169121600508030",
+          "publishedAt": "2026-11-15T20:00:09Z",
+          "label": {
+            "en": "Edinburgh destination guide",
+            "zh-CN": "爱丁堡目的地指南"
+          },
+          "excerpt": "Pick your season to go. (It’s fall.) 📍Dean Village Stone cottages worthy of a fairytale. Follow the river"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 204,
+        "followersCount": "7517792"
+      }
+    },
+    {
+      "key": "instagram-patagonia",
+      "name": "Patagonia",
+      "username": "patagonia",
+      "platform": "instagram",
+      "platformAccountId": "143939018",
+      "category": "consumer-lifestyle",
+      "featured": false,
+      "finding": {
+        "en": "Explain outdoor gear through athlete use and a specific design decision.",
+        "zh-CN": "通过运动员使用场景和具体设计决策解释户外装备。"
+      },
+      "takeaway": {
+        "en": "A backcountry layering video shows how athletes dress; the surf vest post explains an issue found in use. Link product details to the situations that made them matter.",
+        "zh-CN": "野雪分层穿衣视频展示运动员如何使用装备，冲浪背心帖解释使用中发现的问题。把产品细节接回它为什么重要的场景。"
+      },
+      "sources": [
+        {
+          "url": "https://www.instagram.com/reel/Df8MxuelM_H/",
+          "platformPostId": "instagram:4034155559934808007",
+          "publishedAt": "2026-11-19T22:55:05Z",
+          "label": {
+            "en": "Backcountry layering",
+            "zh-CN": "野雪分层穿衣"
+          },
+          "excerpt": "When you’re chasing storm cycles, the best layering system is the one that has as much stamina as"
+        },
+        {
+          "url": "https://www.instagram.com/p/DfuuCmMHNU6/",
+          "platformPostId": "instagram:4030361205127042362",
+          "publishedAt": "2026-11-14T17:15:30Z",
+          "label": {
+            "en": "Surf vest design decision",
+            "zh-CN": "冲浪背心设计决策"
+          },
+          "excerpt": "While redesigning our Personal Surf Inflation (PSI) Vest 2.0, we learned that many big-wave surfers—all the women and"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 204,
+        "followersCount": "5519254"
+      }
+    },
+    {
+      "key": "x-github",
+      "name": "GitHub",
+      "username": "github",
+      "platform": "x",
+      "platformAccountId": "13334762",
+      "category": "developer-ai",
+      "featured": false,
+      "finding": {
+        "en": "Introduce technical features through a problem and a concrete next action.",
+        "zh-CN": "用问题和具体下一步介绍技术功能。"
+      },
+      "takeaway": {
+        "en": "The Dependabot post asks whether vulnerable code is reachable; the connectors post explains how to connect a service. Translate a technical release into a decision or task.",
+        "zh-CN": "Dependabot 帖先问漏洞代码能否被调用，连接器帖说明如何接入服务。可以把技术发布翻译成读者要做的判断或任务。"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/github/status/2123529293074465236",
+          "platformPostId": "2123529293074465236",
+          "publishedAt": "2026-11-19T21:30:11Z",
+          "label": {
+            "en": "Dependabot reachability question",
+            "zh-CN": "Dependabot 可达性问题"
+          },
+          "excerpt": "Dependabot just flagged a vulnerability. But can your app reach the affected code? 👀 Reachability analysis follows the"
+        },
+        {
+          "url": "https://x.com/github/status/2123217310752342095",
+          "platformPostId": "2123217310752342095",
+          "publishedAt": "2026-11-19T00:50:29Z",
+          "label": {
+            "en": "Copilot connectors walkthrough",
+            "zh-CN": "Copilot 连接器介绍"
+          },
+          "excerpt": "Connect your tools to GitHub Copilot once, without all the extra setup. GitHub-verified MCP servers, or connectors, are"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 210,
+        "followersCount": "2742490"
+      }
+    },
+    {
+      "key": "x-anthropicai",
+      "name": "Anthropic",
+      "username": "AnthropicAI",
+      "platform": "x",
+      "platformAccountId": "1353836358901501952",
+      "category": "developer-ai",
+      "featured": false,
+      "finding": {
+        "en": "Use a short research premise to introduce a longer engineering explanation.",
+        "zh-CN": "用简短研究问题引出完整工程解释。"
+      },
+      "takeaway": {
+        "en": "The evaluations and memory posts each state the problem before linking to an Engineering Blog article. Give technical readers a clear reason to open the deeper explanation.",
+        "zh-CN": "评估与记忆两条帖子都先说明问题，再链接到工程博客。给技术读者一个清晰的深入阅读理由。"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/AnthropicAI/status/2121317227618340990",
+          "platformPostId": "2121317227618340990",
+          "publishedAt": "2026-11-13T19:00:13Z",
+          "label": {
+            "en": "Safety evaluation article",
+            "zh-CN": "安全评估文章"
+          },
+          "excerpt": "Safety evaluations are critical for understanding whether a model is ready to deploy, which safeguards to build for"
+        },
+        {
+          "url": "https://x.com/AnthropicAI/status/2118814753154064501",
+          "platformPostId": "2118814753154064501",
+          "publishedAt": "2026-11-06T21:16:17Z",
+          "label": {
+            "en": "Memory engineering article",
+            "zh-CN": "记忆机制工程文章"
+          },
+          "excerpt": "Memory is what allows Claude to learn from experience. In a new Engineering Blog post, we share how"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 200,
+        "followersCount": "1918125"
+      }
+    },
+    {
+      "key": "x-replit",
+      "name": "Replit",
+      "username": "Replit",
+      "platform": "x",
+      "platformAccountId": "366289783",
+      "category": "developer-ai",
+      "featured": false,
+      "finding": {
+        "en": "Alternate a concrete customer story with a concise product update roundup.",
+        "zh-CN": "把具体客户故事与简洁产品更新合集交替发布。"
+      },
+      "takeaway": {
+        "en": "The Teamworks story describes organizational use, while the weekly roundup groups several releases. Show one application in context, then provide a compact view of what is new.",
+        "zh-CN": "Teamworks 故事介绍组织内的使用方式，周度合集则归纳多项更新。可以先展示一个具体应用，再集中说明最近有哪些变化。"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/Replit/status/2125348770913112311",
+          "platformPostId": "2125348770913112311",
+          "publishedAt": "2026-11-24T22:00:08Z",
+          "label": {
+            "en": "Teamworks customer story",
+            "zh-CN": "Teamworks 客户故事"
+          },
+          "excerpt": "Teamworks is a data-driven unified platform that manages insights for over 7000 sports teams worldwide. Since transitioning to"
+        },
+        {
+          "url": "https://x.com/Replit/status/2124917356036321331",
+          "platformPostId": "2124917356036321331",
+          "publishedAt": "2026-11-23T17:25:51Z",
+          "label": {
+            "en": "Weekly product roundup",
+            "zh-CN": "周度产品更新合集"
+          },
+          "excerpt": "Here’s what dropped last week: • Give Replit a bigger goal with Missions: agree on success criteria and"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 210,
+        "followersCount": "240988"
+      }
+    },
+    {
+      "key": "x-linear",
+      "name": "Linear",
+      "username": "linear",
+      "platform": "x",
+      "platformAccountId": "1083130198042656768",
+      "category": "developer-ai",
+      "featured": false,
+      "finding": {
+        "en": "Explain a feature once as a release and again as an everyday lifecycle.",
+        "zh-CN": "同一功能既写成发布说明，也写成日常工作过程。"
+      },
+      "takeaway": {
+        "en": "Personal documents appear as both a feature announcement and a private-to-team-to-company sequence. A lifecycle explanation helps readers place a new control in their work.",
+        "zh-CN": "个人文档既有功能公告，也有从私密到团队再到公司的过程说明。工作过程能帮助读者理解新功能会在什么时候用到。"
+      },
+      "sources": [
+        {
+          "url": "https://x.com/linear/status/2123847125578707423",
+          "platformPostId": "2123847125578707423",
+          "publishedAt": "2026-11-20T18:33:08Z",
+          "label": {
+            "en": "Document sharing lifecycle",
+            "zh-CN": "文档分享过程"
+          },
+          "excerpt": "The natural lifecycle of a document: ① Start private (or with your agent) ② Discuss with your team"
+        },
+        {
+          "url": "https://x.com/linear/status/2123480542377320543",
+          "platformPostId": "2123480542377320543",
+          "publishedAt": "2026-11-19T18:16:28Z",
+          "label": {
+            "en": "Personal documents release",
+            "zh-CN": "个人文档发布"
+          },
+          "excerpt": "New: Personal documents A place for drafts, sensitive material, and ideas that aren’t ready to share. Keep documents"
+        }
+      ],
+      "savedFacts": {
+        "postCount": 212,
+        "followersCount": "116627"
+      }
+    }
+  ]
+}

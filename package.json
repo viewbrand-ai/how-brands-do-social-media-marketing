@@ -1,0 +1,13 @@
+{
+  "name": "social-media-playbooks",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "generate": "node scripts/update.mjs",
+    "check": "node scripts/update.mjs --check",
+    "test": "node --test tests/*.test.mjs",
+    "verify:links": "node scripts/verify-links.mjs",
+    "refresh": "node scripts/refresh.mjs"
+  }
+}
