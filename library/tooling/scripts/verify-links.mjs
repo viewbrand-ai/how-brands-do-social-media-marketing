@@ -4,11 +4,13 @@ import {resolve, dirname, sep} from 'node:path';
 import {renderAll, reportUrl, validate} from './render.mjs';
 import {publicRead} from './http.mjs';
 import {renderCollection} from './catalog.mjs';
+import {localizeReadmes} from './localize.mjs';
 const root = fileURLToPath(new URL('../../../', import.meta.url));
 const data = validate(JSON.parse(await readFile(resolve(root, 'library/tooling/data/snapshot.json'), 'utf8')));
 let local = 0;
 const catalog = JSON.parse(await readFile(resolve(root, 'library/tooling/data/catalog.json'), 'utf8'));
-for (const [path, content] of renderCollection(data, catalog)) {
+const baseFiles=renderCollection(data,catalog);
+for (const [path, content] of new Map([...baseFiles,...localizeReadmes(baseFiles)])) {
   for (const match of content.matchAll(/\]\(([^)]+)\)/g)) {
     const href = match[1];
     if (href.startsWith('https://')) continue;

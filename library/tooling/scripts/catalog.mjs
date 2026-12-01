@@ -1,4 +1,5 @@
 import path from 'node:path';
+import {languageNavigation} from './localize.mjs';
 import {readFileSync} from 'node:fs';
 const industries=JSON.parse(readFileSync(new URL('../data/industries.json',import.meta.url),'utf8'));
 const editorial=JSON.parse(readFileSync(new URL('../data/editorial.json',import.meta.url),'utf8'));
@@ -116,7 +117,7 @@ export function renderCollection(data,catalog){
   const method=zh?'均赞按各账号已收录且有点赞数据的帖子计算，采集时期与帖子数量因账号而异。粉丝规模排序用于浏览；不同平台的表现请分别查看。报告策略摘要来自已保存分析，缺少摘要时显示 —。':'Average likes use saved posts with known like counts. Collection periods and post counts differ by account. Audience-size ordering is a browsing aid; compare performance within each platform. Strategy summaries come from saved analyses; missing summaries appear as —.';
   files.set(home,[
    zh?'# 品牌如何成功做社媒营销':'# How Brands Succeed at Social Media Marketing',
-   zh?'[English](README.md) · **简体中文**':'**English** · [简体中文](README.zh-CN.md)',intro,
+   languageNavigation(home,lang),intro,
    zh?'**[查看品牌营销报告](https://viewsocial.net/reports?utm_source=github&utm_medium=readme)** · [爆款帖子与选题](https://viewsocial.net/posts) · [内容策略拆解](https://viewsocial.net/reports/x/3181020308/report) · [品牌营销报告](https://viewsocial.net/reports)':'**[Explore brand marketing reports](https://viewsocial.net/en/reports?utm_source=github&utm_medium=readme)** · [Breakout posts & content ideas](https://viewsocial.net/en/posts) · [Content strategy breakdown](https://viewsocial.net/en/reports/x/3181020308/report) · [Brand marketing reports](https://viewsocial.net/en/reports)',
    `**${zh?'按行业看营销案例':'Explore marketing examples by industry'}**：${industryLinks}`,
    `## ${browseAccounts(data.accounts,c.accounts).length} ${zh?'个值得拆解的品牌':'brands worth a closer look'}`,table(browseAccounts(data.accounts,c.accounts),true),
