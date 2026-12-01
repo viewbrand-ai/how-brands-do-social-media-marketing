@@ -12,42 +12,42 @@ Directory checked：2026-12-01 · Source-reviewed case studies：2026-11-30
 
 ## Find brands in your industry
 
-[Manufacturing](industries/c.md) (283) · [Media &amp; publishing](industries/j.md) (171) · [Technology &amp; software](industries/k.md) (64) · [Hospitality &amp; dining](industries/i.md) (47) · [Retail &amp; ecommerce](industries/g.md) (35) · [Sports &amp; entertainment](industries/s.md) (13) · [Transportation](industries/h.md) (9) · [Real estate](industries/m.md) (6) · [Construction](industries/f.md) (5) · [Education](industries/q.md) (5) · [Agriculture](industries/a.md) (4) · [Finance &amp; insurance](industries/l.md) (3) · [Public institutions](industries/p.md) (2) · [Business &amp; consumer services](industries/o.md) (1) · [Health &amp; care](industries/r.md) (1) · [Other services](industries/t.md) (1) · [Not yet classified](industries/unclassified.md) (108)
+[Manufacturing](library/industries/c.md) (283) · [Media &amp; publishing](library/industries/j.md) (171) · [Technology &amp; software](library/industries/k.md) (64) · [Hospitality &amp; dining](library/industries/i.md) (47) · [Retail &amp; ecommerce](library/industries/g.md) (35) · [Sports &amp; entertainment](library/industries/s.md) (13) · [Transportation](library/industries/h.md) (9) · [Real estate](library/industries/m.md) (6) · [Construction](library/industries/f.md) (5) · [Education](library/industries/q.md) (5) · [Agriculture](library/industries/a.md) (4) · [Finance &amp; insurance](library/industries/l.md) (3) · [Public institutions](library/industries/p.md) (2) · [Business &amp; consumer services](library/industries/o.md) (1) · [Health &amp; care](library/industries/r.md) (1) · [Other services](library/industries/t.md) (1) · [Not yet classified](library/industries/unclassified.md) (108)
 
 ## 30 brands worth a closer look
 
-| Brand · platform | Why explore it? | Report |
-| --- | --- | --- |
-| Duolingo · Instagram | How does a language-learning brand turn lesson reminders into pop-culture jokes? | [Full report](https://viewsocial.net/en/reports/instagram/231373492/report) |
-| Ryanair · TikTok | How does Ryanair turn baggage fees and cramped seats into running jokes? | [Full report](https://viewsocial.net/en/reports/tiktok/6749056172269421573/report) |
-| Wendy’s · X | How does Wendy’s weave product offers into memes, games, and live streams? | [Full report](https://viewsocial.net/en/reports/x/59553554/report) |
-| Liquid Death · X | How does canned water become horror comedy and limited-edition merch? | [Full report](https://viewsocial.net/en/reports/x/921836597569503233/report) |
-| Nike · TikTok | How does Nike make athlete stories carry its products? | [Full report](https://viewsocial.net/en/reports/tiktok/208464585232822272/report) |
-| GoPro · Instagram | How do daily picks, Friday collections, and awards keep customer work coming? | [Full report](https://viewsocial.net/en/reports/instagram/28902942/report) |
-| LEGO · Instagram | How are F1 drivers and race weekends turned into a connected product story? | [Full report](https://viewsocial.net/en/reports/instagram/196743444/report) |
-| Red Bull · Instagram | How do athlete moments carry the story with only a short caption? | [Full report](https://viewsocial.net/en/reports/instagram/476322/report) |
-| Netflix · X | How does one Netflix release become countdowns, cast moments, clips, and memes? | [Full report](https://viewsocial.net/en/reports/x/16573941/report) |
-| Spotify · X | How do music questions and recurring shows keep Spotify’s feed participatory? | [Full report](https://viewsocial.net/en/reports/x/17230018/report) |
-| Oatly · Instagram | How does oat milk become self-deprecating comedy, recipes, and pop-up experiences? | [Full report](https://viewsocial.net/en/reports/instagram/270387220/report) |
-| Chipotle · TikTok | How do Chipotle’s menu drops and seasonal events lead into app and store visits? | [Full report](https://viewsocial.net/en/reports/tiktok/6646487634225135622/report) |
-| Figma · X | How does Config become a sequence of launches, demos, and community showcases? | [Full report](https://viewsocial.net/en/reports/x/3181020308/report) |
-| Patagonia · Instagram | How do athlete use and design decisions explain why gear details matter? | [Full report](https://viewsocial.net/en/reports/instagram/143939018/report) |
-| Buffer · X | How does one research study become multiple useful feed posts? | [Full report](https://viewsocial.net/en/reports/x/197962366/report) |
-| Canva · Instagram | How do templates become a participation challenge and a creator workflow? | [Full report](https://viewsocial.net/en/reports/instagram/538713927/report) |
-| Adobe Express · Instagram | How does a tutorial connect a seasonal campaign to specific design steps? | [Full report](https://viewsocial.net/en/reports/instagram/2131004076/report) |
-| Grammarly · Instagram | How do email sign-offs and writing habits become audience conversation starters? | [Full report](https://viewsocial.net/en/reports/instagram/540212300/report) |
-| Notion · X | How are new features explained through mobile work and familiar tools? | [Full report](https://viewsocial.net/en/reports/x/708915428454576128/report) |
-| Framer · X | How are creator examples paired with product tips readers can try? | [Full report](https://viewsocial.net/en/reports/x/1056838028/report) |
-| Later · Instagram | How are creator partnerships turned into weekly editorial roundups? | [Full report](https://viewsocial.net/en/reports/instagram/975798655/report) |
-| Hootsuite · X | How do customer conversations and blank calendars become educational topics? | [Full report](https://viewsocial.net/en/reports/x/17093617/report) |
-| Sprout Social · X | How do sports and music events become demonstrations of social listening? | [Full report](https://viewsocial.net/en/reports/x/42793960/report) |
-| Semrush · X | How are search research findings connected to practical writing workflows? | [Full report](https://viewsocial.net/en/reports/x/21896072/report) |
-| Ahrefs · X | How do release notes turn into a list of customer questions answered? | [Full report](https://viewsocial.net/en/reports/x/256999501/report) |
-| Airbnb · Instagram | How do a bookable stay and a local guide help readers imagine the trip? | [Full report](https://viewsocial.net/en/reports/instagram/639837/report) |
-| GitHub · X | How are technical releases introduced as a decision or next action? | [Full report](https://viewsocial.net/en/reports/x/13334762/report) |
-| Anthropic · X | How does a research premise give readers a reason to open an engineering article? | [Full report](https://viewsocial.net/en/reports/x/1353836358901501952/report) |
-| Replit · X | How do customer stories and weekly roundups serve different reading needs? | [Full report](https://viewsocial.net/en/reports/x/366289783/report) |
-| Linear · X | How does a feature announcement become a story about a document’s lifecycle? | [Full report](https://viewsocial.net/en/reports/x/1083130198042656768/report) |
+| Brand | Platform | Followers | Avg. likes / saved post | Why explore it? |
+| --- | --- | ---: | ---: | --- |
+| Duolingo | Instagram | 5.4M | 116.1K | How does a language-learning brand turn lesson reminders into pop-culture jokes? → [Full report](https://viewsocial.net/en/reports/instagram/231373492/report) |
+| Ryanair | TikTok | 2.9M | 36.7K | How does Ryanair turn baggage fees and cramped seats into running jokes? → [Full report](https://viewsocial.net/en/reports/tiktok/6749056172269421573/report) |
+| Wendy’s | X | 3.5M | 3.4K | How does Wendy’s weave product offers into memes, games, and live streams? → [Full report](https://viewsocial.net/en/reports/x/59553554/report) |
+| Liquid Death | X | 53.1K | 236.4 | How does canned water become horror comedy and limited-edition merch? → [Full report](https://viewsocial.net/en/reports/x/921836597569503233/report) |
+| Nike | TikTok | 9.5M | 26.9K | How does Nike make athlete stories carry its products? → [Full report](https://viewsocial.net/en/reports/tiktok/208464585232822272/report) |
+| GoPro | Instagram | 20M | 23.6K | How do daily picks, Friday collections, and awards keep customer work coming? → [Full report](https://viewsocial.net/en/reports/instagram/28902942/report) |
+| LEGO | Instagram | 14.2M | 103.5K | How are F1 drivers and race weekends turned into a connected product story? → [Full report](https://viewsocial.net/en/reports/instagram/196743444/report) |
+| Red Bull | Instagram | 34.7M | 325.4K | How do athlete moments carry the story with only a short caption? → [Full report](https://viewsocial.net/en/reports/instagram/476322/report) |
+| Netflix | X | 29.3M | 8.4K | How does one Netflix release become countdowns, cast moments, clips, and memes? → [Full report](https://viewsocial.net/en/reports/x/16573941/report) |
+| Spotify | X | 21.7M | 2.6K | How do music questions and recurring shows keep Spotify’s feed participatory? → [Full report](https://viewsocial.net/en/reports/x/17230018/report) |
+| Oatly | Instagram | 444.9K | 3.8K | How does oat milk become self-deprecating comedy, recipes, and pop-up experiences? → [Full report](https://viewsocial.net/en/reports/instagram/270387220/report) |
+| Chipotle | TikTok | 3M | 23.5K | How do Chipotle’s menu drops and seasonal events lead into app and store visits? → [Full report](https://viewsocial.net/en/reports/tiktok/6646487634225135622/report) |
+| Figma | X | 580.7K | 1.4K | How does Config become a sequence of launches, demos, and community showcases? → [Full report](https://viewsocial.net/en/reports/x/3181020308/report) |
+| Patagonia | Instagram | 5.5M | 10.8K | How do athlete use and design decisions explain why gear details matter? → [Full report](https://viewsocial.net/en/reports/instagram/143939018/report) |
+| Buffer | X | 913.4K | 26 | How does one research study become multiple useful feed posts? → [Full report](https://viewsocial.net/en/reports/x/197962366/report) |
+| Canva | Instagram | 2.7M | 2.9K | How do templates become a participation challenge and a creator workflow? → [Full report](https://viewsocial.net/en/reports/instagram/538713927/report) |
+| Adobe Express | Instagram | 692.8K | 3.2K | How does a tutorial connect a seasonal campaign to specific design steps? → [Full report](https://viewsocial.net/en/reports/instagram/2131004076/report) |
+| Grammarly | Instagram | 589.4K | 255.6 | How do email sign-offs and writing habits become audience conversation starters? → [Full report](https://viewsocial.net/en/reports/instagram/540212300/report) |
+| Notion | X | 537.3K | 544.8 | How are new features explained through mobile work and familiar tools? → [Full report](https://viewsocial.net/en/reports/x/708915428454576128/report) |
+| Framer | X | 203.5K | 139.6 | How are creator examples paired with product tips readers can try? → [Full report](https://viewsocial.net/en/reports/x/1056838028/report) |
+| Later | Instagram | 498K | 254.1 | How are creator partnerships turned into weekly editorial roundups? → [Full report](https://viewsocial.net/en/reports/instagram/975798655/report) |
+| Hootsuite | X | 6.1M | 13.6 | How do customer conversations and blank calendars become educational topics? → [Full report](https://viewsocial.net/en/reports/x/17093617/report) |
+| Sprout Social | X | 115.8K | 11.4 | How do sports and music events become demonstrations of social listening? → [Full report](https://viewsocial.net/en/reports/x/42793960/report) |
+| Semrush | X | 314.9K | 31.8 | How are search research findings connected to practical writing workflows? → [Full report](https://viewsocial.net/en/reports/x/21896072/report) |
+| Ahrefs | X | 173.8K | 43.7 | How do release notes turn into a list of customer questions answered? → [Full report](https://viewsocial.net/en/reports/x/256999501/report) |
+| Airbnb | Instagram | 7.5M | 17.6K | How do a bookable stay and a local guide help readers imagine the trip? → [Full report](https://viewsocial.net/en/reports/instagram/639837/report) |
+| GitHub | X | 2.7M | 462.5 | How are technical releases introduced as a decision or next action? → [Full report](https://viewsocial.net/en/reports/x/13334762/report) |
+| Anthropic | X | 1.9M | 8.1K | How does a research premise give readers a reason to open an engineering article? → [Full report](https://viewsocial.net/en/reports/x/1353836358901501952/report) |
+| Replit | X | 241K | 77.3 | How do customer stories and weekly roundups serve different reading needs? → [Full report](https://viewsocial.net/en/reports/x/366289783/report) |
+| Linear | X | 116.6K | 330.8 | How does a feature announcement become a story about a document’s lifecycle? → [Full report](https://viewsocial.net/en/reports/x/1083130198042656768/report) |
 
 ## 30 accounts to explore by audience size
 
@@ -108,12 +108,12 @@ Directory checked：2026-12-01 · Source-reviewed case studies：2026-11-30
 
 ## Source-reviewed case studies
 
-[Design &amp; productivity](industries/cases/design-productivity.md) · [Marketing &amp; social](industries/cases/marketing-social.md) · [Consumer &amp; lifestyle](industries/cases/consumer-lifestyle.md) · [Developer &amp; AI](industries/cases/developer-ai.md)
+[Design &amp; productivity](library/industries/cases/design-productivity.md) · [Marketing &amp; social](library/industries/cases/marketing-social.md) · [Consumer &amp; lifestyle](library/industries/cases/consumer-lifestyle.md) · [Developer &amp; AI](library/industries/cases/developer-ai.md)
 
 <details>
 <summary>Browse by platform</summary>
 
-[Facebook (6)](industries/platforms/facebook.md) · [Instagram (465)](industries/platforms/instagram.md) · [TikTok (40)](industries/platforms/tiktok.md) · [X (192)](industries/platforms/x.md) · [小红书 (10)](industries/platforms/xiaohongshu.md) · [YouTube (45)](industries/platforms/youtube.md)
+[Facebook (6)](library/industries/platforms/facebook.md) · [Instagram (465)](library/industries/platforms/instagram.md) · [TikTok (40)](library/industries/platforms/tiktok.md) · [X (192)](library/industries/platforms/x.md) · [小红书 (10)](library/industries/platforms/xiaohongshu.md) · [YouTube (45)](library/industries/platforms/youtube.md)
 
 </details>
 
@@ -133,13 +133,13 @@ Open an issue with an account URL and a question worth investigating.
 <summary>Update this collection / 更新资料库</summary>
 
 ```sh
-python3 tooling/scripts/sync-directory.py
-npm run generate
-npm run check
-npm test
+python3 library/tooling/scripts/sync-directory.py
+npm --prefix library/tooling run generate
+npm --prefix library/tooling run check
+npm --prefix library/tooling test
 ```
 
-Directory sync reads public facts and saved analyses. Maintain case questions and original examples in tooling/data/snapshot.json.
+Directory sync reads public facts and saved analyses. Maintain case questions and original examples in library/tooling/data/snapshot.json.
 
 </details>
 

@@ -12,42 +12,42 @@
 
 ## 按行业找同行
 
-[制造业](industries/c.zh-CN.md) (283) · [媒体与内容](industries/j.zh-CN.md) (171) · [科技与软件](industries/k.zh-CN.md) (64) · [住宿与餐饮](industries/i.zh-CN.md) (47) · [零售与电商](industries/g.zh-CN.md) (35) · [体育与娱乐](industries/s.zh-CN.md) (13) · [交通运输](industries/h.zh-CN.md) (9) · [房地产](industries/m.zh-CN.md) (6) · [建筑](industries/f.zh-CN.md) (5) · [教育](industries/q.zh-CN.md) (5) · [农林渔业](industries/a.zh-CN.md) (4) · [金融与保险](industries/l.zh-CN.md) (3) · [公共机构](industries/p.zh-CN.md) (2) · [企业与生活服务](industries/o.zh-CN.md) (1) · [医疗健康](industries/r.zh-CN.md) (1) · [其他服务](industries/t.zh-CN.md) (1) · [待归类](industries/unclassified.zh-CN.md) (108)
+[制造业](library/industries/c.zh-CN.md) (283) · [媒体与内容](library/industries/j.zh-CN.md) (171) · [科技与软件](library/industries/k.zh-CN.md) (64) · [住宿与餐饮](library/industries/i.zh-CN.md) (47) · [零售与电商](library/industries/g.zh-CN.md) (35) · [体育与娱乐](library/industries/s.zh-CN.md) (13) · [交通运输](library/industries/h.zh-CN.md) (9) · [房地产](library/industries/m.zh-CN.md) (6) · [建筑](library/industries/f.zh-CN.md) (5) · [教育](library/industries/q.zh-CN.md) (5) · [农林渔业](library/industries/a.zh-CN.md) (4) · [金融与保险](library/industries/l.zh-CN.md) (3) · [公共机构](library/industries/p.zh-CN.md) (2) · [企业与生活服务](library/industries/o.zh-CN.md) (1) · [医疗健康](library/industries/r.zh-CN.md) (1) · [其他服务](library/industries/t.zh-CN.md) (1) · [待归类](library/industries/unclassified.zh-CN.md) (108)
 
 ## 30 个值得拆解的品牌
 
-| 品牌 · 平台 | 为什么看它？ | 报告 |
-| --- | --- | --- |
-| Duolingo · Instagram | 一个学语言的品牌，为什么满屏都是游戏、明星和梗？ | [完整报告](https://viewsocial.net/reports/instagram/231373492/report) |
-| Ryanair · TikTok | 行李费、腿部空间都能被吐槽：Ryanair 怎么把这些变成自己的梗？ | [完整报告](https://viewsocial.net/reports/tiktok/6749056172269421573/report) |
-| Wendy’s · X | 卖汉堡之外，Wendy’s 为什么还做游戏、直播和满屏的梗？ | [完整报告](https://viewsocial.net/reports/x/59553554/report) |
-| Liquid Death · X | 卖的是水，为什么 Liquid Death 却在拍恐怖喜剧、卖联名周边？ | [完整报告](https://viewsocial.net/reports/x/921836597569503233/report) |
-| Nike · TikTok | 先讲运动员，再讲鞋：Nike 怎样让产品进入人物故事？ | [完整报告](https://viewsocial.net/reports/tiktok/208464585232822272/report) |
-| GoPro · Instagram | 每天发用户拍的照片：GoPro 怎样用署名、奖励和栏目组织内容来源？ | [完整报告](https://viewsocial.net/reports/instagram/28902942/report) |
-| LEGO · Instagram | F1 车手和比赛周末，怎样串成产品内容故事？ | [完整报告](https://viewsocial.net/reports/instagram/196743444/report) |
-| Red Bull · Instagram | 运动员的一个瞬间，怎样配上短文案就构成故事？ | [完整报告](https://viewsocial.net/reports/instagram/476322/report) |
-| Netflix · X | 同一部新剧，Netflix 怎么接着发倒计时、演员幕后、片段和梗图？ | [完整报告](https://viewsocial.net/reports/x/16573941/report) |
-| Spotify · X | 一首歌能聊多少话题？Spotify 怎样把听众变成评论区的参与者？ | [完整报告](https://viewsocial.net/reports/x/17230018/report) |
-| Oatly · Instagram | 一盒燕麦奶能讲什么？Oatly 怎样把自嘲、配方和快闪做成内容？ | [完整报告](https://viewsocial.net/reports/instagram/270387220/report) |
-| Chipotle · TikTok | 新品、节日和梗，Chipotle 怎样把内容接到 App 和门店活动？ | [完整报告](https://viewsocial.net/reports/tiktok/6646487634225135622/report) |
-| Figma · X | 发布会结束后还能发什么？看 Figma 怎样串起功能演示、教程和社区作品。 | [完整报告](https://viewsocial.net/reports/x/3181020308/report) |
-| Patagonia · Instagram | 运动员使用场景和设计决策，怎样解释装备细节的价值？ | [完整报告](https://viewsocial.net/reports/instagram/143939018/report) |
-| Buffer · X | 一份研究怎样拆成信息流里就能读懂的多条内容？ | [完整报告](https://viewsocial.net/reports/x/197962366/report) |
-| Canva · Instagram | 模板怎样被包装成参与挑战和创作者工作流？ | [完整报告](https://viewsocial.net/reports/instagram/538713927/report) |
-| Adobe Express · Instagram | 一场季节营销活动，怎样拆成具体的设计操作？ | [完整报告](https://viewsocial.net/reports/instagram/2131004076/report) |
-| Grammarly · Instagram | 邮件落款和写作习惯，怎样成为让人愿意接话的话题？ | [完整报告](https://viewsocial.net/reports/instagram/540212300/report) |
-| Notion · X | 新功能怎样通过移动办公和熟悉工具解释清楚？ | [完整报告](https://viewsocial.net/reports/x/708915428454576128/report) |
-| Framer · X | 创作者作品与可直接尝试的产品技巧怎样搭配？ | [完整报告](https://viewsocial.net/reports/x/1056838028/report) |
-| Later · Instagram | 创作者商业合作怎样变成值得追的周度行业合集？ | [完整报告](https://viewsocial.net/reports/instagram/975798655/report) |
-| Hootsuite · X | 客户对话和空白日历，怎样变成社媒团队的教程选题？ | [完整报告](https://viewsocial.net/reports/x/17093617/report) |
-| Sprout Social · X | 体育和音乐事件怎样成为社媒聆听能力的展示？ | [完整报告](https://viewsocial.net/reports/x/42793960/report) |
-| Semrush · X | 搜索研究结果怎样接到实用的内容写作步骤？ | [完整报告](https://viewsocial.net/reports/x/21896072/report) |
-| Ahrefs · X | 功能更新怎样写成客户真正要回答的问题？ | [完整报告](https://viewsocial.net/reports/x/256999501/report) |
-| Airbnb · Instagram | 一套房源与一份本地指南，怎样一起让人想象旅行？ | [完整报告](https://viewsocial.net/reports/instagram/639837/report) |
-| GitHub · X | 技术发布怎样变成读者要做的判断与下一步？ | [完整报告](https://viewsocial.net/reports/x/13334762/report) |
-| Anthropic · X | 怎样用一个研究问题让读者想打开工程长文？ | [完整报告](https://viewsocial.net/reports/x/1353836358901501952/report) |
-| Replit · X | 客户故事和每周更新合集分别满足什么阅读需求？ | [完整报告](https://viewsocial.net/reports/x/366289783/report) |
-| Linear · X | 一条功能公告怎样改写成文档从私密到分享的过程？ | [完整报告](https://viewsocial.net/reports/x/1083130198042656768/report) |
+| 品牌 | 平台 | 粉丝 | 已收录帖均赞 | 为什么看它？ |
+| --- | --- | ---: | ---: | --- |
+| Duolingo | Instagram | 543.3万 | 11.6万 | 一个学语言的品牌，为什么满屏都是游戏、明星和梗？ → [完整报告](https://viewsocial.net/reports/instagram/231373492/report) |
+| Ryanair | TikTok | 290.0万 | 3.7万 | 行李费、腿部空间都能被吐槽：Ryanair 怎么把这些变成自己的梗？ → [完整报告](https://viewsocial.net/reports/tiktok/6749056172269421573/report) |
+| Wendy’s | X | 354.3万 | 3,409 | 卖汉堡之外，Wendy’s 为什么还做游戏、直播和满屏的梗？ → [完整报告](https://viewsocial.net/reports/x/59553554/report) |
+| Liquid Death | X | 5.3万 | 236 | 卖的是水，为什么 Liquid Death 却在拍恐怖喜剧、卖联名周边？ → [完整报告](https://viewsocial.net/reports/x/921836597569503233/report) |
+| Nike | TikTok | 950.0万 | 2.7万 | 先讲运动员，再讲鞋：Nike 怎样让产品进入人物故事？ → [完整报告](https://viewsocial.net/reports/tiktok/208464585232822272/report) |
+| GoPro | Instagram | 1995.5万 | 2.4万 | 每天发用户拍的照片：GoPro 怎样用署名、奖励和栏目组织内容来源？ → [完整报告](https://viewsocial.net/reports/instagram/28902942/report) |
+| LEGO | Instagram | 1416.6万 | 10.3万 | F1 车手和比赛周末，怎样串成产品内容故事？ → [完整报告](https://viewsocial.net/reports/instagram/196743444/report) |
+| Red Bull | Instagram | 3473.5万 | 32.5万 | 运动员的一个瞬间，怎样配上短文案就构成故事？ → [完整报告](https://viewsocial.net/reports/instagram/476322/report) |
+| Netflix | X | 2933.2万 | 8,397 | 同一部新剧，Netflix 怎么接着发倒计时、演员幕后、片段和梗图？ → [完整报告](https://viewsocial.net/reports/x/16573941/report) |
+| Spotify | X | 2172.0万 | 2,602 | 一首歌能聊多少话题？Spotify 怎样把听众变成评论区的参与者？ → [完整报告](https://viewsocial.net/reports/x/17230018/report) |
+| Oatly | Instagram | 44.5万 | 3,805 | 一盒燕麦奶能讲什么？Oatly 怎样把自嘲、配方和快闪做成内容？ → [完整报告](https://viewsocial.net/reports/instagram/270387220/report) |
+| Chipotle | TikTok | 300.0万 | 2.3万 | 新品、节日和梗，Chipotle 怎样把内容接到 App 和门店活动？ → [完整报告](https://viewsocial.net/reports/tiktok/6646487634225135622/report) |
+| Figma | X | 58.1万 | 1,447 | 发布会结束后还能发什么？看 Figma 怎样串起功能演示、教程和社区作品。 → [完整报告](https://viewsocial.net/reports/x/3181020308/report) |
+| Patagonia | Instagram | 551.9万 | 1.1万 | 运动员使用场景和设计决策，怎样解释装备细节的价值？ → [完整报告](https://viewsocial.net/reports/instagram/143939018/report) |
+| Buffer | X | 91.3万 | 26 | 一份研究怎样拆成信息流里就能读懂的多条内容？ → [完整报告](https://viewsocial.net/reports/x/197962366/report) |
+| Canva | Instagram | 265.3万 | 2,865 | 模板怎样被包装成参与挑战和创作者工作流？ → [完整报告](https://viewsocial.net/reports/instagram/538713927/report) |
+| Adobe Express | Instagram | 69.3万 | 3,182 | 一场季节营销活动，怎样拆成具体的设计操作？ → [完整报告](https://viewsocial.net/reports/instagram/2131004076/report) |
+| Grammarly | Instagram | 58.9万 | 256 | 邮件落款和写作习惯，怎样成为让人愿意接话的话题？ → [完整报告](https://viewsocial.net/reports/instagram/540212300/report) |
+| Notion | X | 53.7万 | 545 | 新功能怎样通过移动办公和熟悉工具解释清楚？ → [完整报告](https://viewsocial.net/reports/x/708915428454576128/report) |
+| Framer | X | 20.3万 | 140 | 创作者作品与可直接尝试的产品技巧怎样搭配？ → [完整报告](https://viewsocial.net/reports/x/1056838028/report) |
+| Later | Instagram | 49.8万 | 254 | 创作者商业合作怎样变成值得追的周度行业合集？ → [完整报告](https://viewsocial.net/reports/instagram/975798655/report) |
+| Hootsuite | X | 613.6万 | 14 | 客户对话和空白日历，怎样变成社媒团队的教程选题？ → [完整报告](https://viewsocial.net/reports/x/17093617/report) |
+| Sprout Social | X | 11.6万 | 11 | 体育和音乐事件怎样成为社媒聆听能力的展示？ → [完整报告](https://viewsocial.net/reports/x/42793960/report) |
+| Semrush | X | 31.5万 | 32 | 搜索研究结果怎样接到实用的内容写作步骤？ → [完整报告](https://viewsocial.net/reports/x/21896072/report) |
+| Ahrefs | X | 17.4万 | 44 | 功能更新怎样写成客户真正要回答的问题？ → [完整报告](https://viewsocial.net/reports/x/256999501/report) |
+| Airbnb | Instagram | 751.8万 | 1.8万 | 一套房源与一份本地指南，怎样一起让人想象旅行？ → [完整报告](https://viewsocial.net/reports/instagram/639837/report) |
+| GitHub | X | 274.2万 | 462 | 技术发布怎样变成读者要做的判断与下一步？ → [完整报告](https://viewsocial.net/reports/x/13334762/report) |
+| Anthropic | X | 191.8万 | 8,052 | 怎样用一个研究问题让读者想打开工程长文？ → [完整报告](https://viewsocial.net/reports/x/1353836358901501952/report) |
+| Replit | X | 24.1万 | 77 | 客户故事和每周更新合集分别满足什么阅读需求？ → [完整报告](https://viewsocial.net/reports/x/366289783/report) |
+| Linear | X | 11.7万 | 331 | 一条功能公告怎样改写成文档从私密到分享的过程？ → [完整报告](https://viewsocial.net/reports/x/1083130198042656768/report) |
 
 ## 按粉丝规模浏览 30 个账号
 
@@ -108,12 +108,12 @@
 
 ## 逐帖拆解的案例
 
-[设计与效率](industries/cases/design-productivity.zh-CN.md) · [营销与社媒](industries/cases/marketing-social.zh-CN.md) · [消费与生活](industries/cases/consumer-lifestyle.zh-CN.md) · [开发与 AI](industries/cases/developer-ai.zh-CN.md)
+[设计与效率](library/industries/cases/design-productivity.zh-CN.md) · [营销与社媒](library/industries/cases/marketing-social.zh-CN.md) · [消费与生活](library/industries/cases/consumer-lifestyle.zh-CN.md) · [开发与 AI](library/industries/cases/developer-ai.zh-CN.md)
 
 <details>
 <summary>按平台浏览</summary>
 
-[Facebook (6)](industries/platforms/facebook.zh-CN.md) · [Instagram (465)](industries/platforms/instagram.zh-CN.md) · [TikTok (40)](industries/platforms/tiktok.zh-CN.md) · [X (192)](industries/platforms/x.zh-CN.md) · [小红书 (10)](industries/platforms/xiaohongshu.zh-CN.md) · [YouTube (45)](industries/platforms/youtube.zh-CN.md)
+[Facebook (6)](library/industries/platforms/facebook.zh-CN.md) · [Instagram (465)](library/industries/platforms/instagram.zh-CN.md) · [TikTok (40)](library/industries/platforms/tiktok.zh-CN.md) · [X (192)](library/industries/platforms/x.zh-CN.md) · [小红书 (10)](library/industries/platforms/xiaohongshu.zh-CN.md) · [YouTube (45)](library/industries/platforms/youtube.zh-CN.md)
 
 </details>
 
@@ -133,13 +133,13 @@
 <summary>Update this collection / 更新资料库</summary>
 
 ```sh
-python3 tooling/scripts/sync-directory.py
-npm run generate
-npm run check
-npm test
+python3 library/tooling/scripts/sync-directory.py
+npm --prefix library/tooling run generate
+npm --prefix library/tooling run check
+npm --prefix library/tooling test
 ```
 
-目录同步读取公开事实与已保存分析；案例问题与原帖在 tooling/data/snapshot.json 中维护。
+目录同步读取公开事实与已保存分析；案例问题与原帖在 library/tooling/data/snapshot.json 中维护。
 
 </details>
 
