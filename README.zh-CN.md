@@ -2,7 +2,7 @@
 
 [English](README.md) · **简体中文**
 
-Duolingo、Ryanair 等品牌如何拿下万赞？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 758 个社媒账号，覆盖 6 个平台，更新于 2026-12-01。
+Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 758 个社媒账号，覆盖 6 个平台，更新于 2026-12-01。
 
 **[免费查看品牌营销报告](https://viewsocial.net/reports?utm_source=github&utm_medium=readme)** · [爆款帖子与选题](https://viewsocial.net/posts) · [内容策略拆解](https://viewsocial.net/reports/x/3181020308/report) · [品牌营销报告](https://viewsocial.net/reports)
 

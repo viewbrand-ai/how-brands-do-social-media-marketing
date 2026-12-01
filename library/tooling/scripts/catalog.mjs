@@ -103,7 +103,7 @@ export function renderCollection(data,catalog){
     ].filter(Boolean).join('\n\n')+'\n');
    }
   }
-  const intro=zh?`Duolingo、Ryanair 等品牌如何拿下万赞？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 ${c.accounts.length.toLocaleString('en')} 个社媒账号，覆盖 ${plats.length} 个平台，更新于 ${c.observedAt.slice(0,10)}。`:`How do brands like Duolingo and Ryanair earn tens of thousands of likes? Explore their content strategies, breakout posts, and engagement tactics to find ideas for your own marketing. ${c.accounts.length.toLocaleString('en')} social accounts across ${plats.length} platforms, updated ${c.observedAt.slice(0,10)}.`;
+  const intro=zh?`Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 ${c.accounts.length.toLocaleString('en')} 个社媒账号，覆盖 ${plats.length} 个平台，更新于 ${c.observedAt.slice(0,10)}。`:`How do brands like Duolingo and Ryanair average over 10,000 likes per post? Explore their content strategies, breakout posts, and engagement tactics to find ideas for your own marketing. ${c.accounts.length.toLocaleString('en')} social accounts across ${plats.length} platforms, updated ${c.observedAt.slice(0,10)}.`;
   const industryGroups=industries.map(i=>({...i,rows:sorted.filter(a=>industryOf(a).id===i.id)})).filter(i=>i.rows.length).sort((a,b)=>a.key==='unclassified'?1:b.key==='unclassified'?-1:b.rows.length-a.rows.length);
   const industryLinks=industryGroups.map(i=>`${mdlink(i[lang],`industries/${i.key}${suffix}.md`)} (${i.rows.length})`).join(' · ');
   const platformLinks=plats.map(p=>mdlink(`${names[p]??p} (${c.accounts.filter(a=>a.platform===p).length})`,`platforms/${p}${suffix}.md`)).join(' · ');

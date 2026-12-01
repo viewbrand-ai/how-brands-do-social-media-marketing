@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-How do brands like Duolingo and Ryanair earn tens of thousands of likes? Explore their content strategies, breakout posts, and engagement tactics to find ideas for your own marketing. 758 social accounts across 6 platforms, updated 2026-12-01.
+How do brands like Duolingo and Ryanair average over 10,000 likes per post? Explore their content strategies, breakout posts, and engagement tactics to find ideas for your own marketing. 758 social accounts across 6 platforms, updated 2026-12-01.
 
 **[Explore free brand marketing reports](https://viewsocial.net/en/reports?utm_source=github&utm_medium=readme)** · [Breakout posts & content ideas](https://viewsocial.net/en/posts) · [Content strategy breakdown](https://viewsocial.net/en/reports/x/3181020308/report) · [Brand marketing reports](https://viewsocial.net/en/reports)
 
