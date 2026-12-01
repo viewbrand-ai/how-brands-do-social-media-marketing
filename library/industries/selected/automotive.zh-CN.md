@@ -4,4 +4,4 @@
 
 | 品牌 | 行业 | 粉丝 | 每帖均赞 | 为什么看它？ |
 | --- | --- | ---: | ---: | --- |
-| Porsche | 汽车 | 3371.3万 | 18.5万 | 同一款车，怎么一直有新故事？Porsche 把车主投稿、摄影作品和定制车色串成内容。 → [免费查看报告](https://viewsocial.net/reports/instagram/462752227/report) |
+| Porsche | 汽车 | 3371.3万 | 18.5万 | 同一款车，怎么一直有新故事？Porsche 把车主投稿、摄影作品和定制车色串成内容。 → [查看报告](https://viewsocial.net/reports/instagram/462752227/report) |

@@ -4,4 +4,4 @@
 
 | 品牌 | 行业 | 粉丝 | 每帖均赞 | 为什么看它？ |
 | --- | --- | ---: | ---: | --- |
-| Duolingo | 教育 | 543.3万 | 11.6万 | 一个学语言的品牌，为什么满屏都是游戏、明星和梗？ → [免费查看报告](https://viewsocial.net/reports/instagram/231373492/report) |
+| Duolingo | 教育 | 543.3万 | 11.6万 | 一个学语言的品牌，为什么满屏都是游戏、明星和梗？ → [查看报告](https://viewsocial.net/reports/instagram/231373492/report) |

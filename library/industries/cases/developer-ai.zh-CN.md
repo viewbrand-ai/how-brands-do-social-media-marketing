@@ -10,10 +10,10 @@
 
 | 品牌 | 行业 | 粉丝 | 每帖均赞 | 为什么看它？ |
 | --- | --- | ---: | ---: | --- |
-| GitHub | 科技与软件 | 274.2万 | 462 | 技术发布怎样变成读者要做的判断与下一步？ → [免费查看报告](https://viewsocial.net/reports/x/13334762/report) |
-| Anthropic | 软件与 AI | 191.8万 | 8,052 | 工程长文也能让人想点开？看 Anthropic 怎样先抛出一个值得追问的研究问题。 → [免费查看报告](https://viewsocial.net/reports/x/1353836358901501952/report) |
-| Replit | 科技与软件 | 24.1万 | 77 | 客户故事和每周更新合集分别满足什么阅读需求？ → [免费查看报告](https://viewsocial.net/reports/x/366289783/report) |
-| Linear | 科技与软件 | 11.7万 | 331 | 一条功能公告怎样改写成文档从私密到分享的过程？ → [免费查看报告](https://viewsocial.net/reports/x/1083130198042656768/report) |
+| GitHub | 科技与软件 | 274.2万 | 462 | 技术发布怎样变成读者要做的判断与下一步？ → [查看报告](https://viewsocial.net/reports/x/13334762/report) |
+| Anthropic | 软件与 AI | 191.8万 | 8,052 | 工程长文也能让人想点开？看 Anthropic 怎样先抛出一个值得追问的研究问题。 → [查看报告](https://viewsocial.net/reports/x/1353836358901501952/report) |
+| Replit | 科技与软件 | 24.1万 | 77 | 客户故事和每周更新合集分别满足什么阅读需求？ → [查看报告](https://viewsocial.net/reports/x/366289783/report) |
+| Linear | 科技与软件 | 11.7万 | 331 | 一条功能公告怎样改写成文档从私密到分享的过程？ → [查看报告](https://viewsocial.net/reports/x/1083130198042656768/report) |
 
 ### GitHub
 

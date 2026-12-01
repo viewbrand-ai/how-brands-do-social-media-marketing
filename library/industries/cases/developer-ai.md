@@ -10,10 +10,10 @@ Examples reviewed: 2026-11-30
 
 | Brand | Industry | Followers | Avg. likes / post | Why explore it? |
 | --- | --- | ---: | ---: | --- |
-| GitHub | Technology &amp; software | 2.7M | 462.5 | How are technical releases introduced as a decision or next action? → [View free report](https://viewsocial.net/en/reports/x/13334762/report) |
-| Anthropic | Software &amp; AI | 1.9M | 8.1K | Why open a long engineering article? Anthropic leads with a research question that gives the reader a reason to care. → [View free report](https://viewsocial.net/en/reports/x/1353836358901501952/report) |
-| Replit | Technology &amp; software | 241K | 77.3 | How do customer stories and weekly roundups serve different reading needs? → [View free report](https://viewsocial.net/en/reports/x/366289783/report) |
-| Linear | Technology &amp; software | 116.6K | 330.8 | How does a feature announcement become a story about a document’s lifecycle? → [View free report](https://viewsocial.net/en/reports/x/1083130198042656768/report) |
+| GitHub | Technology &amp; software | 2.7M | 462.5 | How are technical releases introduced as a decision or next action? → [View report](https://viewsocial.net/en/reports/x/13334762/report) |
+| Anthropic | Software &amp; AI | 1.9M | 8.1K | Why open a long engineering article? Anthropic leads with a research question that gives the reader a reason to care. → [View report](https://viewsocial.net/en/reports/x/1353836358901501952/report) |
+| Replit | Technology &amp; software | 241K | 77.3 | How do customer stories and weekly roundups serve different reading needs? → [View report](https://viewsocial.net/en/reports/x/366289783/report) |
+| Linear | Technology &amp; software | 116.6K | 330.8 | How does a feature announcement become a story about a document’s lifecycle? → [View report](https://viewsocial.net/en/reports/x/1083130198042656768/report) |
 
 ### GitHub
 
