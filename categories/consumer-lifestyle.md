@@ -8,7 +8,7 @@ Creator stories, cultural moments, and real-world experiences.
 
 Examples reviewed: 2026-11-30
 
-| Account | Platform | Followers | Avg. likes / saved post | Question to explore | Explore |
+| Account | Platform | Followers | Avg. likes / saved post | Why explore this brand? | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | GoPro | Instagram | 20M | 23.6K | How do daily picks, Friday collections, and awards keep customer work coming? | [Full report](https://viewsocial.net/en/reports/instagram/28902942/report) |
 | Duolingo | Instagram | 5.4M | 116.1K | How does a language-learning brand turn lesson reminders into pop-culture jokes? | [Full report](https://viewsocial.net/en/reports/instagram/231373492/report) |

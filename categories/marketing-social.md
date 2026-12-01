@@ -8,7 +8,7 @@ Research, practical education, and industry commentary.
 
 Examples reviewed: 2026-11-30
 
-| Account | Platform | Followers | Avg. likes / saved post | Question to explore | Explore |
+| Account | Platform | Followers | Avg. likes / saved post | Why explore this brand? | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Buffer | X | 913.4K | 26 | How does one research study become multiple useful feed posts? | [Full report](https://viewsocial.net/en/reports/x/197962366/report) |
 | Later | Instagram | 498K | 254.1 | How are creator partnerships turned into weekly editorial roundups? | [Full report](https://viewsocial.net/en/reports/instagram/975798655/report) |

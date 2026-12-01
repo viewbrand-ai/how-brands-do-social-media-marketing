@@ -4,7 +4,7 @@
 
 6 public accounts, ordered by audience size.
 
-| Account | Platform | Followers | Avg. likes / saved post | Content strategy in the report | Explore |
+| Account | Platform | Followers | Avg. likes / saved post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | NBA | Facebook | — | — | Use high-frequency, fragmented game highlight clips and player stat reports to sustain event buzz, combined with standings updates, qualification-scenario explanations, and broadcast platform (ESPN, Prime, NBA League Pass) viewing links for traffic direction; intersperse holiday and player fun content to boost interaction, all serving the league events' communication and viewing conversion. | [Full report](https://viewsocial.net/en/reports/facebook/100044399530411/report) |
 | NASA - National Aeronautics and Space Administration | Facebook | — | — | Continuously update progress along mission milestones (Artemis, the International Space Station, Mars rovers, space telescopes) as the main thread; use high-quality astronomical imagery and playful copy for science communication; guide public interaction through live streams, podcasts, event registration, and civic participation (name submissions, photography guides, observe-the-Moon nights); also publish information on international cooperation (Artemis Accords), agency recruitment, and educational programs. | [Full report](https://viewsocial.net/en/reports/facebook/100044561550831/report) |

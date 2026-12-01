@@ -1,6 +1,6 @@
 # How Brands Do Social Media Marketing
 
-**Find the brands, numbers, and content patterns behind social media marketing.**
+**What are brands posting—and what can you learn from them?**
 
 **English** · [简体中文](README.zh-CN.md)
 
@@ -15,13 +15,29 @@ Directory checked：2026-12-01 · Source-reviewed case studies：2026-11-30
 - **Launch events & product education** — Figma：How does Config become a sequence of launches, demos, and community showcases? [Full report](https://viewsocial.net/en/reports/x/3181020308/report)
 - **Research & practical education** — Buffer：How does one research study become multiple useful feed posts? [Full report](https://viewsocial.net/en/reports/x/197962366/report)
 
-## Browse every account by platform
+## Find brands in your industry
 
-[Facebook (6)](platforms/facebook.md) · [Instagram (465)](platforms/instagram.md) · [TikTok (40)](platforms/tiktok.md) · [X (192)](platforms/x.md) · [小红书 (10)](platforms/xiaohongshu.md) · [YouTube (45)](platforms/youtube.md)
+- [Manufacturing](industries/c.md) (283)
+- [Media &amp; publishing](industries/j.md) (171)
+- [Technology &amp; software](industries/k.md) (64)
+- [Hospitality &amp; dining](industries/i.md) (47)
+- [Retail &amp; ecommerce](industries/g.md) (35)
+- [Sports &amp; entertainment](industries/s.md) (13)
+- [Transportation](industries/h.md) (9)
+- [Real estate](industries/m.md) (6)
+- [Construction](industries/f.md) (5)
+- [Education](industries/q.md) (5)
+- [Agriculture](industries/a.md) (4)
+- [Finance &amp; insurance](industries/l.md) (3)
+- [Public institutions](industries/p.md) (2)
+- [Business &amp; consumer services](industries/o.md) (1)
+- [Health &amp; care](industries/r.md) (1)
+- [Other services](industries/t.md) (1)
+- [Not yet classified](industries/unclassified.md) (108)
 
 ## Start with a specific brand question
 
-| Account | Platform | Followers | Avg. likes / saved post | Question to explore | Explore |
+| Account | Platform | Followers | Avg. likes / saved post | Why explore this brand? | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | GoPro | Instagram | 20M | 23.6K | How do daily picks, Friday collections, and awards keep customer work coming? | [Full report](https://viewsocial.net/en/reports/instagram/28902942/report) |
 | Duolingo | Instagram | 5.4M | 116.1K | How does a language-learning brand turn lesson reminders into pop-culture jokes? | [Full report](https://viewsocial.net/en/reports/instagram/231373492/report) |
@@ -48,7 +64,7 @@ Directory checked：2026-12-01 · Source-reviewed case studies：2026-11-30
 
 ## 30 accounts to explore by audience size
 
-| Account | Platform | Followers | Avg. likes / saved post | Content strategy in the report | Explore |
+| Account | Platform | Followers | Avg. likes / saved post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Real Madrid C.F. | Instagram | 182.4M | 382.7K | — | [Full report](https://viewsocial.net/en/reports/instagram/290023231/report) |
 | FC Barcelona | Instagram | 149.4M | 612.5K | Centered on the matchday rhythm: pre-match lineup and atmosphere build-up, in-match goal and score flash updates, post-match highlights and player recognition; interspersed with player birthdays, contract renewals, youth academy debuts, legends tributes, and charity content to reinforce club identity; expands brand and younger audiences through collaborations with Spotify, Amiri, Google Gemini, and cross-over content with musicians. | [Full report](https://viewsocial.net/en/reports/instagram/260375673/report) |
@@ -85,7 +101,7 @@ Directory checked：2026-12-01 · Source-reviewed case studies：2026-11-30
 
 ### Instagram
 
-| Account | Platform | Followers | Avg. likes / saved post | Content strategy in the report | Explore |
+| Account | Platform | Followers | Avg. likes / saved post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Mark Valencia | Instagram | 90.1K | 5.5K | Centered on high-density short video tutorials and fun growing experiments, providing actionable steps around specific crops such as tomatoes, potatoes, and broccoli; interspersing self-sufficient lifestyle segments such as homestead animals, composting, and soil improvement; commercializing through new book promotion, gardening app subscriptions, affiliate discount codes, and brand collaborations (such as solar energy storage, garden beds, and lawn mowers); expanding community influence through offline fan meetups, garden shows, and creator collaborations. | [Full report](https://viewsocial.net/en/reports/instagram/1646280631/report) |
 | Nick Carver | Instagram | 49.3K | 2.4K | Uses film photography work and the shooting process as core content, continuously producing series around personal projects (such as Dead Inside, Previously Taco Bell, Chapman Avenue, and American Desert); drives traffic through YouTube videos, achieves commercial conversion through courses, limited-edition prints, photo zines, and in-person exhibitions, and intersperses equipment and printing technique sharing. | [Full report](https://viewsocial.net/en/reports/instagram/44463314/report) |
@@ -95,7 +111,7 @@ Directory checked：2026-12-01 · Source-reviewed case studies：2026-11-30
 
 ### X
 
-| Account | Platform | Followers | Avg. likes / saved post | Content strategy in the report | Explore |
+| Account | Platform | Followers | Avg. likes / saved post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Shu | X | 66.9K | 525.4 | Publishes technical updates and self-built tools (Satori, SWR, COBE, gpu-lexer, etc.) in the first person, explaining principles with code snippets, demo videos, and blog links; also reposts/comments on team product progress and frontend design thinking to build influence in the developer community. | [Full report](https://viewsocial.net/en/reports/x/517723461/report) |
 | Sasha Rush | X | 87.8K | 262.9 | Continuously posts from a first-person researcher perspective: interpreting frontier papers and models (DeepSeek, Gemini, Composer, etc.), creating interactive tutorials and visualizations (attention, tensors, Lean formal verification), sharing conference, hiring, and academic community updates, and interspersing personalized humorous commentary and casual personal interactions, building an expert image that combines technical depth with approachability. | [Full report](https://viewsocial.net/en/reports/x/4558314927/report) |
@@ -103,9 +119,16 @@ Directory checked：2026-12-01 · Source-reviewed case studies：2026-11-30
 | Liquid Death | X | 53.1K | 236.4 | It creates buzz through exaggerated horror and self-deprecating humor, continuously posting around new product launches, limited-edition collaborative merchandise, celebrity/athlete partnerships, giveaways, and retail channel promotions; it uses memes, short videos, and provocative copy to reinforce the brand persona and drive purchases and engagement. | [Full report](https://viewsocial.net/en/reports/x/921836597569503233/report) |
 | Yoshua Bengio | X | 57K | 214.5 | Continuously publishes AI risk warnings and the safety-by-design technical roadmap (Scientist AI/LawZero) from a position of personal authority, connects the scientific community, policymakers and the public by reposting interviews, reports, papers and policy commentary, and leverages international organizations and media to expand the influence of governance issues. | [Full report](https://viewsocial.net/en/reports/x/1831398480700428289/report) |
 
-## Explore source-reviewed case studies by field
+## Source-reviewed case studies
 
 [Design &amp; productivity](categories/design-productivity.md) · [Marketing &amp; social](categories/marketing-social.md) · [Consumer &amp; lifestyle](categories/consumer-lifestyle.md) · [Developer &amp; AI](categories/developer-ai.md)
+
+<details>
+<summary>Browse by platform</summary>
+
+[Facebook (6)](platforms/facebook.md) · [Instagram (465)](platforms/instagram.md) · [TikTok (40)](platforms/tiktok.md) · [X (192)](platforms/x.md) · [小红书 (10)](platforms/xiaohongshu.md) · [YouTube (45)](platforms/youtube.md)
+
+</details>
 
 ## Reading the numbers
 

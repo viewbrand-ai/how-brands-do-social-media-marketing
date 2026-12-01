@@ -8,7 +8,7 @@ Engineering education, workflows, and customer examples.
 
 Examples reviewed: 2026-11-30
 
-| Account | Platform | Followers | Avg. likes / saved post | Question to explore | Explore |
+| Account | Platform | Followers | Avg. likes / saved post | Why explore this brand? | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | GitHub | X | 2.7M | 462.5 | How are technical releases introduced as a decision or next action? | [Full report](https://viewsocial.net/en/reports/x/13334762/report) |
 | Anthropic | X | 1.9M | 8.1K | How does a research premise give readers a reason to open an engineering article? | [Full report](https://viewsocial.net/en/reports/x/1353836358901501952/report) |

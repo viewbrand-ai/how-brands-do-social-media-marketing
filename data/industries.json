@@ -1,0 +1,140 @@
+[
+  {
+    "id": "isic5:A",
+    "key": "a",
+    "en": "Agriculture",
+    "zh-CN": "农林渔业"
+  },
+  {
+    "id": "isic5:B",
+    "key": "b",
+    "en": "Mining",
+    "zh-CN": "采矿"
+  },
+  {
+    "id": "isic5:C",
+    "key": "c",
+    "en": "Manufacturing",
+    "zh-CN": "制造业"
+  },
+  {
+    "id": "isic5:D",
+    "key": "d",
+    "en": "Energy",
+    "zh-CN": "能源"
+  },
+  {
+    "id": "isic5:E",
+    "key": "e",
+    "en": "Water & environment",
+    "zh-CN": "水务与环境"
+  },
+  {
+    "id": "isic5:F",
+    "key": "f",
+    "en": "Construction",
+    "zh-CN": "建筑"
+  },
+  {
+    "id": "isic5:G",
+    "key": "g",
+    "en": "Retail & ecommerce",
+    "zh-CN": "零售与电商"
+  },
+  {
+    "id": "isic5:H",
+    "key": "h",
+    "en": "Transportation",
+    "zh-CN": "交通运输"
+  },
+  {
+    "id": "isic5:I",
+    "key": "i",
+    "en": "Hospitality & dining",
+    "zh-CN": "住宿与餐饮"
+  },
+  {
+    "id": "isic5:J",
+    "key": "j",
+    "en": "Media & publishing",
+    "zh-CN": "媒体与内容"
+  },
+  {
+    "id": "isic5:K",
+    "key": "k",
+    "en": "Technology & software",
+    "zh-CN": "科技与软件"
+  },
+  {
+    "id": "isic5:L",
+    "key": "l",
+    "en": "Finance & insurance",
+    "zh-CN": "金融与保险"
+  },
+  {
+    "id": "isic5:M",
+    "key": "m",
+    "en": "Real estate",
+    "zh-CN": "房地产"
+  },
+  {
+    "id": "isic5:N",
+    "key": "n",
+    "en": "Professional services",
+    "zh-CN": "专业服务"
+  },
+  {
+    "id": "isic5:O",
+    "key": "o",
+    "en": "Business & consumer services",
+    "zh-CN": "企业与生活服务"
+  },
+  {
+    "id": "isic5:P",
+    "key": "p",
+    "en": "Public institutions",
+    "zh-CN": "公共机构"
+  },
+  {
+    "id": "isic5:Q",
+    "key": "q",
+    "en": "Education",
+    "zh-CN": "教育"
+  },
+  {
+    "id": "isic5:R",
+    "key": "r",
+    "en": "Health & care",
+    "zh-CN": "医疗健康"
+  },
+  {
+    "id": "isic5:S",
+    "key": "s",
+    "en": "Sports & entertainment",
+    "zh-CN": "体育与娱乐"
+  },
+  {
+    "id": "isic5:T",
+    "key": "t",
+    "en": "Other services",
+    "zh-CN": "其他服务"
+  },
+  {
+    "id": "isic5:U",
+    "key": "u",
+    "en": "Household services",
+    "zh-CN": "家庭服务"
+  },
+  {
+    "id": "isic5:V",
+    "key": "v",
+    "en": "International institutions",
+    "zh-CN": "国际机构"
+  },
+  {
+    "id": "pending",
+    "key": "unclassified",
+    "en": "Not yet classified",
+    "zh-CN": "待归类"
+  }
+]

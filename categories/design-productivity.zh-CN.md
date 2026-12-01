@@ -8,9 +8,9 @@
 
 例子核对日期: 2026-11-30
 
-| 账号 | 平台 | 粉丝 | 已收录帖均赞 | 值得研究的问题 | 深入查看 |
+| 账号 | 平台 | 粉丝 | 已收录帖均赞 | 为什么看它？ | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
-| Figma | X | 58.1万 | 1,447 | 一场 Config，怎样拆成功能发布、演示和社区作品系列？ | [完整报告](https://viewsocial.net/reports/x/3181020308/report) |
+| Figma | X | 58.1万 | 1,447 | 发布会结束后还能发什么？看 Figma 怎样串起功能演示、教程和社区作品。 | [完整报告](https://viewsocial.net/reports/x/3181020308/report) |
 | Canva | Instagram | 265.3万 | 2,865 | 模板怎样被包装成参与挑战和创作者工作流？ | [完整报告](https://viewsocial.net/reports/instagram/538713927/report) |
 | Adobe Express | Instagram | 69.3万 | 3,182 | 一场季节营销活动，怎样拆成具体的设计操作？ | [完整报告](https://viewsocial.net/reports/instagram/2131004076/report) |
 | Grammarly | Instagram | 58.9万 | 256 | 邮件落款和写作习惯，怎样成为让人愿意接话的话题？ | [完整报告](https://viewsocial.net/reports/instagram/540212300/report) |

@@ -8,10 +8,10 @@
 
 例子核对日期: 2026-11-30
 
-| 账号 | 平台 | 粉丝 | 已收录帖均赞 | 值得研究的问题 | 深入查看 |
+| 账号 | 平台 | 粉丝 | 已收录帖均赞 | 为什么看它？ | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
-| GoPro | Instagram | 1995.5万 | 2.4万 | 每日精选、周五合集和奖励计划，怎样接成持续的用户投稿栏目？ | [完整报告](https://viewsocial.net/reports/instagram/28902942/report) |
-| Duolingo | Instagram | 543.3万 | 11.6万 | 一个语言学习品牌，怎样把“去上课”反复写进热点梗？ | [完整报告](https://viewsocial.net/reports/instagram/231373492/report) |
+| GoPro | Instagram | 1995.5万 | 2.4万 | 每天发用户拍的照片：GoPro 怎样用署名、奖励和栏目组织内容来源？ | [完整报告](https://viewsocial.net/reports/instagram/28902942/report) |
+| Duolingo | Instagram | 543.3万 | 11.6万 | 一个学语言的品牌，为什么满屏都是游戏、明星和梗？ | [完整报告](https://viewsocial.net/reports/instagram/231373492/report) |
 | LEGO | Instagram | 1416.6万 | 10.3万 | F1 车手和比赛周末，怎样串成产品内容故事？ | [完整报告](https://viewsocial.net/reports/instagram/196743444/report) |
 | Red Bull | Instagram | 3473.5万 | 32.5万 | 运动员的一个瞬间，怎样配上短文案就构成故事？ | [完整报告](https://viewsocial.net/reports/instagram/476322/report) |
 | Airbnb | Instagram | 751.8万 | 1.8万 | 一套房源与一份本地指南，怎样一起让人想象旅行？ | [完整报告](https://viewsocial.net/reports/instagram/639837/report) |

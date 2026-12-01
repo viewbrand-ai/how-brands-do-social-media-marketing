@@ -19,14 +19,15 @@ def sync():
  if len({(r['platform'],r['platform_account_id']) for r in rows})!=len(rows):raise ValueError('Duplicate identity')
  cache_path=ROOT/'data/catalog.json';cache={a['key']:a for a in json.loads(cache_path.read_text())['accounts']} if cache_path.exists() else {}
  def account(x):
-  key=x['platform']+'-'+x['platform_account_id'];old=cache.get(key,{});strategies={}
+  key=x['platform']+'-'+x['platform_account_id'];old=cache.get(key,{});strategies={};industries=[]
   for lang in ['en','zh-CN']:
    try:
     q=get(f"/v2/public/accounts/{x['account_id']}/ai?language={lang}");strategies[lang]=saved_strategy(q)
+    if lang=='zh-CN' and not q.get('stale'):industries=(q.get('ai_account') or {}).get('tag_industry') or []
    except Exception:strategies[lang]=None
   def number(v):return float(v) if v is not None else None
   likes=number(x.get('likes_sum'));known=x.get('likes_known_count',0)
-  return dict(key=key,platform=x['platform'],platformAccountId=x['platform_account_id'],name=x['name'] or x['username'],username=x['username'],followers=number(x.get('followers_count')),postCount=x['post_count'],averageLikes=likes/known if known and likes is not None else None,strategy=strategies)
+  return dict(key=key,platform=x['platform'],platformAccountId=x['platform_account_id'],name=x['name'] or x['username'],username=x['username'],followers=number(x.get('followers_count')),postCount=x['post_count'],averageLikes=likes/known if known and likes is not None else None,strategy=strategies,industries=industries)
  accounts=[]
  with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
   for i,a in enumerate(pool.map(account,rows),1):

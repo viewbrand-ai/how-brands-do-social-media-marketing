@@ -8,7 +8,7 @@ Product demos, templates, and everyday work.
 
 Examples reviewed: 2026-11-30
 
-| Account | Platform | Followers | Avg. likes / saved post | Question to explore | Explore |
+| Account | Platform | Followers | Avg. likes / saved post | Why explore this brand? | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Figma | X | 580.7K | 1.4K | How does Config become a sequence of launches, demos, and community showcases? | [Full report](https://viewsocial.net/en/reports/x/3181020308/report) |
 | Canva | Instagram | 2.7M | 2.9K | How do templates become a participation challenge and a creator workflow? | [Full report](https://viewsocial.net/en/reports/instagram/538713927/report) |

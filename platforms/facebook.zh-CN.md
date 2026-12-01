@@ -4,7 +4,7 @@
 
 本页列出 6 个公开账号，按粉丝规模排列。
 
-| 账号 | 平台 | 粉丝 | 已收录帖均赞 | 报告中的内容策略 | 深入查看 |
+| 账号 | 平台 | 粉丝 | 已收录帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
 | NBA | Facebook | — | — | 以高频、碎片化的比赛高光片段和球员数据战报维持赛事热度，配合积分榜更新、晋级形势解读与转播平台（ESPN、Prime、NBA League Pass）观看链接进行导流；穿插节日与球员趣味内容提升互动，整体服务于联盟赛事的传播与观赛转化。 | [完整报告](https://viewsocial.net/reports/facebook/100044399530411/report) |
 | NASA - National Aeronautics and Space Administration | Facebook | — | — | 以任务节点（Artemis、国际空间站、火星车、空间望远镜）为主线持续更新进展；用高质量天文影像与趣味化文案做科普；通过直播、播客、活动报名、公民参与（署名、摄影指南、观月夜）等方式引导公众互动；同时发布国际合作（Artemis Accords）与机构招聘、教育项目信息。 | [完整报告](https://viewsocial.net/reports/facebook/100044561550831/report) |

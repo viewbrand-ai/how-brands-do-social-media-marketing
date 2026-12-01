@@ -4,7 +4,7 @@
 
 本页列出 465 个公开账号，按粉丝规模排列。
 
-| 账号 | 平台 | 粉丝 | 已收录帖均赞 | 报告中的内容策略 | 深入查看 |
+| 账号 | 平台 | 粉丝 | 已收录帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
 | Real Madrid C.F. | Instagram | 1.8亿 | 38.3万 | — | [完整报告](https://viewsocial.net/reports/instagram/290023231/report) |
 | FC Barcelona | Instagram | 1.5亿 | 61.3万 | 以比赛日节奏为核心：赛前阵容与氛围预热、赛中进球与战报快讯、赛后集锦与球员表彰；穿插球员生日、续约、青训首秀、传奇致敬与公益内容强化俱乐部身份；通过Spotify、Amiri、Google Gemini等联名合作及音乐人跨界内容拓展品牌与年轻受众。 | [完整报告](https://viewsocial.net/reports/instagram/260375673/report) |
