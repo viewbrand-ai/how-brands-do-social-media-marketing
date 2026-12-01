@@ -1,6 +1,6 @@
 # 小红书 — Social Media Marketing Examples
 
-[Back to overview](../README.md)
+[Back to overview](../../README.md)
 
 10 public accounts, ordered by audience size.
 

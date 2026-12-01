@@ -1,9 +1,18 @@
+import path from 'node:path';
 import {readFileSync} from 'node:fs';
 const industries=JSON.parse(readFileSync(new URL('../data/industries.json',import.meta.url),'utf8'));
 const industryOf=a=>industries.find(i=>(a.industries??[]).includes(i.id))??industries.at(-1);
 import {escapeText as esc,reportUrl,renderAll} from './render.mjs';
 const names={instagram:'Instagram',x:'X',youtube:'YouTube',facebook:'Facebook',tiktok:'TikTok',xiaohongshu:'小红书',bilibili:'Bilibili',douyin:'抖音'};
 const q={
+ 'tiktok-6749056172269421573':['How does Ryanair turn baggage fees and cramped seats into running jokes?','行李费、腿部空间都能被吐槽：Ryanair 怎么把这些变成自己的梗？'],
+ 'x-59553554':['How does Wendy’s weave product offers into memes, games, and live streams?','卖汉堡之外，Wendy’s 为什么还做游戏、直播和满屏的梗？'],
+ 'x-921836597569503233':['How does canned water become horror comedy and limited-edition merch?','卖的是水，为什么 Liquid Death 却在拍恐怖喜剧、卖联名周边？'],
+ 'tiktok-208464585232822272':['How does Nike make athlete stories carry its products?','先讲运动员，再讲鞋：Nike 怎样让产品进入人物故事？'],
+ 'x-16573941':['How does one Netflix release become countdowns, cast moments, clips, and memes?','同一部新剧，Netflix 怎么接着发倒计时、演员幕后、片段和梗图？'],
+ 'x-17230018':['How do music questions and recurring shows keep Spotify’s feed participatory?','一首歌能聊多少话题？Spotify 怎样把听众变成评论区的参与者？'],
+ 'instagram-270387220':['How does oat milk become self-deprecating comedy, recipes, and pop-up experiences?','一盒燕麦奶能讲什么？Oatly 怎样把自嘲、配方和快闪做成内容？'],
+ 'tiktok-6646487634225135622':['How do Chipotle’s menu drops and seasonal events lead into app and store visits?','新品、节日和梗，Chipotle 怎样把内容接到 App 和门店活动？'],
  'instagram-gopro':['How do daily picks, Friday collections, and awards keep customer work coming?','每天发用户拍的照片：GoPro 怎样用署名、奖励和栏目组织内容来源？'],
  'instagram-duolingo':['How does a language-learning brand turn lesson reminders into pop-culture jokes?','一个学语言的品牌，为什么满屏都是游戏、明星和梗？'],
  'x-figma':['How does Config become a sequence of launches, demos, and community showcases?','发布会结束后还能发什么？看 Figma 怎样串起功能演示、教程和社区作品。'],
@@ -37,20 +46,13 @@ export function validateCatalog(c){
  }
  return c;
 }
-export function browseAccounts(cases,catalog,limit=100){
- const result=[...cases].slice(0,limit),seen=new Set(result.map(a=>a.platform+':'+a.platformAccountId));
- const groups=industries.filter(i=>i.key!=='unclassified').map(i=>catalog.filter(a=>industryOf(a).id===i.id&&a.strategy?.en&&a.strategy?.['zh-CN']).sort((a,b)=>(b.followers??-1)-(a.followers??-1)));
- while(result.length<limit){
-  let added=false;
-  for(const group of groups){
-   let a;
-   while(group.length){const next=group.shift();if(!seen.has(next.platform+':'+next.platformAccountId)){a=next;break;}}
-   if(a){result.push(a);seen.add(a.platform+':'+a.platformAccountId);added=true;}
-   if(result.length===limit)break;
-  }
-  if(!added)break;
- }
- return result;
+export function browseAccounts(cases,catalog){
+ const existing=new Map(cases.map(a=>[a.key,a]));
+ const extra=['tiktok-6749056172269421573','x-59553554','x-921836597569503233','tiktok-208464585232822272','x-16573941','x-17230018','instagram-270387220','tiktok-6646487634225135622'];
+ const additions=extra.map(k=>catalog.find(a=>a.key===k)).filter(Boolean);
+ const front=['instagram-duolingo',...extra.slice(0,4),'instagram-gopro','instagram-lego','instagram-redbull',...extra.slice(4),'x-figma','instagram-patagonia'];
+ const all=[...cases,...additions],byKey=new Map(all.map(a=>[a.key,a]));
+ return [...front.map(k=>byKey.get(k)).filter(Boolean),...all.filter(a=>!front.includes(a.key))].slice(0,30);
 }
 export function renderCollection(data,catalog){
  const c=validateCatalog(catalog),files=renderAll(data),plats=[...new Set(c.accounts.map(a=>a.platform))].sort();
@@ -59,6 +61,7 @@ export function renderCollection(data,catalog){
  for(const lang of ['en','zh-CN']){
   const zh=lang==='zh-CN',suffix=zh?'.zh-CN':'',home=`README${suffix}.md`,report=zh?'完整报告':'Full report';
   const table=(rows,research=false)=>{
+   if(research)return [zh?'| 品牌 · 平台 | 为什么看它？ | 报告 |':'| Brand · platform | Why explore it? | Report |','| --- | --- | --- |',...rows.map(a=>`| ${esc(a.name)} · ${names[a.platform]??esc(a.platform)} | ${esc(q[a.key]?.[zh?1:0]??a.finding?.[lang]??lookup.get(a.platform+':'+a.platformAccountId)?.strategy?.[lang]??'—')} | ${mdlink(report,reportUrl(a,lang))} |`)].join('\n');
    const heads=zh?['账号','平台','粉丝','已收录帖均赞',research?'为什么看它？':'内容打法','深入查看']:['Account','Platform','Followers','Avg. likes / saved post',research?'Why explore this brand?':'Content approach','Explore'];
    return [`| ${heads.join(' | ')} |`,'| --- | --- | ---: | ---: | --- | --- |',...rows.map(a=>{
     const fact=lookup.get(a.platform+':'+a.platformAccountId)??a;
@@ -82,9 +85,10 @@ export function renderCollection(data,catalog){
    '# How Brands Do Social Media Marketing',
    zh?'**同行在发什么，哪些做法值得你学？**':'**What are brands posting—and what can you learn from them?**',
    zh?'[English](README.md) · **简体中文**':'**English** · [简体中文](README.zh-CN.md)',intro,
+   zh?'**[访问官网](https://viewsocial.net/?utm_source=github&utm_medium=readme)** · [找同行账号](https://viewsocial.net/reports) · [搜帖子找选题](https://viewsocial.net/posts) · [查看内容主题与表现分析](https://viewsocial.net/reports/x/3181020308/report)':'**[Visit the website](https://viewsocial.net/en?utm_source=github&utm_medium=readme)** · [Find brand accounts](https://viewsocial.net/en/reports) · [Search posts for ideas](https://viewsocial.net/en/posts) · [Explore themes and performance](https://viewsocial.net/en/reports/x/3181020308/report)',
    `${zh?'目录数据日期':'Directory checked'}：${c.observedAt.slice(0,10)} · ${zh?'逐帖核对的案例':'Source-reviewed case studies'}：${data.reviewedOn}`,
    `## ${zh?'按行业找同行':'Find brands in your industry'}`,industryLinks,
-   `## ${zh?'100 个账号的内容打法':'Content approaches from 100 accounts'}`,table(browseAccounts(data.accounts,c.accounts),true),
+   `## ${zh?'30 个值得拆解的品牌':'30 brands worth a closer look'}`,table(browseAccounts(data.accounts,c.accounts),true),
    `## ${zh?'按粉丝规模浏览 30 个账号':'30 accounts to explore by audience size'}`,table(sorted.slice(0,30)),
    `## ${zh?'粉丝不到 10 万，也值得研究的账号':'Accounts under 100K followers to investigate'}`,
    ...['instagram','x','tiktok'].filter(p=>plats.includes(p)).flatMap(p=>{const rows=sorted.filter(a=>a.platform===p&&a.followers!==null&&a.followers<100000&&a.postCount>=30&&a.averageLikes!==null).sort((a,b)=>b.averageLikes-a.averageLikes).slice(0,5);return rows.length?[`### ${names[p]}`,table(rows)]:[];}),
@@ -107,5 +111,16 @@ export function renderCollection(data,catalog){
    files.set(`platforms/${p}${suffix}.md`,[`# ${names[p]??p} — Social Media Marketing Examples`,mdlink(zh?'返回首页':'Back to overview',`../${home}`),zh?`本页列出 ${rows.length} 个公开账号，按粉丝规模排列。`:`${rows.length} public accounts, ordered by audience size.`,table(rows),method].join('\n\n')+'\n');
   }
  }
- return files;
+ const relocated=new Map();
+ const move=p=>p.startsWith('categories/')?'industries/cases/'+p.slice(11):p.startsWith('platforms/')?'industries/platforms/'+p.slice(10):p;
+ for(const [old,content] of files){
+  const target=move(old);
+  const updated=content.replace(/\]\(([^)]+)\)/g,(match,href)=>{
+   if(href.startsWith('https://'))return match;
+   const resolved=path.posix.normalize(path.posix.join(path.posix.dirname(old),href));
+   return ']('+path.posix.relative(path.posix.dirname(target),move(resolved))+')';
+  }).replaceAll('python3 scripts/sync-directory.py','python3 tooling/scripts/sync-directory.py').replaceAll('data/snapshot.json','tooling/data/snapshot.json');
+  relocated.set(target,updated);
+ }
+ return relocated;
 }

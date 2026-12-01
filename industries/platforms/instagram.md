@@ -1,6 +1,6 @@
 # Instagram — Social Media Marketing Examples
 
-[Back to overview](../README.md)
+[Back to overview](../../README.md)
 
 465 public accounts, ordered by audience size.
 

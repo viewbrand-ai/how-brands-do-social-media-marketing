@@ -3,11 +3,11 @@ import {fileURLToPath} from 'node:url';
 import {resolve, dirname} from 'node:path';
 import {renderCollection} from './catalog.mjs';
 
-const root = fileURLToPath(new URL('../', import.meta.url));
+const root = fileURLToPath(new URL('../../', import.meta.url));
 if (process.argv.slice(2).some(a => a !== '--check')) throw Error('Usage: node scripts/update.mjs [--check]');
-const data = JSON.parse(await readFile(resolve(root, 'data/snapshot.json'), 'utf8'));
+const data = JSON.parse(await readFile(resolve(root, 'tooling/data/snapshot.json'), 'utf8'));
 // Validate and render everything before the first write.
-const catalog = JSON.parse(await readFile(resolve(root, 'data/catalog.json'), 'utf8'));
+const catalog = JSON.parse(await readFile(resolve(root, 'tooling/data/catalog.json'), 'utf8'));
 const files = renderCollection(data, catalog), changed = [];
 for (const [path, content] of files) {
   const target = resolve(root, path);

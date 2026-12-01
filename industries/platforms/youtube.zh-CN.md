@@ -1,6 +1,6 @@
 # YouTube — Social Media Marketing Examples
 
-[返回首页](../README.zh-CN.md)
+[返回首页](../../README.zh-CN.md)
 
 本页列出 45 个公开账号，按粉丝规模排列。
 

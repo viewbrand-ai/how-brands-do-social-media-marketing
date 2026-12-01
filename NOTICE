@@ -1,12 +1,12 @@
 How Brands Do Social Media Marketing is curated by ViewBrand.
 
-scripts/render.mjs adapts escapeText from:
+tooling/scripts/render.mjs adapts escapeText from:
 https://github.com/yihui-dev/how-profitable-startups-grow
 Commit: 5418935aaf50aa17ce514887dd46e70c8c080a0a
-Copyright (c) 2026 Yihui. MIT license: third_party/how-profitable-startups-grow.LICENSE
+Copyright (c) 2026 Yihui. MIT license: tooling/third_party/how-profitable-startups-grow.LICENSE
 
 The reference repository's BizPeel tables and research have not been copied.
-ViewBrand's editorial findings are maintained in data/snapshot.json.
+ViewBrand's editorial findings are maintained in tooling/data/snapshot.json.
 Original post excerpts are attributed to their publishers by URL and date.
 The third-party MIT license applies to the adapted code, not the account
 publishers' content or ViewBrand's editorial dataset.

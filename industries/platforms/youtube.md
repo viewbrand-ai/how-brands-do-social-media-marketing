@@ -1,6 +1,6 @@
 # YouTube — Social Media Marketing Examples
 
-[Back to overview](../README.md)
+[Back to overview](../../README.md)
 
 45 public accounts, ordered by audience size.
 

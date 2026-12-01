@@ -4,18 +4,18 @@
 
 [English](design-productivity.md) · **简体中文**
 
-[返回全部账号](../README.zh-CN.md)
+[返回全部账号](../../README.zh-CN.md)
 
 例子核对日期: 2026-11-30
 
-| 账号 | 平台 | 粉丝 | 已收录帖均赞 | 为什么看它？ | 深入查看 |
-| --- | --- | ---: | ---: | --- | --- |
-| Figma | X | 58.1万 | 1,447 | 发布会结束后还能发什么？看 Figma 怎样串起功能演示、教程和社区作品。 | [完整报告](https://viewsocial.net/reports/x/3181020308/report) |
-| Canva | Instagram | 265.3万 | 2,865 | 模板怎样被包装成参与挑战和创作者工作流？ | [完整报告](https://viewsocial.net/reports/instagram/538713927/report) |
-| Adobe Express | Instagram | 69.3万 | 3,182 | 一场季节营销活动，怎样拆成具体的设计操作？ | [完整报告](https://viewsocial.net/reports/instagram/2131004076/report) |
-| Grammarly | Instagram | 58.9万 | 256 | 邮件落款和写作习惯，怎样成为让人愿意接话的话题？ | [完整报告](https://viewsocial.net/reports/instagram/540212300/report) |
-| Notion | X | 53.7万 | 545 | 新功能怎样通过移动办公和熟悉工具解释清楚？ | [完整报告](https://viewsocial.net/reports/x/708915428454576128/report) |
-| Framer | X | 20.3万 | 140 | 创作者作品与可直接尝试的产品技巧怎样搭配？ | [完整报告](https://viewsocial.net/reports/x/1056838028/report) |
+| 品牌 · 平台 | 为什么看它？ | 报告 |
+| --- | --- | --- |
+| Figma · X | 发布会结束后还能发什么？看 Figma 怎样串起功能演示、教程和社区作品。 | [完整报告](https://viewsocial.net/reports/x/3181020308/report) |
+| Canva · Instagram | 模板怎样被包装成参与挑战和创作者工作流？ | [完整报告](https://viewsocial.net/reports/instagram/538713927/report) |
+| Adobe Express · Instagram | 一场季节营销活动，怎样拆成具体的设计操作？ | [完整报告](https://viewsocial.net/reports/instagram/2131004076/report) |
+| Grammarly · Instagram | 邮件落款和写作习惯，怎样成为让人愿意接话的话题？ | [完整报告](https://viewsocial.net/reports/instagram/540212300/report) |
+| Notion · X | 新功能怎样通过移动办公和熟悉工具解释清楚？ | [完整报告](https://viewsocial.net/reports/x/708915428454576128/report) |
+| Framer · X | 创作者作品与可直接尝试的产品技巧怎样搭配？ | [完整报告](https://viewsocial.net/reports/x/1056838028/report) |
 
 ### Figma
 

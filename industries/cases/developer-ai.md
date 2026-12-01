@@ -4,16 +4,16 @@ Engineering education, workflows, and customer examples.
 
 **English** · [简体中文](developer-ai.zh-CN.md)
 
-[Back to all accounts](../README.md)
+[Back to all accounts](../../README.md)
 
 Examples reviewed: 2026-11-30
 
-| Account | Platform | Followers | Avg. likes / saved post | Why explore this brand? | Explore |
-| --- | --- | ---: | ---: | --- | --- |
-| GitHub | X | 2.7M | 462.5 | How are technical releases introduced as a decision or next action? | [Full report](https://viewsocial.net/en/reports/x/13334762/report) |
-| Anthropic | X | 1.9M | 8.1K | How does a research premise give readers a reason to open an engineering article? | [Full report](https://viewsocial.net/en/reports/x/1353836358901501952/report) |
-| Replit | X | 241K | 77.3 | How do customer stories and weekly roundups serve different reading needs? | [Full report](https://viewsocial.net/en/reports/x/366289783/report) |
-| Linear | X | 116.6K | 330.8 | How does a feature announcement become a story about a document’s lifecycle? | [Full report](https://viewsocial.net/en/reports/x/1083130198042656768/report) |
+| Brand · platform | Why explore it? | Report |
+| --- | --- | --- |
+| GitHub · X | How are technical releases introduced as a decision or next action? | [Full report](https://viewsocial.net/en/reports/x/13334762/report) |
+| Anthropic · X | How does a research premise give readers a reason to open an engineering article? | [Full report](https://viewsocial.net/en/reports/x/1353836358901501952/report) |
+| Replit · X | How do customer stories and weekly roundups serve different reading needs? | [Full report](https://viewsocial.net/en/reports/x/366289783/report) |
+| Linear · X | How does a feature announcement become a story about a document’s lifecycle? | [Full report](https://viewsocial.net/en/reports/x/1083130198042656768/report) |
 
 ### GitHub
 

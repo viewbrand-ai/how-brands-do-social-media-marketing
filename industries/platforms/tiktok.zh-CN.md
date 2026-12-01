@@ -1,6 +1,6 @@
 # TikTok — Social Media Marketing Examples
 
-[返回首页](../README.zh-CN.md)
+[返回首页](../../README.zh-CN.md)
 
 本页列出 40 个公开账号，按粉丝规模排列。
 
