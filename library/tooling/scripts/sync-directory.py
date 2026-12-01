@@ -3,7 +3,11 @@ import concurrent.futures,datetime,json,pathlib,urllib.request
 ROOT=pathlib.Path(__file__).resolve().parent.parent
 BASE='https://viewsocial.net'
 def get(path):
- with urllib.request.urlopen(BASE+path,timeout=25) as r:return json.load(r)
+ for attempt in range(3):
+  try:
+   with urllib.request.urlopen(BASE+path,timeout=25) as r:return json.load(r)
+  except Exception:
+   if attempt==2:raise
 def saved_strategy(q):
  ai=q.get('ai_account') or {}
  if not q.get('stale') and ai.get('status') in (None,'completed') and ai.get('last_success_at') and isinstance(ai.get('strategy'),str):
@@ -24,7 +28,9 @@ def sync():
    try:
     q=get(f"/v2/public/accounts/{x['account_id']}/ai?language={lang}");strategies[lang]=saved_strategy(q)
     if lang=='zh-CN' and not q.get('stale'):industries=(q.get('ai_account') or {}).get('tag_industry') or []
-   except Exception:strategies[lang]=None
+   except Exception:
+    strategies[lang]=(old.get('strategy') or {}).get(lang)
+    if lang=='zh-CN':industries=old.get('industries') or []
   def number(v):return float(v) if v is not None else None
   likes=number(x.get('likes_sum'));known=x.get('likes_known_count',0)
   return dict(key=key,platform=x['platform'],platformAccountId=x['platform_account_id'],name=x['name'] or x['username'],username=x['username'],followers=number(x.get('followers_count')),postCount=x['post_count'],averageLikes=likes/known if known and likes is not None else None,strategy=strategies,industries=industries)

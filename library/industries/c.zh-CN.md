@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-283 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+285 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -50,10 +50,10 @@
 | Dior | 制造业 | 920.0万 | 11.5万 | 围绕时装秀与系列发布节奏，持续输出秀场直击、造型细节、工艺幕后与明星大使互动内容，并借颁奖礼、电影节、音乐节等文化事件扩大曝光，强化品牌奢华与创意形象。 | [免费查看报告](https://viewsocial.net/reports/tiktok/6760288985854051334/report) |
 | Lacoste | 制造业 | 890.1万 | 2.6万 | 以网球赛事（迈阿密公开赛、马德里公开赛、法网、美网、巴黎大师赛）为内容主轴，结合品牌大使与运动员露出、新品系列与联名发布、Club Lacoste 快闪与门店体验，持续强化“Life is a beautiful sport”的品牌叙事，并通过时尚大片与幕后内容驱动互动。 | [免费查看报告](https://viewsocial.net/reports/instagram/20277715/report) |
 | bmw | 制造业 | 870.0万 | 6.5万 | 以轻松幽默的短文案配合车型视觉大片，结合节日与热点话题标签提升互动；持续预告与发布新车（新7系、新X5、新i3/iX3/iX4、Neue Klasse、Vision BMW ALPINA），穿插经典车与BMW Welt线下体验内容，并通过BMW Lifestyle周边与联名（LEGO、Spider-Man、Forza）拓展品牌触达；每条涉及车型的内容附德国法规WLTP能耗与排放信息。 | [免费查看报告](https://viewsocial.net/reports/tiktok/6811960716250203142/report) |
+| Rare Beauty by Selena Gomez | 美妆 | 869.5万 | 13.1万 | 账号以产品种草与上新节奏为核心，配合明星创始人出镜、化妆师妆容拆解、达人试用与联名企划（BÉIS、Warby Parker、Delena）制造话题；同时用 Rare Impact Fund、心理健康日、数字排毒、Latine Heritage Month 等公益与社群内容强化品牌价值观，并以抽奖、促销、套装与渠道独家发售驱动转化。 | [免费查看报告](https://viewsocial.net/reports/instagram/3109786630/report) |
 | Under Armour | 制造业 | 812.2万 | 2.0万 | 以短周期产品系列高频发布为主，配合运动员故事、赛事节点（MLB 全明星、芝加哥马拉松、大学橄榄球）与联名企划（424、Dodge、Feng Chen Wang、Gunna、Marine Serre）制造话题；通过 reel 与 carousel 组合呈现产品卖点，并用 #ProtectThisHouse 等品牌口号与线下活动（Hotel Armouré、费城快闪）串联线上曝光与购买转化。 | [免费查看报告](https://viewsocial.net/reports/instagram/5858873/report) |
 | Nintendo of America | 制造业 | 798.4万 | 4.1万 | 以第一方与第三方游戏发售节奏为核心，通过预告片、玩法展示、角色与场景特写持续曝光；配合Nintendo Direct、IndieWorld等直播节点集中发布信息；穿插节日问候、互动提问、贴纸与趣味梗内容提升参与度；同步推广Nintendo Store线上商城及纽约、旧金山门店与联名周边。 | [免费查看报告](https://viewsocial.net/reports/instagram/13213170/report) |
 | Celine | 制造业 | 772.0万 | 1.2万 | 以统一视觉语言按系列节奏持续发布摄影与视频物料，标注摄影师与创作者，配合上新日期、门店与官网购买指引，并通过秀场直播预告和联名合作扩大传播。 | [免费查看报告](https://viewsocial.net/reports/instagram/4184252622/report) |
-| ferrari | 制造业 | 740.0万 | 3.3万 | 以赛事周节奏高频更新，围绕车手、涂装、赛道与夺冠时刻制造情绪共鸣；穿插新车发布、TailorMade定制与博物馆展陈内容强化品牌资产；通过幽默POV、幕后花絮与粉丝互动话题提升传播度，并借时尚秀、帆船项目与名人联动扩展品牌叙事边界。 | [免费查看报告](https://viewsocial.net/reports/tiktok/7067576338056348677/report) |
 | SKIMS | 制造业 | 736.8万 | 1.2万 | 以高频新品预告与发售节奏驱动关注，按系列（校园、假日、联名、NikeSKIMS 运动线）分阶段预热；借助明星与运动员出镜、限量联名与快闪店制造话题；配合会员活动、折扣季与节日购物场景促进转化。 | [免费查看报告](https://viewsocial.net/reports/instagram/8688762057/report) |
 | Lancôme Official | 制造业 | 711.5万 | 1.6万 | 通过全球代言人（如Zoe Saldaña、Demi Moore、Vanessa Kirby等）与明星合作强化品牌形象；以产品系列（Teint Idole、Lash Idôle、Absolue Longevity MD、La vie est belle等）分主题持续种草；结合节日、时装周、品牌线下活动与公益项目（I'm Fine）构建品牌叙事与情感连接。 | [免费查看报告](https://viewsocial.net/reports/instagram/1652548021/report) |
 | DJI | 消费电子 | 698.8万 | 9.4万 | 以用户实拍短片和轮播图为主，围绕新品发布、固件更新、拍摄技巧与抽奖活动展开；通过航拍风光、极限运动、创意运镜与幕后花絮突出产品性能，并用话题标签、互动提问和 UGC 征集活动引导参与。 | [免费查看报告](https://viewsocial.net/reports/instagram/307988454/report) |
@@ -96,6 +96,7 @@
 | OREO | 制造业 | 300.0万 | 3.5万 | 以拟人化、玩梗和提问式文案制造互动，结合节日节点（圣诞、新年、万圣节、品牌生日）与明星/IP 联名（Post Malone、Selena Gomez、Marvel、BTS、Reese's）推广新品与限量口味，同时用日常零食场景和幽默短句维持高频更新与年轻化品牌形象。 | [免费查看报告](https://viewsocial.net/reports/tiktok/6812935336927331334/report) |
 | CORSAIR | 制造业 | 296.7万 | 2,324 | 以新品发布与产品卖点讲解为核心，配合装机展示、游戏/电竞与 IP 联名、达人开箱与优惠促销（黑五/网一）形成内容矩阵；用短视频、轮播与直播预告驱动互动与转化。 | [免费查看报告](https://viewsocial.net/reports/instagram/1018217824/report) |
 | UNIQLO Global | 制造业 | 290.7万 | 1.2万 | 以新品与联名系列发布为主线，穿插穿搭灵感、面料工艺解读、品牌大使与体育赛事合作、公益与RE.UNIQLO可持续项目，并通过多地区门店与本地化内容强化全球品牌统一性与社区连接。 | [免费查看报告](https://viewsocial.net/reports/instagram/1707339581/report) |
+| Crocs Shoes | 服饰与运动 | 290.1万 | 4.7万 | 通过明星与网红合作、影视游戏IP联名（如 LEGO、Toy Story、Twilight、Pokémon）、短视频梗内容与互动式文案维持高互动，并配合新品发布与促销节点引导购买。 | [免费查看报告](https://viewsocial.net/reports/instagram/199722566/report) |
 | Crate and Barrel | 制造业 | 287.9万 | 2,559 | 以产品与场景化内容为主：发布独家联名与限定色（Le Creuset、Staub、Caraway、KitchenAid、Venus Williams 等）、季节与节日系列（秋季 Cotswolds、万圣节、感恩节、圣诞/光明节）、食谱与待客指南、家居搭配与选购知识，并配合创作者合作帖、抽奖与门店开业/焕新内容引导互动与转化。 | [免费查看报告](https://viewsocial.net/reports/instagram/21818262/report) |
 | West Elm | 制造业 | 273.4万 | 1,336 | 以产品系列与设计师联名（如 Pierce &amp; Ward、Lone Fox、Russ &amp; Daughters）为核心内容，结合室内场景图、达人合作帖与季节性系列（秋季、冬季、节日、万圣节、圣诞）持续种草；通过链接引导至官网购买，并配合促销节点（黑五）与线下门店开业活动强化转化。 | [免费查看报告](https://viewsocial.net/reports/instagram/12716060/report) |
 | Coca-Cola | 制造业 | 271.8万 | 302 | 通过节日与日常话题互动、体育赛事与运动员助威、Coca-Cola Creations限定口味与联名（音乐人、游戏、虚拟体验）、抽奖与UGC征集等方式强化品牌年轻化与情感连接，并以客服式回复处理用户咨询。 | [免费查看报告](https://viewsocial.net/reports/x/26787673/report) |
@@ -129,7 +130,6 @@
 | Lovevery | 制造业 | 164.1万 | 4,591 | 以按月龄分阶段的 Play Kits、阅读与数学技能套装及 Mini Kits 为核心产品线，通过专家背书的发育科普、亲子活动教程、真实家庭用户共创内容与抽奖/促销活动，建立专业可信的品牌形象并驱动订阅与购买转化。 | [免费查看报告](https://viewsocial.net/reports/instagram/4785716062/report) |
 | Salomon | 制造业 | 164.1万 | 1.6万 | 以运动员赛事成绩与幕后纪录片建立专业信誉，以 S/LAB 等产品科技发布驱动购买，以联名、门店与线下活动（Gravelanza、Basecamp、奥运会）构建社群与城市触点，并通过 JISOO 等全球代言人与 Sportstyle 系列拓展时尚与流行文化人群。 | [免费查看报告](https://viewsocial.net/reports/instagram/479004019/report) |
 | SKECHERS | 制造业 | 163.8万 | 5,097 | 以产品上新与系列推广为主线，穿插运动员高光时刻与赛事祝贺、节日与季节营销、联名艺术与IP合作、以及品牌线下活动与大使内容，形成高频日常更新与话题化传播相结合的运营节奏。 | [免费查看报告](https://viewsocial.net/reports/instagram/266628541/report) |
-| SHISEIDO | 制造业 | 159.4万 | 1.2万 | 以产品功效教育与科学叙事为主线，围绕ULTIMUNE、VITAL PERFECTION、FUTURE SOLUTION LX等核心系列持续输出成分、临床数据与使用手法；同时通过LISA、Anne Hathaway、Hikari等全球代言人及快闪活动、时装周后台、Ginza Wonder节日限定与Ginza文化内容制造话题与情感连接，兼顾电商礼赠场景与品牌历史叙事。 | [免费查看报告](https://viewsocial.net/reports/instagram/1315862886/report) |
 | CeraVe | 制造业 | 159.2万 | 1.7万 | 以“#DevelopedWithDerms”与皮肤屏障教育为核心内容主线，持续发布产品功效与使用步骤；借助 NBA 球员、Melo 等体育 IP 与 Love Island、Dune 等娱乐影视联名扩大触达；配合 Prime Day、Ulta、Amazon 等零售促销与线下快闪活动驱动转化；同时用幽默梗图、互动提问和达人合作帖提升互动。 | [免费查看报告](https://viewsocial.net/reports/instagram/260452448/report) |
 | TUDOR Watch OFFICIAL | 制造业 | 156.8万 | 9,194 | 以产品系列分主题持续发布新品与工艺细节，结合Watches &amp; Wonders等展会集中造势；借助车队、运动员与明星大使的赛事节点和联名款进行跨界曝光；用历史档案与纪录片式内容强化瑞士制表传承；节日季以礼赠场景引导购买，整体以品牌叙事驱动而非硬性促销。 | [免费查看报告](https://viewsocial.net/reports/instagram/1754736614/report) |
 | Bose | 制造业 | 154.7万 | 1.1万 | 通过新品与配色发布、音乐人合作与歌单/现场演出系列、时尚与运动联名、赠品与促销活动，将耳机与音箱产品嵌入音乐、时尚、体育和日常聆听场景，强化“你的音乐值得 Bose”的品牌主张。 | [免费查看报告](https://viewsocial.net/reports/instagram/935905165/report) |
@@ -140,6 +140,7 @@
 | Stokke | 制造业 | 142.9万 | 299 | 以产品功能与成长适配性为核心，结合创作者/用户真实使用场景与季节、节日、联名及促销节点，持续输出家庭陪伴与设计传承叙事，并通过产品标签与链接引导了解与购买。 | [免费查看报告](https://viewsocial.net/reports/instagram/305703642/report) |
 | Vacheron Constantin | 制造业 | 141.3万 | 7,003 | 以系列化产品帖与工艺/机芯深度解读交替发布，强化“传承+创新”的品牌叙事；通过Concours d'Élégance Horlogère、Watches and Wonders、卢浮宫与大都会博物馆合作等事件与文化活动构建收藏家社群与权威形象；以年度主题“Explore All Ways Possible”串联艺术家联名与门店体验，突出日内瓦印记、手工装饰与稀有工艺的差异化价值。 | [免费查看报告](https://viewsocial.net/reports/instagram/208632997/report) |
 | Joanne Molinaro | 制造业 | 138.0万 | 3.3万 | 以韩式素食食谱与家庭故事建立情感连接，用“随机法律知识”短视频解读时事与法律议题形成差异化，穿插新书预售、品牌促销与赞助合作实现商业转化，并以女性、移民与心理健康等议题强化社群认同。 | [免费查看报告](https://viewsocial.net/reports/instagram/2627678165/report) |
+| Vitra | 制造业 | 133.9万 | 1,888 | 以单品故事化介绍为主线，围绕设计师（Verner Panton、Eames、Bouroullec 等）与经典再版讲述设计理念与材质工艺；配合新品发布、限量发售与促销互动（评论领取优惠、抽奖）驱动转化；通过设计博物馆展览、设计周与展厅活动强化品牌文化权威与线下体验。 | [免费查看报告](https://viewsocial.net/reports/instagram/1004141084/report) |
 | Dyson | 制造业 | 133.7万 | 3,994 | 以产品功能演示与场景化清洁痛点切入，配合工程师与创始人出镜的幕后内容强化技术可信度；用节日、季节与购物节点做主题化内容；通过 PORTER 联名、Cannes 与 Innovation in Motion 活动提升时尚与话题度；以 Dyson Unveiled 集中发布多品类新品，形成跨家居、个护与音频的产品矩阵传播。 | [免费查看报告](https://viewsocial.net/reports/instagram/477945858/report) |
 | AMD | 制造业 | 131.6万 | 587 | 以产品发布与性能叙事为主线，配合高管访谈、客户与合作伙伴案例、开发者工具（ROCm、Ryzen AI）推广、行业大会（Advancing AI、OCP）现场内容及 F1 赞助等品牌活动，塑造开放 AI 计算领导者的形象。 | [免费查看报告](https://viewsocial.net/reports/x/14861876/report) |
 | Ferm Living | 制造业 | 129.0万 | 335 | 以产品故事化文案与场景化视觉持续输出新品与经典系列，按季节（春夏、秋冬、假日）发布系列主题；穿插设计师/摄影师家居探访、城市指南与设计节活动内容塑造品牌调性；统一以 bio 链接与官网引导购买，并借展厅开放、3 Days of Design 等活动强化线下体验与社群互动。 | [免费查看报告](https://viewsocial.net/reports/instagram/675643584/report) |
@@ -278,6 +279,7 @@
 | IKEA | 制造业 | 4.9万 | 52 | 以家居产品、设计系列与空间解决方案为核心内容，穿插可持续与气候行动、社会公益、门店开业与财务业绩等企业叙事；通过节日与议题借势、联名合作、产品故事与互动话题维持品牌曝光，并引导用户前往本地宜家网站或官方链接获取详情。 | [免费查看报告](https://viewsocial.net/reports/x/606342802/report) |
 | Anglepoise® | 制造业 | 4.6万 | 54 | 通过讲述弹簧机械原理与设计历史塑造工程与设计权威感；以终身保修、可维修与代际传承强调耐用与可持续价值；结合床头使用场景与线下组装工作坊增强生活化与社群互动；借黑色星期五折扣与维修抽奖活动推动转化与用户参与。 | [免费查看报告](https://viewsocial.net/reports/instagram/224703421/report) |
 | Moccamaster USA | 制造业 | 4.2万 | 174 | 以产品型号与配色发布、冲煮与保养教程、品牌历史与工厂工艺、节日与促销活动、用户与达人内容转发为主线，持续强化“手工制造、经久耐用、终身保修”的品牌心智，并通过链接与零售渠道引导购买。 | [免费查看报告](https://viewsocial.net/reports/instagram/3153210674/report) |
+| Le Creuset Singapore Pte Ltd | 制造业 | 4.1万 | 100 | 以产品系列与色彩主题持续发布内容，结合食谱教程、保养指南、节日与联名系列制造话题；通过门店活动、家庭特卖与限时折扣引导到店与线上购买，并借助本地生活创作者内容扩大触达。 | [免费查看报告](https://viewsocial.net/reports/instagram/1988197115/report) |
 | Hyundai Motor Group Innovation Center Singapore | 制造业 | 2.2万 | 138 | 以IONIQ 5/6等本地生产车型的卖点与试驾转化为主线，穿插智能工厂与机器人技术背书、智慧农场与餐饮内容、儿童STEM工作坊与Discovery Tour引流，并借助名人到访、艺术联名、节日与体育赞助提升品牌好感与本地社区连接。 | [免费查看报告](https://viewsocial.net/reports/instagram/57256117416/report) |
 | Herman Miller Asia | 制造业 | 1.5万 | 30 | 以产品介绍与设计故事为核心内容，围绕 Asari、Aeron、Cosm、Zeph、Fuld、OE1、Byne、Ratio 等系列持续输出功能卖点与设计理念；穿插品牌百年历史、Eames 等设计大师档案与获奖信息强化设计权威；结合海洋塑料回收等可持续议题与本地项目案例（如印度税务公司、亚洲本地化 CK8）贴近区域市场；通过 link in bio 引导至官网转化。 | [免费查看报告](https://viewsocial.net/reports/instagram/2091067799/report) |
 | Tony's Coffee | 制造业 | 6,516 | 93 | 通过新品与季节限定豆、订阅与礼赠方案、折扣与抽奖活动驱动线上销售；借助本地商户联名、公益捐赠与环保项目强化社区与可持续叙事；以冲煮教程、产地故事和员工/艺术家介绍做内容种草。 | [免费查看报告](https://viewsocial.net/reports/instagram/23977477/report) |

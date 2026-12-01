@@ -49,7 +49,7 @@
 | MrBeast 野兽先生 | 零售与电商 | — | 511.7万 | 以夸张奖金与极限场景制造强钩子内容，通过明星/运动员联动与系列化竞赛节目（Beast Games）扩大受众；视频内高频植入赞助商与自有品牌（Feastables、Lunchly、MrBeast Lab、Viewstats），并借慈善项目（种树、净水、助残、救助动物、建学校）强化正面形象与话题度；用Shorts做高频轻量分发引流至长视频与商业转化。 | [免费查看报告](https://viewsocial.net/reports/youtube/UCX6OQ3DkcsbYNE6H8uQQuVA/report) |
 | Mark Rober | 媒体与内容 | — | 179.5万 | 以每月大型工程建造与科学实验视频为主轴，配合短视频科普与挑战内容；通过CrunchLabs订阅盒、课程与联名合作实现商业转化，并穿插公益募捐与品牌赞助内容扩大影响力。 | [免费查看报告](https://viewsocial.net/reports/youtube/UCY1kMZp36IQSyNx_9h4mpCg/report) |
 | Zhong | 媒体与内容 | — | 10.3万 | 以高概念挑战与悬念式叙事（隐藏、伪装、寻人解谜）串联朋友、家人与知名YouTuber联动；大量使用KPop Demon Hunters等热门IP与Squishy Dumpling等病毒玩具作为内容钩子；长视频与Shorts双线更新，并通过品牌赞助与FIFA世界杯等热点合作扩大触达。 | [免费查看报告](https://viewsocial.net/reports/youtube/UCyagEfIN1okQ-s996XAqCFQ/report) |
-| Goldmines | 待归类 | — | 1.5万 | 以全片长视频与高密度短片段（Shorts/Reels）双线运营：长视频提供完整印地语配音电影，短视频截取动作、喜剧、对白与明星名场面引流；配合节日/生日/国家纪念日专题编排，并在文案中反复引导订阅频道与 Goldmines Play（Prime Video 渠道）付费订阅。 | [免费查看报告](https://viewsocial.net/reports/youtube/UCyoXW-Dse7fURq30EWl_CUA/report) |
+| Goldmines | 媒体与内容 | — | 1.5万 | 以全片长视频与高密度短片段（Shorts/Reels）双线运营：长视频提供完整印地语配音电影，短视频截取动作、喜剧、对白与明星名场面引流；配合节日/生日/国家纪念日专题编排，并在文案中反复引导订阅频道与 Goldmines Play（Prime Video 渠道）付费订阅。 | [免费查看报告](https://viewsocial.net/reports/youtube/UCyoXW-Dse7fURq30EWl_CUA/report) |
 | Alejo Igoa | 媒体与内容 | — | 94.0万 | 以夸张标题和悬念式提问包装挑战、实验与开箱内容，短视频与长视频并行发布；围绕Minecraft、蜘蛛侠、Labubu等流行文化IP制造话题；在视频描述中反复推广Movistar Arena等线下演出门票及社交账号。 | [免费查看报告](https://viewsocial.net/reports/youtube/UCZs0WwC0Dn_noiQE2BHSTKg/report) |
 
 均赞按各账号已收录且有点赞数据的帖子计算，采集时期与帖子数量因账号而异。粉丝规模排序用于浏览；不同平台的表现请分别查看。报告策略摘要来自已保存分析，缺少摘要时显示 —。

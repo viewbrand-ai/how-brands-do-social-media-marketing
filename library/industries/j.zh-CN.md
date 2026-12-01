@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-171 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+170 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -72,7 +72,6 @@
 | Nikita Bier | 媒体与内容 | 135.7万 | 1.4万 | 以第一人称高频发帖，围绕X产品发布、算法与反垃圾治理、创作者激励等话题做官方口径解读；穿插段子、生活日常与对科技/商业趋势的评论，塑造亲历者与内部视角的公共发声者形象。 | [免费查看报告](https://viewsocial.net/reports/x/636513296/report) |
 | Sally McKenney | 媒体与内容 | 130.3万 | 8,602 | 以高频率、强实用性的甜点与烘焙食谱内容吸引家庭烘焙者，用“评论关键词自动私信食谱链接”的方式把社媒流量导向自有网站；通过季节性主题（南瓜季、派周、饼干节）、月度烘焙挑战和食谱书推广建立社区参与与长期信任。 | [免费查看报告](https://viewsocial.net/reports/instagram/14323455/report) |
 | Alan Schaller | 媒体与内容 | 119.0万 | 1.3万 | 以高频率的黑白街头摄影系列持续输出，按光影、几何、倒影、负空间、剪影、动物等主题化策展；穿插 Irys 社区精选与 Spotlight 赛事强化平台影响力，并通过新书《Street Safari》、限量版画、展览及与 Leica、Steve McCurry 等合作的工作坊实现内容与商业转化。 | [免费查看报告](https://viewsocial.net/reports/instagram/1943562512/report) |
-| Ali Abdaal | 媒体与内容 | 117.7万 | 3,433 | 以短视频与图文持续输出可操作的个人成长与创业建议，用关键词评论引导私信获取免费资源（工作坊、模板、书单、GPT），再导向付费课程、社群与订阅产品；同时穿插品牌合作内容与个人生活动态维持亲近感。 | [免费查看报告](https://viewsocial.net/reports/instagram/30779928/report) |
 | Android Authority | 媒体与内容 | 116.5万 | 268 | 以快讯、爆料、教程、投票互动和编辑观点混合发布，围绕Pixel、三星、Google生态与Android系统更新制造讨论；通过黑五等节点发布优惠与联盟链接内容，引导点击与互动。 | [免费查看报告](https://viewsocial.net/reports/x/95438524/report) |
 | MIT Technology Review | 媒体与内容 | 116.2万 | 12 | 以短引文加链接的方式高频分发自家报道与The Download通讯，围绕AI安全与治理、数据中心与能源、气候科技、生物医学突破、太空与机器人等议题持续输出；穿插订阅活动、直播对谈与榜单内容，强化媒体品牌与订阅转化。 | [免费查看报告](https://viewsocial.net/reports/x/15808647/report) |
 | B E N J A M I N | 媒体与内容 | 113.7万 | 4.6万 | 以冰岛、斯瓦尔巴、格陵兰与南极的实地探险影像持续输出，围绕冰川、极地野生动物与高地地貌构建系列化内容；穿插器材与滤镜测评、品牌合作与行程招募，并通过线上课程与YouTube长视频延伸内容价值。 | [免费查看报告](https://viewsocial.net/reports/instagram/1289776707/report) |
@@ -94,6 +93,7 @@
 | Quanta Magazine | 媒体与内容 | 37.0万 | 118 | 以短帖配图/视频和播客、通讯导流的方式分发长篇解释性报道；围绕单一研究故事做多帖连载与回链，突出研究者与论文细节；通过 Transformation 通讯与播客栏目强化数学与 AI 交叉议题的品牌认知。 | [免费查看报告](https://viewsocial.net/reports/x/860158302/report) |
 | PCWorld | 媒体与内容 | 36.2万 | 4 | 以编辑与专家署名的实用教程和评测为核心，配合提问式互动引导讨论；在 Prime Day、黑五、网一期间集中发布经人工筛选的科技折扣与购买建议，并穿插安全提醒与行业动态解读。 | [免费查看报告](https://viewsocial.net/reports/x/6070762/report) |
 | Matt D'Avella | 媒体与内容 | 35.5万 | 1.1万 | 以个人叙事和实用建议混合的方式持续输出短视频与图文，用极简主义、生产力、习惯与创作者心态等主题建立信任；通过课程（Master YouTube、Simple Habits）、免费工具（Goodbye Metrics）与 Newsletter 将受众转化为付费用户，并借助访谈、播客与跨创作者合作扩大影响力。 | [免费查看报告](https://viewsocial.net/reports/instagram/180604936/report) |
+| Beautynesia | 媒体与内容 | 35.2万 | 950 | 以短图文轮播与Reels为主，采用清单、教程、问答互动和星座话题提升参与度；内容围绕美妆产品推荐、OOTD灵感、明星动态与人生事件、女性权益与自我成长、餐饮与生活消费展开，兼顾品牌合作与活动推广。 | [免费查看报告](https://viewsocial.net/reports/instagram/1749576295/report) |
 | Canva | 媒体与内容 | 34.1万 | 188 | 以产品功能演示、AI 新功能发布、设计技巧与模板玩法、社区互动提问、Design School 学习内容及 Canva World Tour 线下活动为主线，穿插节日与流行文化梗图维持亲和力，并通过与 ChatGPT、Claude、Gemini、Copilot 等 AI 平台的集成合作扩大使用场景。 | [免费查看报告](https://viewsocial.net/reports/x/36542528/report) |
 | hackaday | 媒体与内容 | 27.4万 | 31 | 以高频短标题加外链的形式分发站内教程与项目报道，覆盖嵌入式与单片机、逆向工程、3D打印与创客制作、复古计算与游戏硬件、无线电与航天科学等垂直话题，并通过播客、每周安全综述与链接合集形成栏目化内容。 | [免费查看报告](https://viewsocial.net/reports/x/14607140/report) |
 | Simon Willison | 媒体与内容 | 26.3万 | 951 | 以第一手实验和产品试用为核心：发布新模型评测（含标志性的“骑自行车鹈鹕”测试）、开源工具与插件更新、技术博客与演讲整理，并穿插对 AI 行业事件、安全事件和平台产品的评论与提问式互动。 | [免费查看报告](https://viewsocial.net/reports/x/12497/report) |
@@ -130,7 +130,6 @@
 | Ryan Florence | 媒体与内容 | 3.0万 | 124 | 以第一人称记录“AI 代理替代传统开发流程”的实验过程（FFXI 机器人、自研游戏引擎、Claude/Grok 协作），用具体成果与反直觉结论制造讨论；穿插信仰、家庭、体育与流行文化内容维持人格化表达，并对 AI 行业与开发者文化发表尖锐评论。 | [免费查看报告](https://viewsocial.net/reports/x/1661132710679826432/report) |
 | STH | 媒体与内容 | 2.2万 | 37 | 以一手评测和现场报道为核心，围绕交换机、网卡、服务器、CPU/GPU与存储产品输出深度测试内容，并借助展会（OCP、SC、Hot Chips、GTC等）报道与购买指南维持专业读者粘性。 | [免费查看报告](https://viewsocial.net/reports/x/259018328/report) |
 | SparkToro | 媒体与内容 | 2.1万 | 21 | 以产品功能与更新发布、营销方法论与行业研究、Office Hours 网络研讨会及 SparkTogether 活动推广、博客与新闻通讯导流为主，穿插少量轻松互动内容；持续围绕受众研究、内容营销、PR/外联、SEO 与搜索流量变化等主题输出实用建议。 | [免费查看报告](https://viewsocial.net/reports/x/917075660249563136/report) |
-| Swizec Teller | 媒体与内容 | 1.7万 | 18 | 以高频短帖输出工程实践观点与经验总结，围绕 AI/agent 时代的代码评审、自动化合并、团队管理与职业成长持续讨论；通过书籍、博客与 newsletter 引流，用个人生活内容维持人格化互动。 | [免费查看报告](https://viewsocial.net/reports/x/15353121/report) |
 | Kapwing | 媒体与内容 | 1.3万 | 6 | 以产品功能发布与教程演示为主线，穿插创作者案例、行业观察、活动直播与社区互动；持续围绕 AI 视频生成模型、字幕/配音/剪辑效率与跨平台内容再利用输出内容，并通过提问、模板和话题标签引导用户参与和试用。 | [免费查看报告](https://viewsocial.net/reports/x/3129095718/report) |
 | 新智元 | 媒体与内容 | 1.0万 | 13 | 以短标题加图片/视频的快讯形式高频更新，围绕头部模型（GPT、Claude、Gemini、DeepSeek等）与头部公司（OpenAI、Anthropic、谷歌、英伟达、马斯克系）制造话题点；兼顾国产开源模型与算力、机器人落地案例，穿插AI改变科研与职业的讨论性内容，用悬念式、对比式标题吸引点击。 | [免费查看报告](https://viewsocial.net/reports/xiaohongshu/66b9ce3a000000001d03021e/report) |
 | 熬夜冠军 \| 赛博吃瓜 | 媒体与内容 | 8,340 | 155 | 以短帖、视频截图和清单体制造话题钩子，围绕AI与科技动态、社会职场吐槽、游戏与网络奇闻进行二次解读，结尾常以提问引导评论互动，并穿插工具与副业信息分享。 | [免费查看报告](https://viewsocial.net/reports/x/1825274289811304448/report) |
@@ -138,7 +137,6 @@
 | 叁拾壹Thirtyone | 媒体与内容 | 339 | 113 | 以短视频形式持续分享网页动效、UI交互、数据可视化与设计灵感，内容多来自案例观察与AI辅助实践，强调审美积累与设计学习，并开放合作沟通。 | [免费查看报告](https://viewsocial.net/reports/xiaohongshu/672a2fc4000000001d02f376/report) |
 | Romy的增长笔记 | 媒体与内容 | 49 | 20 | 通过拆解高播放量App营销案例、音频与Hook等爆款元素，以及UGC创作者矩阵的选品与内容策略，输出可复用的增长方法论，建立App出海增长领域的实操型个人品牌。 | [免费查看报告](https://viewsocial.net/reports/xiaohongshu/6a58830c000000000c000801/report) |
 | NBA | 媒体与内容 | — | — | 以高频、碎片化的比赛高光片段和球员数据战报维持赛事热度，配合积分榜更新、晋级形势解读与转播平台（ESPN、Prime、NBA League Pass）观看链接进行导流；穿插节日与球员趣味内容提升互动，整体服务于联盟赛事的传播与观赛转化。 | [免费查看报告](https://viewsocial.net/reports/facebook/100044399530411/report) |
-| NASA - National Aeronautics and Space Administration | 媒体与内容 | — | — | 以任务节点（Artemis、国际空间站、火星车、空间望远镜）为主线持续更新进展；用高质量天文影像与趣味化文案做科普；通过直播、播客、活动报名、公民参与（署名、摄影指南、观月夜）等方式引导公众互动；同时发布国际合作（Artemis Accords）与机构招聘、教育项目信息。 | [免费查看报告](https://viewsocial.net/reports/facebook/100044561550831/report) |
 | Colors Motion | 媒体与内容 | — | — | 以客户案例短视频（标注客户名）持续展示SaaS解说视频作品，配合招聘帖扩充远程团队，并用节日祝福与轻量互动内容维持主页活跃度；近期还推广自研After Effects插件Colors Animate。 | [免费查看报告](https://viewsocial.net/reports/facebook/100064926227114/report) |
 | Reuters | 媒体与内容 | — | 82 | 高频滚动发布多地区、多领域硬新闻标题与摘要，覆盖国际政治与冲突、企业与市场、AI与芯片、能源与气候、公共卫生及文化娱乐等议题；以短文本加外链、图片和视频为主，兼用解释性报道、独家消息和播客导流，强调时效性与全球覆盖面。 | [免费查看报告](https://viewsocial.net/reports/x/1652541/report) |
 | National Geographic | 媒体与内容 | — | 3,392 | 以短帖配合图片/视频和站外链接，混合野生动物与自然景观、科学发现、考古历史、太空探索、旅行目的地与摄影作品；同时高频推广 Disney+/Hulu 及 Nat Geo 频道的纪录片与电影，并穿插品牌赞助内容与 Photo of the Day 栏目。 | [免费查看报告](https://viewsocial.net/reports/x/17471979/report) |
@@ -176,6 +174,7 @@
 | Bispo Bruno Leonardo | 媒体与内容 | — | 15.9万 | 通过高频定时祷告视频与短视频（Shorts）持续输出信仰内容，结合圣经经文（如诗篇91、诗篇23）和灵性劝勉，引导观众分享、订阅并加入WhatsApp/Telegram社群；同时提供奉献渠道与教会账户信息，实现内容传播与事工支持。 | [免费查看报告](https://viewsocial.net/reports/youtube/UCVNouUw3d3l5JYVCxhAQXKA/report) |
 | Mark Rober | 媒体与内容 | — | 179.5万 | 以每月大型工程建造与科学实验视频为主轴，配合短视频科普与挑战内容；通过CrunchLabs订阅盒、课程与联名合作实现商业转化，并穿插公益募捐与品牌赞助内容扩大影响力。 | [免费查看报告](https://viewsocial.net/reports/youtube/UCY1kMZp36IQSyNx_9h4mpCg/report) |
 | Zhong | 媒体与内容 | — | 10.3万 | 以高概念挑战与悬念式叙事（隐藏、伪装、寻人解谜）串联朋友、家人与知名YouTuber联动；大量使用KPop Demon Hunters等热门IP与Squishy Dumpling等病毒玩具作为内容钩子；长视频与Shorts双线更新，并通过品牌赞助与FIFA世界杯等热点合作扩大触达。 | [免费查看报告](https://viewsocial.net/reports/youtube/UCyagEfIN1okQ-s996XAqCFQ/report) |
+| Goldmines | 媒体与内容 | — | 1.5万 | 以全片长视频与高密度短片段（Shorts/Reels）双线运营：长视频提供完整印地语配音电影，短视频截取动作、喜剧、对白与明星名场面引流；配合节日/生日/国家纪念日专题编排，并在文案中反复引导订阅频道与 Goldmines Play（Prime Video 渠道）付费订阅。 | [免费查看报告](https://viewsocial.net/reports/youtube/UCyoXW-Dse7fURq30EWl_CUA/report) |
 | Alejo Igoa | 媒体与内容 | — | 94.0万 | 以夸张标题和悬念式提问包装挑战、实验与开箱内容，短视频与长视频并行发布；围绕Minecraft、蜘蛛侠、Labubu等流行文化IP制造话题；在视频描述中反复推广Movistar Arena等线下演出门票及社交账号。 | [免费查看报告](https://viewsocial.net/reports/youtube/UCZs0WwC0Dn_noiQE2BHSTKg/report) |
 
 均赞按各账号已收录且有点赞数据的帖子计算，采集时期与帖子数量因账号而异。粉丝规模排序用于浏览；不同平台的表现请分别查看。报告策略摘要来自已保存分析，缺少摘要时显示 —。

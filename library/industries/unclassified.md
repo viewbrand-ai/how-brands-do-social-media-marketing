@@ -2,7 +2,7 @@
 
 [Back to industries](../../README.md)
 
-108 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
+107 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
@@ -14,15 +14,15 @@
 | Spotify | Not yet classified | 14.7M | 47.5K | — | [View free report](https://viewsocial.net/en/reports/instagram/224223453/report) |
 | LEGO | Entertainment &amp; toys | 14.2M | 103.5K | — | [View free report](https://viewsocial.net/en/reports/instagram/196743444/report) |
 | NYX Professional Makeup | Not yet classified | 14.1M | 6.9K | — | [View free report](https://viewsocial.net/en/reports/instagram/9460276/report) |
-| Rare Beauty by Selena Gomez | Beauty | 8.7M | 130.8K | The account centers on product seeding and launch cadence, using appearances by the celebrity founder, makeup artist breakdowns, creator trials, and collaboration projects (BÉIS, Warby Parker, Delena) to generate buzz; at the same time, it reinforces brand values with cause and community content such as the Rare Impact Fund, Mental Health Day, digital detox, and Latine Heritage Month, and drives conversion through giveaways, promotions, sets, and channel-exclusive launches. | [View free report](https://viewsocial.net/en/reports/instagram/3109786630/report) |
 | e.l.f. Cosmetics | Not yet classified | 7.6M | 14.9K | — | [View free report](https://viewsocial.net/en/reports/instagram/207748343/report) |
 | Airbnb | Travel &amp; hospitality | 7.5M | 17.6K | — | [View free report](https://viewsocial.net/en/reports/instagram/639837/report) |
+| ferrari | Not yet classified | 7.4M | 32.9K | High-frequency updates following the race-week rhythm, creating emotional resonance around drivers, liveries, circuits and championship moments; interspersing new car launches, TailorMade customization and museum exhibition content to strengthen brand assets; boosting reach through humorous POVs, behind-the-scenes footage and fan interaction topics, while expanding the boundaries of brand storytelling through fashion shows, sailing projects and celebrity collaborations. | [View free report](https://viewsocial.net/en/reports/tiktok/7067576338056348677/report) |
 | Patagonia | Fashion &amp; sportswear | 5.5M | 10.8K | — | [View free report](https://viewsocial.net/en/reports/instagram/143939018/report) |
 | Duolingo | Education | 5.4M | 116.1K | — | [View free report](https://viewsocial.net/en/reports/instagram/231373492/report) |
 | Barbie | Not yet classified | 3.6M | 32K | — | [View free report](https://viewsocial.net/en/reports/instagram/24903158/report) |
 | Oakley | Not yet classified | 3.3M | 21.8K | — | [View free report](https://viewsocial.net/en/reports/instagram/20161462/report) |
 | Crocs | Not yet classified | 3.3M | 28.3K | — | [View free report](https://viewsocial.net/en/reports/tiktok/6708781875098338309/report) |
-| Crocs Shoes | Fashion &amp; sportswear | 2.9M | 47.1K | Maintain high engagement through celebrity and influencer collaborations, film/game IP tie-ins (such as LEGO, Toy Story, Twilight, Pokémon), short-form meme content, and interactive captions, while driving purchases around new product launches and promotional moments. | [View free report](https://viewsocial.net/en/reports/instagram/199722566/report) |
+| Yotam Ottolenghi | Not yet classified | 3.1M | 8.5K | Continuously publish practical cooking content through weekly recipes and ingredient themes (such as beans, brassicas, herbs, and tomatoes), driving traffic via the Substack newsletter, personal website, and external links such as NYT Cooking; intersperse restaurant openings, new menu launches, collaborative products, and the teaser, tour, and release cadence for the new book "SIMPLE TOO," and enhance the sense of community through collaborating chefs, the test kitchen, and reader interaction. | [View free report](https://viewsocial.net/en/reports/instagram/23234166/report) |
 | Hot Wheels | Not yet classified | 2.9M | 15.1K | — | [View free report](https://viewsocial.net/en/reports/instagram/331873142/report) |
 | Shopify | Not yet classified | 2.8M | 4.5K | — | [View free report](https://viewsocial.net/en/reports/instagram/207642893/report) |
 | Canva | Software &amp; AI | 2.7M | 2.9K | — | [View free report](https://viewsocial.net/en/reports/instagram/538713927/report) |
@@ -31,17 +31,17 @@
 | Ben &amp; Jerry's | Not yet classified | 2M | 2.4K | — | [View free report](https://viewsocial.net/en/reports/instagram/2024495/report) |
 | IKEA | Not yet classified | 1.9M | 6.7K | — | [View free report](https://viewsocial.net/en/reports/instagram/1918084758/report) |
 | Stratechery | Not yet classified | 1.7M | 58.7 | — | [View free report](https://viewsocial.net/en/reports/x/1233663476/report) |
+| SHISEIDO | Not yet classified | 1.6M | 11.7K | Centered on product efficacy education and scientific storytelling, continuously publishing ingredient, clinical data and application technique content around core series such as ULTIMUNE, VITAL PERFECTION and FUTURE SOLUTION LX; at the same time, creating topical and emotional connections through global ambassadors such as LISA, Anne Hathaway and Hikari, as well as pop-up events, fashion week backstage, Ginza Wonder holiday limited editions and Ginza cultural content, while also covering e-commerce gifting scenarios and brand history storytelling. | [View free report](https://viewsocial.net/en/reports/instagram/1315862886/report) |
 | Coach | Not yet classified | 1.5M | 2.1K | — | [View free report](https://viewsocial.net/en/reports/tiktok/6758530978003026950/report) |
 | lululemon | Not yet classified | 1.5M | 3.7K | — | [View free report](https://viewsocial.net/en/reports/tiktok/6811569253520950278/report) |
-| Vitra | Not yet classified | 1.3M | 1.9K | Centered on storytelling-style introductions to individual products, telling the stories behind design concepts and material craftsmanship around designers (Verner Panton, Eames, Bouroullec, etc.) and classic reissues; driving conversions through new product launches, limited releases, and promotional interactions (comment to receive discounts, giveaways); reinforcing the brand's cultural authority and offline experience through design museum exhibitions, design weeks, and showroom events. | [View free report](https://viewsocial.net/en/reports/instagram/1004141084/report) |
 | KITKAT | Not yet classified | 1.2M | 11K | — | [View free report](https://viewsocial.net/en/reports/instagram/1284554863/report) |
 | M&amp;M’S | Not yet classified | 1.2M | 4.5K | — | [View free report](https://viewsocial.net/en/reports/instagram/252575680/report) |
+| Ali Abdaal | Not yet classified | 1.2M | 3.4K | Continuously publish actionable personal growth and entrepreneurship advice through short videos and image-text posts, use keyword comments to guide people to direct messages to obtain free resources (workshops, templates, book lists, GPT), then funnel them to paid courses, communities, and subscription products; at the same time, intersperse brand collaboration content and personal life updates to maintain a sense of closeness. | [View free report](https://viewsocial.net/en/reports/instagram/30779928/report) |
 | Black Diamond Equipment | Not yet classified | 1.1M | 4.7K | — | [View free report](https://viewsocial.net/en/reports/instagram/42800652/report) |
 | Figma | Not yet classified | 987.6K | 6.3K | — | [View free report](https://viewsocial.net/en/reports/instagram/2142602907/report) |
 | GamersNexus | Not yet classified | 947.9K | 1.8K | — | [View free report](https://viewsocial.net/en/reports/x/81290806/report) |
 | Wix | Not yet classified | 905.8K | 1.7K | — | [View free report](https://viewsocial.net/en/reports/instagram/42082859/report) |
 | The Modern House | Not yet classified | 899.7K | 1.8K | — | [View free report](https://viewsocial.net/en/reports/instagram/208386672/report) |
-| Garden Answer | Not yet classified | 726.6K | 16.9K | Record garden and greenhouse daily life from a first-person family perspective, frequently showcasing specific plant varieties and care experience; combine seasonal nodes (spring flowers, autumn harvest, Christmas merchandise) with family life snippets to enhance closeness; achieve content and commercial conversion through YouTube video linkage, brand collaboration tagging, and product releases from its own online store. | [View free report](https://viewsocial.net/en/reports/instagram/1439350192/report) |
 | Adobe Express | Software &amp; AI | 692.8K | 3.2K | — | [View free report](https://viewsocial.net/en/reports/instagram/2131004076/report) |
 | VentureBeat | Not yet classified | 686.1K | 8.4 | — | [View free report](https://viewsocial.net/en/reports/x/60642052/report) |
 | HubSpot | Not yet classified | 665K | 428 | — | [View free report](https://viewsocial.net/en/reports/instagram/12180963/report) |
@@ -55,7 +55,6 @@
 | Matt Pocock (will be back 1st Jan) | Not yet classified | 403.4K | 1.6K | — | [View free report](https://viewsocial.net/en/reports/x/346640777/report) |
 | Brad Traversy | Not yet classified | 360.6K | 635.3 | — | [View free report](https://viewsocial.net/en/reports/x/870038005/report) |
 | Dark Reading | Not yet classified | 360.3K | 5.7 | — | [View free report](https://viewsocial.net/en/reports/x/17445813/report) |
-| Beautynesia | Not yet classified | 352.1K | 949.9 | Primarily uses short image carousels and Reels, employing listicles, tutorials, Q&amp;A interactions, and astrology topics to boost engagement; content revolves around beauty product recommendations, OOTD inspiration, celebrity news and life events, women's rights and self-growth, dining, and lifestyle spending, while also incorporating brand collaborations and event promotions. | [View free report](https://viewsocial.net/en/reports/instagram/1749576295/report) |
 | GODIVA | Not yet classified | 345.3K | 1.6K | — | [View free report](https://viewsocial.net/en/reports/instagram/18588647/report) |
 | Kent C. Dodds 🐨 | Not yet classified | 338.8K | 100.1 | — | [View free report](https://viewsocial.net/en/reports/x/389681470/report) |
 | Scott Hanselman 🌮 | Not yet classified | 337.2K | 293 | — | [View free report](https://viewsocial.net/en/reports/x/5676102/report) |
@@ -94,13 +93,13 @@
 | The Pragmatic Engineer | Not yet classified | 53.6K | 63 | — | [View free report](https://viewsocial.net/en/reports/x/1544357434650775552/report) |
 | VEED \| AI Video Creation | Not yet classified | 50.8K | 134.2 | — | [View free report](https://viewsocial.net/en/reports/instagram/6342885829/report) |
 | Ahrefs | Not yet classified | 45.5K | 106.7 | — | [View free report](https://viewsocial.net/en/reports/instagram/4142749971/report) |
-| Le Creuset Singapore Pte Ltd | Not yet classified | 41.3K | 99.6 | Continuously publish content based on product collections and color themes, combined with recipe tutorials, care guides, and holiday and collaboration collections to create buzz; drive in-store and online purchases through store events, family sales, and limited-time discounts, and expand reach with the help of local lifestyle creator content. | [View free report](https://viewsocial.net/en/reports/instagram/1988197115/report) |
 | Airtable | Not yet classified | 33.7K | 50.7 | — | [View free report](https://viewsocial.net/en/reports/instagram/2136551647/report) |
 | ActiveCampaign | Not yet classified | 31.8K | 44.2 | — | [View free report](https://viewsocial.net/en/reports/instagram/2959392746/report) |
 | HeyOrca \| Social media management tool | Not yet classified | 30.2K | 53.4 | — | [View free report](https://viewsocial.net/en/reports/instagram/1918138722/report) |
 | Ahmad Shadeed | Not yet classified | 25.5K | 51 | — | [View free report](https://viewsocial.net/en/reports/x/170265794/report) |
 | beehiiv | Not yet classified | 24.4K | 137.5 | — | [View free report](https://viewsocial.net/en/reports/instagram/45660240066/report) |
 | Calendly | Not yet classified | 22.5K | 51.3 | — | [View free report](https://viewsocial.net/en/reports/instagram/7194945682/report) |
+| Swizec Teller | Not yet classified | 17.3K | 18.2 | Publish engineering practice viewpoints and experience summaries through high-frequency short posts, with ongoing discussion around code review, automated merging, team management, and career growth in the AI/agent era; drive traffic through books, blogs, and a newsletter, and maintain personified interaction with personal life content. | [View free report](https://viewsocial.net/en/reports/x/15353121/report) |
 | Josh Goldberg | Not yet classified | 10.9K | 26.8 | — | [View free report](https://viewsocial.net/en/reports/x/2551208653/report) |
 | Kapwing | Not yet classified | 7.7K | 473.5 | — | [View free report](https://viewsocial.net/en/reports/instagram/6680309717/report) |
 | SOCIALINSIDER \| SOCIAL ANALYTICS | Not yet classified | 5K | 32.1 | — | [View free report](https://viewsocial.net/en/reports/instagram/5501767686/report) |
@@ -109,10 +108,10 @@
 | Tally | Not yet classified | 1.2K | 8.7 | — | [View free report](https://viewsocial.net/en/reports/instagram/66346364688/report) |
 | Official ANKER 🤟🏼 | Not yet classified | 92 | 3 | — | [View free report](https://viewsocial.net/en/reports/instagram/27531472031/report) |
 | legotechnic | Not yet classified | 19 | 1 | — | [View free report](https://viewsocial.net/en/reports/instagram/402924788/report) |
+| NASA - National Aeronautics and Space Administration | Not yet classified | — | — | Continuously update progress along mission milestones (Artemis, the International Space Station, Mars rovers, space telescopes) as the main thread; use high-quality astronomical imagery and playful copy for science communication; guide public interaction through live streams, podcasts, event registration, and civic participation (name submissions, photography guides, observe-the-Moon nights); also publish information on international cooperation (Artemis Accords), agency recruitment, and educational programs. | [View free report](https://viewsocial.net/en/reports/facebook/100044561550831/report) |
 | nike | Not yet classified | — | 261.9K | — | [View free report](https://viewsocial.net/en/reports/instagram/13460080/report) |
 | Baby Shark - Pinkfong Kids’ Songs &amp; Stories | Not yet classified | — | 9.7K | — | [View free report](https://viewsocial.net/en/reports/youtube/UCcdwLMPsaU2ezNSJU1nFoBQ/report) |
 | Greatandhra Talks | Not yet classified | — | 152.9 | — | [View free report](https://viewsocial.net/en/reports/youtube/UCMe_6Z_Efwt6a3h2ZJTz06g/report) |
 | Aaj Tak | Not yet classified | — | 44.3 | — | [View free report](https://viewsocial.net/en/reports/youtube/UCt4t-jeY85JegMlZ-E5UWtA/report) |
-| Goldmines | Not yet classified | — | 15.3K | Dual-track operation with full-length long videos and high-density short clips (Shorts/Reels): long videos provide complete Hindi-dubbed films, while short videos excerpt action, comedy, dialogue, and star highlight moments to drive traffic; coordinated with festival/birthday/national commemoration special programming, and repeatedly guiding viewers in the copy to subscribe to the channel and the paid Goldmines Play subscription (via Prime Video). | [View free report](https://viewsocial.net/en/reports/youtube/UCyoXW-Dse7fURq30EWl_CUA/report) |
 
 Average likes use saved posts with known like counts. Collection periods and post counts differ by account. Audience-size ordering is a browsing aid; compare performance within each platform. Strategy summaries come from saved analyses; missing summaries appear as —.

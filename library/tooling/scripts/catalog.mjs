@@ -91,7 +91,7 @@ export function renderCollection(data,catalog){
    })].join('\n');
   };
   const featured=browseAccounts(data.accounts,c.accounts);
-  const curatedLinks=(groups,folder)=>groups.map(g=>mdlink(g[lang],`industries/${folder}/${g.key}${suffix}.md`)).join(' · ');
+  const curatedLinks=(groups,folder)=>groups.map(g=>`${mdlink(g[lang],`industries/${folder}/${g.key}${suffix}.md`)} (${featured.filter(a=>g.members.includes(identity(a))).length})`).join(' · ');
   for(const [groups,folder] of [[editorial.sectors,'selected'],[editorial.playbooks,'playbooks']]){
    for(const g of groups){
     const rows=featured.filter(a=>g.members.includes(identity(a)));
@@ -130,7 +130,7 @@ export function renderCollection(data,catalog){
    `## ${zh?'如何读这些数字':'Reading the numbers'}`,method,
    `## ${zh?'从目录到完整报告':'From the directory to the full report'}`,zh?'每个账号都链接到完整报告，可继续查看帖子、主题分布与表现图表。案例分类页另附原帖、发布日期与具体拆解。':'Every account links to its full report with posts, themes, and performance charts. Case-study pages also include original posts, publication dates, and specific observations.',
    `## ${zh?'推荐账号':'Suggest an account'}`,zh?'通过 Issue 提供账号链接与值得研究的问题。':'Open an issue with an account URL and a question worth investigating.',
-   '<details>\n<summary>Update this collection / 更新资料库</summary>\n\n```sh\npython3 scripts/sync-directory.py\nnpm run generate\nnpm run check\nnpm test\n```\n\n'+(zh?'目录同步读取公开事实与已保存分析；案例问题与原帖在 data/snapshot.json 中维护。':'Directory sync reads public facts and saved analyses. Maintain case questions and original examples in data/snapshot.json.')+'\n\n</details>',
+   '<details>\n<summary>Update this collection / 更新资料库</summary>\n\n```sh\nnpm run refresh\nnpm run check\n```\n\n'+(zh?'目录同步读取公开事实与已保存分析；案例问题与原帖在 data/snapshot.json 中维护。':'Directory sync reads public facts and saved analyses. Maintain case questions and original examples in data/snapshot.json.')+'\n\n</details>',
    'Curated by [ViewBrand](https://github.com/viewbrand-ai).'
   ].join('\n\n')+'\n');
   for(const i of industryGroups){

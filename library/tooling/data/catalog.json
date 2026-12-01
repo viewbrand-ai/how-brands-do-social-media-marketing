@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observedAt": "2026-12-01T12:27:35.102590+00:00",
+  "observedAt": "2026-12-01T13:36:59.631977+00:00",
   "source": "https://viewsocial.net/v2/public/accounts",
   "accounts": [
     {
@@ -12,7 +12,10 @@
       "followers": 182384346.0,
       "postCount": 156,
       "averageLikes": 382706.73076923075,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -61,7 +64,10 @@
       "followers": 87894960.0,
       "postCount": 204,
       "averageLikes": 64557.044117647056,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -488,7 +494,10 @@
       "followers": 34734672.0,
       "postCount": 204,
       "averageLikes": 325362.98039215687,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -681,7 +690,10 @@
       "followers": 22784851.0,
       "postCount": 204,
       "averageLikes": 16080.759803921568,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -729,7 +741,10 @@
       "followers": 19955156.0,
       "postCount": 204,
       "averageLikes": 23646.254901960783,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -1030,7 +1045,10 @@
       "followers": 14686951.0,
       "postCount": 204,
       "averageLikes": 47461.82352941176,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -1042,7 +1060,10 @@
       "followers": 14165854.0,
       "postCount": 204,
       "averageLikes": 103454.40196078431,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -1054,7 +1075,10 @@
       "followers": 14058451.0,
       "postCount": 156,
       "averageLikes": 6871.282051282052,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -1467,7 +1491,10 @@
         "en": "The account centers on product seeding and launch cadence, using appearances by the celebrity founder, makeup artist breakdowns, creator trials, and collaboration projects (BÉIS, Warby Parker, Delena) to generate buzz; at the same time, it reinforces brand values with cause and community content such as the Rare Impact Fund, Mental Health Day, digital detox, and Latine Heritage Month, and drives conversion through giveaways, promotions, sets, and channel-exclusive launches.",
         "zh-CN": "账号以产品种草与上新节奏为核心，配合明星创始人出镜、化妆师妆容拆解、达人试用与联名企划（BÉIS、Warby Parker、Delena）制造话题；同时用 Rare Impact Fund、心理健康日、数字排毒、Latine Heritage Month 等公益与社群内容强化品牌价值观，并以抽奖、促销、套装与渠道独家发售驱动转化。"
       },
-      "industries": []
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
     },
     {
       "key": "x-64565898",
@@ -1570,7 +1597,10 @@
       "followers": 7647852.0,
       "postCount": 156,
       "averageLikes": 14892.820512820514,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -1584,7 +1614,10 @@
       "followers": 7517792.0,
       "postCount": 204,
       "averageLikes": 17616.5,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -1617,11 +1650,7 @@
         "en": "High-frequency updates following the race-week rhythm, creating emotional resonance around drivers, liveries, circuits and championship moments; interspersing new car launches, TailorMade customization and museum exhibition content to strengthen brand assets; boosting reach through humorous POVs, behind-the-scenes footage and fan interaction topics, while expanding the boundaries of brand storytelling through fashion shows, sailing projects and celebrity collaborations.",
         "zh-CN": "以赛事周节奏高频更新，围绕车手、涂装、赛道与夺冠时刻制造情绪共鸣；穿插新车发布、TailorMade定制与博物馆展陈内容强化品牌资产；通过幽默POV、幕后花絮与粉丝互动话题提升传播度，并借时尚秀、帆船项目与名人联动扩展品牌叙事边界。"
       },
-      "industries": [
-        "isic5:C",
-        "isic5:G",
-        "isic5:S"
-      ]
+      "industries": []
     },
     {
       "key": "instagram-8688762057",
@@ -2061,7 +2090,10 @@
       "followers": 5519254.0,
       "postCount": 204,
       "averageLikes": 10821.828431372549,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -2073,7 +2105,10 @@
       "followers": 5432805.0,
       "postCount": 204,
       "averageLikes": 116091.92647058824,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -2814,7 +2849,10 @@
       "followers": 3581544.0,
       "postCount": 156,
       "averageLikes": 32024.55128205128,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -3004,7 +3042,10 @@
       "followers": 3315676.0,
       "postCount": 156,
       "averageLikes": 21763.365384615383,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -3018,7 +3059,10 @@
       "followers": 3300000.0,
       "postCount": 207,
       "averageLikes": 28347.623188405796,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -3125,11 +3169,7 @@
         "en": "Continuously publish practical cooking content through weekly recipes and ingredient themes (such as beans, brassicas, herbs, and tomatoes), driving traffic via the Substack newsletter, personal website, and external links such as NYT Cooking; intersperse restaurant openings, new menu launches, collaborative products, and the teaser, tour, and release cadence for the new book \"SIMPLE TOO,\" and enhance the sense of community through collaborating chefs, the test kitchen, and reader interaction.",
         "zh-CN": "以每周食谱与食材主题（如豆类、芸苔属、香草、番茄）持续输出实用烹饪内容，通过Substack通讯、个人网站与NYT Cooking等外部链接导流；穿插餐厅开业、菜单上新、联名产品与新书《SIMPLE TOO》的预热、巡演和发布节奏，并用合作厨师、测试厨房与读者互动增强社群感。"
       },
-      "industries": [
-        "isic5:I",
-        "isic5:J",
-        "isic5:G"
-      ]
+      "industries": []
     },
     {
       "key": "instagram-1415714040",
@@ -3306,7 +3346,10 @@
         "en": "Maintain high engagement through celebrity and influencer collaborations, film/game IP tie-ins (such as LEGO, Toy Story, Twilight, Pokémon), short-form meme content, and interactive captions, while driving purchases around new product launches and promotional moments.",
         "zh-CN": "通过明星与网红合作、影视游戏IP联名（如 LEGO、Toy Story、Twilight、Pokémon）、短视频梗内容与互动式文案维持高互动，并配合新品发布与促销节点引导购买。"
       },
-      "industries": []
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
     },
     {
       "key": "tiktok-6749056172269421573",
@@ -3334,7 +3377,10 @@
       "followers": 2881849.0,
       "postCount": 156,
       "averageLikes": 15058.72435897436,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -3384,7 +3430,10 @@
       "followers": 2840191.0,
       "postCount": 204,
       "averageLikes": 4481.901960784314,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -3537,7 +3586,10 @@
       "followers": 2652736.0,
       "postCount": 204,
       "averageLikes": 2864.764705882353,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -3585,7 +3637,10 @@
       "followers": 2600000.0,
       "postCount": 208,
       "averageLikes": 23211.447115384617,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -3671,7 +3726,10 @@
       "followers": 2501874.0,
       "postCount": 210,
       "averageLikes": 235.14761904761906,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -4061,7 +4119,10 @@
       "followers": 2011026.0,
       "postCount": 156,
       "averageLikes": 2397.147435897436,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -4201,7 +4262,10 @@
       "followers": 1891111.0,
       "postCount": 204,
       "averageLikes": 6655.426470588235,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -4568,7 +4632,10 @@
       "followers": 1652724.0,
       "postCount": 200,
       "averageLikes": 58.69,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -4714,10 +4781,7 @@
         "en": "Centered on product efficacy education and scientific storytelling, continuously publishing ingredient, clinical data and application technique content around core series such as ULTIMUNE, VITAL PERFECTION and FUTURE SOLUTION LX; at the same time, creating topical and emotional connections through global ambassadors such as LISA, Anne Hathaway and Hikari, as well as pop-up events, fashion week backstage, Ginza Wonder holiday limited editions and Ginza cultural content, while also covering e-commerce gifting scenarios and brand history storytelling.",
         "zh-CN": "以产品功效教育与科学叙事为主线，围绕ULTIMUNE、VITAL PERFECTION、FUTURE SOLUTION LX等核心系列持续输出成分、临床数据与使用手法；同时通过LISA、Anne Hathaway、Hikari等全球代言人及快闪活动、时装周后台、Ginza Wonder节日限定与Ginza文化内容制造话题与情感连接，兼顾电商礼赠场景与品牌历史叙事。"
       },
-      "industries": [
-        "isic5:C",
-        "isic5:G"
-      ]
+      "industries": []
     },
     {
       "key": "instagram-8947771",
@@ -4832,7 +4896,10 @@
       "followers": 1500000.0,
       "postCount": 208,
       "averageLikes": 2109.639423076923,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -4865,7 +4932,10 @@
       "followers": 1500000.0,
       "postCount": 208,
       "averageLikes": 3685.4375,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -5025,7 +5095,10 @@
         "en": "Centered on storytelling-style introductions to individual products, telling the stories behind design concepts and material craftsmanship around designers (Verner Panton, Eames, Bouroullec, etc.) and classic reissues; driving conversions through new product launches, limited releases, and promotional interactions (comment to receive discounts, giveaways); reinforcing the brand's cultural authority and offline experience through design museum exhibitions, design weeks, and showroom events.",
         "zh-CN": "以单品故事化介绍为主线，围绕设计师（Verner Panton、Eames、Bouroullec 等）与经典再版讲述设计理念与材质工艺；配合新品发布、限量发售与促销互动（评论领取优惠、抽奖）驱动转化；通过设计博物馆展览、设计周与展厅活动强化品牌文化权威与线下体验。"
       },
-      "industries": []
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
     },
     {
       "key": "instagram-477945858",
@@ -5176,7 +5249,10 @@
       "followers": 1243412.0,
       "postCount": 156,
       "averageLikes": 11037.76282051282,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -5243,7 +5319,10 @@
       "followers": 1202268.0,
       "postCount": 156,
       "averageLikes": 4538.358974358975,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -5314,11 +5393,7 @@
         "en": "Continuously publish actionable personal growth and entrepreneurship advice through short videos and image-text posts, use keyword comments to guide people to direct messages to obtain free resources (workshops, templates, book lists, GPT), then funnel them to paid courses, communities, and subscription products; at the same time, intersperse brand collaboration content and personal life updates to maintain a sense of closeness.",
         "zh-CN": "以短视频与图文持续输出可操作的个人成长与创业建议，用关键词评论引导私信获取免费资源（工作坊、模板、书单、GPT），再导向付费课程、社群与订阅产品；同时穿插品牌合作内容与个人生活动态维持亲近感。"
       },
-      "industries": [
-        "isic5:J",
-        "isic5:Q",
-        "isic5:K"
-      ]
+      "industries": []
     },
     {
       "key": "instagram-472341440",
@@ -5602,7 +5677,10 @@
       "followers": 1055628.0,
       "postCount": 156,
       "averageLikes": 4654.5,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -5742,7 +5820,10 @@
       "followers": 987582.0,
       "postCount": 204,
       "averageLikes": 6308.686274509804,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -5809,7 +5890,10 @@
       "followers": 947930.0,
       "postCount": 200,
       "averageLikes": 1758.765,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -5926,7 +6010,10 @@
       "followers": 905832.0,
       "postCount": 204,
       "averageLikes": 1667.4950980392157,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -6028,10 +6115,11 @@
       "followers": 899720.0,
       "postCount": 156,
       "averageLikes": 1812.429487179487,
-      "strategy": {},
-      "industries": [
-        "pending"
-      ]
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
+      "industries": []
     },
     {
       "key": "instagram-646429679",
@@ -6584,7 +6672,11 @@
         "en": "Record garden and greenhouse daily life from a first-person family perspective, frequently showcasing specific plant varieties and care experience; combine seasonal nodes (spring flowers, autumn harvest, Christmas merchandise) with family life snippets to enhance closeness; achieve content and commercial conversion through YouTube video linkage, brand collaboration tagging, and product releases from its own online store.",
         "zh-CN": "以第一人称家庭视角记录花园与温室日常，高频展示具体植物品种与养护经验；结合季节节点（春季花事、秋季收获、圣诞周边）与家庭生活片段增强亲近感；通过YouTube视频联动、品牌合作标注与自有网店商品发布实现内容与商业转化。"
       },
-      "industries": []
+      "industries": [
+        "isic5:A",
+        "isic5:G",
+        "isic5:J"
+      ]
     },
     {
       "key": "instagram-182084478",
@@ -6703,7 +6795,10 @@
       "followers": 692821.0,
       "postCount": 204,
       "averageLikes": 3181.735294117647,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -6750,7 +6845,10 @@
       "followers": 686122.0,
       "postCount": 200,
       "averageLikes": 8.41,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -6782,7 +6880,10 @@
       "followers": 664973.0,
       "postCount": 204,
       "averageLikes": 428.02450980392155,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -7023,7 +7124,10 @@
       "followers": 589423.0,
       "postCount": 204,
       "averageLikes": 255.64705882352942,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -7322,7 +7426,10 @@
       "followers": 516808.0,
       "postCount": 156,
       "averageLikes": 9866.77564102564,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -7426,7 +7533,10 @@
       "followers": 498032.0,
       "postCount": 204,
       "averageLikes": 254.13235294117646,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -7438,7 +7548,10 @@
       "followers": 497020.0,
       "postCount": 204,
       "averageLikes": 1489.4803921568628,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -7734,7 +7847,10 @@
       "followers": 464547.0,
       "postCount": 155,
       "averageLikes": 276.7806451612903,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -7817,7 +7933,10 @@
       "followers": 448646.0,
       "postCount": 210,
       "averageLikes": 601.1,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -7900,7 +8019,10 @@
       "followers": 430913.0,
       "postCount": 204,
       "averageLikes": 654.9215686274509,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -7983,7 +8105,10 @@
       "followers": 403387.0,
       "postCount": 210,
       "averageLikes": 1596.9571428571428,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -8124,7 +8249,10 @@
       "followers": 360644.0,
       "postCount": 200,
       "averageLikes": 635.27,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -8138,7 +8266,10 @@
       "followers": 360270.0,
       "postCount": 210,
       "averageLikes": 5.70952380952381,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -8227,7 +8358,9 @@
         "en": "Primarily uses short image carousels and Reels, employing listicles, tutorials, Q&A interactions, and astrology topics to boost engagement; content revolves around beauty product recommendations, OOTD inspiration, celebrity news and life events, women's rights and self-growth, dining, and lifestyle spending, while also incorporating brand collaborations and event promotions.",
         "zh-CN": "以短图文轮播与Reels为主，采用清单、教程、问答互动和星座话题提升参与度；内容围绕美妆产品推荐、OOTD灵感、明星动态与人生事件、女性权益与自我成长、餐饮与生活消费展开，兼顾品牌合作与活动推广。"
       },
-      "industries": []
+      "industries": [
+        "isic5:J"
+      ]
     },
     {
       "key": "instagram-788609950",
@@ -8256,7 +8389,10 @@
       "followers": 345265.0,
       "postCount": 156,
       "averageLikes": 1647.8846153846155,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -8324,7 +8460,10 @@
       "followers": 338800.0,
       "postCount": 210,
       "averageLikes": 100.07619047619048,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -8338,7 +8477,10 @@
       "followers": 337227.0,
       "postCount": 200,
       "averageLikes": 292.99,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -8531,7 +8673,10 @@
       "followers": 306865.0,
       "postCount": 210,
       "averageLikes": 408.0285714285714,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -8563,7 +8708,10 @@
       "followers": 304396.0,
       "postCount": 204,
       "averageLikes": 2797.5343137254904,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -8575,7 +8723,10 @@
       "followers": 301045.0,
       "postCount": 204,
       "averageLikes": 505.0343137254902,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -8696,7 +8847,10 @@
       "followers": 268559.0,
       "postCount": 156,
       "averageLikes": 2091.2179487179487,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -8710,7 +8864,10 @@
       "followers": 266043.0,
       "postCount": 200,
       "averageLikes": 66.05,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -8850,7 +9007,10 @@
       "followers": 243201.0,
       "postCount": 200,
       "averageLikes": 1067.14,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -8935,7 +9095,10 @@
       "followers": 233907.0,
       "postCount": 204,
       "averageLikes": 273.2156862745098,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -8948,6 +9111,7 @@
       "postCount": 61,
       "averageLikes": 886.6333333333333,
       "strategy": {
+        "en": null,
         "zh-CN": "以短平快的图文和视频形式追踪AI模型、科技公司人物、数学与物理等科研话题，通过提问式标题和热点事件引发互动，并穿插大会报名、教程与科普内容扩大触达。"
       },
       "industries": [
@@ -8982,7 +9146,10 @@
       "followers": 230401.0,
       "postCount": 200,
       "averageLikes": 5.72,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -9049,7 +9216,10 @@
       "followers": 222726.0,
       "postCount": 156,
       "averageLikes": 940.2692307692307,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -9081,7 +9251,10 @@
       "followers": 217608.0,
       "postCount": 208,
       "averageLikes": 404.40384615384613,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -9295,7 +9468,10 @@
       "followers": 202250.0,
       "postCount": 156,
       "averageLikes": 767.8974358974359,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -9527,7 +9703,10 @@
       "followers": 172407.0,
       "postCount": 204,
       "averageLikes": 1274.2794117647059,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -9539,7 +9718,10 @@
       "followers": 164678.0,
       "postCount": 204,
       "averageLikes": 253.98529411764707,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -9622,6 +9804,7 @@
       "postCount": 640,
       "averageLikes": 666.2034428794992,
       "strategy": {
+        "en": null,
         "zh-CN": "以第一人称实测和热点速递为主，围绕新模型/新产品发布做解读与对比，穿插Prompt技巧、AI视频与生图创作、Agent与编程实践，并用个人经历和社群活动增强互动。"
       },
       "industries": [
@@ -9713,7 +9896,10 @@
       "followers": 144902.0,
       "postCount": 210,
       "averageLikes": 182.14285714285714,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -9908,7 +10094,10 @@
       "followers": 133504.0,
       "postCount": 210,
       "averageLikes": 215.05714285714285,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -10012,7 +10201,10 @@
       "followers": 122674.0,
       "postCount": 210,
       "averageLikes": 7.171428571428572,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -10078,7 +10270,10 @@
       "followers": 116390.0,
       "postCount": 210,
       "averageLikes": 42.576190476190476,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -10110,7 +10305,10 @@
       "followers": 114299.0,
       "postCount": 200,
       "averageLikes": 110.73,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -10213,7 +10411,10 @@
       "followers": 110530.0,
       "postCount": 156,
       "averageLikes": 5972.339743589743,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -10227,7 +10428,10 @@
       "followers": 109468.0,
       "postCount": 204,
       "averageLikes": 60.19607843137255,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -10239,7 +10443,10 @@
       "followers": 109154.0,
       "postCount": 204,
       "averageLikes": 152.0441176470588,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -10268,7 +10475,10 @@
       "followers": 105206.0,
       "postCount": 46,
       "averageLikes": 251.19565217391303,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -10280,7 +10490,10 @@
       "followers": 105037.0,
       "postCount": 204,
       "averageLikes": 2293.9117647058824,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -10403,7 +10616,10 @@
       "followers": 93463.0,
       "postCount": 204,
       "averageLikes": 85.62745098039215,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -10521,7 +10737,10 @@
       "followers": 87383.0,
       "postCount": 210,
       "averageLikes": 42.27142857142857,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -10535,7 +10754,10 @@
       "followers": 75409.0,
       "postCount": 204,
       "averageLikes": 48.23039215686274,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -10547,7 +10769,10 @@
       "followers": 73817.0,
       "postCount": 204,
       "averageLikes": 175.44607843137254,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -10578,7 +10803,10 @@
       "followers": 72666.0,
       "postCount": 210,
       "averageLikes": 2.1,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -10644,7 +10872,10 @@
       "followers": 65168.0,
       "postCount": 210,
       "averageLikes": 76.61428571428571,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -10658,7 +10889,10 @@
       "followers": 62875.0,
       "postCount": 210,
       "averageLikes": 252.96666666666667,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -10690,7 +10924,10 @@
       "followers": 59686.0,
       "postCount": 210,
       "averageLikes": 37.352380952380955,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -10759,7 +10996,10 @@
       "followers": 54638.0,
       "postCount": 204,
       "averageLikes": 914.3284313725491,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -10788,7 +11028,10 @@
       "followers": 53603.0,
       "postCount": 200,
       "averageLikes": 63.03,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -10820,7 +11063,10 @@
       "followers": 50848.0,
       "postCount": 204,
       "averageLikes": 134.19117647058823,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -10885,7 +11131,10 @@
       "followers": 45507.0,
       "postCount": 204,
       "averageLikes": 106.73529411764706,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -10973,7 +11222,10 @@
         "en": "Continuously publish content based on product collections and color themes, combined with recipe tutorials, care guides, and holiday and collaboration collections to create buzz; drive in-store and online purchases through store events, family sales, and limited-time discounts, and expand reach with the help of local lifestyle creator content.",
         "zh-CN": "以产品系列与色彩主题持续发布内容，结合食谱教程、保养指南、节日与联名系列制造话题；通过门店活动、家庭特卖与限时折扣引导到店与线上购买，并借助本地生活创作者内容扩大触达。"
       },
-      "industries": []
+      "industries": [
+        "isic5:G",
+        "isic5:C"
+      ]
     },
     {
       "key": "x-17046072",
@@ -11056,7 +11308,10 @@
       "followers": 33707.0,
       "postCount": 204,
       "averageLikes": 50.71078431372549,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -11104,7 +11359,10 @@
       "followers": 31821.0,
       "postCount": 204,
       "averageLikes": 44.205882352941174,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -11116,7 +11374,10 @@
       "followers": 30186.0,
       "postCount": 204,
       "averageLikes": 53.44117647058823,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -11180,7 +11441,10 @@
       "followers": 25504.0,
       "postCount": 210,
       "averageLikes": 51.042857142857144,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -11194,7 +11458,10 @@
       "followers": 24414.0,
       "postCount": 204,
       "averageLikes": 137.48039215686273,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -11240,7 +11507,10 @@
       "followers": 22503.0,
       "postCount": 204,
       "averageLikes": 51.3235294117647,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -11329,10 +11599,7 @@
         "en": "Publish engineering practice viewpoints and experience summaries through high-frequency short posts, with ongoing discussion around code review, automated merging, team management, and career growth in the AI/agent era; drive traffic through books, blogs, and a newsletter, and maintain personified interaction with personal life content.",
         "zh-CN": "以高频短帖输出工程实践观点与经验总结，围绕 AI/agent 时代的代码评审、自动化合并、团队管理与职业成长持续讨论；通过书籍、博客与 newsletter 引流，用个人生活内容维持人格化互动。"
       },
-      "industries": [
-        "isic5:K",
-        "isic5:J"
-      ]
+      "industries": []
     },
     {
       "key": "x-3084274082",
@@ -11449,7 +11716,10 @@
       "followers": 10920.0,
       "postCount": 210,
       "averageLikes": 26.8,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -11501,7 +11771,7 @@
       "averageLikes": 188.1769230769231,
       "strategy": {
         "en": "Build professional recognition through Figma chart drawing and component library tutorials, gradually expanding to data visualization theory, BI+AI product breakdowns, and AI programming practice; consolidate private domain traffic through source files, plugins, and course-type content, while interspersing a small amount of lifestyle and creative content to maintain a personalized expression.",
-        "zh-CN": null
+        "zh-CN": "以Figma图表绘制与组件库教程建立专业认知，逐步扩展到数据可视化理论、BI+AI产品拆解与AI编程实践；通过源文件、插件与课程类内容沉淀私域，并穿插少量生活与创作类内容维持人格化表达。"
       },
       "industries": [
         "isic5:K",
@@ -11534,7 +11804,10 @@
       "followers": 7694.0,
       "postCount": 204,
       "averageLikes": 473.54411764705884,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -11619,7 +11892,10 @@
       "followers": 5038.0,
       "postCount": 204,
       "averageLikes": 32.11274509803921,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -11648,7 +11924,10 @@
       "followers": 2257.0,
       "postCount": 45,
       "averageLikes": 21.466666666666665,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -11660,7 +11939,10 @@
       "followers": 2050.0,
       "postCount": 204,
       "averageLikes": 8.72549019607843,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -11706,7 +11988,10 @@
       "followers": 1180.0,
       "postCount": 124,
       "averageLikes": 8.693548387096774,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -11754,7 +12039,10 @@
       "followers": 92.0,
       "postCount": 2,
       "averageLikes": 3.0,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -11786,7 +12074,10 @@
       "followers": 19.0,
       "postCount": 1,
       "averageLikes": 1.0,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -11819,7 +12110,10 @@
       "followers": null,
       "postCount": 242,
       "averageLikes": 9715.65,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -12257,7 +12551,10 @@
       "followers": null,
       "postCount": 234,
       "averageLikes": 152.8803418803419,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -12376,7 +12673,10 @@
       "followers": null,
       "postCount": 202,
       "averageLikes": 44.29207920792079,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": [
         "pending"
       ]
@@ -12481,7 +12781,9 @@
         "en": "Dual-track operation with full-length long videos and high-density short clips (Shorts/Reels): long videos provide complete Hindi-dubbed films, while short videos excerpt action, comedy, dialogue, and star highlight moments to drive traffic; coordinated with festival/birthday/national commemoration special programming, and repeatedly guiding viewers in the copy to subscribe to the channel and the paid Goldmines Play subscription (via Prime Video).",
         "zh-CN": "以全片长视频与高密度短片段（Shorts/Reels）双线运营：长视频提供完整印地语配音电影，短视频截取动作、喜剧、对白与明星名场面引流；配合节日/生日/国家纪念日专题编排，并在文案中反复引导订阅频道与 Goldmines Play（Prime Video 渠道）付费订阅。"
       },
-      "industries": []
+      "industries": [
+        "isic5:J"
+      ]
     },
     {
       "key": "youtube-UCvlE5gTbOvjiolFlEm-c_Ow",
@@ -12994,7 +13296,10 @@
       "followers": null,
       "postCount": 204,
       "averageLikes": 261925.73529411765,
-      "strategy": {},
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
       "industries": []
     },
     {
@@ -13028,11 +13333,7 @@
         "en": "Continuously update progress along mission milestones (Artemis, the International Space Station, Mars rovers, space telescopes) as the main thread; use high-quality astronomical imagery and playful copy for science communication; guide public interaction through live streams, podcasts, event registration, and civic participation (name submissions, photography guides, observe-the-Moon nights); also publish information on international cooperation (Artemis Accords), agency recruitment, and educational programs.",
         "zh-CN": "以任务节点（Artemis、国际空间站、火星车、空间望远镜）为主线持续更新进展；用高质量天文影像与趣味化文案做科普；通过直播、播客、活动报名、公民参与（署名、摄影指南、观月夜）等方式引导公众互动；同时发布国际合作（Artemis Accords）与机构招聘、教育项目信息。"
       },
-      "industries": [
-        "isic5:P",
-        "isic5:M",
-        "isic5:J"
-      ]
+      "industries": []
     },
     {
       "key": "youtube-UCLkAepWjdylmXSltofFvsYQ",

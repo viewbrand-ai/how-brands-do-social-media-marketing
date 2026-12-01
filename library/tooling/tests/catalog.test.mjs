@@ -18,6 +18,8 @@ test('the first table contains 30 distinct brands and metrics and merged report 
  const rows=browseAccounts(data.accounts,catalog.accounts);
  assert.equal(rows.length,30);assert.equal(rows[0].name,'Duolingo');
  assert.equal(new Set(rows.map(a=>a.platform+':'+a.platformAccountId)).size,30);
+ const changed=structuredClone(catalog);changed.accounts.reverse();for(const a of changed.accounts)a.followers=1;
+ assert.deepEqual(browseAccounts(data.accounts,changed.accounts).map(a=>a.key),rows.map(a=>a.key));
  const files=renderCollection(data,catalog);
  for(const suffix of ['', '.zh-CN']){
   const page=files.get('README'+suffix+'.md');

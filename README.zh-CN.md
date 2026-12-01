@@ -6,9 +6,9 @@ Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的�
 
 **[免费查看品牌营销报告](https://viewsocial.net/reports?utm_source=github&utm_medium=readme)** · [爆款帖子与选题](https://viewsocial.net/posts) · [内容策略拆解](https://viewsocial.net/reports/x/3181020308/report) · [品牌营销报告](https://viewsocial.net/reports)
 
-**按行业看精选**：[食品饮料与餐饮](library/industries/selected/food-drink.zh-CN.md) · [服饰与运动](library/industries/selected/fashion.zh-CN.md) · [消费电子](library/industries/selected/electronics.zh-CN.md) · [软件与 AI](library/industries/selected/software.zh-CN.md) · [美妆](library/industries/selected/beauty.zh-CN.md) · [汽车](library/industries/selected/automotive.zh-CN.md) · [旅行与住宿](library/industries/selected/travel.zh-CN.md) · [娱乐与玩具](library/industries/selected/entertainment.zh-CN.md) · [教育](library/industries/selected/education.zh-CN.md)
+**按行业看精选**：[食品饮料与餐饮](library/industries/selected/food-drink.zh-CN.md) (8) · [服饰与运动](library/industries/selected/fashion.zh-CN.md) (5) · [消费电子](library/industries/selected/electronics.zh-CN.md) (5) · [软件与 AI](library/industries/selected/software.zh-CN.md) (4) · [美妆](library/industries/selected/beauty.zh-CN.md) (1) · [汽车](library/industries/selected/automotive.zh-CN.md) (1) · [旅行与住宿](library/industries/selected/travel.zh-CN.md) (2) · [娱乐与玩具](library/industries/selected/entertainment.zh-CN.md) (3) · [教育](library/industries/selected/education.zh-CN.md) (1)
 
-**按内容打法看**：[用户投稿](library/industries/playbooks/community.zh-CN.md) · [热点与玩梗](library/industries/playbooks/humor.zh-CN.md) · [明星与 IP 联名](library/industries/playbooks/collaborations.zh-CN.md) · [产品演示与教程](library/industries/playbooks/education.zh-CN.md) · [人物与场景故事](library/industries/playbooks/stories.zh-CN.md) · [上新与活动](library/industries/playbooks/launches.zh-CN.md)
+**按内容打法看**：[用户投稿](library/industries/playbooks/community.zh-CN.md) (4) · [热点与玩梗](library/industries/playbooks/humor.zh-CN.md) (6) · [明星与 IP 联名](library/industries/playbooks/collaborations.zh-CN.md) (5) · [产品演示与教程](library/industries/playbooks/education.zh-CN.md) (6) · [人物与场景故事](library/industries/playbooks/stories.zh-CN.md) (4) · [上新与活动](library/industries/playbooks/launches.zh-CN.md) (6)
 
 ## 30 个值得拆解的品牌
 
@@ -48,7 +48,7 @@ Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的�
 <details>
 <summary>浏览全部账号的行业目录</summary>
 
-[制造业](library/industries/c.zh-CN.md) (283) · [媒体与内容](library/industries/j.zh-CN.md) (171) · [科技与软件](library/industries/k.zh-CN.md) (64) · [住宿与餐饮](library/industries/i.zh-CN.md) (47) · [零售与电商](library/industries/g.zh-CN.md) (35) · [体育与娱乐](library/industries/s.zh-CN.md) (13) · [交通运输](library/industries/h.zh-CN.md) (9) · [房地产](library/industries/m.zh-CN.md) (6) · [建筑](library/industries/f.zh-CN.md) (5) · [教育](library/industries/q.zh-CN.md) (5) · [农林渔业](library/industries/a.zh-CN.md) (4) · [金融与保险](library/industries/l.zh-CN.md) (3) · [公共机构](library/industries/p.zh-CN.md) (2) · [企业与生活服务](library/industries/o.zh-CN.md) (1) · [医疗健康](library/industries/r.zh-CN.md) (1) · [其他服务](library/industries/t.zh-CN.md) (1) · [待归类](library/industries/unclassified.zh-CN.md) (108)
+[制造业](library/industries/c.zh-CN.md) (285) · [媒体与内容](library/industries/j.zh-CN.md) (170) · [科技与软件](library/industries/k.zh-CN.md) (64) · [住宿与餐饮](library/industries/i.zh-CN.md) (47) · [零售与电商](library/industries/g.zh-CN.md) (34) · [体育与娱乐](library/industries/s.zh-CN.md) (13) · [交通运输](library/industries/h.zh-CN.md) (9) · [房地产](library/industries/m.zh-CN.md) (6) · [农林渔业](library/industries/a.zh-CN.md) (5) · [建筑](library/industries/f.zh-CN.md) (5) · [教育](library/industries/q.zh-CN.md) (5) · [金融与保险](library/industries/l.zh-CN.md) (3) · [公共机构](library/industries/p.zh-CN.md) (2) · [企业与生活服务](library/industries/o.zh-CN.md) (1) · [医疗健康](library/industries/r.zh-CN.md) (1) · [其他服务](library/industries/t.zh-CN.md) (1) · [待归类](library/industries/unclassified.zh-CN.md) (107)
 
 </details>
 
@@ -136,10 +136,8 @@ Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的�
 <summary>Update this collection / 更新资料库</summary>
 
 ```sh
-python3 library/tooling/scripts/sync-directory.py
-npm --prefix library/tooling run generate
+npm --prefix library/tooling run refresh
 npm --prefix library/tooling run check
-npm --prefix library/tooling test
 ```
 
 目录同步读取公开事实与已保存分析；案例问题与原帖在 library/tooling/data/snapshot.json 中维护。

@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-108 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+107 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -14,15 +14,15 @@
 | Spotify | 待归类 | 1468.7万 | 4.7万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/224223453/report) |
 | LEGO | 娱乐与玩具 | 1416.6万 | 10.3万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/196743444/report) |
 | NYX Professional Makeup | 待归类 | 1405.8万 | 6,871 | — | [免费查看报告](https://viewsocial.net/reports/instagram/9460276/report) |
-| Rare Beauty by Selena Gomez | 美妆 | 869.5万 | 13.1万 | 账号以产品种草与上新节奏为核心，配合明星创始人出镜、化妆师妆容拆解、达人试用与联名企划（BÉIS、Warby Parker、Delena）制造话题；同时用 Rare Impact Fund、心理健康日、数字排毒、Latine Heritage Month 等公益与社群内容强化品牌价值观，并以抽奖、促销、套装与渠道独家发售驱动转化。 | [免费查看报告](https://viewsocial.net/reports/instagram/3109786630/report) |
 | e.l.f. Cosmetics | 待归类 | 764.8万 | 1.5万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/207748343/report) |
 | Airbnb | 旅行与住宿 | 751.8万 | 1.8万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/639837/report) |
+| ferrari | 待归类 | 740.0万 | 3.3万 | 以赛事周节奏高频更新，围绕车手、涂装、赛道与夺冠时刻制造情绪共鸣；穿插新车发布、TailorMade定制与博物馆展陈内容强化品牌资产；通过幽默POV、幕后花絮与粉丝互动话题提升传播度，并借时尚秀、帆船项目与名人联动扩展品牌叙事边界。 | [免费查看报告](https://viewsocial.net/reports/tiktok/7067576338056348677/report) |
 | Patagonia | 服饰与运动 | 551.9万 | 1.1万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/143939018/report) |
 | Duolingo | 教育 | 543.3万 | 11.6万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/231373492/report) |
 | Barbie | 待归类 | 358.2万 | 3.2万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/24903158/report) |
 | Oakley | 待归类 | 331.6万 | 2.2万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/20161462/report) |
 | Crocs | 待归类 | 330.0万 | 2.8万 | — | [免费查看报告](https://viewsocial.net/reports/tiktok/6708781875098338309/report) |
-| Crocs Shoes | 服饰与运动 | 290.1万 | 4.7万 | 通过明星与网红合作、影视游戏IP联名（如 LEGO、Toy Story、Twilight、Pokémon）、短视频梗内容与互动式文案维持高互动，并配合新品发布与促销节点引导购买。 | [免费查看报告](https://viewsocial.net/reports/instagram/199722566/report) |
+| Yotam Ottolenghi | 待归类 | 312.7万 | 8,483 | 以每周食谱与食材主题（如豆类、芸苔属、香草、番茄）持续输出实用烹饪内容，通过Substack通讯、个人网站与NYT Cooking等外部链接导流；穿插餐厅开业、菜单上新、联名产品与新书《SIMPLE TOO》的预热、巡演和发布节奏，并用合作厨师、测试厨房与读者互动增强社群感。 | [免费查看报告](https://viewsocial.net/reports/instagram/23234166/report) |
 | Hot Wheels | 待归类 | 288.2万 | 1.5万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/331873142/report) |
 | Shopify | 待归类 | 284.0万 | 4,482 | — | [免费查看报告](https://viewsocial.net/reports/instagram/207642893/report) |
 | Canva | 软件与 AI | 265.3万 | 2,865 | — | [免费查看报告](https://viewsocial.net/reports/instagram/538713927/report) |
@@ -31,17 +31,17 @@
 | Ben &amp; Jerry's | 待归类 | 201.1万 | 2,397 | — | [免费查看报告](https://viewsocial.net/reports/instagram/2024495/report) |
 | IKEA | 待归类 | 189.1万 | 6,655 | — | [免费查看报告](https://viewsocial.net/reports/instagram/1918084758/report) |
 | Stratechery | 待归类 | 165.3万 | 59 | — | [免费查看报告](https://viewsocial.net/reports/x/1233663476/report) |
+| SHISEIDO | 待归类 | 159.4万 | 1.2万 | 以产品功效教育与科学叙事为主线，围绕ULTIMUNE、VITAL PERFECTION、FUTURE SOLUTION LX等核心系列持续输出成分、临床数据与使用手法；同时通过LISA、Anne Hathaway、Hikari等全球代言人及快闪活动、时装周后台、Ginza Wonder节日限定与Ginza文化内容制造话题与情感连接，兼顾电商礼赠场景与品牌历史叙事。 | [免费查看报告](https://viewsocial.net/reports/instagram/1315862886/report) |
 | Coach | 待归类 | 150.0万 | 2,110 | — | [免费查看报告](https://viewsocial.net/reports/tiktok/6758530978003026950/report) |
 | lululemon | 待归类 | 150.0万 | 3,685 | — | [免费查看报告](https://viewsocial.net/reports/tiktok/6811569253520950278/report) |
-| Vitra | 待归类 | 133.9万 | 1,888 | 以单品故事化介绍为主线，围绕设计师（Verner Panton、Eames、Bouroullec 等）与经典再版讲述设计理念与材质工艺；配合新品发布、限量发售与促销互动（评论领取优惠、抽奖）驱动转化；通过设计博物馆展览、设计周与展厅活动强化品牌文化权威与线下体验。 | [免费查看报告](https://viewsocial.net/reports/instagram/1004141084/report) |
 | KITKAT | 待归类 | 124.3万 | 1.1万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/1284554863/report) |
 | M&amp;M’S | 待归类 | 120.2万 | 4,538 | — | [免费查看报告](https://viewsocial.net/reports/instagram/252575680/report) |
+| Ali Abdaal | 待归类 | 117.7万 | 3,433 | 以短视频与图文持续输出可操作的个人成长与创业建议，用关键词评论引导私信获取免费资源（工作坊、模板、书单、GPT），再导向付费课程、社群与订阅产品；同时穿插品牌合作内容与个人生活动态维持亲近感。 | [免费查看报告](https://viewsocial.net/reports/instagram/30779928/report) |
 | Black Diamond Equipment | 待归类 | 105.6万 | 4,655 | — | [免费查看报告](https://viewsocial.net/reports/instagram/42800652/report) |
 | Figma | 待归类 | 98.8万 | 6,309 | — | [免费查看报告](https://viewsocial.net/reports/instagram/2142602907/report) |
 | GamersNexus | 待归类 | 94.8万 | 1,759 | — | [免费查看报告](https://viewsocial.net/reports/x/81290806/report) |
 | Wix | 待归类 | 90.6万 | 1,667 | — | [免费查看报告](https://viewsocial.net/reports/instagram/42082859/report) |
 | The Modern House | 待归类 | 90.0万 | 1,812 | — | [免费查看报告](https://viewsocial.net/reports/instagram/208386672/report) |
-| Garden Answer | 待归类 | 72.7万 | 1.7万 | 以第一人称家庭视角记录花园与温室日常，高频展示具体植物品种与养护经验；结合季节节点（春季花事、秋季收获、圣诞周边）与家庭生活片段增强亲近感；通过YouTube视频联动、品牌合作标注与自有网店商品发布实现内容与商业转化。 | [免费查看报告](https://viewsocial.net/reports/instagram/1439350192/report) |
 | Adobe Express | 软件与 AI | 69.3万 | 3,182 | — | [免费查看报告](https://viewsocial.net/reports/instagram/2131004076/report) |
 | VentureBeat | 待归类 | 68.6万 | 8 | — | [免费查看报告](https://viewsocial.net/reports/x/60642052/report) |
 | HubSpot | 待归类 | 66.5万 | 428 | — | [免费查看报告](https://viewsocial.net/reports/instagram/12180963/report) |
@@ -55,7 +55,6 @@
 | Matt Pocock (will be back 1st Jan) | 待归类 | 40.3万 | 1,597 | — | [免费查看报告](https://viewsocial.net/reports/x/346640777/report) |
 | Brad Traversy | 待归类 | 36.1万 | 635 | — | [免费查看报告](https://viewsocial.net/reports/x/870038005/report) |
 | Dark Reading | 待归类 | 36.0万 | 6 | — | [免费查看报告](https://viewsocial.net/reports/x/17445813/report) |
-| Beautynesia | 待归类 | 35.2万 | 950 | 以短图文轮播与Reels为主，采用清单、教程、问答互动和星座话题提升参与度；内容围绕美妆产品推荐、OOTD灵感、明星动态与人生事件、女性权益与自我成长、餐饮与生活消费展开，兼顾品牌合作与活动推广。 | [免费查看报告](https://viewsocial.net/reports/instagram/1749576295/report) |
 | GODIVA | 待归类 | 34.5万 | 1,648 | — | [免费查看报告](https://viewsocial.net/reports/instagram/18588647/report) |
 | Kent C. Dodds 🐨 | 待归类 | 33.9万 | 100 | — | [免费查看报告](https://viewsocial.net/reports/x/389681470/report) |
 | Scott Hanselman 🌮 | 待归类 | 33.7万 | 293 | — | [免费查看报告](https://viewsocial.net/reports/x/5676102/report) |
@@ -94,13 +93,13 @@
 | The Pragmatic Engineer | 待归类 | 5.4万 | 63 | — | [免费查看报告](https://viewsocial.net/reports/x/1544357434650775552/report) |
 | VEED \| AI Video Creation | 待归类 | 5.1万 | 134 | — | [免费查看报告](https://viewsocial.net/reports/instagram/6342885829/report) |
 | Ahrefs | 待归类 | 4.6万 | 107 | — | [免费查看报告](https://viewsocial.net/reports/instagram/4142749971/report) |
-| Le Creuset Singapore Pte Ltd | 待归类 | 4.1万 | 100 | 以产品系列与色彩主题持续发布内容，结合食谱教程、保养指南、节日与联名系列制造话题；通过门店活动、家庭特卖与限时折扣引导到店与线上购买，并借助本地生活创作者内容扩大触达。 | [免费查看报告](https://viewsocial.net/reports/instagram/1988197115/report) |
 | Airtable | 待归类 | 3.4万 | 51 | — | [免费查看报告](https://viewsocial.net/reports/instagram/2136551647/report) |
 | ActiveCampaign | 待归类 | 3.2万 | 44 | — | [免费查看报告](https://viewsocial.net/reports/instagram/2959392746/report) |
 | HeyOrca \| Social media management tool | 待归类 | 3.0万 | 53 | — | [免费查看报告](https://viewsocial.net/reports/instagram/1918138722/report) |
 | Ahmad Shadeed | 待归类 | 2.6万 | 51 | — | [免费查看报告](https://viewsocial.net/reports/x/170265794/report) |
 | beehiiv | 待归类 | 2.4万 | 137 | — | [免费查看报告](https://viewsocial.net/reports/instagram/45660240066/report) |
 | Calendly | 待归类 | 2.3万 | 51 | — | [免费查看报告](https://viewsocial.net/reports/instagram/7194945682/report) |
+| Swizec Teller | 待归类 | 1.7万 | 18 | 以高频短帖输出工程实践观点与经验总结，围绕 AI/agent 时代的代码评审、自动化合并、团队管理与职业成长持续讨论；通过书籍、博客与 newsletter 引流，用个人生活内容维持人格化互动。 | [免费查看报告](https://viewsocial.net/reports/x/15353121/report) |
 | Josh Goldberg | 待归类 | 1.1万 | 27 | — | [免费查看报告](https://viewsocial.net/reports/x/2551208653/report) |
 | Kapwing | 待归类 | 7,694 | 474 | — | [免费查看报告](https://viewsocial.net/reports/instagram/6680309717/report) |
 | SOCIALINSIDER \| SOCIAL ANALYTICS | 待归类 | 5,038 | 32 | — | [免费查看报告](https://viewsocial.net/reports/instagram/5501767686/report) |
@@ -109,10 +108,10 @@
 | Tally | 待归类 | 1,180 | 9 | — | [免费查看报告](https://viewsocial.net/reports/instagram/66346364688/report) |
 | Official ANKER 🤟🏼 | 待归类 | 92 | 3 | — | [免费查看报告](https://viewsocial.net/reports/instagram/27531472031/report) |
 | legotechnic | 待归类 | 19 | 1 | — | [免费查看报告](https://viewsocial.net/reports/instagram/402924788/report) |
+| NASA - National Aeronautics and Space Administration | 待归类 | — | — | 以任务节点（Artemis、国际空间站、火星车、空间望远镜）为主线持续更新进展；用高质量天文影像与趣味化文案做科普；通过直播、播客、活动报名、公民参与（署名、摄影指南、观月夜）等方式引导公众互动；同时发布国际合作（Artemis Accords）与机构招聘、教育项目信息。 | [免费查看报告](https://viewsocial.net/reports/facebook/100044561550831/report) |
 | nike | 待归类 | — | 26.2万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/13460080/report) |
 | Baby Shark - Pinkfong Kids’ Songs &amp; Stories | 待归类 | — | 9,716 | — | [免费查看报告](https://viewsocial.net/reports/youtube/UCcdwLMPsaU2ezNSJU1nFoBQ/report) |
 | Greatandhra Talks | 待归类 | — | 153 | — | [免费查看报告](https://viewsocial.net/reports/youtube/UCMe_6Z_Efwt6a3h2ZJTz06g/report) |
 | Aaj Tak | 待归类 | — | 44 | — | [免费查看报告](https://viewsocial.net/reports/youtube/UCt4t-jeY85JegMlZ-E5UWtA/report) |
-| Goldmines | 待归类 | — | 1.5万 | 以全片长视频与高密度短片段（Shorts/Reels）双线运营：长视频提供完整印地语配音电影，短视频截取动作、喜剧、对白与明星名场面引流；配合节日/生日/国家纪念日专题编排，并在文案中反复引导订阅频道与 Goldmines Play（Prime Video 渠道）付费订阅。 | [免费查看报告](https://viewsocial.net/reports/youtube/UCyoXW-Dse7fURq30EWl_CUA/report) |
 
 均赞按各账号已收录且有点赞数据的帖子计算，采集时期与帖子数量因账号而异。粉丝规模排序用于浏览；不同平台的表现请分别查看。报告策略摘要来自已保存分析，缺少摘要时显示 —。
