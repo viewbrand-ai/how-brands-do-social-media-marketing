@@ -1,10 +1,10 @@
-# 社媒账号内容打法库
+# How Brands Do Social Media Marketing
 
-**看看品牌如何把社媒账号做成值得关注的内容。**
+**品牌如何做社媒营销：真实案例、内容策略与原帖。**
 
 [English](README.md) · **简体中文**
 
-从真实账号中寻找可借鉴的内容做法：固定栏目、产品教程、创作者合作与研究型内容。每条发现都附原帖例子，并链接到 ViewSocial 完整账号报告。
+研究品牌如何做社媒营销：固定栏目、产品教程、创作者合作与研究型内容。按领域和平台浏览真实账号，对照原帖例子，深入查看完整账号报告。
 
 例子核对日期: 2026-11-30
 
@@ -51,7 +51,7 @@
 
 ## 深入研究一个账号
 
-打开完整报告，浏览账号帖子、内容主题与表现图表。 [ViewSocial →](https://viewsocial.net/?utm_source=github&utm_medium=readme&utm_campaign=social-media-playbooks)
+打开完整报告，浏览账号帖子、内容主题与表现图表。 [ViewSocial →](https://viewsocial.net/?utm_source=github&utm_medium=readme&utm_campaign=how-brands-do-social-media-marketing)
 
 ## 推荐账号
 
@@ -70,4 +70,4 @@ npm run verify:links
 
 `npm run refresh` 可选：通过公开目录核对已保存的账号事实。发现与原帖例子在快照中编辑。配置 HTTP(S)_PROXY 时，联网命令使用系统 curl。
 
-由 [ViewSocial](https://viewsocial.net/) 整理。
+由 [ViewBrand](https://github.com/viewbrand-ai) 整理。

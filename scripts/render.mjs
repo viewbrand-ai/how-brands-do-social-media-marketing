@@ -11,9 +11,9 @@ const SITE = 'https://viewsocial.net';
 const keyPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const copy = {
   en: {
-    title: 'Social Media Playbooks',
-    tagline: 'How brands turn social accounts into content worth following.',
-    intro: 'Explore specific content patterns from real accounts: recurring series, product education, creator collaborations, and research-led posts. Every finding links to original examples and an in-depth account report on ViewSocial.',
+    title: 'How Brands Do Social Media Marketing',
+    tagline: 'Real social media marketing examples, content strategies, and original posts.',
+    intro: 'Explore how brands do social media marketing through recurring series, product education, creator collaborations, and research-led posts. Browse brands by industry and platform, compare original examples, and open full account reports.',
     featured: 'Start with a pattern', browse: 'Browse by field', all: 'Explore the accounts',
     examples: 'Original examples', report: 'Full report', back: 'Back to all accounts',
     headers: ['Account', 'Platform', 'Field', 'What to learn', 'Explore'],
@@ -25,12 +25,12 @@ const copy = {
     maintain: 'Update this collection',
     maintainText: 'Edit the bilingual findings and source examples in `data/snapshot.json`, then regenerate the Markdown. Node.js 20 or later; no dependencies required.',
     refreshText: '`npm run refresh` optionally rechecks saved account facts against the public directory. Edit findings and examples in the snapshot. Network commands use system curl when HTTP(S)_PROXY is configured.',
-    footer: 'Curated by [ViewSocial](https://viewsocial.net/).',
+    footer: 'Curated by [ViewBrand](https://github.com/viewbrand-ai).',
   },
   'zh-CN': {
-    title: '社媒账号内容打法库',
-    tagline: '看看品牌如何把社媒账号做成值得关注的内容。',
-    intro: '从真实账号中寻找可借鉴的内容做法：固定栏目、产品教程、创作者合作与研究型内容。每条发现都附原帖例子，并链接到 ViewSocial 完整账号报告。',
+    title: 'How Brands Do Social Media Marketing',
+    tagline: '品牌如何做社媒营销：真实案例、内容策略与原帖。',
+    intro: '研究品牌如何做社媒营销：固定栏目、产品教程、创作者合作与研究型内容。按领域和平台浏览真实账号，对照原帖例子，深入查看完整账号报告。',
     featured: '先看几种做法', browse: '按领域浏览', all: '浏览账号',
     examples: '原帖例子', report: '完整报告', back: '返回全部账号',
     headers: ['账号', '平台', '领域', '可以学什么', '进一步查看'],
@@ -42,7 +42,7 @@ const copy = {
     maintain: '更新资料库',
     maintainText: '在 `data/snapshot.json` 中编辑中英文发现与原帖例子，再生成 Markdown。需要 Node.js 20 或以上，无需安装依赖。',
     refreshText: '`npm run refresh` 可选：通过公开目录核对已保存的账号事实。发现与原帖例子在快照中编辑。配置 HTTP(S)_PROXY 时，联网命令使用系统 curl。',
-    footer: '由 [ViewSocial](https://viewsocial.net/) 整理。',
+    footer: '由 [ViewBrand](https://github.com/viewbrand-ai) 整理。',
   },
 };
 
@@ -141,7 +141,7 @@ export function renderAll(input) {
       `## ${t.featured}`, featuredText,
       `## ${t.browse}`, browse,
       `## ${t.all}`, table(data, data.accounts, lang, 'categories/'),
-      `## ${t.deeper}`, `${t.deeperText} ${link('ViewSocial →', SITE + (lang === 'en' ? '/en' : '/') + '?utm_source=github&utm_medium=readme&utm_campaign=social-media-playbooks')}`,
+      `## ${t.deeper}`, `${t.deeperText} ${link('ViewSocial →', SITE + (lang === 'en' ? '/en' : '/') + '?utm_source=github&utm_medium=readme&utm_campaign=how-brands-do-social-media-marketing')}`,
       `## ${t.suggest}`, t.suggestText,
       `## ${t.maintain}`, t.maintainText, commands, t.refreshText,
       t.footer,

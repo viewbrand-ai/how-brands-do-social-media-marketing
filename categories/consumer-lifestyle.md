@@ -89,4 +89,4 @@ A backcountry layering video shows how athletes dress; the surf vest post explai
 
 [Full report](https://viewsocial.net/en/reports/instagram/143939018/report)
 
-Curated by [ViewSocial](https://viewsocial.net/).
+Curated by [ViewBrand](https://github.com/viewbrand-ai).

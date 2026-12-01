@@ -63,4 +63,4 @@ Teamworks 故事介绍组织内的使用方式，周度合集则归纳多项更�
 
 [完整报告](https://viewsocial.net/reports/x/1083130198042656768/report)
 
-由 [ViewSocial](https://viewsocial.net/) 整理。
+由 [ViewBrand](https://github.com/viewbrand-ai) 整理。

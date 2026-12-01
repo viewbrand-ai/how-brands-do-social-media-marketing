@@ -89,4 +89,4 @@ Rampage 骑行和漂移短片都以运动员为主角，文案用简短反应配
 
 [完整报告](https://viewsocial.net/reports/instagram/143939018/report)
 
-由 [ViewSocial](https://viewsocial.net/) 整理。
+由 [ViewBrand](https://github.com/viewbrand-ai) 整理。

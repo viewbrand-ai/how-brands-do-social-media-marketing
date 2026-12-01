@@ -1,10 +1,10 @@
-# Social Media Playbooks
+# How Brands Do Social Media Marketing
 
-**How brands turn social accounts into content worth following.**
+**Real social media marketing examples, content strategies, and original posts.**
 
 **English** · [简体中文](README.zh-CN.md)
 
-Explore specific content patterns from real accounts: recurring series, product education, creator collaborations, and research-led posts. Every finding links to original examples and an in-depth account report on ViewSocial.
+Explore how brands do social media marketing through recurring series, product education, creator collaborations, and research-led posts. Browse brands by industry and platform, compare original examples, and open full account reports.
 
 Examples reviewed: 2026-11-30
 
@@ -51,7 +51,7 @@ Examples reviewed: 2026-11-30
 
 ## Explore an account in depth
 
-Open a full report to explore the account’s posts, content themes, and performance charts. [ViewSocial →](https://viewsocial.net/en?utm_source=github&utm_medium=readme&utm_campaign=social-media-playbooks)
+Open a full report to explore the account’s posts, content themes, and performance charts. [ViewSocial →](https://viewsocial.net/en?utm_source=github&utm_medium=readme&utm_campaign=how-brands-do-social-media-marketing)
 
 ## Suggest an account
 
@@ -70,4 +70,4 @@ npm run verify:links
 
 `npm run refresh` optionally rechecks saved account facts against the public directory. Edit findings and examples in the snapshot. Network commands use system curl when HTTP(S)_PROXY is configured.
 
-Curated by [ViewSocial](https://viewsocial.net/).
+Curated by [ViewBrand](https://github.com/viewbrand-ai).

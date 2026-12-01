@@ -1,8 +1,10 @@
 {
-  "name": "social-media-playbooks",
+  "name": "how-brands-do-social-media-marketing",
   "private": true,
   "type": "module",
-  "engines": {"node": ">=20"},
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "generate": "node scripts/update.mjs",
     "check": "node scripts/update.mjs --check",

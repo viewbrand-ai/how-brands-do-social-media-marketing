@@ -89,4 +89,4 @@ One post describes a creator moving from exported video to coded animations; ano
 
 [Full report](https://viewsocial.net/en/reports/x/1056838028/report)
 
-Curated by [ViewSocial](https://viewsocial.net/).
+Curated by [ViewBrand](https://github.com/viewbrand-ai).

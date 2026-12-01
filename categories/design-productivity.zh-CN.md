@@ -89,4 +89,4 @@ ChatGPT 插件帖描述对话中编辑页面，日历帖列出移动端和离线
 
 [完整报告](https://viewsocial.net/reports/x/1056838028/report)
 
-由 [ViewSocial](https://viewsocial.net/) 整理。
+由 [ViewBrand](https://github.com/viewbrand-ai) 整理。

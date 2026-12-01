@@ -63,4 +63,4 @@ Personal documents appear as both a feature announcement and a private-to-team-t
 
 [Full report](https://viewsocial.net/en/reports/x/1083130198042656768/report)
 
-Curated by [ViewSocial](https://viewsocial.net/).
+Curated by [ViewBrand](https://github.com/viewbrand-ai).

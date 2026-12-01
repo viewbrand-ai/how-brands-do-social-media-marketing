@@ -89,4 +89,4 @@ Site Audit 和 Social Media Manager 的更新都把新功能接到诊断任务�
 
 [完整报告](https://viewsocial.net/reports/x/256999501/report)
 
-由 [ViewSocial](https://viewsocial.net/) 整理。
+由 [ViewBrand](https://github.com/viewbrand-ai) 整理。

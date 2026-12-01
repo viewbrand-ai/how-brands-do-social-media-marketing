@@ -89,4 +89,4 @@ Site Audit and Social Media Manager updates both connect new controls to diagnos
 
 [Full report](https://viewsocial.net/en/reports/x/256999501/report)
 
-Curated by [ViewSocial](https://viewsocial.net/).
+Curated by [ViewBrand](https://github.com/viewbrand-ai).
