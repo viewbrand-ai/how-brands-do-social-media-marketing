@@ -7,7 +7,7 @@
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
 | NBA | 媒体与内容 | — | — | 以高频、碎片化的比赛高光片段和球员数据战报维持赛事热度，配合积分榜更新、晋级形势解读与转播平台（ESPN、Prime、NBA League Pass）观看链接进行导流；穿插节日与球员趣味内容提升互动，整体服务于联盟赛事的传播与观赛转化。 | [查看报告](https://viewsocial.net/reports/facebook/100044399530411/report) |
-| NASA - National Aeronautics and Space Administration | 待归类 | — | — | 以任务节点（Artemis、国际空间站、火星车、空间望远镜）为主线持续更新进展；用高质量天文影像与趣味化文案做科普；通过直播、播客、活动报名、公民参与（署名、摄影指南、观月夜）等方式引导公众互动；同时发布国际合作（Artemis Accords）与机构招聘、教育项目信息。 | [查看报告](https://viewsocial.net/reports/facebook/100044561550831/report) |
+| NASA - National Aeronautics and Space Administration | 媒体与内容 | — | — | 以任务节点（Artemis、国际空间站、火星车、空间望远镜）为主线持续更新进展；用高质量天文影像与趣味化文案做科普；通过直播、播客、活动报名、公民参与（署名、摄影指南、观月夜）等方式引导公众互动；同时发布国际合作（Artemis Accords）与机构招聘、教育项目信息。 | [查看报告](https://viewsocial.net/reports/facebook/100044561550831/report) |
 | Topdon | 制造业 | — | — | 以产品功能演示与维修实操教程建立专业可信度，结合 AI 诊断 Beta 招募、PTEN 奖项与 SEMA/AAPEX 等展会强化行业影响力，穿插黑五促销、赠品活动与节日问候提升互动与转化。 | [查看报告](https://viewsocial.net/reports/facebook/100063549802476/report) |
 | Four Seasons Hotels and Resorts | 住宿与餐饮 | — | — | 以新开业与即将开业酒店为核心内容，结合目的地风光、建筑文化、餐饮与康养体验进行场景化种草；同步推广四季游艇新业务与节日礼品卡，引导用户通过链接了解详情并预订。 | [查看报告](https://viewsocial.net/reports/facebook/100064731309114/report) |
 | Colors Motion | 媒体与内容 | — | — | 以客户案例短视频（标注客户名）持续展示SaaS解说视频作品，配合招聘帖扩充远程团队，并用节日祝福与轻量互动内容维持主页活跃度；近期还推广自研After Effects插件Colors Animate。 | [查看报告](https://viewsocial.net/reports/facebook/100064926227114/report) |

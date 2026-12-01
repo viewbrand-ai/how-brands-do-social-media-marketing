@@ -6,7 +6,7 @@ DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平�
 
 **[ブランドのマーケティングレポートを見る](https://viewsocial.net/ja/reports?utm_source=github&utm_medium=readme)** · [ヒット投稿と企画のヒント](https://viewsocial.net/ja/posts) · [コンテンツ戦略を分析](https://viewsocial.net/ja/reports/x/3181020308/report) · [ブランドマーケティングレポート](https://viewsocial.net/ja/reports)
 
-**業界別のマーケティング事例**：[製造業](../industries/c.md) (285) · [メディアと出版](../industries/j.md) (170) · [テクノロジーとソフトウェア](../industries/k.md) (64) · [宿泊・飲食](../industries/i.md) (47) · [小売と e コマース](../industries/g.md) (34) · [スポーツ＆エンターテイメント](../industries/s.md) (13) · [交通機関](../industries/h.md) (9) · [不動産](../industries/m.md) (6) · [農業](../industries/a.md) (5) · [建設](../industries/f.md) (5) · [教育](../industries/q.md) (5) · [金融と保険](../industries/l.md) (3) · [公的機関](../industries/p.md) (2) · [法人・生活関連サービス](../industries/o.md) (1) · [医療・ヘルスケア](../industries/r.md) (1) · [その他のサービス](../industries/t.md) (1) · [未分類](../industries/unclassified.md) (107)
+**業界別のマーケティング事例**：[製造業](../industries/c.md) (287) · [メディアと出版](../industries/j.md) (173) · [テクノロジーとソフトウェア](../industries/k.md) (64) · [宿泊・飲食](../industries/i.md) (47) · [小売と e コマース](../industries/g.md) (35) · [スポーツ＆エンターテイメント](../industries/s.md) (13) · [交通機関](../industries/h.md) (9) · [不動産](../industries/m.md) (6) · [農業](../industries/a.md) (5) · [建設](../industries/f.md) (5) · [教育](../industries/q.md) (5) · [金融と保険](../industries/l.md) (3) · [公的機関](../industries/p.md) (2) · [法人・生活関連サービス](../industries/o.md) (1) · [医療・ヘルスケア](../industries/r.md) (1) · [その他のサービス](../industries/t.md) (1) · [未分類](../industries/unclassified.md) (101)
 
 ## 詳しく研究したい30のブランド
 

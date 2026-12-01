@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observedAt": "2026-12-01T13:36:59.631977+00:00",
+  "observedAt": "2026-12-01T16:43:03.184730+00:00",
   "source": "https://viewsocial.net/v2/public/accounts",
   "accounts": [
     {
@@ -1650,7 +1650,11 @@
         "en": "High-frequency updates following the race-week rhythm, creating emotional resonance around drivers, liveries, circuits and championship moments; interspersing new car launches, TailorMade customization and museum exhibition content to strengthen brand assets; boosting reach through humorous POVs, behind-the-scenes footage and fan interaction topics, while expanding the boundaries of brand storytelling through fashion shows, sailing projects and celebrity collaborations.",
         "zh-CN": "以赛事周节奏高频更新，围绕车手、涂装、赛道与夺冠时刻制造情绪共鸣；穿插新车发布、TailorMade定制与博物馆展陈内容强化品牌资产；通过幽默POV、幕后花絮与粉丝互动话题提升传播度，并借时尚秀、帆船项目与名人联动扩展品牌叙事边界。"
       },
-      "industries": []
+      "industries": [
+        "isic5:C",
+        "isic5:G",
+        "isic5:S"
+      ]
     },
     {
       "key": "instagram-8688762057",
@@ -3169,7 +3173,11 @@
         "en": "Continuously publish practical cooking content through weekly recipes and ingredient themes (such as beans, brassicas, herbs, and tomatoes), driving traffic via the Substack newsletter, personal website, and external links such as NYT Cooking; intersperse restaurant openings, new menu launches, collaborative products, and the teaser, tour, and release cadence for the new book \"SIMPLE TOO,\" and enhance the sense of community through collaborating chefs, the test kitchen, and reader interaction.",
         "zh-CN": "以每周食谱与食材主题（如豆类、芸苔属、香草、番茄）持续输出实用烹饪内容，通过Substack通讯、个人网站与NYT Cooking等外部链接导流；穿插餐厅开业、菜单上新、联名产品与新书《SIMPLE TOO》的预热、巡演和发布节奏，并用合作厨师、测试厨房与读者互动增强社群感。"
       },
-      "industries": []
+      "industries": [
+        "isic5:I",
+        "isic5:J",
+        "isic5:G"
+      ]
     },
     {
       "key": "instagram-1415714040",
@@ -4781,7 +4789,10 @@
         "en": "Centered on product efficacy education and scientific storytelling, continuously publishing ingredient, clinical data and application technique content around core series such as ULTIMUNE, VITAL PERFECTION and FUTURE SOLUTION LX; at the same time, creating topical and emotional connections through global ambassadors such as LISA, Anne Hathaway and Hikari, as well as pop-up events, fashion week backstage, Ginza Wonder holiday limited editions and Ginza cultural content, while also covering e-commerce gifting scenarios and brand history storytelling.",
         "zh-CN": "以产品功效教育与科学叙事为主线，围绕ULTIMUNE、VITAL PERFECTION、FUTURE SOLUTION LX等核心系列持续输出成分、临床数据与使用手法；同时通过LISA、Anne Hathaway、Hikari等全球代言人及快闪活动、时装周后台、Ginza Wonder节日限定与Ginza文化内容制造话题与情感连接，兼顾电商礼赠场景与品牌历史叙事。"
       },
-      "industries": []
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
     },
     {
       "key": "instagram-8947771",
@@ -5393,7 +5404,11 @@
         "en": "Continuously publish actionable personal growth and entrepreneurship advice through short videos and image-text posts, use keyword comments to guide people to direct messages to obtain free resources (workshops, templates, book lists, GPT), then funnel them to paid courses, communities, and subscription products; at the same time, intersperse brand collaboration content and personal life updates to maintain a sense of closeness.",
         "zh-CN": "以短视频与图文持续输出可操作的个人成长与创业建议，用关键词评论引导私信获取免费资源（工作坊、模板、书单、GPT），再导向付费课程、社群与订阅产品；同时穿插品牌合作内容与个人生活动态维持亲近感。"
       },
-      "industries": []
+      "industries": [
+        "isic5:J",
+        "isic5:Q",
+        "isic5:K"
+      ]
     },
     {
       "key": "instagram-472341440",
@@ -6119,7 +6134,9 @@
         "en": null,
         "zh-CN": null
       },
-      "industries": []
+      "industries": [
+        "pending"
+      ]
     },
     {
       "key": "instagram-646429679",
@@ -11599,7 +11616,10 @@
         "en": "Publish engineering practice viewpoints and experience summaries through high-frequency short posts, with ongoing discussion around code review, automated merging, team management, and career growth in the AI/agent era; drive traffic through books, blogs, and a newsletter, and maintain personified interaction with personal life content.",
         "zh-CN": "以高频短帖输出工程实践观点与经验总结，围绕 AI/agent 时代的代码评审、自动化合并、团队管理与职业成长持续讨论；通过书籍、博客与 newsletter 引流，用个人生活内容维持人格化互动。"
       },
-      "industries": []
+      "industries": [
+        "isic5:K",
+        "isic5:J"
+      ]
     },
     {
       "key": "x-3084274082",
@@ -13333,7 +13353,11 @@
         "en": "Continuously update progress along mission milestones (Artemis, the International Space Station, Mars rovers, space telescopes) as the main thread; use high-quality astronomical imagery and playful copy for science communication; guide public interaction through live streams, podcasts, event registration, and civic participation (name submissions, photography guides, observe-the-Moon nights); also publish information on international cooperation (Artemis Accords), agency recruitment, and educational programs.",
         "zh-CN": "以任务节点（Artemis、国际空间站、火星车、空间望远镜）为主线持续更新进展；用高质量天文影像与趣味化文案做科普；通过直播、播客、活动报名、公民参与（署名、摄影指南、观月夜）等方式引导公众互动；同时发布国际合作（Artemis Accords）与机构招聘、教育项目信息。"
       },
-      "industries": []
+      "industries": [
+        "isic5:P",
+        "isic5:M",
+        "isic5:J"
+      ]
     },
     {
       "key": "youtube-UCLkAepWjdylmXSltofFvsYQ",

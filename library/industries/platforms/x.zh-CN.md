@@ -167,7 +167,7 @@
 | STH | 媒体与内容 | 2.2万 | 37 | 以一手评测和现场报道为核心，围绕交换机、网卡、服务器、CPU/GPU与存储产品输出深度测试内容，并借助展会（OCP、SC、Hot Chips、GTC等）报道与购买指南维持专业读者粘性。 | [查看报告](https://viewsocial.net/reports/x/259018328/report) |
 | SparkToro | 媒体与内容 | 2.1万 | 21 | 以产品功能与更新发布、营销方法论与行业研究、Office Hours 网络研讨会及 SparkTogether 活动推广、博客与新闻通讯导流为主，穿插少量轻松互动内容；持续围绕受众研究、内容营销、PR/外联、SEO 与搜索流量变化等主题输出实用建议。 | [查看报告](https://viewsocial.net/reports/x/917075660249563136/report) |
 | Attio | 科技与软件 | 1.8万 | 37 | 通过产品功能发布与更新、AI 能力（AI Attributes、Call Intelligence、Ask Attio、MCP、App SDK）演示、客户案例与 GTM 方法论内容、招聘与品牌活动，持续强化“重新定义 CRM”的品类叙事并推动获客与生态建设。 | [查看报告](https://viewsocial.net/reports/x/1117802033405411329/report) |
-| Swizec Teller | 待归类 | 1.7万 | 18 | 以高频短帖输出工程实践观点与经验总结，围绕 AI/agent 时代的代码评审、自动化合并、团队管理与职业成长持续讨论；通过书籍、博客与 newsletter 引流，用个人生活内容维持人格化互动。 | [查看报告](https://viewsocial.net/reports/x/15353121/report) |
+| Swizec Teller | 媒体与内容 | 1.7万 | 18 | 以高频短帖输出工程实践观点与经验总结，围绕 AI/agent 时代的代码评审、自动化合并、团队管理与职业成长持续讨论；通过书籍、博客与 newsletter 引流，用个人生活内容维持人格化互动。 | [查看报告](https://viewsocial.net/reports/x/15353121/report) |
 | Sayash Kapoor | 科技与软件 | 1.7万 | 182 | 以学术论文、基准测试与排行榜（HAL、CORE-Bench、CRUX）为内容核心，配合长文与政策评论解读AI能力与风险；通过研讨会、播客、媒体访谈与政策证词扩大传播，并持续招募合作者与研究者。 | [查看报告](https://viewsocial.net/reports/x/3084274082/report) |
 | Tally | 科技与软件 | 1.4万 | 7 | 以产品功能更新与使用技巧为核心，穿插用户案例、模板推荐、社区故事、线下见面会与团队动态；语气轻松幽默、贴近创作者社区，持续强化“表单也可以美观好用”的品牌认知，并通过集成生态与 AI 能力展示产品延展性。 | [查看报告](https://viewsocial.net/reports/x/1262746293782208512/report) |
 | Nami | 住宿与餐饮 | 1.4万 | 7 | 以“NEW!”统一格式高频发布博客新文章链接，配图与双语菜名强化辨识度；内容以食谱教程为核心，穿插日本各地旅行指南、厨具与食材测评清单、节日文化科普及品牌合作抽奖，形成从做菜到游日本的完整内容闭环并导流至自有站点。 | [查看报告](https://viewsocial.net/reports/x/239674860/report) |
