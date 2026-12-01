@@ -2,7 +2,7 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · **Bahasa Indonesia**
 
-Bagaimana merek seperti Duolingo dan Ryanair meraih rata-rata lebih dari 10 ribu suka per postingan? Pelajari strategi konten, postingan populer, dan cara mereka melibatkan audiens untuk menemukan ide pemasaran Anda. 758 akun di 6 platform, diperbarui 2026-12-01.
+Bagaimana merek seperti Duolingo dan Ryanair meraih rata-rata lebih dari 10 ribu suka per postingan? Pelajari strategi konten, postingan populer, dan cara mereka melibatkan audiens untuk menemukan ide pemasaran Anda. 758 akun di 6 platform, diperbarui 2026-12-02.
 
 **[Lihat laporan pemasaran merek](https://viewsocial.net/id/reports?utm_source=github&utm_medium=readme)** · [Postingan populer & ide konten](https://viewsocial.net/id/posts) · [Analisis strategi konten](https://viewsocial.net/id/reports/x/3181020308/report) · [Laporan pemasaran merek](https://viewsocial.net/id/reports)
 

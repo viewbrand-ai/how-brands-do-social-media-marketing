@@ -2,7 +2,7 @@
 
 [English](README.md) · **简体中文** · [Español](library/languages/README.es.md) · [Português (Brasil)](library/languages/README.pt-BR.md) · [Français](library/languages/README.fr.md) · [Deutsch](library/languages/README.de.md) · [日本語](library/languages/README.ja.md) · [Русский](library/languages/README.ru.md) · [हिन्दी](library/languages/README.hi.md) · [Bahasa Indonesia](library/languages/README.id.md)
 
-Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 758 个社媒账号，覆盖 6 个平台，更新于 2026-12-01。
+Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 758 个社媒账号，覆盖 6 个平台，更新于 2026-12-02。
 
 **[查看品牌营销报告](https://viewsocial.net/reports?utm_source=github&utm_medium=readme)** · [爆款帖子与选题](https://viewsocial.net/posts) · [内容策略拆解](https://viewsocial.net/reports/x/3181020308/report) · [品牌营销报告](https://viewsocial.net/reports)
 

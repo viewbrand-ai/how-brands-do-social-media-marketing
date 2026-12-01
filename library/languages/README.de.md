@@ -2,7 +2,7 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md)
 
-Wie erreichen Marken wie Duolingo und Ryanair im Schnitt mehr als 10.000 Likes pro Beitrag? Entdecke ihre Content-Strategien, erfolgreichen Posts und Interaktionsideen als Inspiration für dein Marketing. 758 Accounts auf 6 Plattformen, aktualisiert am 2026-12-01.
+Wie erreichen Marken wie Duolingo und Ryanair im Schnitt mehr als 10.000 Likes pro Beitrag? Entdecke ihre Content-Strategien, erfolgreichen Posts und Interaktionsideen als Inspiration für dein Marketing. 758 Accounts auf 6 Plattformen, aktualisiert am 2026-12-02.
 
 **[Marketingberichte der Marken ansehen](https://viewsocial.net/de/reports?utm_source=github&utm_medium=readme)** · [Erfolgreiche Beiträge & Content-Ideen](https://viewsocial.net/de/posts) · [Content-Strategien im Detail](https://viewsocial.net/de/reports/x/3181020308/report) · [Markenmarketingberichte](https://viewsocial.net/de/reports)
 

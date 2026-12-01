@@ -2,7 +2,7 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · **Español** · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md)
 
-¿Cómo logran marcas como Duolingo y Ryanair una media de más de 10.000 me gusta por publicación? Analiza sus estrategias de contenido, publicaciones de éxito y formas de generar interacción para inspirar tu propio marketing. 758 cuentas en 6 plataformas, actualizado el 2026-12-01.
+¿Cómo logran marcas como Duolingo y Ryanair una media de más de 10.000 me gusta por publicación? Analiza sus estrategias de contenido, publicaciones de éxito y formas de generar interacción para inspirar tu propio marketing. 758 cuentas en 6 plataformas, actualizado el 2026-12-02.
 
 **[Ver informes de marketing de marcas](https://viewsocial.net/es/reports?utm_source=github&utm_medium=readme)** · [Publicaciones virales e ideas de contenido](https://viewsocial.net/es/posts) · [Análisis de estrategias de contenido](https://viewsocial.net/es/reports/x/3181020308/report) · [Informes de marketing de marca.](https://viewsocial.net/es/reports)
 
