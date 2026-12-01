@@ -10,9 +10,9 @@ Examples reviewed: 2026-11-30
 
 | Brand | Industry | Followers | Avg. likes / post | Why explore it? |
 | --- | --- | ---: | ---: | --- |
-| Figma | Technology &amp; software | 580.7K | 1.4K | How does Config become a sequence of launches, demos, and community showcases? → [View free report](https://viewsocial.net/en/reports/x/3181020308/report) |
-| Canva | Not yet classified | 2.7M | 2.9K | Can a template launch become a game? Canva asks followers to pick a Hot Wheels design—and make their own. → [View free report](https://viewsocial.net/en/reports/instagram/538713927/report) |
-| Adobe Express | Not yet classified | 692.8K | 3.2K | From a year-end campaign to a Reels ad: how does Adobe Express turn marketing tasks into swipe-through tutorials? → [View free report](https://viewsocial.net/en/reports/instagram/2131004076/report) |
+| Figma | Software &amp; AI | 580.7K | 1.4K | How does Config become a sequence of launches, demos, and community showcases? → [View free report](https://viewsocial.net/en/reports/x/3181020308/report) |
+| Canva | Software &amp; AI | 2.7M | 2.9K | Can a template launch become a game? Canva asks followers to pick a Hot Wheels design—and make their own. → [View free report](https://viewsocial.net/en/reports/instagram/538713927/report) |
+| Adobe Express | Software &amp; AI | 692.8K | 3.2K | From a year-end campaign to a Reels ad: how does Adobe Express turn marketing tasks into swipe-through tutorials? → [View free report](https://viewsocial.net/en/reports/instagram/2131004076/report) |
 | Grammarly | Not yet classified | 589.4K | 255.6 | How do email sign-offs and writing habits become audience conversation starters? → [View free report](https://viewsocial.net/en/reports/instagram/540212300/report) |
 | Notion | Technology &amp; software | 537.3K | 544.8 | How are new features explained through mobile work and familiar tools? → [View free report](https://viewsocial.net/en/reports/x/708915428454576128/report) |
 | Framer | Technology &amp; software | 203.5K | 139.6 | How are creator examples paired with product tips readers can try? → [View free report](https://viewsocial.net/en/reports/x/1056838028/report) |

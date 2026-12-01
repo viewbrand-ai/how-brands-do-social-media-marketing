@@ -8,24 +8,24 @@
 | --- | --- | ---: | ---: | --- | --- |
 | Real Madrid C.F. | Not yet classified | 182.4M | 382.7K | — | [View free report](https://viewsocial.net/en/reports/instagram/290023231/report) |
 | NBA | Not yet classified | 87.9M | 64.6K | — | [View free report](https://viewsocial.net/en/reports/instagram/20824486/report) |
-| Red Bull | Not yet classified | 34.7M | 325.4K | — | [View free report](https://viewsocial.net/en/reports/instagram/476322/report) |
+| Red Bull | Food &amp; drink | 34.7M | 325.4K | — | [View free report](https://viewsocial.net/en/reports/instagram/476322/report) |
 | Sephora | Not yet classified | 22.8M | 16.1K | — | [View free report](https://viewsocial.net/en/reports/instagram/23818608/report) |
-| GoPro | Not yet classified | 20M | 23.6K | — | [View free report](https://viewsocial.net/en/reports/instagram/28902942/report) |
+| GoPro | Consumer electronics | 20M | 23.6K | — | [View free report](https://viewsocial.net/en/reports/instagram/28902942/report) |
 | Spotify | Not yet classified | 14.7M | 47.5K | — | [View free report](https://viewsocial.net/en/reports/instagram/224223453/report) |
-| LEGO | Not yet classified | 14.2M | 103.5K | — | [View free report](https://viewsocial.net/en/reports/instagram/196743444/report) |
+| LEGO | Entertainment &amp; toys | 14.2M | 103.5K | — | [View free report](https://viewsocial.net/en/reports/instagram/196743444/report) |
 | NYX Professional Makeup | Not yet classified | 14.1M | 6.9K | — | [View free report](https://viewsocial.net/en/reports/instagram/9460276/report) |
-| Rare Beauty by Selena Gomez | Not yet classified | 8.7M | 130.8K | The account centers on product seeding and launch cadence, using appearances by the celebrity founder, makeup artist breakdowns, creator trials, and collaboration projects (BÉIS, Warby Parker, Delena) to generate buzz; at the same time, it reinforces brand values with cause and community content such as the Rare Impact Fund, Mental Health Day, digital detox, and Latine Heritage Month, and drives conversion through giveaways, promotions, sets, and channel-exclusive launches. | [View free report](https://viewsocial.net/en/reports/instagram/3109786630/report) |
+| Rare Beauty by Selena Gomez | Beauty | 8.7M | 130.8K | The account centers on product seeding and launch cadence, using appearances by the celebrity founder, makeup artist breakdowns, creator trials, and collaboration projects (BÉIS, Warby Parker, Delena) to generate buzz; at the same time, it reinforces brand values with cause and community content such as the Rare Impact Fund, Mental Health Day, digital detox, and Latine Heritage Month, and drives conversion through giveaways, promotions, sets, and channel-exclusive launches. | [View free report](https://viewsocial.net/en/reports/instagram/3109786630/report) |
 | e.l.f. Cosmetics | Not yet classified | 7.6M | 14.9K | — | [View free report](https://viewsocial.net/en/reports/instagram/207748343/report) |
-| Airbnb | Not yet classified | 7.5M | 17.6K | — | [View free report](https://viewsocial.net/en/reports/instagram/639837/report) |
-| Patagonia | Not yet classified | 5.5M | 10.8K | — | [View free report](https://viewsocial.net/en/reports/instagram/143939018/report) |
-| Duolingo | Not yet classified | 5.4M | 116.1K | — | [View free report](https://viewsocial.net/en/reports/instagram/231373492/report) |
+| Airbnb | Travel &amp; hospitality | 7.5M | 17.6K | — | [View free report](https://viewsocial.net/en/reports/instagram/639837/report) |
+| Patagonia | Fashion &amp; sportswear | 5.5M | 10.8K | — | [View free report](https://viewsocial.net/en/reports/instagram/143939018/report) |
+| Duolingo | Education | 5.4M | 116.1K | — | [View free report](https://viewsocial.net/en/reports/instagram/231373492/report) |
 | Barbie | Not yet classified | 3.6M | 32K | — | [View free report](https://viewsocial.net/en/reports/instagram/24903158/report) |
 | Oakley | Not yet classified | 3.3M | 21.8K | — | [View free report](https://viewsocial.net/en/reports/instagram/20161462/report) |
 | Crocs | Not yet classified | 3.3M | 28.3K | — | [View free report](https://viewsocial.net/en/reports/tiktok/6708781875098338309/report) |
-| Crocs Shoes | Not yet classified | 2.9M | 47.1K | Maintain high engagement through celebrity and influencer collaborations, film/game IP tie-ins (such as LEGO, Toy Story, Twilight, Pokémon), short-form meme content, and interactive captions, while driving purchases around new product launches and promotional moments. | [View free report](https://viewsocial.net/en/reports/instagram/199722566/report) |
+| Crocs Shoes | Fashion &amp; sportswear | 2.9M | 47.1K | Maintain high engagement through celebrity and influencer collaborations, film/game IP tie-ins (such as LEGO, Toy Story, Twilight, Pokémon), short-form meme content, and interactive captions, while driving purchases around new product launches and promotional moments. | [View free report](https://viewsocial.net/en/reports/instagram/199722566/report) |
 | Hot Wheels | Not yet classified | 2.9M | 15.1K | — | [View free report](https://viewsocial.net/en/reports/instagram/331873142/report) |
 | Shopify | Not yet classified | 2.8M | 4.5K | — | [View free report](https://viewsocial.net/en/reports/instagram/207642893/report) |
-| Canva | Not yet classified | 2.7M | 2.9K | — | [View free report](https://viewsocial.net/en/reports/instagram/538713927/report) |
+| Canva | Software &amp; AI | 2.7M | 2.9K | — | [View free report](https://viewsocial.net/en/reports/instagram/538713927/report) |
 | Prada | Not yet classified | 2.6M | 23.2K | — | [View free report](https://viewsocial.net/en/reports/tiktok/6665959995970469893/report) |
 | The Hacker News | Not yet classified | 2.5M | 235.1 | — | [View free report](https://viewsocial.net/en/reports/x/209811713/report) |
 | Ben &amp; Jerry's | Not yet classified | 2M | 2.4K | — | [View free report](https://viewsocial.net/en/reports/instagram/2024495/report) |
@@ -42,7 +42,7 @@
 | Wix | Not yet classified | 905.8K | 1.7K | — | [View free report](https://viewsocial.net/en/reports/instagram/42082859/report) |
 | The Modern House | Not yet classified | 899.7K | 1.8K | — | [View free report](https://viewsocial.net/en/reports/instagram/208386672/report) |
 | Garden Answer | Not yet classified | 726.6K | 16.9K | Record garden and greenhouse daily life from a first-person family perspective, frequently showcasing specific plant varieties and care experience; combine seasonal nodes (spring flowers, autumn harvest, Christmas merchandise) with family life snippets to enhance closeness; achieve content and commercial conversion through YouTube video linkage, brand collaboration tagging, and product releases from its own online store. | [View free report](https://viewsocial.net/en/reports/instagram/1439350192/report) |
-| Adobe Express | Not yet classified | 692.8K | 3.2K | — | [View free report](https://viewsocial.net/en/reports/instagram/2131004076/report) |
+| Adobe Express | Software &amp; AI | 692.8K | 3.2K | — | [View free report](https://viewsocial.net/en/reports/instagram/2131004076/report) |
 | VentureBeat | Not yet classified | 686.1K | 8.4 | — | [View free report](https://viewsocial.net/en/reports/x/60642052/report) |
 | HubSpot | Not yet classified | 665K | 428 | — | [View free report](https://viewsocial.net/en/reports/instagram/12180963/report) |
 | Grammarly | Not yet classified | 589.4K | 255.6 | — | [View free report](https://viewsocial.net/en/reports/instagram/540212300/report) |

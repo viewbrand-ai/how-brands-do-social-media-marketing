@@ -25,3 +25,29 @@ test('the first table contains 30 distinct brands and metrics and merged report 
   assert.equal(first.split('\n').filter(l=>l.startsWith('| ')).length,30);
  }
 });
+
+test('editorial groups cover featured brands once by industry and link to generated pages',async()=>{
+ const catalog=JSON.parse(await readFile(new URL('../data/catalog.json',import.meta.url),'utf8'));
+ const editorial=JSON.parse(await readFile(new URL('../data/editorial.json',import.meta.url),'utf8'));
+ const featured=browseAccounts(data.accounts,catalog.accounts);
+ const members=editorial.sectors.flatMap(g=>g.members);
+ assert.equal(members.length,featured.length);
+ assert.equal(new Set(members).size,featured.length);
+ for(const a of featured)assert.ok(members.includes(a.platform+':'+a.platformAccountId));
+ for(const group of editorial.playbooks){
+  assert.ok(group.members.length>0);
+  for(const id of group.members)assert.ok(members.includes(id));
+ }
+ const files=renderCollection(data,catalog);
+ for(const suffix of ['', '.zh-CN']){
+  const home=files.get('README'+suffix+'.md');
+  for(const [groups,folder] of [[editorial.sectors,'selected'],[editorial.playbooks,'playbooks']]){
+   for(const g of groups){
+    const target=`library/industries/${folder}/${g.key}${suffix}.md`;
+    assert.ok(home.includes(']('+target+')'));
+    const page=files.get(target);assert.ok(page?.includes('/report)'));
+    assert.ok(page.includes('](../../../README'+suffix+'.md)'));
+   }
+  }
+ }
+});

@@ -6,44 +6,51 @@ Duolingo、Ryanair 等品牌如何拿下万赞？拆解他们的内容策略、�
 
 **[免费查看品牌营销报告](https://viewsocial.net/reports?utm_source=github&utm_medium=readme)** · [爆款帖子与选题](https://viewsocial.net/posts) · [内容策略拆解](https://viewsocial.net/reports/x/3181020308/report) · [品牌营销报告](https://viewsocial.net/reports)
 
-## 按行业看营销案例
+**按行业看精选**：[食品饮料与餐饮](library/industries/selected/food-drink.zh-CN.md) · [服饰与运动](library/industries/selected/fashion.zh-CN.md) · [消费电子](library/industries/selected/electronics.zh-CN.md) · [软件与 AI](library/industries/selected/software.zh-CN.md) · [美妆](library/industries/selected/beauty.zh-CN.md) · [汽车](library/industries/selected/automotive.zh-CN.md) · [旅行与住宿](library/industries/selected/travel.zh-CN.md) · [娱乐与玩具](library/industries/selected/entertainment.zh-CN.md) · [教育](library/industries/selected/education.zh-CN.md)
 
-[制造业](library/industries/c.zh-CN.md) (283) · [媒体与内容](library/industries/j.zh-CN.md) (171) · [科技与软件](library/industries/k.zh-CN.md) (64) · [住宿与餐饮](library/industries/i.zh-CN.md) (47) · [零售与电商](library/industries/g.zh-CN.md) (35) · [体育与娱乐](library/industries/s.zh-CN.md) (13) · [交通运输](library/industries/h.zh-CN.md) (9) · [房地产](library/industries/m.zh-CN.md) (6) · [建筑](library/industries/f.zh-CN.md) (5) · [教育](library/industries/q.zh-CN.md) (5) · [农林渔业](library/industries/a.zh-CN.md) (4) · [金融与保险](library/industries/l.zh-CN.md) (3) · [公共机构](library/industries/p.zh-CN.md) (2) · [企业与生活服务](library/industries/o.zh-CN.md) (1) · [医疗健康](library/industries/r.zh-CN.md) (1) · [其他服务](library/industries/t.zh-CN.md) (1) · [待归类](library/industries/unclassified.zh-CN.md) (108)
+**按内容打法看**：[用户投稿](library/industries/playbooks/community.zh-CN.md) · [热点与玩梗](library/industries/playbooks/humor.zh-CN.md) · [明星与 IP 联名](library/industries/playbooks/collaborations.zh-CN.md) · [产品演示与教程](library/industries/playbooks/education.zh-CN.md) · [人物与场景故事](library/industries/playbooks/stories.zh-CN.md) · [上新与活动](library/industries/playbooks/launches.zh-CN.md)
 
 ## 30 个值得拆解的品牌
 
 | 品牌 | 行业 | 粉丝 | 每帖均赞 | 为什么看它？ |
 | --- | --- | ---: | ---: | --- |
-| Duolingo | 待归类 | 543.3万 | 11.6万 | 一个学语言的品牌，为什么满屏都是游戏、明星和梗？ → [免费查看报告](https://viewsocial.net/reports/instagram/231373492/report) |
-| Ryanair | 交通运输 | 290.0万 | 3.7万 | 行李费、腿部空间都能被吐槽：Ryanair 怎么把这些变成自己的梗？ → [免费查看报告](https://viewsocial.net/reports/tiktok/6749056172269421573/report) |
-| Wendy’s | 住宿与餐饮 | 354.3万 | 3,409 | 卖汉堡之外，Wendy’s 为什么还做游戏、直播和满屏的梗？ → [免费查看报告](https://viewsocial.net/reports/x/59553554/report) |
-| Nike | 制造业 | 950.0万 | 2.7万 | 先讲运动员，再讲鞋：Nike 怎样让产品进入人物故事？ → [免费查看报告](https://viewsocial.net/reports/tiktok/208464585232822272/report) |
-| GoPro | 待归类 | 1995.5万 | 2.4万 | 每天发用户拍的照片：GoPro 怎样用署名、奖励和栏目组织内容来源？ → [免费查看报告](https://viewsocial.net/reports/instagram/28902942/report) |
-| LEGO | 待归类 | 1416.6万 | 10.3万 | F1 车手和比赛周末，怎样串成产品内容故事？ → [免费查看报告](https://viewsocial.net/reports/instagram/196743444/report) |
-| Red Bull | 待归类 | 3473.5万 | 32.5万 | 运动员的一个瞬间，怎样配上短文案就构成故事？ → [免费查看报告](https://viewsocial.net/reports/instagram/476322/report) |
-| Netflix | 媒体与内容 | 2933.2万 | 8,397 | 同一部新剧，Netflix 怎么接着发倒计时、演员幕后、片段和梗图？ → [免费查看报告](https://viewsocial.net/reports/x/16573941/report) |
-| Spotify | 媒体与内容 | 2172.0万 | 2,602 | 一首歌能聊多少话题？Spotify 怎样把听众变成评论区的参与者？ → [免费查看报告](https://viewsocial.net/reports/x/17230018/report) |
-| Oatly | 制造业 | 44.5万 | 3,805 | 一盒燕麦奶能讲什么？Oatly 怎样把自嘲、配方和快闪做成内容？ → [免费查看报告](https://viewsocial.net/reports/instagram/270387220/report) |
-| Chipotle | 住宿与餐饮 | 300.0万 | 2.3万 | 新品、节日和梗，Chipotle 怎样把内容接到 App 和门店活动？ → [免费查看报告](https://viewsocial.net/reports/tiktok/6646487634225135622/report) |
-| Figma | 科技与软件 | 58.1万 | 1,447 | 发布会结束后还能发什么？看 Figma 怎样串起功能演示、教程和社区作品。 → [免费查看报告](https://viewsocial.net/reports/x/3181020308/report) |
-| Patagonia | 待归类 | 551.9万 | 1.1万 | 运动员使用场景和设计决策，怎样解释装备细节的价值？ → [免费查看报告](https://viewsocial.net/reports/instagram/143939018/report) |
-| Canva | 待归类 | 265.3万 | 2,865 | 发布模板也能变成比赛？Canva 用 Hot Wheels 设计对决，邀请用户投票、自己动手。 → [免费查看报告](https://viewsocial.net/reports/instagram/538713927/report) |
-| Adobe Express | 待归类 | 69.3万 | 3,182 | 年底活动怎么做、Reels 广告怎么拍？Adobe Express 把商家的难题做成滑动就能学的教程。 → [免费查看报告](https://viewsocial.net/reports/instagram/2131004076/report) |
-| Airbnb | 待归类 | 751.8万 | 1.8万 | 先让人想去，再让人想住：Airbnb 怎样用房源和本地指南勾起旅行欲望？ → [免费查看报告](https://viewsocial.net/reports/instagram/639837/report) |
-| Anthropic | 科技与软件 | 191.8万 | 8,052 | 工程长文也能让人想点开？看 Anthropic 怎样先抛出一个值得追问的研究问题。 → [免费查看报告](https://viewsocial.net/reports/x/1353836358901501952/report) |
-| apple | 制造业 | 3820.7万 | 19.1万 | 不先讲相机参数：Apple 怎样用创作者作品和拍摄幕后，让人看见 iPhone 能拍什么？ → [免费查看报告](https://viewsocial.net/reports/instagram/5821462185/report) |
-| Porsche | 制造业 | 3371.3万 | 18.5万 | 同一款车，怎么一直有新故事？Porsche 把车主投稿、摄影作品和定制车色串成内容。 → [免费查看报告](https://viewsocial.net/reports/instagram/462752227/report) |
-| Rare Beauty by Selena Gomez | 待归类 | 869.5万 | 13.1万 | 明星创始人之外，Rare Beauty 怎样把妆容教程、达人试用和心理健康议题放进同一个品牌故事？ → [免费查看报告](https://viewsocial.net/reports/instagram/3109786630/report) |
-| Nothing | 制造业 | 187.9万 | 7.9万 | 手机都长得差不多？Nothing 怎样把透明机身和 Glyph 灯效，拍成一眼能认出的产品内容？ → [免费查看报告](https://viewsocial.net/reports/instagram/43813467012/report) |
-| DJI | 制造业 | 698.8万 | 9.4万 | 先被画面震住，再想知道怎么拍：DJI 怎样把用户大片、运镜教程和幕后连起来？ → [免费查看报告](https://viewsocial.net/reports/instagram/307988454/report) |
-| Insta360 | 制造业 | 353.0万 | 10.5万 | 买了到底能拍什么？Insta360 用创作者实拍展示玩法，再把兴趣接到新品与促销。 → [免费查看报告](https://viewsocial.net/reports/instagram/3434487056/report) |
-| Crocs Shoes | 待归类 | 290.1万 | 4.7万 | 一双洞洞鞋能玩多少 IP？Crocs 怎样把 LEGO、玩具总动员和宝可梦联名变成上新话题？ → [免费查看报告](https://viewsocial.net/reports/instagram/199722566/report) |
-| OREO | 制造业 | 386.4万 | 4.6万 | 饼干也能天天有话聊？OREO 把蘸奶习惯、口味站队和限量联名做成互动话题。 → [免费查看报告](https://viewsocial.net/reports/instagram/266689531/report) |
-| Dunkin’ | 住宿与餐饮 | 348.6万 | 5.2万 | 梗图之后，给你一个到店理由：Dunkin’ 怎样把联名周边、免费饮品码和 App 活动串起来？ → [免费查看报告](https://viewsocial.net/reports/instagram/26000969/report) |
-| Gymshark | 制造业 | 670.0万 | 4.3万 | 先让你想练，再让你看装备：Gymshark 怎样把健身创作者的励志剪辑接到联名上新？ → [免费查看报告](https://viewsocial.net/reports/tiktok/6536068161471517696/report) |
-| Starbucks | 零售与电商 | 370.0万 | 4.3万 | 不只发一杯新品：Starbucks 怎样用日常梗、节日杯和会员抢先购，让上新有话题可聊？ → [免费查看报告](https://viewsocial.net/reports/tiktok/6717391402571039749/report) |
-| Calvin Klein | 制造业 | 2610.8万 | 23.0万 | 代言人大片发完就结束了？Calvin Klein 怎样继续拆出造型、幕后和季节专题？ → [免费查看报告](https://viewsocial.net/reports/instagram/193154362/report) |
-| Liquid Death | 制造业 | 5.3万 | 236 | 卖的是水，为什么 Liquid Death 却在拍恐怖喜剧、卖联名周边？ → [免费查看报告](https://viewsocial.net/reports/x/921836597569503233/report) |
+| Duolingo | 教育 | 543.3万 | 11.6万 | 一个学语言的品牌，为什么满屏都是游戏、明星和梗？ → [免费查看报告](https://viewsocial.net/reports/instagram/231373492/report) |
+| Ryanair | 旅行与住宿 | 290.0万 | 3.7万 | 行李费、腿部空间都能被吐槽：Ryanair 怎么把这些变成自己的梗？ → [免费查看报告](https://viewsocial.net/reports/tiktok/6749056172269421573/report) |
+| Wendy’s | 食品饮料与餐饮 | 354.3万 | 3,409 | 卖汉堡之外，Wendy’s 为什么还做游戏、直播和满屏的梗？ → [免费查看报告](https://viewsocial.net/reports/x/59553554/report) |
+| Nike | 服饰与运动 | 950.0万 | 2.7万 | 先讲运动员，再讲鞋：Nike 怎样让产品进入人物故事？ → [免费查看报告](https://viewsocial.net/reports/tiktok/208464585232822272/report) |
+| GoPro | 消费电子 | 1995.5万 | 2.4万 | 每天发用户拍的照片：GoPro 怎样用署名、奖励和栏目组织内容来源？ → [免费查看报告](https://viewsocial.net/reports/instagram/28902942/report) |
+| LEGO | 娱乐与玩具 | 1416.6万 | 10.3万 | F1 车手和比赛周末，怎样串成产品内容故事？ → [免费查看报告](https://viewsocial.net/reports/instagram/196743444/report) |
+| Red Bull | 食品饮料与餐饮 | 3473.5万 | 32.5万 | 运动员的一个瞬间，怎样配上短文案就构成故事？ → [免费查看报告](https://viewsocial.net/reports/instagram/476322/report) |
+| Netflix | 娱乐与玩具 | 2933.2万 | 8,397 | 同一部新剧，Netflix 怎么接着发倒计时、演员幕后、片段和梗图？ → [免费查看报告](https://viewsocial.net/reports/x/16573941/report) |
+| Spotify | 娱乐与玩具 | 2172.0万 | 2,602 | 一首歌能聊多少话题？Spotify 怎样把听众变成评论区的参与者？ → [免费查看报告](https://viewsocial.net/reports/x/17230018/report) |
+| Oatly | 食品饮料与餐饮 | 44.5万 | 3,805 | 一盒燕麦奶能讲什么？Oatly 怎样把自嘲、配方和快闪做成内容？ → [免费查看报告](https://viewsocial.net/reports/instagram/270387220/report) |
+| Chipotle | 食品饮料与餐饮 | 300.0万 | 2.3万 | 新品、节日和梗，Chipotle 怎样把内容接到 App 和门店活动？ → [免费查看报告](https://viewsocial.net/reports/tiktok/6646487634225135622/report) |
+| Figma | 软件与 AI | 58.1万 | 1,447 | 发布会结束后还能发什么？看 Figma 怎样串起功能演示、教程和社区作品。 → [免费查看报告](https://viewsocial.net/reports/x/3181020308/report) |
+| Patagonia | 服饰与运动 | 551.9万 | 1.1万 | 运动员使用场景和设计决策，怎样解释装备细节的价值？ → [免费查看报告](https://viewsocial.net/reports/instagram/143939018/report) |
+| Canva | 软件与 AI | 265.3万 | 2,865 | 发布模板也能变成比赛？Canva 用 Hot Wheels 设计对决，邀请用户投票、自己动手。 → [免费查看报告](https://viewsocial.net/reports/instagram/538713927/report) |
+| Adobe Express | 软件与 AI | 69.3万 | 3,182 | 年底活动怎么做、Reels 广告怎么拍？Adobe Express 把商家的难题做成滑动就能学的教程。 → [免费查看报告](https://viewsocial.net/reports/instagram/2131004076/report) |
+| Airbnb | 旅行与住宿 | 751.8万 | 1.8万 | 先让人想去，再让人想住：Airbnb 怎样用房源和本地指南勾起旅行欲望？ → [免费查看报告](https://viewsocial.net/reports/instagram/639837/report) |
+| Anthropic | 软件与 AI | 191.8万 | 8,052 | 工程长文也能让人想点开？看 Anthropic 怎样先抛出一个值得追问的研究问题。 → [免费查看报告](https://viewsocial.net/reports/x/1353836358901501952/report) |
+| apple | 消费电子 | 3820.7万 | 19.1万 | 不先讲相机参数：Apple 怎样用创作者作品和拍摄幕后，让人看见 iPhone 能拍什么？ → [免费查看报告](https://viewsocial.net/reports/instagram/5821462185/report) |
+| Porsche | 汽车 | 3371.3万 | 18.5万 | 同一款车，怎么一直有新故事？Porsche 把车主投稿、摄影作品和定制车色串成内容。 → [免费查看报告](https://viewsocial.net/reports/instagram/462752227/report) |
+| Rare Beauty by Selena Gomez | 美妆 | 869.5万 | 13.1万 | 明星创始人之外，Rare Beauty 怎样把妆容教程、达人试用和心理健康议题放进同一个品牌故事？ → [免费查看报告](https://viewsocial.net/reports/instagram/3109786630/report) |
+| Nothing | 消费电子 | 187.9万 | 7.9万 | 手机都长得差不多？Nothing 怎样把透明机身和 Glyph 灯效，拍成一眼能认出的产品内容？ → [免费查看报告](https://viewsocial.net/reports/instagram/43813467012/report) |
+| DJI | 消费电子 | 698.8万 | 9.4万 | 先被画面震住，再想知道怎么拍：DJI 怎样把用户大片、运镜教程和幕后连起来？ → [免费查看报告](https://viewsocial.net/reports/instagram/307988454/report) |
+| Insta360 | 消费电子 | 353.0万 | 10.5万 | 买了到底能拍什么？Insta360 用创作者实拍展示玩法，再把兴趣接到新品与促销。 → [免费查看报告](https://viewsocial.net/reports/instagram/3434487056/report) |
+| Crocs Shoes | 服饰与运动 | 290.1万 | 4.7万 | 一双洞洞鞋能玩多少 IP？Crocs 怎样把 LEGO、玩具总动员和宝可梦联名变成上新话题？ → [免费查看报告](https://viewsocial.net/reports/instagram/199722566/report) |
+| OREO | 食品饮料与餐饮 | 386.4万 | 4.6万 | 饼干也能天天有话聊？OREO 把蘸奶习惯、口味站队和限量联名做成互动话题。 → [免费查看报告](https://viewsocial.net/reports/instagram/266689531/report) |
+| Dunkin’ | 食品饮料与餐饮 | 348.6万 | 5.2万 | 梗图之后，给你一个到店理由：Dunkin’ 怎样把联名周边、免费饮品码和 App 活动串起来？ → [免费查看报告](https://viewsocial.net/reports/instagram/26000969/report) |
+| Gymshark | 服饰与运动 | 670.0万 | 4.3万 | 先让你想练，再让你看装备：Gymshark 怎样把健身创作者的励志剪辑接到联名上新？ → [免费查看报告](https://viewsocial.net/reports/tiktok/6536068161471517696/report) |
+| Starbucks | 食品饮料与餐饮 | 370.0万 | 4.3万 | 不只发一杯新品：Starbucks 怎样用日常梗、节日杯和会员抢先购，让上新有话题可聊？ → [免费查看报告](https://viewsocial.net/reports/tiktok/6717391402571039749/report) |
+| Calvin Klein | 服饰与运动 | 2610.8万 | 23.0万 | 代言人大片发完就结束了？Calvin Klein 怎样继续拆出造型、幕后和季节专题？ → [免费查看报告](https://viewsocial.net/reports/instagram/193154362/report) |
+| Liquid Death | 食品饮料与餐饮 | 5.3万 | 236 | 卖的是水，为什么 Liquid Death 却在拍恐怖喜剧、卖联名周边？ → [免费查看报告](https://viewsocial.net/reports/x/921836597569503233/report) |
+
+<details>
+<summary>浏览全部账号的行业目录</summary>
+
+[制造业](library/industries/c.zh-CN.md) (283) · [媒体与内容](library/industries/j.zh-CN.md) (171) · [科技与软件](library/industries/k.zh-CN.md) (64) · [住宿与餐饮](library/industries/i.zh-CN.md) (47) · [零售与电商](library/industries/g.zh-CN.md) (35) · [体育与娱乐](library/industries/s.zh-CN.md) (13) · [交通运输](library/industries/h.zh-CN.md) (9) · [房地产](library/industries/m.zh-CN.md) (6) · [建筑](library/industries/f.zh-CN.md) (5) · [教育](library/industries/q.zh-CN.md) (5) · [农林渔业](library/industries/a.zh-CN.md) (4) · [金融与保险](library/industries/l.zh-CN.md) (3) · [公共机构](library/industries/p.zh-CN.md) (2) · [企业与生活服务](library/industries/o.zh-CN.md) (1) · [医疗健康](library/industries/r.zh-CN.md) (1) · [其他服务](library/industries/t.zh-CN.md) (1) · [待归类](library/industries/unclassified.zh-CN.md) (108)
+
+</details>
 
 ## 按粉丝规模浏览 30 个账号
 
@@ -70,14 +77,14 @@ Duolingo、Ryanair 等品牌如何拿下万赞？拆解他们的内容策略、�
 | PlayStation | 制造业 | 4429.5万 | 4,929 | 以高频次第一方/第三方游戏发售与DLC更新预告为主干，穿插PS Plus月度与目录更新、硬件限定版预售、Store促销与Black Friday等节点营销；通过Share of the Week、Players' Choice投票、官方播客、节日主题合集与悬念式短帖（如👀）维持社区互动与话题热度；对热门大作（GTA VI、Ghost of Yōtei）集中造势，强化PS5平台首选心智。 | [免费查看报告](https://viewsocial.net/reports/x/10671602/report) |
 | BBC News (World) | 媒体与内容 | 4236.5万 | 1,186 | 以短讯加链接的形式高频发布全球各地新闻，聚焦重大政治事件、战争冲突、灾难事故与经济科技动态，兼顾人物特写与解释性报道，并通过视频与图文混合呈现。 | [免费查看报告](https://viewsocial.net/reports/x/742143/report) |
 | Mercedes-Benz | 制造业 | 3907.3万 | 7.3万 | 以官方品牌叙事结合用户与创作者投稿（#MBcreator、#MBfanphoto）展示车型美学与生活方式；通过140周年历史故事、经典车回顾与安全科技内容强化传承与创新形象；借助F1与WTA赛事及明星、联名合作扩大话题热度与年轻受众触达。 | [免费查看报告](https://viewsocial.net/reports/instagram/25749975/report) |
-| apple | 制造业 | 3820.7万 | 19.1万 | 以创作者作品和幕后故事为主，突出 iPhone 相机功能与拍摄场景；穿插体育、音乐、影视与品牌周年内容，强化产品体验与生态联动。 | [免费查看报告](https://viewsocial.net/reports/instagram/5821462185/report) |
+| apple | 消费电子 | 3820.7万 | 19.1万 | 以创作者作品和幕后故事为主，突出 iPhone 相机功能与拍摄场景；穿插体育、音乐、影视与品牌周年内容，强化产品体验与生态联动。 | [免费查看报告](https://viewsocial.net/reports/instagram/5821462185/report) |
 | H&amp;M | 制造业 | 3809.5万 | 8,584 | 围绕春夏/秋冬季节系列与限时设计师联名（Stella McCartney、Livia、WARDROBE.NYC、Elie Saab、Kelly Wearstler HOME 等）做分阶段预热—首发—售罄节奏；借助明星与造型师出镜、秀场与派对现场、穿搭公式与配饰细节内容，将秀场话题转化为 hm.com 与门店的即时购买入口。 | [免费查看报告](https://viewsocial.net/reports/instagram/23410080/report) |
 | Lamborghini | 制造业 | 3619.7万 | 10.9万 | 通过车型视觉大片、技术参数解读、Ad Personam个性化定制、赛车运动与车主社群活动等内容，持续强化高性能、意大利设计与专属体验的品牌形象，并借助游戏、科技与跨界合作触达更广泛受众。 | [免费查看报告](https://viewsocial.net/reports/instagram/22686243/report) |
 | WWE | 媒体与内容 | 3533.7万 | 10.2万 | 以短平快的比赛片段和悬念式文案驱动互动，按节目线（Raw/NXT/SmackDown）与大赛节点（如 Survivor Series、WarGames、Rock30 周年）集中造势；穿插明星人物故事、纪念致敬与品牌联名内容，强化粉丝情感连接并导流至 Netflix、CW、USA、ESPN 等播出平台及官方商店。 | [免费查看报告](https://viewsocial.net/reports/instagram/45145019/report) |
 | MrBeast | 制造业 | 3500.0万 | 3.8万 | 内容策略为多平台引流+强互动+使命叙事：①用极具悬念和争议性的提问/挑战预告（奖金、按钮困境、点赞抽奖）驱动回复与转发；②同步发布YouTube新视频、Beast Games（Prime Video）、Feastables产品、主题公园、直播等跨平台内容；③持续输出慈善里程碑（种树、净水、供餐、建学校、救助动物/病童）塑造“做好事”的品牌价值；④穿插个人生活（婚礼、生日、成长回顾）与创作者行业观点，拉近粉丝关系并强化个人IP；⑤通过招聘/征稿/品牌合作征集等帖子实现内容生产和商业合作招募。 | [免费查看报告](https://viewsocial.net/reports/x/2455740283/report) |
 | Rockstar Games | 媒体与内容 | 3478.8万 | 107.9万 | 以高密度官方物料驱动新作宣发：预告片与截图造势、预购与预载节点提醒、发售倒计时；同步用音乐专辑、时尚联名、体育与艺术跨界合作扩大文化声量，并引导至官网、Newswire 与商店链接。 | [免费查看报告](https://viewsocial.net/reports/instagram/184595688/report) |
-| Red Bull | 待归类 | 3473.5万 | 32.5万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/476322/report) |
-| Porsche | 制造业 | 3371.3万 | 18.5万 | 以#PorscheMoment社区投稿和摄影师合作为高频内容支柱，持续展示911、Taycan、Cayenne等车型与Sonderwunsch/Paint to Sample个性化定制；穿插Formula E与赛车运动战报、Sportscar Together Day等社群活动、Porsche Travel Experience旅行路线及La Marzocco等品牌联名，强化性能、设计与社群归属感。 | [免费查看报告](https://viewsocial.net/reports/instagram/462752227/report) |
+| Red Bull | 食品饮料与餐饮 | 3473.5万 | 32.5万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/476322/report) |
+| Porsche | 汽车 | 3371.3万 | 18.5万 | 以#PorscheMoment社区投稿和摄影师合作为高频内容支柱，持续展示911、Taycan、Cayenne等车型与Sonderwunsch/Paint to Sample个性化定制；穿插Formula E与赛车运动战报、Sportscar Together Day等社群活动、Porsche Travel Experience旅行路线及La Marzocco等品牌联名，强化性能、设计与社群归属感。 | [免费查看报告](https://viewsocial.net/reports/instagram/462752227/report) |
 | Prada | 制造业 | 3356.4万 | 8.9万 | 以系列化视觉叙事与名人/大使背书为核心，围绕时装秀与广告 campaign 分阶段密集发布；穿插红毯与编辑大片造型展示、门店开业与 Prada Galleria/Pradasphere 文化项目、Re-Nylon/Re-Cashmere 等材料叙事，以及 Prada Linea Rossa 与 Red Bull 的极限运动联名，统一导流至官网与预约链接。 | [免费查看报告](https://viewsocial.net/reports/instagram/304662892/report) |
 
 ## 粉丝不到 10 万，也值得研究的账号
@@ -99,7 +106,7 @@ Duolingo、Ryanair 等品牌如何拿下万赞？拆解他们的内容策略、�
 | Shu | 科技与软件 | 6.7万 | 525 | 以第一人称发布技术更新与自研工具（Satori、SWR、COBE、gpu-lexer 等），结合代码片段、演示视频和博客链接讲解原理；同时转发/点评团队产品进展与前端设计思考，形成开发者社区影响力。 | [免费查看报告](https://viewsocial.net/reports/x/517723461/report) |
 | Sasha Rush | 科技与软件 | 8.8万 | 263 | 以第一人称研究者视角持续输出：解读前沿论文与模型（DeepSeek、Gemini、Composer 等），制作交互式教程与可视化（注意力、张量、Lean 形式化验证），分享会议、招聘与学术社区动态，并穿插个人化幽默评论与生活化互动，塑造兼具技术深度与亲和力的专家形象。 | [免费查看报告](https://viewsocial.net/reports/x/4558314927/report) |
 | Anthony Fu 🦋 @antfu.me | 待归类 | 6.3万 | 253 | — | [免费查看报告](https://viewsocial.net/reports/x/894590724322213888/report) |
-| Liquid Death | 制造业 | 5.3万 | 236 | 以夸张恐怖与自嘲式幽默制造话题，围绕新品发布、限量联名周边、名人/运动员合作、抽奖与零售渠道促销持续输出；用梗图、短视频和挑衅式文案强化品牌人设并引导购买与互动。 | [免费查看报告](https://viewsocial.net/reports/x/921836597569503233/report) |
+| Liquid Death | 食品饮料与餐饮 | 5.3万 | 236 | 以夸张恐怖与自嘲式幽默制造话题，围绕新品发布、限量联名周边、名人/运动员合作、抽奖与零售渠道促销持续输出；用梗图、短视频和挑衅式文案强化品牌人设并引导购买与互动。 | [免费查看报告](https://viewsocial.net/reports/x/921836597569503233/report) |
 | Yoshua Bengio | 科技与软件 | 5.7万 | 214 | 以个人权威身份持续输出AI风险警示与安全-by-design技术路线（Scientist AI/LawZero），通过转发访谈、报告、论文与政策评论连接科学界、政策制定者与公众，并借助国际组织与媒体扩大治理议题影响力。 | [免费查看报告](https://viewsocial.net/reports/x/1831398480700428289/report) |
 
 ## 逐帖拆解的案例

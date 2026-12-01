@@ -8,24 +8,24 @@
 | --- | --- | ---: | ---: | --- | --- |
 | Real Madrid C.F. | 待归类 | 1.8亿 | 38.3万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/290023231/report) |
 | NBA | 待归类 | 8789.5万 | 6.5万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/20824486/report) |
-| Red Bull | 待归类 | 3473.5万 | 32.5万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/476322/report) |
+| Red Bull | 食品饮料与餐饮 | 3473.5万 | 32.5万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/476322/report) |
 | Sephora | 待归类 | 2278.5万 | 1.6万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/23818608/report) |
-| GoPro | 待归类 | 1995.5万 | 2.4万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/28902942/report) |
+| GoPro | 消费电子 | 1995.5万 | 2.4万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/28902942/report) |
 | Spotify | 待归类 | 1468.7万 | 4.7万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/224223453/report) |
-| LEGO | 待归类 | 1416.6万 | 10.3万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/196743444/report) |
+| LEGO | 娱乐与玩具 | 1416.6万 | 10.3万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/196743444/report) |
 | NYX Professional Makeup | 待归类 | 1405.8万 | 6,871 | — | [免费查看报告](https://viewsocial.net/reports/instagram/9460276/report) |
-| Rare Beauty by Selena Gomez | 待归类 | 869.5万 | 13.1万 | 账号以产品种草与上新节奏为核心，配合明星创始人出镜、化妆师妆容拆解、达人试用与联名企划（BÉIS、Warby Parker、Delena）制造话题；同时用 Rare Impact Fund、心理健康日、数字排毒、Latine Heritage Month 等公益与社群内容强化品牌价值观，并以抽奖、促销、套装与渠道独家发售驱动转化。 | [免费查看报告](https://viewsocial.net/reports/instagram/3109786630/report) |
+| Rare Beauty by Selena Gomez | 美妆 | 869.5万 | 13.1万 | 账号以产品种草与上新节奏为核心，配合明星创始人出镜、化妆师妆容拆解、达人试用与联名企划（BÉIS、Warby Parker、Delena）制造话题；同时用 Rare Impact Fund、心理健康日、数字排毒、Latine Heritage Month 等公益与社群内容强化品牌价值观，并以抽奖、促销、套装与渠道独家发售驱动转化。 | [免费查看报告](https://viewsocial.net/reports/instagram/3109786630/report) |
 | e.l.f. Cosmetics | 待归类 | 764.8万 | 1.5万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/207748343/report) |
-| Airbnb | 待归类 | 751.8万 | 1.8万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/639837/report) |
-| Patagonia | 待归类 | 551.9万 | 1.1万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/143939018/report) |
-| Duolingo | 待归类 | 543.3万 | 11.6万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/231373492/report) |
+| Airbnb | 旅行与住宿 | 751.8万 | 1.8万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/639837/report) |
+| Patagonia | 服饰与运动 | 551.9万 | 1.1万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/143939018/report) |
+| Duolingo | 教育 | 543.3万 | 11.6万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/231373492/report) |
 | Barbie | 待归类 | 358.2万 | 3.2万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/24903158/report) |
 | Oakley | 待归类 | 331.6万 | 2.2万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/20161462/report) |
 | Crocs | 待归类 | 330.0万 | 2.8万 | — | [免费查看报告](https://viewsocial.net/reports/tiktok/6708781875098338309/report) |
-| Crocs Shoes | 待归类 | 290.1万 | 4.7万 | 通过明星与网红合作、影视游戏IP联名（如 LEGO、Toy Story、Twilight、Pokémon）、短视频梗内容与互动式文案维持高互动，并配合新品发布与促销节点引导购买。 | [免费查看报告](https://viewsocial.net/reports/instagram/199722566/report) |
+| Crocs Shoes | 服饰与运动 | 290.1万 | 4.7万 | 通过明星与网红合作、影视游戏IP联名（如 LEGO、Toy Story、Twilight、Pokémon）、短视频梗内容与互动式文案维持高互动，并配合新品发布与促销节点引导购买。 | [免费查看报告](https://viewsocial.net/reports/instagram/199722566/report) |
 | Hot Wheels | 待归类 | 288.2万 | 1.5万 | — | [免费查看报告](https://viewsocial.net/reports/instagram/331873142/report) |
 | Shopify | 待归类 | 284.0万 | 4,482 | — | [免费查看报告](https://viewsocial.net/reports/instagram/207642893/report) |
-| Canva | 待归类 | 265.3万 | 2,865 | — | [免费查看报告](https://viewsocial.net/reports/instagram/538713927/report) |
+| Canva | 软件与 AI | 265.3万 | 2,865 | — | [免费查看报告](https://viewsocial.net/reports/instagram/538713927/report) |
 | Prada | 待归类 | 260.0万 | 2.3万 | — | [免费查看报告](https://viewsocial.net/reports/tiktok/6665959995970469893/report) |
 | The Hacker News | 待归类 | 250.2万 | 235 | — | [免费查看报告](https://viewsocial.net/reports/x/209811713/report) |
 | Ben &amp; Jerry's | 待归类 | 201.1万 | 2,397 | — | [免费查看报告](https://viewsocial.net/reports/instagram/2024495/report) |
@@ -42,7 +42,7 @@
 | Wix | 待归类 | 90.6万 | 1,667 | — | [免费查看报告](https://viewsocial.net/reports/instagram/42082859/report) |
 | The Modern House | 待归类 | 90.0万 | 1,812 | — | [免费查看报告](https://viewsocial.net/reports/instagram/208386672/report) |
 | Garden Answer | 待归类 | 72.7万 | 1.7万 | 以第一人称家庭视角记录花园与温室日常，高频展示具体植物品种与养护经验；结合季节节点（春季花事、秋季收获、圣诞周边）与家庭生活片段增强亲近感；通过YouTube视频联动、品牌合作标注与自有网店商品发布实现内容与商业转化。 | [免费查看报告](https://viewsocial.net/reports/instagram/1439350192/report) |
-| Adobe Express | 待归类 | 69.3万 | 3,182 | — | [免费查看报告](https://viewsocial.net/reports/instagram/2131004076/report) |
+| Adobe Express | 软件与 AI | 69.3万 | 3,182 | — | [免费查看报告](https://viewsocial.net/reports/instagram/2131004076/report) |
 | VentureBeat | 待归类 | 68.6万 | 8 | — | [免费查看报告](https://viewsocial.net/reports/x/60642052/report) |
 | HubSpot | 待归类 | 66.5万 | 428 | — | [免费查看报告](https://viewsocial.net/reports/instagram/12180963/report) |
 | Grammarly | 待归类 | 58.9万 | 256 | — | [免费查看报告](https://viewsocial.net/reports/instagram/540212300/report) |

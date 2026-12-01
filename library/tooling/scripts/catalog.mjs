@@ -1,6 +1,9 @@
 import path from 'node:path';
 import {readFileSync} from 'node:fs';
 const industries=JSON.parse(readFileSync(new URL('../data/industries.json',import.meta.url),'utf8'));
+const editorial=JSON.parse(readFileSync(new URL('../data/editorial.json',import.meta.url),'utf8'));
+const identity=a=>a.platform+':'+a.platformAccountId;
+const sectorOf=a=>editorial.sectors.find(g=>g.members.includes(identity(a)));
 const industryOf=a=>industries.find(i=>(a.industries??[]).includes(i.id))??industries.at(-1);
 import {escapeText as esc,reportUrl,renderAll} from './render.mjs';
 const names={instagram:'Instagram',x:'X',youtube:'YouTube',facebook:'Facebook',tiktok:'TikTok',xiaohongshu:'小红书',bilibili:'Bilibili',douyin:'抖音'};
@@ -77,16 +80,29 @@ export function renderCollection(data,catalog){
    if(research)return [zh?'| 品牌 | 行业 | 粉丝 | 每帖均赞 | 为什么看它？ |':'| Brand | Industry | Followers | Avg. likes / post | Why explore it? |','| --- | --- | ---: | ---: | --- |',...rows.map(a=>{
     const fact=lookup.get(a.platform+':'+a.platformAccountId)??a;
     const question=q[a.key]?.[zh?1:0]??a.finding?.[lang]??fact.strategy?.[lang]??'—';
-    return `| ${esc(a.name)} | ${esc(industryOf(fact)[lang])} | ${number(fact.followers,zh)} | ${number(fact.averageLikes,zh)} | ${esc(question)} → ${mdlink(report,reportUrl(a,lang))} |`;
+    return `| ${esc(a.name)} | ${esc((sectorOf(fact)??industryOf(fact))[lang])} | ${number(fact.followers,zh)} | ${number(fact.averageLikes,zh)} | ${esc(question)} → ${mdlink(report,reportUrl(a,lang))} |`;
    })].join('\n');
    const heads=zh?['账号','行业','粉丝','每帖均赞',research?'为什么看它？':'内容打法','深入查看']:['Account','Industry','Followers','Avg. likes / post',research?'Why explore this brand?':'Content approach','Explore'];
    return [`| ${heads.join(' | ')} |`,'| --- | --- | ---: | ---: | --- | --- |',...rows.map(a=>{
     const fact=lookup.get(a.platform+':'+a.platformAccountId)??a;
     const text=research?(q[a.key]?.[zh?1:0]??a.finding?.[lang]??fact.strategy?.[lang]):fact.strategy?.[lang];
     const description=text?esc(text):'—';
-    return `| ${esc(a.name)} | ${esc(industryOf(fact)[lang])} | ${number(fact.followers,zh)} | ${number(fact.averageLikes,zh)} | ${description} | ${mdlink(report,reportUrl(a,lang))} |`;
+    return `| ${esc(a.name)} | ${esc((sectorOf(fact)??industryOf(fact))[lang])} | ${number(fact.followers,zh)} | ${number(fact.averageLikes,zh)} | ${description} | ${mdlink(report,reportUrl(a,lang))} |`;
    })].join('\n');
   };
+  const featured=browseAccounts(data.accounts,c.accounts);
+  const curatedLinks=(groups,folder)=>groups.map(g=>mdlink(g[lang],`industries/${folder}/${g.key}${suffix}.md`)).join(' · ');
+  for(const [groups,folder] of [[editorial.sectors,'selected'],[editorial.playbooks,'playbooks']]){
+   for(const g of groups){
+    const rows=featured.filter(a=>g.members.includes(identity(a)));
+    if(!rows.length)continue;
+    files.set(`industries/${folder}/${g.key}${suffix}.md`,[
+     `# ${g[lang]} — ${zh?'品牌社媒营销案例':'Brand Social Media Marketing Examples'}`,
+     mdlink(zh?'返回精选品牌':'Back to featured brands',`../../${home}`),
+     g.description[lang]||'',table(rows,true)
+    ].filter(Boolean).join('\n\n')+'\n');
+   }
+  }
   const intro=zh?`Duolingo、Ryanair 等品牌如何拿下万赞？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 ${c.accounts.length.toLocaleString('en')} 个社媒账号，覆盖 ${plats.length} 个平台，更新于 ${c.observedAt.slice(0,10)}。`:`How do brands like Duolingo and Ryanair earn tens of thousands of likes? Explore their content strategies, breakout posts, and engagement tactics to find ideas for your own marketing. ${c.accounts.length.toLocaleString('en')} social accounts across ${plats.length} platforms, updated ${c.observedAt.slice(0,10)}.`;
   const industryGroups=industries.map(i=>({...i,rows:sorted.filter(a=>industryOf(a).id===i.id)})).filter(i=>i.rows.length).sort((a,b)=>a.key==='unclassified'?1:b.key==='unclassified'?-1:b.rows.length-a.rows.length);
   const industryLinks=industryGroups.map(i=>`${mdlink(i[lang],`industries/${i.key}${suffix}.md`)} (${i.rows.length})`).join(' · ');
@@ -102,8 +118,10 @@ export function renderCollection(data,catalog){
    zh?'# 品牌如何做社媒营销':'# How Brands Do Social Media Marketing',
    zh?'[English](README.md) · **简体中文**':'**English** · [简体中文](README.zh-CN.md)',intro,
    zh?'**[免费查看品牌营销报告](https://viewsocial.net/reports?utm_source=github&utm_medium=readme)** · [爆款帖子与选题](https://viewsocial.net/posts) · [内容策略拆解](https://viewsocial.net/reports/x/3181020308/report) · [品牌营销报告](https://viewsocial.net/reports)':'**[Explore free brand marketing reports](https://viewsocial.net/en/reports?utm_source=github&utm_medium=readme)** · [Breakout posts & content ideas](https://viewsocial.net/en/posts) · [Content strategy breakdown](https://viewsocial.net/en/reports/x/3181020308/report) · [Brand marketing reports](https://viewsocial.net/en/reports)',
-   `## ${zh?'按行业看营销案例':'Explore marketing examples by industry'}`,industryLinks,
+   `**${zh?'按行业看精选':'Featured industries'}**：${curatedLinks(editorial.sectors,'selected')}`,
+   `**${zh?'按内容打法看':'Explore content tactics'}**：${curatedLinks(editorial.playbooks,'playbooks')}`,
    `## ${browseAccounts(data.accounts,c.accounts).length} ${zh?'个值得拆解的品牌':'brands worth a closer look'}`,table(browseAccounts(data.accounts,c.accounts),true),
+   '<details>\n<summary>'+(zh?'浏览全部账号的行业目录':'Browse all accounts by industry')+'</summary>\n\n'+industryLinks+'\n\n</details>',
    `## ${zh?'按粉丝规模浏览 30 个账号':'30 accounts to explore by audience size'}`,table(sorted.slice(0,30)),
    `## ${zh?'粉丝不到 10 万，也值得研究的账号':'Accounts under 100K followers to investigate'}`,
    ...['instagram','x','tiktok'].filter(p=>plats.includes(p)).flatMap(p=>{const rows=sorted.filter(a=>a.platform===p&&a.followers!==null&&a.followers<100000&&a.postCount>=30&&a.averageLikes!==null).sort((a,b)=>b.averageLikes-a.averageLikes).slice(0,5);return rows.length?[`### ${names[p]}`,table(rows)]:[];}),

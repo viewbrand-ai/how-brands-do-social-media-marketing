@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "basis": "Editorial groupings of featured public accounts, based on snapshot.json source posts and catalog.json saved strategy analyses; does not change source industry tags.",
+  "sectors": [
+    {
+      "key": "food-drink",
+      "zh-CN": "食品饮料与餐饮",
+      "en": "Food & drink",
+      "members": [
+        "x:59553554",
+        "instagram:476322",
+        "instagram:270387220",
+        "tiktok:6646487634225135622",
+        "instagram:266689531",
+        "instagram:26000969",
+        "tiktok:6717391402571039749",
+        "x:921836597569503233"
+      ],
+      "description": {
+        "zh-CN": "",
+        "en": ""
+      }
+    },
+    {
+      "key": "fashion",
+      "zh-CN": "服饰与运动",
+      "en": "Fashion & sportswear",
+      "members": [
+        "tiktok:208464585232822272",
+        "instagram:143939018",
+        "instagram:199722566",
+        "tiktok:6536068161471517696",
+        "instagram:193154362"
+      ],
+      "description": {
+        "zh-CN": "",
+        "en": ""
+      }
+    },
+    {
+      "key": "electronics",
+      "zh-CN": "消费电子",
+      "en": "Consumer electronics",
+      "members": [
+        "instagram:28902942",
+        "instagram:5821462185",
+        "instagram:43813467012",
+        "instagram:307988454",
+        "instagram:3434487056"
+      ],
+      "description": {
+        "zh-CN": "",
+        "en": ""
+      }
+    },
+    {
+      "key": "software",
+      "zh-CN": "软件与 AI",
+      "en": "Software & AI",
+      "members": [
+        "x:3181020308",
+        "instagram:538713927",
+        "instagram:2131004076",
+        "x:1353836358901501952"
+      ],
+      "description": {
+        "zh-CN": "",
+        "en": ""
+      }
+    },
+    {
+      "key": "beauty",
+      "zh-CN": "美妆",
+      "en": "Beauty",
+      "members": [
+        "instagram:3109786630"
+      ],
+      "description": {
+        "zh-CN": "",
+        "en": ""
+      }
+    },
+    {
+      "key": "automotive",
+      "zh-CN": "汽车",
+      "en": "Automotive",
+      "members": [
+        "instagram:462752227"
+      ],
+      "description": {
+        "zh-CN": "",
+        "en": ""
+      }
+    },
+    {
+      "key": "travel",
+      "zh-CN": "旅行与住宿",
+      "en": "Travel & hospitality",
+      "members": [
+        "tiktok:6749056172269421573",
+        "instagram:639837"
+      ],
+      "description": {
+        "zh-CN": "",
+        "en": ""
+      }
+    },
+    {
+      "key": "entertainment",
+      "zh-CN": "娱乐与玩具",
+      "en": "Entertainment & toys",
+      "members": [
+        "x:16573941",
+        "x:17230018",
+        "instagram:196743444"
+      ],
+      "description": {
+        "zh-CN": "",
+        "en": ""
+      }
+    },
+    {
+      "key": "education",
+      "zh-CN": "教育",
+      "en": "Education",
+      "members": [
+        "instagram:231373492"
+      ],
+      "description": {
+        "zh-CN": "",
+        "en": ""
+      }
+    }
+  ],
+  "playbooks": [
+    {
+      "key": "community",
+      "zh-CN": "用户投稿",
+      "en": "Community content",
+      "members": [
+        "instagram:28902942",
+        "instagram:5821462185",
+        "instagram:462752227",
+        "instagram:307988454"
+      ],
+      "description": {
+        "zh-CN": "用户拍的作品，怎样成为品牌持续更新的内容来源？",
+        "en": "How does customer work become a recurring source of brand content?"
+      }
+    },
+    {
+      "key": "humor",
+      "zh-CN": "热点与玩梗",
+      "en": "Humor & trends",
+      "members": [
+        "instagram:231373492",
+        "tiktok:6749056172269421573",
+        "x:59553554",
+        "instagram:270387220",
+        "x:921836597569503233",
+        "tiktok:6717391402571039749"
+      ],
+      "description": {
+        "zh-CN": "产品卖点之外，怎样用角色、幽默和日常话题让品牌更有辨识度？",
+        "en": "How do characters, humor, and everyday topics give a brand a recognizable voice?"
+      }
+    },
+    {
+      "key": "collaborations",
+      "zh-CN": "明星与 IP 联名",
+      "en": "Stars & IP collaborations",
+      "members": [
+        "instagram:193154362",
+        "instagram:199722566",
+        "instagram:266689531",
+        "instagram:3109786630",
+        "tiktok:6536068161471517696"
+      ],
+      "description": {
+        "zh-CN": "一次合作怎样拆出多条内容，让人物与 IP 进入产品故事？",
+        "en": "How does a collaboration become multiple posts connecting people and IP to the product?"
+      }
+    },
+    {
+      "key": "education",
+      "zh-CN": "产品演示与教程",
+      "en": "Demos & tutorials",
+      "members": [
+        "instagram:2131004076",
+        "instagram:538713927",
+        "x:3181020308",
+        "instagram:43813467012",
+        "instagram:3434487056",
+        "instagram:307988454"
+      ],
+      "description": {
+        "zh-CN": "先展示能做出的效果，再解释怎么做：产品功能怎样变成有用内容？",
+        "en": "Show the result, then the steps: how do product features become useful content?"
+      }
+    },
+    {
+      "key": "stories",
+      "zh-CN": "人物与场景故事",
+      "en": "People & stories",
+      "members": [
+        "tiktok:208464585232822272",
+        "instagram:143939018",
+        "instagram:476322",
+        "instagram:639837"
+      ],
+      "description": {
+        "zh-CN": "运动员、用户和目的地，怎样让产品有值得继续看的故事？",
+        "en": "How do athletes, users, and destinations give a product a story worth following?"
+      }
+    },
+    {
+      "key": "launches",
+      "zh-CN": "上新与活动",
+      "en": "Launches & events",
+      "members": [
+        "x:16573941",
+        "x:3181020308",
+        "instagram:26000969",
+        "tiktok:6717391402571039749",
+        "tiktok:6646487634225135622",
+        "instagram:43813467012"
+      ],
+      "description": {
+        "zh-CN": "预热、发布、后续内容怎样衔接，让一次上新有多个选题？",
+        "en": "How do teasers, launches, and follow-ups turn one release into multiple content ideas?"
+      }
+    }
+  ]
+}
