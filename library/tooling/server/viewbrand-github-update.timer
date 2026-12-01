@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily ViewBrand GitHub directory refresh at 06:30 Asia/Shanghai
+
+[Timer]
+OnCalendar=*-*-* 06:30:00 Asia/Shanghai
+Persistent=true
+AccuracySec=1min
+Unit=viewbrand-github-update.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export GIT_TERMINAL_PROMPT=0
+export GIT_SSH_COMMAND='ssh -i /srv/github-playbooks/credentials/github_ed25519 -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=/srv/github-playbooks/credentials/known_hosts -o BatchMode=yes -o ConnectTimeout=15'
+cd /srv/github-playbooks/repository
+exec 9>/srv/github-playbooks/update.lock
+flock -n 9 || { echo 'Another update is running; skipped.'; exit 0; }
+test "$(git remote get-url origin)" = 'git@github.com:viewbrand-ai/how-brands-do-social-media-marketing.git'
+test "$(git branch --show-current)" = main
+if test -n "$(git status --porcelain)"; then
+ echo 'Working tree needs review; update stopped.' >&2
+ exit 1
+fi
+git pull --ff-only origin main
+node library/tooling/scripts/refresh.mjs
+node library/tooling/scripts/update.mjs --check
+node library/tooling/scripts/verify-publication.mjs
+git add -- README.md README.zh-CN.md library/industries library/languages library/tooling/data/catalog.json
+if git diff --cached --quiet; then
+ echo 'No public data changes; no commit.'
+ exit 0
+fi
+git -c user.name='ViewBrand data updater' -c user.email='viewbrand-ai@users.noreply.github.com' commit -m "data: refresh public accounts $(date -u +%F)"
+git push origin HEAD:main
+printf 'Published commit: '
+git rev-parse HEAD
