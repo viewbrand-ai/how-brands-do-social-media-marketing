@@ -5,6 +5,19 @@ const industryOf=a=>industries.find(i=>(a.industries??[]).includes(i.id))??indus
 import {escapeText as esc,reportUrl,renderAll} from './render.mjs';
 const names={instagram:'Instagram',x:'X',youtube:'YouTube',facebook:'Facebook',tiktok:'TikTok',xiaohongshu:'小红书',bilibili:'Bilibili',douyin:'抖音'};
 const q={
+ 'instagram-5821462185':["Sell the camera through the people using it: how does Apple turn creator work and behind-the-scenes stories into iPhone content?", "不先讲相机参数：Apple 怎样用创作者作品和拍摄幕后，让人看见 iPhone 能拍什么？"],
+ 'instagram-462752227':["From owner photos to custom paint: how does Porsche make the same car feel personal?", "同一款车，怎么一直有新故事？Porsche 把车主投稿、摄影作品和定制车色串成内容。"],
+ 'instagram-3109786630':["Beyond a famous founder: how does Rare Beauty connect makeup tutorials, creator trials, and mental health?", "明星创始人之外，Rare Beauty 怎样把妆容教程、达人试用和心理健康议题放进同一个品牌故事？"],
+ 'instagram-43813467012':["How does Nothing make transparent hardware and Glyph lights recognizable in a short feature demo?", "手机都长得差不多？Nothing 怎样把透明机身和 Glyph 灯效，拍成一眼能认出的产品内容？"],
+ 'instagram-307988454':["The shot first, the gear second: how does DJI connect spectacular user footage with tips and behind-the-scenes clips?", "先被画面震住，再想知道怎么拍：DJI 怎样把用户大片、运镜教程和幕后连起来？"],
+ 'instagram-3434487056':["What can I shoot with it? Insta360 answers with creator footage, then connects the inspiration to product offers.", "买了到底能拍什么？Insta360 用创作者实拍展示玩法，再把兴趣接到新品与促销。"],
+ 'instagram-199722566':["How many stories can one clog tell? Crocs brings LEGO, Toy Story, and Pokémon into its product launches.", "一双洞洞鞋能玩多少 IP？Crocs 怎样把 LEGO、玩具总动员和宝可梦联名变成上新话题？"],
+ 'instagram-266689531':["Dunk it, debate it, remix it: how does OREO turn cookie habits and limited flavors into conversations?", "饼干也能天天有话聊？OREO 把蘸奶习惯、口味站队和限量联名做成互动话题。"],
+ 'instagram-26000969':["From memes to free-drink codes: how does Dunkin’ connect playful posts with app offers and store visits?", "梗图之后，给你一个到店理由：Dunkin’ 怎样把联名周边、免费饮品码和 App 活动串起来？"],
+ 'tiktok-6536068161471517696':["Before the clothing drop, meet the athlete: how does Gymshark pair fitness creators’ motivational edits with new collections?", "先让你想练，再让你看装备：Gymshark 怎样把健身创作者的励志剪辑接到联名上新？"],
+ 'tiktok-6717391402571039749':["More than a new drink: how does Starbucks build posts around relatable moments, seasonal cups, and member previews?", "不只发一杯新品：Starbucks 怎样用日常梗、节日杯和会员抢先购，让上新有话题可聊？"],
+ 'instagram-193154362':["One ambassador, many posts: how does Calvin Klein extend celebrity shoots with styling, backstage moments, and seasonal edits?", "代言人大片发完就结束了？Calvin Klein 怎样继续拆出造型、幕后和季节专题？"],
+
  'tiktok-6749056172269421573':['How does Ryanair turn baggage fees and cramped seats into running jokes?','行李费、腿部空间都能被吐槽：Ryanair 怎么把这些变成自己的梗？'],
  'x-59553554':['How does Wendy’s weave product offers into memes, games, and live streams?','卖汉堡之外，Wendy’s 为什么还做游戏、直播和满屏的梗？'],
  'x-921836597569503233':['How does canned water become horror comedy and limited-edition merch?','卖的是水，为什么 Liquid Death 却在拍恐怖喜剧、卖联名周边？'],
@@ -47,10 +60,10 @@ export function validateCatalog(c){
  return c;
 }
 export function browseAccounts(cases,catalog){
- const existing=new Map(cases.map(a=>[a.key,a]));
+ const featuredAdditions=["instagram-5821462185", "instagram-462752227", "instagram-3109786630", "instagram-43813467012", "instagram-307988454", "instagram-3434487056", "instagram-199722566", "instagram-266689531", "instagram-26000969", "tiktok-6536068161471517696", "tiktok-6717391402571039749", "instagram-193154362"];
  const extra=['tiktok-6749056172269421573','x-59553554','x-921836597569503233','tiktok-208464585232822272','x-16573941','x-17230018','instagram-270387220','tiktok-6646487634225135622'];
- const additions=extra.map(k=>catalog.find(a=>a.key===k)).filter(Boolean);
- const front=['instagram-duolingo',extra[0],extra[1],extra[3],'instagram-gopro','instagram-lego','instagram-redbull',...extra.slice(4),'x-figma','instagram-patagonia','instagram-canva','instagram-adobeexpress','instagram-airbnb','x-anthropicai',extra[2]];
+ const additions=[...extra,...featuredAdditions].map(k=>catalog.find(a=>a.key===k)).filter(Boolean);
+ const front=['instagram-duolingo',extra[0],extra[1],extra[3],'instagram-gopro','instagram-lego','instagram-redbull',...extra.slice(4),'x-figma','instagram-patagonia','instagram-canva','instagram-adobeexpress','instagram-airbnb','x-anthropicai',...featuredAdditions,extra[2]];
  const all=[...cases,...additions],byKey=new Map(all.map(a=>[a.key,a]));
  return front.map(k=>byKey.get(k)).filter(Boolean);
 }
@@ -59,7 +72,7 @@ export function renderCollection(data,catalog){
  const lookup=new Map(c.accounts.map(a=>[a.platform+':'+a.platformAccountId,a]));
  const sorted=[...c.accounts].sort((a,b)=>(b.followers??-1)-(a.followers??-1)||a.key.localeCompare(b.key));
  for(const lang of ['en','zh-CN']){
-  const zh=lang==='zh-CN',suffix=zh?'.zh-CN':'',home=`README${suffix}.md`,report=zh?'完整报告':'Full report';
+  const zh=lang==='zh-CN',suffix=zh?'.zh-CN':'',home=`README${suffix}.md`,report=zh?'免费查看报告':'View free report';
   const table=(rows,research=false)=>{
    if(research)return [zh?'| 品牌 | 行业 | 粉丝 | 每帖均赞 | 为什么看它？ |':'| Brand | Industry | Followers | Avg. likes / post | Why explore it? |','| --- | --- | ---: | ---: | --- |',...rows.map(a=>{
     const fact=lookup.get(a.platform+':'+a.platformAccountId)??a;
@@ -74,7 +87,7 @@ export function renderCollection(data,catalog){
     return `| ${esc(a.name)} | ${esc(industryOf(fact)[lang])} | ${number(fact.followers,zh)} | ${number(fact.averageLikes,zh)} | ${description} | ${mdlink(report,reportUrl(a,lang))} |`;
    })].join('\n');
   };
-  const intro=zh?`拆解 Duolingo、Ryanair 等品牌的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 ${c.accounts.length.toLocaleString('en')} 个社媒账号，覆盖 ${plats.length} 个平台，更新于 ${c.observedAt.slice(0,10)}。`:`Explore the content strategies, breakout posts, and audience engagement tactics of brands like Duolingo and Ryanair. Turn standout campaigns into ideas for your own marketing. ${c.accounts.length.toLocaleString('en')} social accounts across ${plats.length} platforms, updated ${c.observedAt.slice(0,10)}.`;
+  const intro=zh?`Duolingo、Ryanair 等品牌如何拿下万赞？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 ${c.accounts.length.toLocaleString('en')} 个社媒账号，覆盖 ${plats.length} 个平台，更新于 ${c.observedAt.slice(0,10)}。`:`How do brands like Duolingo and Ryanair earn tens of thousands of likes? Explore their content strategies, breakout posts, and engagement tactics to find ideas for your own marketing. ${c.accounts.length.toLocaleString('en')} social accounts across ${plats.length} platforms, updated ${c.observedAt.slice(0,10)}.`;
   const industryGroups=industries.map(i=>({...i,rows:sorted.filter(a=>industryOf(a).id===i.id)})).filter(i=>i.rows.length).sort((a,b)=>a.key==='unclassified'?1:b.key==='unclassified'?-1:b.rows.length-a.rows.length);
   const industryLinks=industryGroups.map(i=>`${mdlink(i[lang],`industries/${i.key}${suffix}.md`)} (${i.rows.length})`).join(' · ');
   const platformLinks=plats.map(p=>mdlink(`${names[p]??p} (${c.accounts.filter(a=>a.platform===p).length})`,`platforms/${p}${suffix}.md`)).join(' · ');
@@ -88,7 +101,7 @@ export function renderCollection(data,catalog){
   files.set(home,[
    zh?'# 品牌如何做社媒营销':'# How Brands Do Social Media Marketing',
    zh?'[English](README.md) · **简体中文**':'**English** · [简体中文](README.zh-CN.md)',intro,
-   zh?'**[访问官网](https://viewsocial.net/?utm_source=github&utm_medium=readme)** · [爆款帖子与选题](https://viewsocial.net/posts) · [内容策略拆解](https://viewsocial.net/reports/x/3181020308/report) · [品牌营销报告](https://viewsocial.net/reports)':'**[Visit the website](https://viewsocial.net/en?utm_source=github&utm_medium=readme)** · [Breakout posts & content ideas](https://viewsocial.net/en/posts) · [Content strategy breakdown](https://viewsocial.net/en/reports/x/3181020308/report) · [Brand marketing reports](https://viewsocial.net/en/reports)',
+   zh?'**[免费查看品牌营销报告](https://viewsocial.net/reports?utm_source=github&utm_medium=readme)** · [爆款帖子与选题](https://viewsocial.net/posts) · [内容策略拆解](https://viewsocial.net/reports/x/3181020308/report) · [品牌营销报告](https://viewsocial.net/reports)':'**[Explore free brand marketing reports](https://viewsocial.net/en/reports?utm_source=github&utm_medium=readme)** · [Breakout posts & content ideas](https://viewsocial.net/en/posts) · [Content strategy breakdown](https://viewsocial.net/en/reports/x/3181020308/report) · [Brand marketing reports](https://viewsocial.net/en/reports)',
    `## ${zh?'按行业看营销案例':'Explore marketing examples by industry'}`,industryLinks,
    `## ${browseAccounts(data.accounts,c.accounts).length} ${zh?'个值得拆解的品牌':'brands worth a closer look'}`,table(browseAccounts(data.accounts,c.accounts),true),
    `## ${zh?'按粉丝规模浏览 30 个账号':'30 accounts to explore by audience size'}`,table(sorted.slice(0,30)),
