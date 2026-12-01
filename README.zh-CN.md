@@ -1,16 +1,12 @@
 # 品牌如何做社媒营销
 
-**同行在发什么，哪些做法值得你学？**
-
 [English](README.md) · **简体中文**
 
-758 个公开社媒账号，6 个平台。查看品牌的粉丝规模、已收录帖表现与内容策略，找到值得继续拆解的同行和做法。
+拆解 Duolingo、Ryanair 等品牌的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 758 个社媒账号，覆盖 6 个平台，更新于 2026-12-01。
 
-**[访问官网](https://viewsocial.net/?utm_source=github&utm_medium=readme)** · [找同行账号](https://viewsocial.net/reports) · [搜帖子找选题](https://viewsocial.net/posts) · [查看内容主题与表现分析](https://viewsocial.net/reports/x/3181020308/report)
+**[访问官网](https://viewsocial.net/?utm_source=github&utm_medium=readme)** · [爆款帖子与选题](https://viewsocial.net/posts) · [内容策略拆解](https://viewsocial.net/reports/x/3181020308/report) · [品牌营销报告](https://viewsocial.net/reports)
 
-目录数据日期：2026-12-01 · 逐帖核对的案例：2026-11-30
-
-## 按行业找同行
+## 按行业看营销案例
 
 [制造业](library/industries/c.zh-CN.md) (283) · [媒体与内容](library/industries/j.zh-CN.md) (171) · [科技与软件](library/industries/k.zh-CN.md) (64) · [住宿与餐饮](library/industries/i.zh-CN.md) (47) · [零售与电商](library/industries/g.zh-CN.md) (35) · [体育与娱乐](library/industries/s.zh-CN.md) (13) · [交通运输](library/industries/h.zh-CN.md) (9) · [房地产](library/industries/m.zh-CN.md) (6) · [建筑](library/industries/f.zh-CN.md) (5) · [教育](library/industries/q.zh-CN.md) (5) · [农林渔业](library/industries/a.zh-CN.md) (4) · [金融与保险](library/industries/l.zh-CN.md) (3) · [公共机构](library/industries/p.zh-CN.md) (2) · [企业与生活服务](library/industries/o.zh-CN.md) (1) · [医疗健康](library/industries/r.zh-CN.md) (1) · [其他服务](library/industries/t.zh-CN.md) (1) · [待归类](library/industries/unclassified.zh-CN.md) (108)
 

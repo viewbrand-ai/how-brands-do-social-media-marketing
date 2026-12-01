@@ -74,7 +74,7 @@ export function renderCollection(data,catalog){
     return `| ${esc(a.name)} | ${esc(industryOf(fact)[lang])} | ${number(fact.followers,zh)} | ${number(fact.averageLikes,zh)} | ${description} | ${mdlink(report,reportUrl(a,lang))} |`;
    })].join('\n');
   };
-  const intro=zh?`${c.accounts.length.toLocaleString('en')} 个公开社媒账号，${plats.length} 个平台。查看品牌的粉丝规模、已收录帖表现与内容策略，找到值得继续拆解的同行和做法。`:`${c.accounts.length.toLocaleString('en')} public social accounts across ${plats.length} platforms. Compare audience size, saved-post performance, and content strategies to find brands and approaches worth studying.`;
+  const intro=zh?`拆解 Duolingo、Ryanair 等品牌的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 ${c.accounts.length.toLocaleString('en')} 个社媒账号，覆盖 ${plats.length} 个平台，更新于 ${c.observedAt.slice(0,10)}。`:`Explore the content strategies, breakout posts, and audience engagement tactics of brands like Duolingo and Ryanair. Turn standout campaigns into ideas for your own marketing. ${c.accounts.length.toLocaleString('en')} social accounts across ${plats.length} platforms, updated ${c.observedAt.slice(0,10)}.`;
   const industryGroups=industries.map(i=>({...i,rows:sorted.filter(a=>industryOf(a).id===i.id)})).filter(i=>i.rows.length).sort((a,b)=>a.key==='unclassified'?1:b.key==='unclassified'?-1:b.rows.length-a.rows.length);
   const industryLinks=industryGroups.map(i=>`${mdlink(i[lang],`industries/${i.key}${suffix}.md`)} (${i.rows.length})`).join(' · ');
   const platformLinks=plats.map(p=>mdlink(`${names[p]??p} (${c.accounts.filter(a=>a.platform===p).length})`,`platforms/${p}${suffix}.md`)).join(' · ');
@@ -87,11 +87,9 @@ export function renderCollection(data,catalog){
   const method=zh?'均赞按各账号已收录且有点赞数据的帖子计算，采集时期与帖子数量因账号而异。粉丝规模排序用于浏览；不同平台的表现请分别查看。报告策略摘要来自已保存分析，缺少摘要时显示 —。':'Average likes use saved posts with known like counts. Collection periods and post counts differ by account. Audience-size ordering is a browsing aid; compare performance within each platform. Strategy summaries come from saved analyses; missing summaries appear as —.';
   files.set(home,[
    zh?'# 品牌如何做社媒营销':'# How Brands Do Social Media Marketing',
-   zh?'**同行在发什么，哪些做法值得你学？**':'**What are brands posting—and what can you learn from them?**',
    zh?'[English](README.md) · **简体中文**':'**English** · [简体中文](README.zh-CN.md)',intro,
-   zh?'**[访问官网](https://viewsocial.net/?utm_source=github&utm_medium=readme)** · [找同行账号](https://viewsocial.net/reports) · [搜帖子找选题](https://viewsocial.net/posts) · [查看内容主题与表现分析](https://viewsocial.net/reports/x/3181020308/report)':'**[Visit the website](https://viewsocial.net/en?utm_source=github&utm_medium=readme)** · [Find brand accounts](https://viewsocial.net/en/reports) · [Search posts for ideas](https://viewsocial.net/en/posts) · [Explore themes and performance](https://viewsocial.net/en/reports/x/3181020308/report)',
-   `${zh?'目录数据日期':'Directory checked'}：${c.observedAt.slice(0,10)} · ${zh?'逐帖核对的案例':'Source-reviewed case studies'}：${data.reviewedOn}`,
-   `## ${zh?'按行业找同行':'Find brands in your industry'}`,industryLinks,
+   zh?'**[访问官网](https://viewsocial.net/?utm_source=github&utm_medium=readme)** · [爆款帖子与选题](https://viewsocial.net/posts) · [内容策略拆解](https://viewsocial.net/reports/x/3181020308/report) · [品牌营销报告](https://viewsocial.net/reports)':'**[Visit the website](https://viewsocial.net/en?utm_source=github&utm_medium=readme)** · [Breakout posts & content ideas](https://viewsocial.net/en/posts) · [Content strategy breakdown](https://viewsocial.net/en/reports/x/3181020308/report) · [Brand marketing reports](https://viewsocial.net/en/reports)',
+   `## ${zh?'按行业看营销案例':'Explore marketing examples by industry'}`,industryLinks,
    `## ${zh?'30 个值得拆解的品牌':'30 brands worth a closer look'}`,table(browseAccounts(data.accounts,c.accounts),true),
    `## ${zh?'按粉丝规模浏览 30 个账号':'30 accounts to explore by audience size'}`,table(sorted.slice(0,30)),
    `## ${zh?'粉丝不到 10 万，也值得研究的账号':'Accounts under 100K followers to investigate'}`,

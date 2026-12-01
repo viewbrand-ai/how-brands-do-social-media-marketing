@@ -1,16 +1,12 @@
 # How Brands Do Social Media Marketing
 
-**What are brands posting—and what can you learn from them?**
-
 **English** · [简体中文](README.zh-CN.md)
 
-758 public social accounts across 6 platforms. Compare audience size, saved-post performance, and content strategies to find brands and approaches worth studying.
+Explore the content strategies, breakout posts, and audience engagement tactics of brands like Duolingo and Ryanair. Turn standout campaigns into ideas for your own marketing. 758 social accounts across 6 platforms, updated 2026-12-01.
 
-**[Visit the website](https://viewsocial.net/en?utm_source=github&utm_medium=readme)** · [Find brand accounts](https://viewsocial.net/en/reports) · [Search posts for ideas](https://viewsocial.net/en/posts) · [Explore themes and performance](https://viewsocial.net/en/reports/x/3181020308/report)
+**[Visit the website](https://viewsocial.net/en?utm_source=github&utm_medium=readme)** · [Breakout posts & content ideas](https://viewsocial.net/en/posts) · [Content strategy breakdown](https://viewsocial.net/en/reports/x/3181020308/report) · [Brand marketing reports](https://viewsocial.net/en/reports)
 
-Directory checked：2026-12-01 · Source-reviewed case studies：2026-11-30
-
-## Find brands in your industry
+## Explore marketing examples by industry
 
 [Manufacturing](library/industries/c.md) (283) · [Media &amp; publishing](library/industries/j.md) (171) · [Technology &amp; software](library/industries/k.md) (64) · [Hospitality &amp; dining](library/industries/i.md) (47) · [Retail &amp; ecommerce](library/industries/g.md) (35) · [Sports &amp; entertainment](library/industries/s.md) (13) · [Transportation](library/industries/h.md) (9) · [Real estate](library/industries/m.md) (6) · [Construction](library/industries/f.md) (5) · [Education](library/industries/q.md) (5) · [Agriculture](library/industries/a.md) (4) · [Finance &amp; insurance](library/industries/l.md) (3) · [Public institutions](library/industries/p.md) (2) · [Business &amp; consumer services](library/industries/o.md) (1) · [Health &amp; care](library/industries/r.md) (1) · [Other services](library/industries/t.md) (1) · [Not yet classified](library/industries/unclassified.md) (108)
 
