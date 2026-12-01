@@ -4,7 +4,7 @@
 
 283 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | ZARA | Manufacturing | 61.6M | 21.3K | Continuously publish new collections and seasonal themes (The New, THE ITEM, ZW, TRF, SRPLS, STUDIO, etc.) through high-frequency visual content, reinforcing a fashion-editorial feel via model and photographer credits; intersperse collaborations, brand initiatives (Pre-Owned sustainability, Into the Process craftsmanship storytelling), and holiday/occasion features, guiding followers to sub-accounts and website conversion. | [Full report](https://viewsocial.net/en/reports/instagram/602725764/report) |
 | CHANEL | Manufacturing | 59M | 30K | Continuously output serialized visual content: runway shows and craftsmanship interpretations around ready-to-wear collections (Spring Summer 2027, Cruise, COCO NEIGE), ingredient and creation stories around fragrance and beauty (N°5, COCO MADEMOISELLE, BLEU, 31 LE ROUGE), and holiday gifting scenarios around watches and jewelry (J12, COCO CRUSH, COLLECTION N°5); at the same time, build brand cultural capital through cultural patronage content such as the CHANEL Next Prize, Culture Fund, Paris Opera, and film academy collaborations, and boost engagement with celebrity appearances and behind-the-scenes footage. | [Full report](https://viewsocial.net/en/reports/instagram/695995017/report) |

@@ -4,7 +4,7 @@
 
 108 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Real Madrid C.F. | Not yet classified | 182.4M | 382.7K | — | [Full report](https://viewsocial.net/en/reports/instagram/290023231/report) |
 | NBA | Not yet classified | 87.9M | 64.6K | — | [Full report](https://viewsocial.net/en/reports/instagram/20824486/report) |

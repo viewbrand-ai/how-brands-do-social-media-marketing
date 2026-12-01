@@ -4,7 +4,7 @@
 
 465 public accounts, ordered by audience size.
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Real Madrid C.F. | Not yet classified | 182.4M | 382.7K | — | [Full report](https://viewsocial.net/en/reports/instagram/290023231/report) |
 | FC Barcelona | Sports &amp; entertainment | 149.4M | 612.5K | Centered on the matchday rhythm: pre-match lineup and atmosphere build-up, in-match goal and score flash updates, post-match highlights and player recognition; interspersed with player birthdays, contract renewals, youth academy debuts, legends tributes, and charity content to reinforce club identity; expands brand and younger audiences through collaborations with Spotify, Amiri, Google Gemini, and cross-over content with musicians. | [Full report](https://viewsocial.net/en/reports/instagram/260375673/report) |

@@ -4,7 +4,7 @@
 
 6 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Pentagram | Real estate | 1.1M | 2.9K | Uses long-form project case studies and behind-the-scenes processes as the main content, highlighting partner and team credits, design methods, and production details; intersperses lectures, workshops, exhibitions, and award news to reinforce professional authority and community connection; also promotes its own Osh Gallery exhibitions and Pentagram Paper publications, forming a communication structure in which work display, thought output, and offline events drive traffic to one another. | [Full report](https://viewsocial.net/en/reports/instagram/55663052/report) |
 | Sotheby's International Realty | Real estate | 589.8K | 1.4K | With "daily featured luxury property" as the core content rhythm, paired with local affiliate brokers and specific property attributions for lead generation; interspersing content such as the brand's 50th anniversary, global networking events, and art and publishing collaborations to strengthen brand equity; guiding interaction and conversion through comment keywords, links and open houses. | [Full report](https://viewsocial.net/en/reports/instagram/374048382/report) |

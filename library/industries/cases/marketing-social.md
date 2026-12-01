@@ -8,7 +8,7 @@ Research, practical education, and industry commentary.
 
 Examples reviewed: 2026-11-30
 
-| Brand | Industry | Followers | Avg. likes / saved post | Why explore it? |
+| Brand | Industry | Followers | Avg. likes / post | Why explore it? |
 | --- | --- | ---: | ---: | --- |
 | Buffer | Technology &amp; software | 913.4K | 26 | How does one research study become multiple useful feed posts? → [Full report](https://viewsocial.net/en/reports/x/197962366/report) |
 | Later | Not yet classified | 498K | 254.1 | How are creator partnerships turned into weekly editorial roundups? → [Full report](https://viewsocial.net/en/reports/instagram/975798655/report) |

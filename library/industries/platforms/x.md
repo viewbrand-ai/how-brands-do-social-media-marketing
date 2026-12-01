@@ -4,7 +4,7 @@
 
 192 public accounts, ordered by audience size.
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | YouTube | Media &amp; publishing | 68.7M | 3.8K | Drives interaction with short sentences, strong emotion, and question-style copy, concentrating on funneling traffic for Coachella, the FIFA World Cup, the NFL, the Met Gala, brand events, and creator programs to YouTube livestream or on-demand content; intersperses lighthearted meme play and slice-of-life questions to maintain day-to-day activity. | [Full report](https://viewsocial.net/en/reports/x/10228272/report) |
 | CNN | Media &amp; publishing | 61.7M | 1.4K | Primarily high-frequency news flashes and real-time updates, combined with CNN investigative/analytical long-form reporting and visual materials; multi-thread parallel distribution around topics such as U.S. politics and elections, international geopolitical conflicts, the tech industry and AI developments, major judicial and disaster events, health and scientific discoveries, and celebrity culture, with in-site links directing users to the CNN website for full reports. | [Full report](https://viewsocial.net/en/reports/x/759251/report) |

@@ -4,7 +4,7 @@
 
 5 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | British Museum | Education | 2.6M | 8.4K | Use single objects or groups of collection objects to tell historical stories, and create connections with festivals, commemorations, and current hot topics (sports events, film and television, popular culture); carry out sustained预热 and ticket-sales conversion around special exhibitions such as the Bayeux Tapestry and Korea; intersperse behind-the-scenes conservation, archives, and curator content to shape a professional image, and use interactive topics and UGC calls for submissions to increase participation. | [Full report](https://viewsocial.net/en/reports/instagram/37034832/report) |
 | Headspace | Education | 1.4M | 890.8 | Build a sense of everyday companionship through short aphorisms, emotion education, guided breathing/meditation exercises, and holiday/public welfare moment content; intersperse therapist and expert perspectives, podcast and course traffic funnels, brand collaborations, and offline pop-up events, and drive conversions through subscription discounts and free content links. | [Full report](https://viewsocial.net/en/reports/instagram/196729926/report) |

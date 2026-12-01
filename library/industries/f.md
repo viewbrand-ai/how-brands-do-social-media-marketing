@@ -4,7 +4,7 @@
 
 5 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | NEVER TOO SMALL | Construction | 525.6K | 5.5K | With real residential case studies and designer interviews as core content, it monetizes content through magazine publishing, digital subscriptions, practical guides, and other proprietary products; it extends its narrative through serialized columns (such as My City, My Backyard and How I Live Small) and city/design culture features, and maintains audience loyalty through giveaways, promotions, and community interaction. | [Full report](https://viewsocial.net/en/reports/instagram/5799768191/report) |
 | trayaliving | Construction | — | 7.2 | Through brand manifestos, endorsement of the parent company's century of construction experience, explanations of family living concepts, introductions to location and transportation advantages, and displays of community achievements from the existing project KMV Vivaan, gradually build credibility and emotional recognition for the new residential project and create anticipation for the project launch. | [Full report](https://viewsocial.net/en/reports/instagram/35131666310/report) |

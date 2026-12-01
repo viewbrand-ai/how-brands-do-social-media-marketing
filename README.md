@@ -10,14 +10,13 @@ Explore the content strategies, breakout posts, and audience engagement tactics 
 
 [Manufacturing](library/industries/c.md) (283) · [Media &amp; publishing](library/industries/j.md) (171) · [Technology &amp; software](library/industries/k.md) (64) · [Hospitality &amp; dining](library/industries/i.md) (47) · [Retail &amp; ecommerce](library/industries/g.md) (35) · [Sports &amp; entertainment](library/industries/s.md) (13) · [Transportation](library/industries/h.md) (9) · [Real estate](library/industries/m.md) (6) · [Construction](library/industries/f.md) (5) · [Education](library/industries/q.md) (5) · [Agriculture](library/industries/a.md) (4) · [Finance &amp; insurance](library/industries/l.md) (3) · [Public institutions](library/industries/p.md) (2) · [Business &amp; consumer services](library/industries/o.md) (1) · [Health &amp; care](library/industries/r.md) (1) · [Other services](library/industries/t.md) (1) · [Not yet classified](library/industries/unclassified.md) (108)
 
-## 30 brands worth a closer look
+## 18 brands worth a closer look
 
-| Brand | Industry | Followers | Avg. likes / saved post | Why explore it? |
+| Brand | Industry | Followers | Avg. likes / post | Why explore it? |
 | --- | --- | ---: | ---: | --- |
 | Duolingo | Not yet classified | 5.4M | 116.1K | How does a language-learning brand turn lesson reminders into pop-culture jokes? → [Full report](https://viewsocial.net/en/reports/instagram/231373492/report) |
 | Ryanair | Transportation | 2.9M | 36.7K | How does Ryanair turn baggage fees and cramped seats into running jokes? → [Full report](https://viewsocial.net/en/reports/tiktok/6749056172269421573/report) |
 | Wendy’s | Hospitality &amp; dining | 3.5M | 3.4K | How does Wendy’s weave product offers into memes, games, and live streams? → [Full report](https://viewsocial.net/en/reports/x/59553554/report) |
-| Liquid Death | Manufacturing | 53.1K | 236.4 | How does canned water become horror comedy and limited-edition merch? → [Full report](https://viewsocial.net/en/reports/x/921836597569503233/report) |
 | Nike | Manufacturing | 9.5M | 26.9K | How does Nike make athlete stories carry its products? → [Full report](https://viewsocial.net/en/reports/tiktok/208464585232822272/report) |
 | GoPro | Not yet classified | 20M | 23.6K | How do daily picks, Friday collections, and awards keep customer work coming? → [Full report](https://viewsocial.net/en/reports/instagram/28902942/report) |
 | LEGO | Not yet classified | 14.2M | 103.5K | How are F1 drivers and race weekends turned into a connected product story? → [Full report](https://viewsocial.net/en/reports/instagram/196743444/report) |
@@ -28,26 +27,15 @@ Explore the content strategies, breakout posts, and audience engagement tactics 
 | Chipotle | Hospitality &amp; dining | 3M | 23.5K | How do Chipotle’s menu drops and seasonal events lead into app and store visits? → [Full report](https://viewsocial.net/en/reports/tiktok/6646487634225135622/report) |
 | Figma | Technology &amp; software | 580.7K | 1.4K | How does Config become a sequence of launches, demos, and community showcases? → [Full report](https://viewsocial.net/en/reports/x/3181020308/report) |
 | Patagonia | Not yet classified | 5.5M | 10.8K | How do athlete use and design decisions explain why gear details matter? → [Full report](https://viewsocial.net/en/reports/instagram/143939018/report) |
-| Buffer | Technology &amp; software | 913.4K | 26 | How does one research study become multiple useful feed posts? → [Full report](https://viewsocial.net/en/reports/x/197962366/report) |
-| Canva | Not yet classified | 2.7M | 2.9K | How do templates become a participation challenge and a creator workflow? → [Full report](https://viewsocial.net/en/reports/instagram/538713927/report) |
-| Adobe Express | Not yet classified | 692.8K | 3.2K | How does a tutorial connect a seasonal campaign to specific design steps? → [Full report](https://viewsocial.net/en/reports/instagram/2131004076/report) |
-| Grammarly | Not yet classified | 589.4K | 255.6 | How do email sign-offs and writing habits become audience conversation starters? → [Full report](https://viewsocial.net/en/reports/instagram/540212300/report) |
-| Notion | Technology &amp; software | 537.3K | 544.8 | How are new features explained through mobile work and familiar tools? → [Full report](https://viewsocial.net/en/reports/x/708915428454576128/report) |
-| Framer | Technology &amp; software | 203.5K | 139.6 | How are creator examples paired with product tips readers can try? → [Full report](https://viewsocial.net/en/reports/x/1056838028/report) |
-| Later | Not yet classified | 498K | 254.1 | How are creator partnerships turned into weekly editorial roundups? → [Full report](https://viewsocial.net/en/reports/instagram/975798655/report) |
-| Hootsuite | Technology &amp; software | 6.1M | 13.6 | How do customer conversations and blank calendars become educational topics? → [Full report](https://viewsocial.net/en/reports/x/17093617/report) |
-| Sprout Social | Media &amp; publishing | 115.8K | 11.4 | How do sports and music events become demonstrations of social listening? → [Full report](https://viewsocial.net/en/reports/x/42793960/report) |
-| Semrush | Technology &amp; software | 314.9K | 31.8 | How are search research findings connected to practical writing workflows? → [Full report](https://viewsocial.net/en/reports/x/21896072/report) |
-| Ahrefs | Media &amp; publishing | 173.8K | 43.7 | How do release notes turn into a list of customer questions answered? → [Full report](https://viewsocial.net/en/reports/x/256999501/report) |
-| Airbnb | Not yet classified | 7.5M | 17.6K | How do a bookable stay and a local guide help readers imagine the trip? → [Full report](https://viewsocial.net/en/reports/instagram/639837/report) |
-| GitHub | Technology &amp; software | 2.7M | 462.5 | How are technical releases introduced as a decision or next action? → [Full report](https://viewsocial.net/en/reports/x/13334762/report) |
-| Anthropic | Technology &amp; software | 1.9M | 8.1K | How does a research premise give readers a reason to open an engineering article? → [Full report](https://viewsocial.net/en/reports/x/1353836358901501952/report) |
-| Replit | Technology &amp; software | 241K | 77.3 | How do customer stories and weekly roundups serve different reading needs? → [Full report](https://viewsocial.net/en/reports/x/366289783/report) |
-| Linear | Technology &amp; software | 116.6K | 330.8 | How does a feature announcement become a story about a document’s lifecycle? → [Full report](https://viewsocial.net/en/reports/x/1083130198042656768/report) |
+| Canva | Not yet classified | 2.7M | 2.9K | Can a template launch become a game? Canva asks followers to pick a Hot Wheels design—and make their own. → [Full report](https://viewsocial.net/en/reports/instagram/538713927/report) |
+| Adobe Express | Not yet classified | 692.8K | 3.2K | From a year-end campaign to a Reels ad: how does Adobe Express turn marketing tasks into swipe-through tutorials? → [Full report](https://viewsocial.net/en/reports/instagram/2131004076/report) |
+| Airbnb | Not yet classified | 7.5M | 17.6K | Before selling the stay, sell the trip: how does Airbnb pair homes with local guides to make a destination feel real? → [Full report](https://viewsocial.net/en/reports/instagram/639837/report) |
+| Anthropic | Technology &amp; software | 1.9M | 8.1K | Why open a long engineering article? Anthropic leads with a research question that gives the reader a reason to care. → [Full report](https://viewsocial.net/en/reports/x/1353836358901501952/report) |
+| Liquid Death | Manufacturing | 53.1K | 236.4 | How does canned water become horror comedy and limited-edition merch? → [Full report](https://viewsocial.net/en/reports/x/921836597569503233/report) |
 
 ## 30 accounts to explore by audience size
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Real Madrid C.F. | Not yet classified | 182.4M | 382.7K | — | [Full report](https://viewsocial.net/en/reports/instagram/290023231/report) |
 | FC Barcelona | Sports &amp; entertainment | 149.4M | 612.5K | Centered on the matchday rhythm: pre-match lineup and atmosphere build-up, in-match goal and score flash updates, post-match highlights and player recognition; interspersed with player birthdays, contract renewals, youth academy debuts, legends tributes, and charity content to reinforce club identity; expands brand and younger audiences through collaborations with Spotify, Amiri, Google Gemini, and cross-over content with musicians. | [Full report](https://viewsocial.net/en/reports/instagram/260375673/report) |
@@ -84,7 +72,7 @@ Explore the content strategies, breakout posts, and audience engagement tactics 
 
 ### Instagram
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Mark Valencia | Agriculture | 90.1K | 5.5K | Centered on high-density short video tutorials and fun growing experiments, providing actionable steps around specific crops such as tomatoes, potatoes, and broccoli; interspersing self-sufficient lifestyle segments such as homestead animals, composting, and soil improvement; commercializing through new book promotion, gardening app subscriptions, affiliate discount codes, and brand collaborations (such as solar energy storage, garden beds, and lawn mowers); expanding community influence through offline fan meetups, garden shows, and creator collaborations. | [Full report](https://viewsocial.net/en/reports/instagram/1646280631/report) |
 | Nick Carver | Media &amp; publishing | 49.3K | 2.4K | Uses film photography work and the shooting process as core content, continuously producing series around personal projects (such as Dead Inside, Previously Taco Bell, Chapman Avenue, and American Desert); drives traffic through YouTube videos, achieves commercial conversion through courses, limited-edition prints, photo zines, and in-person exhibitions, and intersperses equipment and printing technique sharing. | [Full report](https://viewsocial.net/en/reports/instagram/44463314/report) |
@@ -94,7 +82,7 @@ Explore the content strategies, breakout posts, and audience engagement tactics 
 
 ### X
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Shu | Technology &amp; software | 66.9K | 525.4 | Publishes technical updates and self-built tools (Satori, SWR, COBE, gpu-lexer, etc.) in the first person, explaining principles with code snippets, demo videos, and blog links; also reposts/comments on team product progress and frontend design thinking to build influence in the developer community. | [Full report](https://viewsocial.net/en/reports/x/517723461/report) |
 | Sasha Rush | Technology &amp; software | 87.8K | 262.9 | Continuously posts from a first-person researcher perspective: interpreting frontier papers and models (DeepSeek, Gemini, Composer, etc.), creating interactive tutorials and visualizations (attention, tensors, Lean formal verification), sharing conference, hiring, and academic community updates, and interspersing personalized humorous commentary and casual personal interactions, building an expert image that combines technical depth with approachability. | [Full report](https://viewsocial.net/en/reports/x/4558314927/report) |

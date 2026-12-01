@@ -4,7 +4,7 @@
 
 35 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Manchester United | Retail &amp; ecommerce | 66M | 92.7K | High-frequency posting around the matchday rhythm: pre-match buildup, starting lineups and live match reports, post-match reactions, and player and coach interviews; interspersed with training clips, historic classics and legends' commemorations to strengthen emotional identification; shaping the club's social responsibility image through foundation charity, community and multicultural holiday content; and converting content into commerce through official store promotions such as jerseys, training gear and membership discounts. | [Full report](https://viewsocial.net/en/reports/instagram/491527077/report) |
 | Amazon | Retail &amp; ecommerce | 7M | 4K | Organizes content around seasons and shopping moments (Labor Day, Prime Big Deal Days, Halloween, Black Friday/Cyber Monday, holiday season), makes heavy use of #AmazonFinds and creator co-produced short videos for scenario-based product seeding, and pairs giveaways, delivery driver stories, and film/TV entertainment content to boost approachability and conversion. | [Full report](https://viewsocial.net/en/reports/instagram/845447128/report) |

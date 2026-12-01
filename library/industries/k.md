@@ -4,7 +4,7 @@
 
 64 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Google | Technology &amp; software | 31.9M | 2.1K | Centered on high-frequency product launches and feature explainers, it maintains a steady cadence of updates around the Gemini model family, Search, and Android/Pixel hardware; it pairs these with developer case studies, creative demos, monthly recaps, and public-interest research content to serve both general users and developers, while reinforcing its brand narrative through hashtags and official events (such as Google I/O and MadeByGoogle). | [Full report](https://viewsocial.net/en/reports/x/20536157/report) |
 | Hootsuite 🦉 | Technology &amp; software | 6.1M | 13.6 | Operates with an anthropomorphic owl voice, mixing product and report promotion, social media operations know-how (content calendars, UTM, metrics, listening), SMM workplace humor memes and interactive questions, and interspersing holiday content calendars and industry event/podcast promotions, strengthening a sense of professional companionship and brand affinity. | [Full report](https://viewsocial.net/en/reports/x/17093617/report) |

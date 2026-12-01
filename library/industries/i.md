@@ -4,7 +4,7 @@
 
 47 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Gordon Ramsay | Hospitality &amp; dining | 19.6M | 67.4K | Continuously build desire for the restaurant brands through highly recognizable signature dishes (Beef Wellington, Sticky Toffee Pudding, Idiot Sandwich) and store-visit-style short videos; intersperse TV program broadcast reminders and previews to maintain entertainment exposure; use personalized content such as family, birthdays, charity, and sports events to reinforce an approachable persona and drive interaction; guide bookings and conversions through @ brand accounts, collaboration tags, and giveaways/promotions. | [Full report](https://viewsocial.net/en/reports/instagram/192815961/report) |
 | Jamie Oliver | Hospitality &amp; dining | 10.5M | 14.2K | Continuously publish recipes, cooking tips, and seasonal menus in a highly approachable first-person voice, paired with serialized teasers and launch promotion for the new book "20 Minute Meals" and the Channel 4 program; intersperse family anniversaries, public welfare, and school food advocacy content, and achieve commercialization through brand partnership posts (labeled AD). | [Full report](https://viewsocial.net/en/reports/instagram/3532778/report) |

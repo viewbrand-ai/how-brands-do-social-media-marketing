@@ -4,7 +4,7 @@
 
 4 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | We help you grow. | Agriculture | 1.8M | 15.8K | It focuses on hands-on videos featuring the founder and team members (Jacques, etc.), building professional trust through specific crop-growing techniques, experimental comparisons, and plant science explanations; intersperses humorous skits (the pumpkin being smashed, the sweet potato son Gerald) to create shareable topics; drives traffic to seeds, tools, books, and promotions through comment keywords, and commercializes through partnerships with brands such as Home Depot, FoxFarm, and Grubblly Farms. | [Full report](https://viewsocial.net/en/reports/instagram/1634390031/report) |
 | Charles Dowding | Agriculture | 562.1K | 2.6K | The core content is practical seasonal videos on sowing, transplanting, harvesting, and pest and disease management, continuously reinforcing the No Dig philosophy and comparative trial evidence; interspersed with composting and soil biology, promotion of books and online courses, in-person courses and gardening events, partner brands, and charitable fundraising, forming an operating approach that runs knowledge sharing and personal brand monetization in parallel. | [Full report](https://viewsocial.net/en/reports/instagram/2251270127/report) |

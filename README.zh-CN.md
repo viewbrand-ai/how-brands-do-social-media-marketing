@@ -10,14 +10,13 @@
 
 [制造业](library/industries/c.zh-CN.md) (283) · [媒体与内容](library/industries/j.zh-CN.md) (171) · [科技与软件](library/industries/k.zh-CN.md) (64) · [住宿与餐饮](library/industries/i.zh-CN.md) (47) · [零售与电商](library/industries/g.zh-CN.md) (35) · [体育与娱乐](library/industries/s.zh-CN.md) (13) · [交通运输](library/industries/h.zh-CN.md) (9) · [房地产](library/industries/m.zh-CN.md) (6) · [建筑](library/industries/f.zh-CN.md) (5) · [教育](library/industries/q.zh-CN.md) (5) · [农林渔业](library/industries/a.zh-CN.md) (4) · [金融与保险](library/industries/l.zh-CN.md) (3) · [公共机构](library/industries/p.zh-CN.md) (2) · [企业与生活服务](library/industries/o.zh-CN.md) (1) · [医疗健康](library/industries/r.zh-CN.md) (1) · [其他服务](library/industries/t.zh-CN.md) (1) · [待归类](library/industries/unclassified.zh-CN.md) (108)
 
-## 30 个值得拆解的品牌
+## 18 个值得拆解的品牌
 
-| 品牌 | 行业 | 粉丝 | 已收录帖均赞 | 为什么看它？ |
+| 品牌 | 行业 | 粉丝 | 每帖均赞 | 为什么看它？ |
 | --- | --- | ---: | ---: | --- |
 | Duolingo | 待归类 | 543.3万 | 11.6万 | 一个学语言的品牌，为什么满屏都是游戏、明星和梗？ → [完整报告](https://viewsocial.net/reports/instagram/231373492/report) |
 | Ryanair | 交通运输 | 290.0万 | 3.7万 | 行李费、腿部空间都能被吐槽：Ryanair 怎么把这些变成自己的梗？ → [完整报告](https://viewsocial.net/reports/tiktok/6749056172269421573/report) |
 | Wendy’s | 住宿与餐饮 | 354.3万 | 3,409 | 卖汉堡之外，Wendy’s 为什么还做游戏、直播和满屏的梗？ → [完整报告](https://viewsocial.net/reports/x/59553554/report) |
-| Liquid Death | 制造业 | 5.3万 | 236 | 卖的是水，为什么 Liquid Death 却在拍恐怖喜剧、卖联名周边？ → [完整报告](https://viewsocial.net/reports/x/921836597569503233/report) |
 | Nike | 制造业 | 950.0万 | 2.7万 | 先讲运动员，再讲鞋：Nike 怎样让产品进入人物故事？ → [完整报告](https://viewsocial.net/reports/tiktok/208464585232822272/report) |
 | GoPro | 待归类 | 1995.5万 | 2.4万 | 每天发用户拍的照片：GoPro 怎样用署名、奖励和栏目组织内容来源？ → [完整报告](https://viewsocial.net/reports/instagram/28902942/report) |
 | LEGO | 待归类 | 1416.6万 | 10.3万 | F1 车手和比赛周末，怎样串成产品内容故事？ → [完整报告](https://viewsocial.net/reports/instagram/196743444/report) |
@@ -28,26 +27,15 @@
 | Chipotle | 住宿与餐饮 | 300.0万 | 2.3万 | 新品、节日和梗，Chipotle 怎样把内容接到 App 和门店活动？ → [完整报告](https://viewsocial.net/reports/tiktok/6646487634225135622/report) |
 | Figma | 科技与软件 | 58.1万 | 1,447 | 发布会结束后还能发什么？看 Figma 怎样串起功能演示、教程和社区作品。 → [完整报告](https://viewsocial.net/reports/x/3181020308/report) |
 | Patagonia | 待归类 | 551.9万 | 1.1万 | 运动员使用场景和设计决策，怎样解释装备细节的价值？ → [完整报告](https://viewsocial.net/reports/instagram/143939018/report) |
-| Buffer | 科技与软件 | 91.3万 | 26 | 一份研究怎样拆成信息流里就能读懂的多条内容？ → [完整报告](https://viewsocial.net/reports/x/197962366/report) |
-| Canva | 待归类 | 265.3万 | 2,865 | 模板怎样被包装成参与挑战和创作者工作流？ → [完整报告](https://viewsocial.net/reports/instagram/538713927/report) |
-| Adobe Express | 待归类 | 69.3万 | 3,182 | 一场季节营销活动，怎样拆成具体的设计操作？ → [完整报告](https://viewsocial.net/reports/instagram/2131004076/report) |
-| Grammarly | 待归类 | 58.9万 | 256 | 邮件落款和写作习惯，怎样成为让人愿意接话的话题？ → [完整报告](https://viewsocial.net/reports/instagram/540212300/report) |
-| Notion | 科技与软件 | 53.7万 | 545 | 新功能怎样通过移动办公和熟悉工具解释清楚？ → [完整报告](https://viewsocial.net/reports/x/708915428454576128/report) |
-| Framer | 科技与软件 | 20.3万 | 140 | 创作者作品与可直接尝试的产品技巧怎样搭配？ → [完整报告](https://viewsocial.net/reports/x/1056838028/report) |
-| Later | 待归类 | 49.8万 | 254 | 创作者商业合作怎样变成值得追的周度行业合集？ → [完整报告](https://viewsocial.net/reports/instagram/975798655/report) |
-| Hootsuite | 科技与软件 | 613.6万 | 14 | 客户对话和空白日历，怎样变成社媒团队的教程选题？ → [完整报告](https://viewsocial.net/reports/x/17093617/report) |
-| Sprout Social | 媒体与内容 | 11.6万 | 11 | 体育和音乐事件怎样成为社媒聆听能力的展示？ → [完整报告](https://viewsocial.net/reports/x/42793960/report) |
-| Semrush | 科技与软件 | 31.5万 | 32 | 搜索研究结果怎样接到实用的内容写作步骤？ → [完整报告](https://viewsocial.net/reports/x/21896072/report) |
-| Ahrefs | 媒体与内容 | 17.4万 | 44 | 功能更新怎样写成客户真正要回答的问题？ → [完整报告](https://viewsocial.net/reports/x/256999501/report) |
-| Airbnb | 待归类 | 751.8万 | 1.8万 | 一套房源与一份本地指南，怎样一起让人想象旅行？ → [完整报告](https://viewsocial.net/reports/instagram/639837/report) |
-| GitHub | 科技与软件 | 274.2万 | 462 | 技术发布怎样变成读者要做的判断与下一步？ → [完整报告](https://viewsocial.net/reports/x/13334762/report) |
-| Anthropic | 科技与软件 | 191.8万 | 8,052 | 怎样用一个研究问题让读者想打开工程长文？ → [完整报告](https://viewsocial.net/reports/x/1353836358901501952/report) |
-| Replit | 科技与软件 | 24.1万 | 77 | 客户故事和每周更新合集分别满足什么阅读需求？ → [完整报告](https://viewsocial.net/reports/x/366289783/report) |
-| Linear | 科技与软件 | 11.7万 | 331 | 一条功能公告怎样改写成文档从私密到分享的过程？ → [完整报告](https://viewsocial.net/reports/x/1083130198042656768/report) |
+| Canva | 待归类 | 265.3万 | 2,865 | 发布模板也能变成比赛？Canva 用 Hot Wheels 设计对决，邀请用户投票、自己动手。 → [完整报告](https://viewsocial.net/reports/instagram/538713927/report) |
+| Adobe Express | 待归类 | 69.3万 | 3,182 | 年底活动怎么做、Reels 广告怎么拍？Adobe Express 把商家的难题做成滑动就能学的教程。 → [完整报告](https://viewsocial.net/reports/instagram/2131004076/report) |
+| Airbnb | 待归类 | 751.8万 | 1.8万 | 先让人想去，再让人想住：Airbnb 怎样用房源和本地指南勾起旅行欲望？ → [完整报告](https://viewsocial.net/reports/instagram/639837/report) |
+| Anthropic | 科技与软件 | 191.8万 | 8,052 | 工程长文也能让人想点开？看 Anthropic 怎样先抛出一个值得追问的研究问题。 → [完整报告](https://viewsocial.net/reports/x/1353836358901501952/report) |
+| Liquid Death | 制造业 | 5.3万 | 236 | 卖的是水，为什么 Liquid Death 却在拍恐怖喜剧、卖联名周边？ → [完整报告](https://viewsocial.net/reports/x/921836597569503233/report) |
 
 ## 按粉丝规模浏览 30 个账号
 
-| 账号 | 行业 | 粉丝 | 已收录帖均赞 | 内容打法 | 深入查看 |
+| 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
 | Real Madrid C.F. | 待归类 | 1.8亿 | 38.3万 | — | [完整报告](https://viewsocial.net/reports/instagram/290023231/report) |
 | FC Barcelona | 体育与娱乐 | 1.5亿 | 61.3万 | 以比赛日节奏为核心：赛前阵容与氛围预热、赛中进球与战报快讯、赛后集锦与球员表彰；穿插球员生日、续约、青训首秀、传奇致敬与公益内容强化俱乐部身份；通过Spotify、Amiri、Google Gemini等联名合作及音乐人跨界内容拓展品牌与年轻受众。 | [完整报告](https://viewsocial.net/reports/instagram/260375673/report) |
@@ -84,7 +72,7 @@
 
 ### Instagram
 
-| 账号 | 行业 | 粉丝 | 已收录帖均赞 | 内容打法 | 深入查看 |
+| 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
 | Mark Valencia | 农林渔业 | 9.0万 | 5,549 | 以高密度短视频教程和趣味种植实验为核心，围绕番茄、土豆、西兰花等具体作物给出可操作步骤；穿插农庄动物、堆肥与土壤改良等自给自足生活片段；通过新书推广、园艺应用订阅、联盟折扣码与品牌合作（如太阳能储能、园艺床、割草机）进行商业化；借助线下粉丝见面会、园艺展与创作者联动扩大社群影响力。 | [完整报告](https://viewsocial.net/reports/instagram/1646280631/report) |
 | Nick Carver | 媒体与内容 | 4.9万 | 2,446 | 以胶片摄影作品与拍摄过程为核心内容，围绕个人项目（如Dead Inside、Previously Taco Bell、Chapman Avenue、American Desert）持续输出系列；通过YouTube视频导流，配合课程、限量版画、摄影志与线下展览实现商业转化，并穿插器材与打印技术分享。 | [完整报告](https://viewsocial.net/reports/instagram/44463314/report) |
@@ -94,7 +82,7 @@
 
 ### X
 
-| 账号 | 行业 | 粉丝 | 已收录帖均赞 | 内容打法 | 深入查看 |
+| 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
 | Shu | 科技与软件 | 6.7万 | 525 | 以第一人称发布技术更新与自研工具（Satori、SWR、COBE、gpu-lexer 等），结合代码片段、演示视频和博客链接讲解原理；同时转发/点评团队产品进展与前端设计思考，形成开发者社区影响力。 | [完整报告](https://viewsocial.net/reports/x/517723461/report) |
 | Sasha Rush | 科技与软件 | 8.8万 | 263 | 以第一人称研究者视角持续输出：解读前沿论文与模型（DeepSeek、Gemini、Composer 等），制作交互式教程与可视化（注意力、张量、Lean 形式化验证），分享会议、招聘与学术社区动态，并穿插个人化幽默评论与生活化互动，塑造兼具技术深度与亲和力的专家形象。 | [完整报告](https://viewsocial.net/reports/x/4558314927/report) |

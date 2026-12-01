@@ -2,9 +2,9 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-283 个账号。比较粉丝规模、已收录帖均赞和报告中的具体内容做法。
+283 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
-| 账号 | 行业 | 粉丝 | 已收录帖均赞 | 内容打法 | 深入查看 |
+| 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
 | ZARA | 制造业 | 6162.5万 | 2.1万 | 以高频视觉化内容持续发布新系列与季节性主题（The New、THE ITEM、ZW、TRF、SRPLS、STUDIO 等），通过模特与摄影师署名强化时尚编辑感；穿插联名合作、品牌企划（Pre-Owned 可持续、Into the Process 工艺叙事）与节日/场合专题，引导关注子账号与官网转化。 | [完整报告](https://viewsocial.net/reports/instagram/602725764/report) |
 | CHANEL | 制造业 | 5895.5万 | 3.0万 | 以系列化视觉内容持续输出：围绕成衣系列（Spring Summer 2027、Cruise、COCO NEIGE）做秀场与工艺解读，围绕香水美妆（N°5、COCO MADEMOISELLE、BLEU、31 LE ROUGE）做成分与创作故事，围绕腕表珠宝（J12、COCO CRUSH、COLLECTION N°5）做节日礼赠场景；同时通过 CHANEL Next Prize、Culture Fund、巴黎歌剧院与电影学院合作等文化赞助内容塑造品牌文化资本，并用名人出镜与幕后花絮提升互动。 | [完整报告](https://viewsocial.net/reports/instagram/695995017/report) |

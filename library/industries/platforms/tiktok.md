@@ -4,7 +4,7 @@
 
 40 public accounts, ordered by audience size.
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | TikTok | Media &amp; publishing | 97.3M | 35.6K | Use lighthearted, meme-driven short videos to connect popular verticals on the platform such as music, film and television, sports, food, books, and art, highlighting creators and community stories; leverage owned events such as TikTok Awards, LIVE Fest, and In The Mix as well as brand partnerships for concentrated exposure, while interspersing explanations of platform features, safety, and transparency. | [Full report](https://viewsocial.net/en/reports/tiktok/107955/report) |
 | ESPN | Media &amp; publishing | 62.2M | 51.4K | Aggregate multi-sport event highlights and dramatic moments through high-frequency short videos, using hashtags and team/player keywords to strengthen search and recommendations; intersperse humorous, heartwarming, and fan-interaction content to boost spread, and drive traffic to the ESPN App and ESPN Unlimited subscriptions. | [Full report](https://viewsocial.net/en/reports/tiktok/6663294979903422470/report) |

@@ -4,7 +4,7 @@
 
 171 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | TikTok | Media &amp; publishing | 97.3M | 35.6K | Use lighthearted, meme-driven short videos to connect popular verticals on the platform such as music, film and television, sports, food, books, and art, highlighting creators and community stories; leverage owned events such as TikTok Awards, LIVE Fest, and In The Mix as well as brand partnerships for concentrated exposure, while interspersing explanations of platform features, safety, and transparency. | [Full report](https://viewsocial.net/en/reports/tiktok/107955/report) |
 | YouTube | Media &amp; publishing | 68.7M | 3.8K | Drives interaction with short sentences, strong emotion, and question-style copy, concentrating on funneling traffic for Coachella, the FIFA World Cup, the NFL, the Met Gala, brand events, and creator programs to YouTube livestream or on-demand content; intersperses lighthearted meme play and slice-of-life questions to maintain day-to-day activity. | [Full report](https://viewsocial.net/en/reports/x/10228272/report) |

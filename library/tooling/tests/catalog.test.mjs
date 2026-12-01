@@ -13,15 +13,15 @@ test('full catalog retains every public identity in each language and preserves 
  const bad=structuredClone(catalog);bad.accounts.push({...bad.accounts[0]});assert.throws(()=>validateCatalog(bad),/duplicate/);
 });
 
-test('the first table contains 30 distinct brands and metrics and merged report links',async()=>{
+test('the first table contains 18 distinct brands and metrics and merged report links',async()=>{
  const catalog=JSON.parse(await readFile(new URL('../data/catalog.json',import.meta.url),'utf8'));
  const rows=browseAccounts(data.accounts,catalog.accounts);
- assert.equal(rows.length,30);assert.equal(rows[0].name,'Duolingo');
- assert.equal(new Set(rows.map(a=>a.platform+':'+a.platformAccountId)).size,30);
+ assert.equal(rows.length,18);assert.equal(rows[0].name,'Duolingo');
+ assert.equal(new Set(rows.map(a=>a.platform+':'+a.platformAccountId)).size,18);
  const files=renderCollection(data,catalog);
  for(const suffix of ['', '.zh-CN']){
   const page=files.get('README'+suffix+'.md');
   const first=page.split('| --- | --- | ---: | ---: | --- |')[1].split('\n\n')[0];
-  assert.equal(first.split('\n').filter(l=>l.startsWith('| ')).length,30);
+  assert.equal(first.split('\n').filter(l=>l.startsWith('| ')).length,18);
  }
 });

@@ -4,7 +4,7 @@
 
 10 public accounts, ordered by audience size.
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | 量子位 | Media &amp; publishing | 233.2K | 886.6 | — | [Full report](https://viewsocial.net/en/reports/xiaohongshu/6228870a0000000010008e88/report) |
 | 数字生命卡兹克 | Media &amp; publishing | 157.9K | 666.2 | — | [Full report](https://viewsocial.net/en/reports/xiaohongshu/62c98736000000001501e075/report) |

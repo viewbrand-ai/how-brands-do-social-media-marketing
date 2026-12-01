@@ -4,7 +4,7 @@
 
 45 public accounts, ordered by audience size.
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | PewDiePie | Media &amp; publishing | — | 226.2K | Maintain the core audience with gaming content, and expand into entertainment and lifestyle topics through reaction, challenge, and vlog content; frequently collaborate with brands for product placements, and promote its own merchandise and game products; use personal life narratives such as family, pets, and travel to strengthen fan loyalty. | [Full report](https://viewsocial.net/en/reports/youtube/UC-lHJZR3Gqxm24_Vd_AJ5Yw/report) |
 | 5-Minute Crafts | Media &amp; publishing | — | 6K | Focus on short, punchy compilation-style videos and high-frequency Shorts output, using strong visual hooks such as rainbow, mini, money-saving, and makeover; create themed content around school, holidays, parenting, and similar scenarios; achieve monetization through brand partnerships, product placement (such as WowCube and Walmart craft kits), and traffic referral across a multi-channel matrix. | [Full report](https://viewsocial.net/en/reports/youtube/UC295-Dw_tDNtZXFeAPAW6Aw/report) |

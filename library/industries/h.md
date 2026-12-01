@@ -4,7 +4,7 @@
 
 9 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Emirates | Transportation | 9.2M | 74.6K | Continuously publishing three types of content through high-quality visual content (mainly reels and carousels): first, fleet and cabin product showcases (A380/A350/777, first class, business class, economy class, in-flight WiFi, etc.); second, destination travel inspiration (Vietnam, Norway, Japan, Italy, the United States, Seychelles, etc.) and route launch information; third, sports sponsorship and festive cultural marketing (Arsenal, Real Madrid, NBA, tennis, rugby, UAE National Day, Eid, Chinese New Year, etc.), combined with interactive questions to boost engagement. | [Full report](https://viewsocial.net/en/reports/instagram/633812768/report) |
 | Ryanair | Transportation | 2.9M | 36.7K | Using short captions and Stitch duet formats to create talking points and contrast humor, repeatedly playing on memes (such as extra fees, no business class, legroom, Wi-Fi, toilet fees, etc.) to reinforce brand memorability; interspersing new routes, destinations, and booking guidance content, using interactive questions and suspenseful copy to boost comments and shares. | [Full report](https://viewsocial.net/en/reports/tiktok/6749056172269421573/report) |

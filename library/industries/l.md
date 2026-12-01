@@ -4,7 +4,7 @@
 
 3 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
-| Account | Industry | Followers | Avg. likes / saved post | Content approach | Explore |
+| Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Compass | Finance &amp; insurance | 247.6K | 345.3 | Continuously showcase luxury properties in various regions nationwide and the professional capabilities of agents through high-end property images and videos; strengthen agents' sense of community belonging through team recruitment, promotions, anniversaries, and events such as RETREAT; express industry stances and shape the brand's discourse power through issues such as MLS rules and consumer choice; at the same time promote platform and financial partnership products such as See It First, Compass AI, and Rocket Mortgage/OriginPoint, forming a closed loop of brand exposure and business conversion. | [Full report](https://viewsocial.net/en/reports/instagram/1583466768/report) |
 | Redfin | Finance &amp; insurance | 140.4K | 728.4 | Mainly short videos and carousels, mixing three types of content: first, listing showcases and interactive formats such as price guessing, highlighting Redfin agents and homes for sale; second, housing market data and buying/selling advice, citing the chief economist and research reports to build professional authority; third, brand collaborations and offline events (arena open days, golf tournaments, F1, historic building open days) as well as community charity, expanding brand exposure and directing users to the app and website. | [Full report](https://viewsocial.net/en/reports/instagram/1248652136/report) |

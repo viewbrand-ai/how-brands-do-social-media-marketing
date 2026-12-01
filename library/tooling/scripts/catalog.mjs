@@ -17,8 +17,8 @@ const q={
  'instagram-duolingo':['How does a language-learning brand turn lesson reminders into pop-culture jokes?','一个学语言的品牌，为什么满屏都是游戏、明星和梗？'],
  'x-figma':['How does Config become a sequence of launches, demos, and community showcases?','发布会结束后还能发什么？看 Figma 怎样串起功能演示、教程和社区作品。'],
  'x-buffer':['How does one research study become multiple useful feed posts?','一份研究怎样拆成信息流里就能读懂的多条内容？'],
- 'instagram-canva':['How do templates become a participation challenge and a creator workflow?','模板怎样被包装成参与挑战和创作者工作流？'],
- 'instagram-adobeexpress':['How does a tutorial connect a seasonal campaign to specific design steps?','一场季节营销活动，怎样拆成具体的设计操作？'],
+ 'instagram-canva':["Can a template launch become a game? Canva asks followers to pick a Hot Wheels design—and make their own.", "发布模板也能变成比赛？Canva 用 Hot Wheels 设计对决，邀请用户投票、自己动手。"],
+ 'instagram-adobeexpress':["From a year-end campaign to a Reels ad: how does Adobe Express turn marketing tasks into swipe-through tutorials?", "年底活动怎么做、Reels 广告怎么拍？Adobe Express 把商家的难题做成滑动就能学的教程。"],
  'instagram-grammarly':['How do email sign-offs and writing habits become audience conversation starters?','邮件落款和写作习惯，怎样成为让人愿意接话的话题？'],
  'x-notionhq':['How are new features explained through mobile work and familiar tools?','新功能怎样通过移动办公和熟悉工具解释清楚？'],
  'x-framer':['How are creator examples paired with product tips readers can try?','创作者作品与可直接尝试的产品技巧怎样搭配？'],
@@ -29,10 +29,10 @@ const q={
  'x-ahrefs':['How do release notes turn into a list of customer questions answered?','功能更新怎样写成客户真正要回答的问题？'],
  'instagram-lego':['How are F1 drivers and race weekends turned into a connected product story?','F1 车手和比赛周末，怎样串成产品内容故事？'],
  'instagram-redbull':['How do athlete moments carry the story with only a short caption?','运动员的一个瞬间，怎样配上短文案就构成故事？'],
- 'instagram-airbnb':['How do a bookable stay and a local guide help readers imagine the trip?','一套房源与一份本地指南，怎样一起让人想象旅行？'],
+ 'instagram-airbnb':["Before selling the stay, sell the trip: how does Airbnb pair homes with local guides to make a destination feel real?", "先让人想去，再让人想住：Airbnb 怎样用房源和本地指南勾起旅行欲望？"],
  'instagram-patagonia':['How do athlete use and design decisions explain why gear details matter?','运动员使用场景和设计决策，怎样解释装备细节的价值？'],
  'x-github':['How are technical releases introduced as a decision or next action?','技术发布怎样变成读者要做的判断与下一步？'],
- 'x-anthropicai':['How does a research premise give readers a reason to open an engineering article?','怎样用一个研究问题让读者想打开工程长文？'],
+ 'x-anthropicai':["Why open a long engineering article? Anthropic leads with a research question that gives the reader a reason to care.", "工程长文也能让人想点开？看 Anthropic 怎样先抛出一个值得追问的研究问题。"],
  'x-replit':['How do customer stories and weekly roundups serve different reading needs?','客户故事和每周更新合集分别满足什么阅读需求？'],
  'x-linear':['How does a feature announcement become a story about a document’s lifecycle?','一条功能公告怎样改写成文档从私密到分享的过程？']};
 const number=(v,zh=false)=>v==null?'—':zh?(v>=1e8?(v/1e8).toFixed(1)+'亿':v>=1e4?(v/1e4).toFixed(1)+'万':Math.round(v).toLocaleString('en')):new Intl.NumberFormat('en',{notation:'compact',maximumFractionDigits:1}).format(v);
@@ -50,9 +50,9 @@ export function browseAccounts(cases,catalog){
  const existing=new Map(cases.map(a=>[a.key,a]));
  const extra=['tiktok-6749056172269421573','x-59553554','x-921836597569503233','tiktok-208464585232822272','x-16573941','x-17230018','instagram-270387220','tiktok-6646487634225135622'];
  const additions=extra.map(k=>catalog.find(a=>a.key===k)).filter(Boolean);
- const front=['instagram-duolingo',...extra.slice(0,4),'instagram-gopro','instagram-lego','instagram-redbull',...extra.slice(4),'x-figma','instagram-patagonia'];
+ const front=['instagram-duolingo',extra[0],extra[1],extra[3],'instagram-gopro','instagram-lego','instagram-redbull',...extra.slice(4),'x-figma','instagram-patagonia','instagram-canva','instagram-adobeexpress','instagram-airbnb','x-anthropicai',extra[2]];
  const all=[...cases,...additions],byKey=new Map(all.map(a=>[a.key,a]));
- return [...front.map(k=>byKey.get(k)).filter(Boolean),...all.filter(a=>!front.includes(a.key))].slice(0,30);
+ return front.map(k=>byKey.get(k)).filter(Boolean);
 }
 export function renderCollection(data,catalog){
  const c=validateCatalog(catalog),files=renderAll(data),plats=[...new Set(c.accounts.map(a=>a.platform))].sort();
@@ -61,12 +61,12 @@ export function renderCollection(data,catalog){
  for(const lang of ['en','zh-CN']){
   const zh=lang==='zh-CN',suffix=zh?'.zh-CN':'',home=`README${suffix}.md`,report=zh?'完整报告':'Full report';
   const table=(rows,research=false)=>{
-   if(research)return [zh?'| 品牌 | 行业 | 粉丝 | 已收录帖均赞 | 为什么看它？ |':'| Brand | Industry | Followers | Avg. likes / saved post | Why explore it? |','| --- | --- | ---: | ---: | --- |',...rows.map(a=>{
+   if(research)return [zh?'| 品牌 | 行业 | 粉丝 | 每帖均赞 | 为什么看它？ |':'| Brand | Industry | Followers | Avg. likes / post | Why explore it? |','| --- | --- | ---: | ---: | --- |',...rows.map(a=>{
     const fact=lookup.get(a.platform+':'+a.platformAccountId)??a;
     const question=q[a.key]?.[zh?1:0]??a.finding?.[lang]??fact.strategy?.[lang]??'—';
     return `| ${esc(a.name)} | ${esc(industryOf(fact)[lang])} | ${number(fact.followers,zh)} | ${number(fact.averageLikes,zh)} | ${esc(question)} → ${mdlink(report,reportUrl(a,lang))} |`;
    })].join('\n');
-   const heads=zh?['账号','行业','粉丝','已收录帖均赞',research?'为什么看它？':'内容打法','深入查看']:['Account','Industry','Followers','Avg. likes / saved post',research?'Why explore this brand?':'Content approach','Explore'];
+   const heads=zh?['账号','行业','粉丝','每帖均赞',research?'为什么看它？':'内容打法','深入查看']:['Account','Industry','Followers','Avg. likes / post',research?'Why explore this brand?':'Content approach','Explore'];
    return [`| ${heads.join(' | ')} |`,'| --- | --- | ---: | ---: | --- | --- |',...rows.map(a=>{
     const fact=lookup.get(a.platform+':'+a.platformAccountId)??a;
     const text=research?(q[a.key]?.[zh?1:0]??a.finding?.[lang]??fact.strategy?.[lang]):fact.strategy?.[lang];
@@ -90,7 +90,7 @@ export function renderCollection(data,catalog){
    zh?'[English](README.md) · **简体中文**':'**English** · [简体中文](README.zh-CN.md)',intro,
    zh?'**[访问官网](https://viewsocial.net/?utm_source=github&utm_medium=readme)** · [爆款帖子与选题](https://viewsocial.net/posts) · [内容策略拆解](https://viewsocial.net/reports/x/3181020308/report) · [品牌营销报告](https://viewsocial.net/reports)':'**[Visit the website](https://viewsocial.net/en?utm_source=github&utm_medium=readme)** · [Breakout posts & content ideas](https://viewsocial.net/en/posts) · [Content strategy breakdown](https://viewsocial.net/en/reports/x/3181020308/report) · [Brand marketing reports](https://viewsocial.net/en/reports)',
    `## ${zh?'按行业看营销案例':'Explore marketing examples by industry'}`,industryLinks,
-   `## ${zh?'30 个值得拆解的品牌':'30 brands worth a closer look'}`,table(browseAccounts(data.accounts,c.accounts),true),
+   `## ${browseAccounts(data.accounts,c.accounts).length} ${zh?'个值得拆解的品牌':'brands worth a closer look'}`,table(browseAccounts(data.accounts,c.accounts),true),
    `## ${zh?'按粉丝规模浏览 30 个账号':'30 accounts to explore by audience size'}`,table(sorted.slice(0,30)),
    `## ${zh?'粉丝不到 10 万，也值得研究的账号':'Accounts under 100K followers to investigate'}`,
    ...['instagram','x','tiktok'].filter(p=>plats.includes(p)).flatMap(p=>{const rows=sorted.filter(a=>a.platform===p&&a.followers!==null&&a.followers<100000&&a.postCount>=30&&a.averageLikes!==null).sort((a,b)=>b.averageLikes-a.averageLikes).slice(0,5);return rows.length?[`### ${names[p]}`,table(rows)]:[];}),
@@ -105,7 +105,7 @@ export function renderCollection(data,catalog){
   for(const i of industryGroups){
    files.set(`industries/${i.key}${suffix}.md`,[
     `# ${i[lang]} — Social Media Marketing Examples`,mdlink(zh?'返回行业目录':'Back to industries',`../${home}`),
-    zh?`${i.rows.length} 个账号。比较粉丝规模、已收录帖均赞和报告中的具体内容做法。`:`${i.rows.length} accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.`,table(i.rows),method
+    zh?`${i.rows.length} 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。`:`${i.rows.length} accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.`,table(i.rows),method
    ].join('\n\n')+'\n');
   }
   for(const p of plats){
