@@ -8,14 +8,14 @@ Product demos, templates, and everyday work.
 
 Examples reviewed: 2026-11-30
 
-| Brand | Platform | Followers | Avg. likes / saved post | Why explore it? |
+| Brand | Industry | Followers | Avg. likes / saved post | Why explore it? |
 | --- | --- | ---: | ---: | --- |
-| Figma | X | 580.7K | 1.4K | How does Config become a sequence of launches, demos, and community showcases? → [Full report](https://viewsocial.net/en/reports/x/3181020308/report) |
-| Canva | Instagram | 2.7M | 2.9K | How do templates become a participation challenge and a creator workflow? → [Full report](https://viewsocial.net/en/reports/instagram/538713927/report) |
-| Adobe Express | Instagram | 692.8K | 3.2K | How does a tutorial connect a seasonal campaign to specific design steps? → [Full report](https://viewsocial.net/en/reports/instagram/2131004076/report) |
-| Grammarly | Instagram | 589.4K | 255.6 | How do email sign-offs and writing habits become audience conversation starters? → [Full report](https://viewsocial.net/en/reports/instagram/540212300/report) |
-| Notion | X | 537.3K | 544.8 | How are new features explained through mobile work and familiar tools? → [Full report](https://viewsocial.net/en/reports/x/708915428454576128/report) |
-| Framer | X | 203.5K | 139.6 | How are creator examples paired with product tips readers can try? → [Full report](https://viewsocial.net/en/reports/x/1056838028/report) |
+| Figma | Technology &amp; software | 580.7K | 1.4K | How does Config become a sequence of launches, demos, and community showcases? → [Full report](https://viewsocial.net/en/reports/x/3181020308/report) |
+| Canva | Not yet classified | 2.7M | 2.9K | How do templates become a participation challenge and a creator workflow? → [Full report](https://viewsocial.net/en/reports/instagram/538713927/report) |
+| Adobe Express | Not yet classified | 692.8K | 3.2K | How does a tutorial connect a seasonal campaign to specific design steps? → [Full report](https://viewsocial.net/en/reports/instagram/2131004076/report) |
+| Grammarly | Not yet classified | 589.4K | 255.6 | How do email sign-offs and writing habits become audience conversation starters? → [Full report](https://viewsocial.net/en/reports/instagram/540212300/report) |
+| Notion | Technology &amp; software | 537.3K | 544.8 | How are new features explained through mobile work and familiar tools? → [Full report](https://viewsocial.net/en/reports/x/708915428454576128/report) |
+| Framer | Technology &amp; software | 203.5K | 139.6 | How are creator examples paired with product tips readers can try? → [Full report](https://viewsocial.net/en/reports/x/1056838028/report) |
 
 ### Figma
 

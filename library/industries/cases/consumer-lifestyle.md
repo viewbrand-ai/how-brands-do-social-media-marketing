@@ -8,14 +8,14 @@ Creator stories, cultural moments, and real-world experiences.
 
 Examples reviewed: 2026-11-30
 
-| Brand | Platform | Followers | Avg. likes / saved post | Why explore it? |
+| Brand | Industry | Followers | Avg. likes / saved post | Why explore it? |
 | --- | --- | ---: | ---: | --- |
-| GoPro | Instagram | 20M | 23.6K | How do daily picks, Friday collections, and awards keep customer work coming? → [Full report](https://viewsocial.net/en/reports/instagram/28902942/report) |
-| Duolingo | Instagram | 5.4M | 116.1K | How does a language-learning brand turn lesson reminders into pop-culture jokes? → [Full report](https://viewsocial.net/en/reports/instagram/231373492/report) |
-| LEGO | Instagram | 14.2M | 103.5K | How are F1 drivers and race weekends turned into a connected product story? → [Full report](https://viewsocial.net/en/reports/instagram/196743444/report) |
-| Red Bull | Instagram | 34.7M | 325.4K | How do athlete moments carry the story with only a short caption? → [Full report](https://viewsocial.net/en/reports/instagram/476322/report) |
-| Airbnb | Instagram | 7.5M | 17.6K | How do a bookable stay and a local guide help readers imagine the trip? → [Full report](https://viewsocial.net/en/reports/instagram/639837/report) |
-| Patagonia | Instagram | 5.5M | 10.8K | How do athlete use and design decisions explain why gear details matter? → [Full report](https://viewsocial.net/en/reports/instagram/143939018/report) |
+| GoPro | Not yet classified | 20M | 23.6K | How do daily picks, Friday collections, and awards keep customer work coming? → [Full report](https://viewsocial.net/en/reports/instagram/28902942/report) |
+| Duolingo | Not yet classified | 5.4M | 116.1K | How does a language-learning brand turn lesson reminders into pop-culture jokes? → [Full report](https://viewsocial.net/en/reports/instagram/231373492/report) |
+| LEGO | Not yet classified | 14.2M | 103.5K | How are F1 drivers and race weekends turned into a connected product story? → [Full report](https://viewsocial.net/en/reports/instagram/196743444/report) |
+| Red Bull | Not yet classified | 34.7M | 325.4K | How do athlete moments carry the story with only a short caption? → [Full report](https://viewsocial.net/en/reports/instagram/476322/report) |
+| Airbnb | Not yet classified | 7.5M | 17.6K | How do a bookable stay and a local guide help readers imagine the trip? → [Full report](https://viewsocial.net/en/reports/instagram/639837/report) |
+| Patagonia | Not yet classified | 5.5M | 10.8K | How do athlete use and design decisions explain why gear details matter? → [Full report](https://viewsocial.net/en/reports/instagram/143939018/report) |
 
 ### GoPro
 

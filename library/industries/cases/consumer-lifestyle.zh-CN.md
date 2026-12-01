@@ -8,14 +8,14 @@
 
 例子核对日期: 2026-11-30
 
-| 品牌 | 平台 | 粉丝 | 已收录帖均赞 | 为什么看它？ |
+| 品牌 | 行业 | 粉丝 | 已收录帖均赞 | 为什么看它？ |
 | --- | --- | ---: | ---: | --- |
-| GoPro | Instagram | 1995.5万 | 2.4万 | 每天发用户拍的照片：GoPro 怎样用署名、奖励和栏目组织内容来源？ → [完整报告](https://viewsocial.net/reports/instagram/28902942/report) |
-| Duolingo | Instagram | 543.3万 | 11.6万 | 一个学语言的品牌，为什么满屏都是游戏、明星和梗？ → [完整报告](https://viewsocial.net/reports/instagram/231373492/report) |
-| LEGO | Instagram | 1416.6万 | 10.3万 | F1 车手和比赛周末，怎样串成产品内容故事？ → [完整报告](https://viewsocial.net/reports/instagram/196743444/report) |
-| Red Bull | Instagram | 3473.5万 | 32.5万 | 运动员的一个瞬间，怎样配上短文案就构成故事？ → [完整报告](https://viewsocial.net/reports/instagram/476322/report) |
-| Airbnb | Instagram | 751.8万 | 1.8万 | 一套房源与一份本地指南，怎样一起让人想象旅行？ → [完整报告](https://viewsocial.net/reports/instagram/639837/report) |
-| Patagonia | Instagram | 551.9万 | 1.1万 | 运动员使用场景和设计决策，怎样解释装备细节的价值？ → [完整报告](https://viewsocial.net/reports/instagram/143939018/report) |
+| GoPro | 待归类 | 1995.5万 | 2.4万 | 每天发用户拍的照片：GoPro 怎样用署名、奖励和栏目组织内容来源？ → [完整报告](https://viewsocial.net/reports/instagram/28902942/report) |
+| Duolingo | 待归类 | 543.3万 | 11.6万 | 一个学语言的品牌，为什么满屏都是游戏、明星和梗？ → [完整报告](https://viewsocial.net/reports/instagram/231373492/report) |
+| LEGO | 待归类 | 1416.6万 | 10.3万 | F1 车手和比赛周末，怎样串成产品内容故事？ → [完整报告](https://viewsocial.net/reports/instagram/196743444/report) |
+| Red Bull | 待归类 | 3473.5万 | 32.5万 | 运动员的一个瞬间，怎样配上短文案就构成故事？ → [完整报告](https://viewsocial.net/reports/instagram/476322/report) |
+| Airbnb | 待归类 | 751.8万 | 1.8万 | 一套房源与一份本地指南，怎样一起让人想象旅行？ → [完整报告](https://viewsocial.net/reports/instagram/639837/report) |
+| Patagonia | 待归类 | 551.9万 | 1.1万 | 运动员使用场景和设计决策，怎样解释装备细节的价值？ → [完整报告](https://viewsocial.net/reports/instagram/143939018/report) |
 
 ### GoPro
 

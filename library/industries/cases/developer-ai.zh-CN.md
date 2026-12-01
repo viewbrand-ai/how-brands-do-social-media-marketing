@@ -8,12 +8,12 @@
 
 例子核对日期: 2026-11-30
 
-| 品牌 | 平台 | 粉丝 | 已收录帖均赞 | 为什么看它？ |
+| 品牌 | 行业 | 粉丝 | 已收录帖均赞 | 为什么看它？ |
 | --- | --- | ---: | ---: | --- |
-| GitHub | X | 274.2万 | 462 | 技术发布怎样变成读者要做的判断与下一步？ → [完整报告](https://viewsocial.net/reports/x/13334762/report) |
-| Anthropic | X | 191.8万 | 8,052 | 怎样用一个研究问题让读者想打开工程长文？ → [完整报告](https://viewsocial.net/reports/x/1353836358901501952/report) |
-| Replit | X | 24.1万 | 77 | 客户故事和每周更新合集分别满足什么阅读需求？ → [完整报告](https://viewsocial.net/reports/x/366289783/report) |
-| Linear | X | 11.7万 | 331 | 一条功能公告怎样改写成文档从私密到分享的过程？ → [完整报告](https://viewsocial.net/reports/x/1083130198042656768/report) |
+| GitHub | 科技与软件 | 274.2万 | 462 | 技术发布怎样变成读者要做的判断与下一步？ → [完整报告](https://viewsocial.net/reports/x/13334762/report) |
+| Anthropic | 科技与软件 | 191.8万 | 8,052 | 怎样用一个研究问题让读者想打开工程长文？ → [完整报告](https://viewsocial.net/reports/x/1353836358901501952/report) |
+| Replit | 科技与软件 | 24.1万 | 77 | 客户故事和每周更新合集分别满足什么阅读需求？ → [完整报告](https://viewsocial.net/reports/x/366289783/report) |
+| Linear | 科技与软件 | 11.7万 | 331 | 一条功能公告怎样改写成文档从私密到分享的过程？ → [完整报告](https://viewsocial.net/reports/x/1083130198042656768/report) |
 
 ### GitHub
 

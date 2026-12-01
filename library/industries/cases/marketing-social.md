@@ -8,14 +8,14 @@ Research, practical education, and industry commentary.
 
 Examples reviewed: 2026-11-30
 
-| Brand | Platform | Followers | Avg. likes / saved post | Why explore it? |
+| Brand | Industry | Followers | Avg. likes / saved post | Why explore it? |
 | --- | --- | ---: | ---: | --- |
-| Buffer | X | 913.4K | 26 | How does one research study become multiple useful feed posts? → [Full report](https://viewsocial.net/en/reports/x/197962366/report) |
-| Later | Instagram | 498K | 254.1 | How are creator partnerships turned into weekly editorial roundups? → [Full report](https://viewsocial.net/en/reports/instagram/975798655/report) |
-| Hootsuite | X | 6.1M | 13.6 | How do customer conversations and blank calendars become educational topics? → [Full report](https://viewsocial.net/en/reports/x/17093617/report) |
-| Sprout Social | X | 115.8K | 11.4 | How do sports and music events become demonstrations of social listening? → [Full report](https://viewsocial.net/en/reports/x/42793960/report) |
-| Semrush | X | 314.9K | 31.8 | How are search research findings connected to practical writing workflows? → [Full report](https://viewsocial.net/en/reports/x/21896072/report) |
-| Ahrefs | X | 173.8K | 43.7 | How do release notes turn into a list of customer questions answered? → [Full report](https://viewsocial.net/en/reports/x/256999501/report) |
+| Buffer | Technology &amp; software | 913.4K | 26 | How does one research study become multiple useful feed posts? → [Full report](https://viewsocial.net/en/reports/x/197962366/report) |
+| Later | Not yet classified | 498K | 254.1 | How are creator partnerships turned into weekly editorial roundups? → [Full report](https://viewsocial.net/en/reports/instagram/975798655/report) |
+| Hootsuite | Technology &amp; software | 6.1M | 13.6 | How do customer conversations and blank calendars become educational topics? → [Full report](https://viewsocial.net/en/reports/x/17093617/report) |
+| Sprout Social | Media &amp; publishing | 115.8K | 11.4 | How do sports and music events become demonstrations of social listening? → [Full report](https://viewsocial.net/en/reports/x/42793960/report) |
+| Semrush | Technology &amp; software | 314.9K | 31.8 | How are search research findings connected to practical writing workflows? → [Full report](https://viewsocial.net/en/reports/x/21896072/report) |
+| Ahrefs | Media &amp; publishing | 173.8K | 43.7 | How do release notes turn into a list of customer questions answered? → [Full report](https://viewsocial.net/en/reports/x/256999501/report) |
 
 ### Buffer
 

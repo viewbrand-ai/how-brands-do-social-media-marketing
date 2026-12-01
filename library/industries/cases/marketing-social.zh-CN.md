@@ -8,14 +8,14 @@
 
 例子核对日期: 2026-11-30
 
-| 品牌 | 平台 | 粉丝 | 已收录帖均赞 | 为什么看它？ |
+| 品牌 | 行业 | 粉丝 | 已收录帖均赞 | 为什么看它？ |
 | --- | --- | ---: | ---: | --- |
-| Buffer | X | 91.3万 | 26 | 一份研究怎样拆成信息流里就能读懂的多条内容？ → [完整报告](https://viewsocial.net/reports/x/197962366/report) |
-| Later | Instagram | 49.8万 | 254 | 创作者商业合作怎样变成值得追的周度行业合集？ → [完整报告](https://viewsocial.net/reports/instagram/975798655/report) |
-| Hootsuite | X | 613.6万 | 14 | 客户对话和空白日历，怎样变成社媒团队的教程选题？ → [完整报告](https://viewsocial.net/reports/x/17093617/report) |
-| Sprout Social | X | 11.6万 | 11 | 体育和音乐事件怎样成为社媒聆听能力的展示？ → [完整报告](https://viewsocial.net/reports/x/42793960/report) |
-| Semrush | X | 31.5万 | 32 | 搜索研究结果怎样接到实用的内容写作步骤？ → [完整报告](https://viewsocial.net/reports/x/21896072/report) |
-| Ahrefs | X | 17.4万 | 44 | 功能更新怎样写成客户真正要回答的问题？ → [完整报告](https://viewsocial.net/reports/x/256999501/report) |
+| Buffer | 科技与软件 | 91.3万 | 26 | 一份研究怎样拆成信息流里就能读懂的多条内容？ → [完整报告](https://viewsocial.net/reports/x/197962366/report) |
+| Later | 待归类 | 49.8万 | 254 | 创作者商业合作怎样变成值得追的周度行业合集？ → [完整报告](https://viewsocial.net/reports/instagram/975798655/report) |
+| Hootsuite | 科技与软件 | 613.6万 | 14 | 客户对话和空白日历，怎样变成社媒团队的教程选题？ → [完整报告](https://viewsocial.net/reports/x/17093617/report) |
+| Sprout Social | 媒体与内容 | 11.6万 | 11 | 体育和音乐事件怎样成为社媒聆听能力的展示？ → [完整报告](https://viewsocial.net/reports/x/42793960/report) |
+| Semrush | 科技与软件 | 31.5万 | 32 | 搜索研究结果怎样接到实用的内容写作步骤？ → [完整报告](https://viewsocial.net/reports/x/21896072/report) |
+| Ahrefs | 媒体与内容 | 17.4万 | 44 | 功能更新怎样写成客户真正要回答的问题？ → [完整报告](https://viewsocial.net/reports/x/256999501/report) |
 
 ### Buffer
 
