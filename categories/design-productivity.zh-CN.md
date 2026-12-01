@@ -8,14 +8,14 @@
 
 例子核对日期: 2026-11-30
 
-| 账号 | 平台 | 领域 | 可以学什么 | 进一步查看 |
-| --- | --- | --- | --- | --- |
-| [Figma](https://x.com/figma) | X | [设计与效率](design-productivity.zh-CN.md) | 把 Config 事件延展为功能发布与社区作品系列。 | [完整报告](https://viewsocial.net/reports/x/3181020308/report) · 原帖例子 [1](https://x.com/figma/status/2110618179982749940) · [2](https://x.com/figma/status/2110740219335188512) |
-| [Canva](https://www.instagram.com/canva/) | Instagram | [设计与效率](design-productivity.zh-CN.md) | 用熟悉的创作任务展示模板与编辑工具。 | [完整报告](https://viewsocial.net/reports/instagram/538713927/report) · 原帖例子 [1](https://www.instagram.com/reel/Df2aupPgSbi/) · [2](https://www.instagram.com/reel/DfVFN-dN-iN/) |
-| [Adobe Express](https://www.instagram.com/adobeexpress/) | Instagram | [设计与效率](design-productivity.zh-CN.md) | 把季节营销与 Reels 广告拆成逐步设计任务。 | [完整报告](https://viewsocial.net/reports/instagram/2131004076/report) · 原帖例子 [1](https://www.instagram.com/p/Df5BOZnpX9N/) · [2](https://www.instagram.com/p/Df2d_4ppS50/) |
-| [Grammarly](https://www.instagram.com/grammarly/) | Instagram | [设计与效率](design-productivity.zh-CN.md) | 把日常写作习惯变成容易共鸣的幽默和互动话题。 | [完整报告](https://viewsocial.net/reports/instagram/540212300/report) · 原帖例子 [1](https://www.instagram.com/p/DfsHl5Jlz44/) · [2](https://www.instagram.com/p/DfFXq2SG1kl/) |
-| [Notion](https://x.com/NotionHQ) | X | [设计与效率](design-productivity.zh-CN.md) | 通过用户在熟悉场景里能完成的工作解释产品更新。 | [完整报告](https://viewsocial.net/reports/x/708915428454576128/report) · 原帖例子 [1](https://x.com/NotionHQ/status/2118753617637409000) · [2](https://x.com/NotionHQ/status/2118407963723567512) |
-| [Framer](https://x.com/framer) | X | [设计与效率](design-productivity.zh-CN.md) | 将创作者工作流与小而具体的产品技巧搭配发布。 | [完整报告](https://viewsocial.net/reports/x/1056838028/report) · 原帖例子 [1](https://x.com/framer/status/2123157136351904114) · [2](https://x.com/framer/status/2122445096562143621) |
+| 账号 | 平台 | 粉丝 | 已收录帖均赞 | 值得研究的问题 | 深入查看 |
+| --- | --- | ---: | ---: | --- | --- |
+| Figma | X | 58.1万 | 1,447 | 一场 Config，怎样拆成功能发布、演示和社区作品系列？ | [完整报告](https://viewsocial.net/reports/x/3181020308/report) |
+| Canva | Instagram | 265.3万 | 2,865 | 模板怎样被包装成参与挑战和创作者工作流？ | [完整报告](https://viewsocial.net/reports/instagram/538713927/report) |
+| Adobe Express | Instagram | 69.3万 | 3,182 | 一场季节营销活动，怎样拆成具体的设计操作？ | [完整报告](https://viewsocial.net/reports/instagram/2131004076/report) |
+| Grammarly | Instagram | 58.9万 | 256 | 邮件落款和写作习惯，怎样成为让人愿意接话的话题？ | [完整报告](https://viewsocial.net/reports/instagram/540212300/report) |
+| Notion | X | 53.7万 | 545 | 新功能怎样通过移动办公和熟悉工具解释清楚？ | [完整报告](https://viewsocial.net/reports/x/708915428454576128/report) |
+| Framer | X | 20.3万 | 140 | 创作者作品与可直接尝试的产品技巧怎样搭配？ | [完整报告](https://viewsocial.net/reports/x/1056838028/report) |
 
 ### Figma
 

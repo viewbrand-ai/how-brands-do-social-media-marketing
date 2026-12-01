@@ -8,14 +8,14 @@ Research, practical education, and industry commentary.
 
 Examples reviewed: 2026-11-30
 
-| Account | Platform | Field | What to learn | Explore |
-| --- | --- | --- | --- | --- |
-| [Buffer](https://x.com/buffer) | X | [Marketing &amp; social](marketing-social.md) | Share research findings directly in the feed, then offer a deeper explanation. | [Full report](https://viewsocial.net/en/reports/x/197962366/report) · Original examples [1](https://x.com/buffer/status/2123463542133117424) · [2](https://x.com/buffer/status/2120895078084292637) |
-| [Later](https://www.instagram.com/latermedia/) | Instagram | [Marketing &amp; social](marketing-social.md) | Turn creator-brand collaborations into case breakdowns and recurring roundups. | [Full report](https://viewsocial.net/en/reports/instagram/975798655/report) · Original examples [1](https://www.instagram.com/reel/Df5nT5klFya/) · [2](https://www.instagram.com/p/Dfue84TgkrM/) |
-| [Hootsuite](https://x.com/hootsuite) | X | [Marketing &amp; social](marketing-social.md) | Frame educational content around a specific social team workflow problem. | [Full report](https://viewsocial.net/en/reports/x/17093617/report) · Original examples [1](https://x.com/hootsuite/status/2098069666522349887) · [2](https://x.com/hootsuite/status/2097377097387786561) |
-| [Sprout Social](https://x.com/SproutSocial) | X | [Marketing &amp; social](marketing-social.md) | Use major cultural events as subjects for social listening breakdowns. | [Full report](https://viewsocial.net/en/reports/x/42793960/report) · Original examples [1](https://x.com/SproutSocial/status/2065194035581460659) · [2](https://x.com/SproutSocial/status/2043757868730503604) |
-| [Semrush](https://x.com/semrush) | X | [Marketing &amp; social](marketing-social.md) | Publish research observations alongside practical, numbered content workflows. | [Full report](https://viewsocial.net/en/reports/x/21896072/report) · Original examples [1](https://x.com/semrush/status/2123511643095048700) · [2](https://x.com/semrush/status/2123393860873134169) |
-| [Ahrefs](https://x.com/ahrefs) | X | [Marketing &amp; social](marketing-social.md) | Format feature releases as short lists of questions the tool can answer. | [Full report](https://viewsocial.net/en/reports/x/256999501/report) · Original examples [1](https://x.com/ahrefs/status/2123340548442300676) · [2](https://x.com/ahrefs/status/2122993250633933137) |
+| Account | Platform | Followers | Avg. likes / saved post | Question to explore | Explore |
+| --- | --- | ---: | ---: | --- | --- |
+| Buffer | X | 913.4K | 26 | How does one research study become multiple useful feed posts? | [Full report](https://viewsocial.net/en/reports/x/197962366/report) |
+| Later | Instagram | 498K | 254.1 | How are creator partnerships turned into weekly editorial roundups? | [Full report](https://viewsocial.net/en/reports/instagram/975798655/report) |
+| Hootsuite | X | 6.1M | 13.6 | How do customer conversations and blank calendars become educational topics? | [Full report](https://viewsocial.net/en/reports/x/17093617/report) |
+| Sprout Social | X | 115.8K | 11.4 | How do sports and music events become demonstrations of social listening? | [Full report](https://viewsocial.net/en/reports/x/42793960/report) |
+| Semrush | X | 314.9K | 31.8 | How are search research findings connected to practical writing workflows? | [Full report](https://viewsocial.net/en/reports/x/21896072/report) |
+| Ahrefs | X | 173.8K | 43.7 | How do release notes turn into a list of customer questions answered? | [Full report](https://viewsocial.net/en/reports/x/256999501/report) |
 
 ### Buffer
 

@@ -8,14 +8,14 @@
 
 例子核对日期: 2026-11-30
 
-| 账号 | 平台 | 领域 | 可以学什么 | 进一步查看 |
-| --- | --- | --- | --- | --- |
-| [GoPro](https://www.instagram.com/gopro/) | Instagram | [消费与生活](consumer-lifestyle.zh-CN.md) | 把署名用户作品组织成每日精选和周五主题合集。 | [完整报告](https://viewsocial.net/reports/instagram/28902942/report) · 原帖例子 [1](https://www.instagram.com/p/Df0uk_mAoch/) · [2](https://www.instagram.com/p/DfsYw7zm_9M/) |
-| [Duolingo](https://www.instagram.com/duolingo/) | Instagram | [消费与生活](consumer-lifestyle.zh-CN.md) | 把课程提醒融入热点梗与品牌角色的口吻。 | [完整报告](https://viewsocial.net/reports/instagram/231373492/report) · 原帖例子 [1](https://www.instagram.com/p/Df23GrgFFHF/) · [2](https://www.instagram.com/p/DfpwjIlheuV/) |
-| [LEGO](https://www.instagram.com/lego/) | Instagram | [消费与生活](consumer-lifestyle.zh-CN.md) | 把产品细节接到体育事件与熟悉的人物上。 | [完整报告](https://viewsocial.net/reports/instagram/196743444/report) · 原帖例子 [1](https://www.instagram.com/p/Df75YSwEqpu/) · [2](https://www.instagram.com/reel/Df52Y1GNgYZ/) |
-| [Red Bull](https://www.instagram.com/redbull/) | Instagram | [消费与生活](consumer-lifestyle.zh-CN.md) | 让运动员动作成为主角，文案保持简短口语化。 | [完整报告](https://viewsocial.net/reports/instagram/476322/report) · 原帖例子 [1](https://www.instagram.com/reel/Df7W_ohtr32/) · [2](https://www.instagram.com/reel/Df4xzJ8hZQe/) |
-| [Airbnb](https://www.instagram.com/airbnb/) | Instagram | [消费与生活](consumer-lifestyle.zh-CN.md) | 把可预订房源与读者能使用的目的地指南结合。 | [完整报告](https://viewsocial.net/reports/instagram/639837/report) · 原帖例子 [1](https://www.instagram.com/reel/Df8Gqyth9-t/) · [2](https://www.instagram.com/reel/DfxlvVChZB-/) |
-| [Patagonia](https://www.instagram.com/patagonia/) | Instagram | [消费与生活](consumer-lifestyle.zh-CN.md) | 通过运动员使用场景和具体设计决策解释户外装备。 | [完整报告](https://viewsocial.net/reports/instagram/143939018/report) · 原帖例子 [1](https://www.instagram.com/reel/Df8MxuelM_H/) · [2](https://www.instagram.com/p/DfuuCmMHNU6/) |
+| 账号 | 平台 | 粉丝 | 已收录帖均赞 | 值得研究的问题 | 深入查看 |
+| --- | --- | ---: | ---: | --- | --- |
+| GoPro | Instagram | 1995.5万 | 2.4万 | 每日精选、周五合集和奖励计划，怎样接成持续的用户投稿栏目？ | [完整报告](https://viewsocial.net/reports/instagram/28902942/report) |
+| Duolingo | Instagram | 543.3万 | 11.6万 | 一个语言学习品牌，怎样把“去上课”反复写进热点梗？ | [完整报告](https://viewsocial.net/reports/instagram/231373492/report) |
+| LEGO | Instagram | 1416.6万 | 10.3万 | F1 车手和比赛周末，怎样串成产品内容故事？ | [完整报告](https://viewsocial.net/reports/instagram/196743444/report) |
+| Red Bull | Instagram | 3473.5万 | 32.5万 | 运动员的一个瞬间，怎样配上短文案就构成故事？ | [完整报告](https://viewsocial.net/reports/instagram/476322/report) |
+| Airbnb | Instagram | 751.8万 | 1.8万 | 一套房源与一份本地指南，怎样一起让人想象旅行？ | [完整报告](https://viewsocial.net/reports/instagram/639837/report) |
+| Patagonia | Instagram | 551.9万 | 1.1万 | 运动员使用场景和设计决策，怎样解释装备细节的价值？ | [完整报告](https://viewsocial.net/reports/instagram/143939018/report) |
 
 ### GoPro
 

@@ -8,14 +8,14 @@ Product demos, templates, and everyday work.
 
 Examples reviewed: 2026-11-30
 
-| Account | Platform | Field | What to learn | Explore |
-| --- | --- | --- | --- | --- |
-| [Figma](https://x.com/figma) | X | [Design &amp; productivity](design-productivity.md) | Extend Config events into product announcements and community-made work. | [Full report](https://viewsocial.net/en/reports/x/3181020308/report) · Original examples [1](https://x.com/figma/status/2110618179982749940) · [2](https://x.com/figma/status/2110740219335188512) |
-| [Canva](https://www.instagram.com/canva/) | Instagram | [Design &amp; productivity](design-productivity.md) | Show templates and editing tools through recognizable creative tasks. | [Full report](https://viewsocial.net/en/reports/instagram/538713927/report) · Original examples [1](https://www.instagram.com/reel/Df2aupPgSbi/) · [2](https://www.instagram.com/reel/DfVFN-dN-iN/) |
-| [Adobe Express](https://www.instagram.com/adobeexpress/) | Instagram | [Design &amp; productivity](design-productivity.md) | Teach seasonal campaigns and Reels ads as step-by-step design tasks. | [Full report](https://viewsocial.net/en/reports/instagram/2131004076/report) · Original examples [1](https://www.instagram.com/p/Df5BOZnpX9N/) · [2](https://www.instagram.com/p/Df2d_4ppS50/) |
-| [Grammarly](https://www.instagram.com/grammarly/) | Instagram | [Design &amp; productivity](design-productivity.md) | Use everyday writing habits as prompts for relatable humor and interaction. | [Full report](https://viewsocial.net/en/reports/instagram/540212300/report) · Original examples [1](https://www.instagram.com/p/DfsHl5Jlz44/) · [2](https://www.instagram.com/p/DfFXq2SG1kl/) |
-| [Notion](https://x.com/NotionHQ) | X | [Design &amp; productivity](design-productivity.md) | Explain product updates through the work people can do in a familiar setting. | [Full report](https://viewsocial.net/en/reports/x/708915428454576128/report) · Original examples [1](https://x.com/NotionHQ/status/2118753617637409000) · [2](https://x.com/NotionHQ/status/2118407963723567512) |
-| [Framer](https://x.com/framer) | X | [Design &amp; productivity](design-productivity.md) | Pair a creator workflow with a small, actionable product tip. | [Full report](https://viewsocial.net/en/reports/x/1056838028/report) · Original examples [1](https://x.com/framer/status/2123157136351904114) · [2](https://x.com/framer/status/2122445096562143621) |
+| Account | Platform | Followers | Avg. likes / saved post | Question to explore | Explore |
+| --- | --- | ---: | ---: | --- | --- |
+| Figma | X | 580.7K | 1.4K | How does Config become a sequence of launches, demos, and community showcases? | [Full report](https://viewsocial.net/en/reports/x/3181020308/report) |
+| Canva | Instagram | 2.7M | 2.9K | How do templates become a participation challenge and a creator workflow? | [Full report](https://viewsocial.net/en/reports/instagram/538713927/report) |
+| Adobe Express | Instagram | 692.8K | 3.2K | How does a tutorial connect a seasonal campaign to specific design steps? | [Full report](https://viewsocial.net/en/reports/instagram/2131004076/report) |
+| Grammarly | Instagram | 589.4K | 255.6 | How do email sign-offs and writing habits become audience conversation starters? | [Full report](https://viewsocial.net/en/reports/instagram/540212300/report) |
+| Notion | X | 537.3K | 544.8 | How are new features explained through mobile work and familiar tools? | [Full report](https://viewsocial.net/en/reports/x/708915428454576128/report) |
+| Framer | X | 203.5K | 139.6 | How are creator examples paired with product tips readers can try? | [Full report](https://viewsocial.net/en/reports/x/1056838028/report) |
 
 ### Figma
 

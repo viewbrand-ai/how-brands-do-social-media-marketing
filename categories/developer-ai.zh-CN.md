@@ -8,12 +8,12 @@
 
 例子核对日期: 2026-11-30
 
-| 账号 | 平台 | 领域 | 可以学什么 | 进一步查看 |
-| --- | --- | --- | --- | --- |
-| [GitHub](https://x.com/github) | X | [开发与 AI](developer-ai.zh-CN.md) | 用问题和具体下一步介绍技术功能。 | [完整报告](https://viewsocial.net/reports/x/13334762/report) · 原帖例子 [1](https://x.com/github/status/2123529293074465236) · [2](https://x.com/github/status/2123217310752342095) |
-| [Anthropic](https://x.com/AnthropicAI) | X | [开发与 AI](developer-ai.zh-CN.md) | 用简短研究问题引出完整工程解释。 | [完整报告](https://viewsocial.net/reports/x/1353836358901501952/report) · 原帖例子 [1](https://x.com/AnthropicAI/status/2121317227618340990) · [2](https://x.com/AnthropicAI/status/2118814753154064501) |
-| [Replit](https://x.com/Replit) | X | [开发与 AI](developer-ai.zh-CN.md) | 把具体客户故事与简洁产品更新合集交替发布。 | [完整报告](https://viewsocial.net/reports/x/366289783/report) · 原帖例子 [1](https://x.com/Replit/status/2125348770913112311) · [2](https://x.com/Replit/status/2124917356036321331) |
-| [Linear](https://x.com/linear) | X | [开发与 AI](developer-ai.zh-CN.md) | 同一功能既写成发布说明，也写成日常工作过程。 | [完整报告](https://viewsocial.net/reports/x/1083130198042656768/report) · 原帖例子 [1](https://x.com/linear/status/2123847125578707423) · [2](https://x.com/linear/status/2123480542377320543) |
+| 账号 | 平台 | 粉丝 | 已收录帖均赞 | 值得研究的问题 | 深入查看 |
+| --- | --- | ---: | ---: | --- | --- |
+| GitHub | X | 274.2万 | 462 | 技术发布怎样变成读者要做的判断与下一步？ | [完整报告](https://viewsocial.net/reports/x/13334762/report) |
+| Anthropic | X | 191.8万 | 8,052 | 怎样用一个研究问题让读者想打开工程长文？ | [完整报告](https://viewsocial.net/reports/x/1353836358901501952/report) |
+| Replit | X | 24.1万 | 77 | 客户故事和每周更新合集分别满足什么阅读需求？ | [完整报告](https://viewsocial.net/reports/x/366289783/report) |
+| Linear | X | 11.7万 | 331 | 一条功能公告怎样改写成文档从私密到分享的过程？ | [完整报告](https://viewsocial.net/reports/x/1083130198042656768/report) |
 
 ### GitHub
 

@@ -8,14 +8,14 @@ Creator stories, cultural moments, and real-world experiences.
 
 Examples reviewed: 2026-11-30
 
-| Account | Platform | Field | What to learn | Explore |
-| --- | --- | --- | --- | --- |
-| [GoPro](https://www.instagram.com/gopro/) | Instagram | [Consumer &amp; lifestyle](consumer-lifestyle.md) | Turn credited customer photos into daily picks and themed Friday collections. | [Full report](https://viewsocial.net/en/reports/instagram/28902942/report) · Original examples [1](https://www.instagram.com/p/Df0uk_mAoch/) · [2](https://www.instagram.com/p/DfsYw7zm_9M/) |
-| [Duolingo](https://www.instagram.com/duolingo/) | Instagram | [Consumer &amp; lifestyle](consumer-lifestyle.md) | Bring lesson reminders into topical jokes and the brand character’s voice. | [Full report](https://viewsocial.net/en/reports/instagram/231373492/report) · Original examples [1](https://www.instagram.com/p/Df23GrgFFHF/) · [2](https://www.instagram.com/p/DfpwjIlheuV/) |
-| [LEGO](https://www.instagram.com/lego/) | Instagram | [Consumer &amp; lifestyle](consumer-lifestyle.md) | Connect product details to a sports moment and its recognizable personalities. | [Full report](https://viewsocial.net/en/reports/instagram/196743444/report) · Original examples [1](https://www.instagram.com/p/Df75YSwEqpu/) · [2](https://www.instagram.com/reel/Df52Y1GNgYZ/) |
-| [Red Bull](https://www.instagram.com/redbull/) | Instagram | [Consumer &amp; lifestyle](consumer-lifestyle.md) | Lead with athlete action and keep the caption brief and conversational. | [Full report](https://viewsocial.net/en/reports/instagram/476322/report) · Original examples [1](https://www.instagram.com/reel/Df7W_ohtr32/) · [2](https://www.instagram.com/reel/Df4xzJ8hZQe/) |
-| [Airbnb](https://www.instagram.com/airbnb/) | Instagram | [Consumer &amp; lifestyle](consumer-lifestyle.md) | Combine a bookable place with a destination guide people can use. | [Full report](https://viewsocial.net/en/reports/instagram/639837/report) · Original examples [1](https://www.instagram.com/reel/Df8Gqyth9-t/) · [2](https://www.instagram.com/reel/DfxlvVChZB-/) |
-| [Patagonia](https://www.instagram.com/patagonia/) | Instagram | [Consumer &amp; lifestyle](consumer-lifestyle.md) | Explain outdoor gear through athlete use and a specific design decision. | [Full report](https://viewsocial.net/en/reports/instagram/143939018/report) · Original examples [1](https://www.instagram.com/reel/Df8MxuelM_H/) · [2](https://www.instagram.com/p/DfuuCmMHNU6/) |
+| Account | Platform | Followers | Avg. likes / saved post | Question to explore | Explore |
+| --- | --- | ---: | ---: | --- | --- |
+| GoPro | Instagram | 20M | 23.6K | How do daily picks, Friday collections, and awards keep customer work coming? | [Full report](https://viewsocial.net/en/reports/instagram/28902942/report) |
+| Duolingo | Instagram | 5.4M | 116.1K | How does a language-learning brand turn lesson reminders into pop-culture jokes? | [Full report](https://viewsocial.net/en/reports/instagram/231373492/report) |
+| LEGO | Instagram | 14.2M | 103.5K | How are F1 drivers and race weekends turned into a connected product story? | [Full report](https://viewsocial.net/en/reports/instagram/196743444/report) |
+| Red Bull | Instagram | 34.7M | 325.4K | How do athlete moments carry the story with only a short caption? | [Full report](https://viewsocial.net/en/reports/instagram/476322/report) |
+| Airbnb | Instagram | 7.5M | 17.6K | How do a bookable stay and a local guide help readers imagine the trip? | [Full report](https://viewsocial.net/en/reports/instagram/639837/report) |
+| Patagonia | Instagram | 5.5M | 10.8K | How do athlete use and design decisions explain why gear details matter? | [Full report](https://viewsocial.net/en/reports/instagram/143939018/report) |
 
 ### GoPro
 

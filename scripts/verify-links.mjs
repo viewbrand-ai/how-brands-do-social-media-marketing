@@ -3,10 +3,12 @@ import {fileURLToPath} from 'node:url';
 import {resolve, dirname, sep} from 'node:path';
 import {renderAll, reportUrl, validate} from './render.mjs';
 import {publicRead} from './http.mjs';
+import {renderCollection} from './catalog.mjs';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const data = validate(JSON.parse(await readFile(resolve(root, 'data/snapshot.json'), 'utf8')));
 let local = 0;
-for (const [path, content] of renderAll(data)) {
+const catalog = JSON.parse(await readFile(resolve(root, 'data/catalog.json'), 'utf8'));
+for (const [path, content] of renderCollection(data, catalog)) {
   for (const match of content.matchAll(/\]\(([^)]+)\)/g)) {
     const href = match[1];
     if (href.startsWith('https://')) continue;

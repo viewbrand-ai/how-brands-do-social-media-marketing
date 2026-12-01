@@ -8,14 +8,14 @@
 
 例子核对日期: 2026-11-30
 
-| 账号 | 平台 | 领域 | 可以学什么 | 进一步查看 |
-| --- | --- | --- | --- | --- |
-| [Buffer](https://x.com/buffer) | X | [营销与社媒](marketing-social.zh-CN.md) | 先在信息流里给出研究发现，再引导读者深入阅读。 | [完整报告](https://viewsocial.net/reports/x/197962366/report) · 原帖例子 [1](https://x.com/buffer/status/2123463542133117424) · [2](https://x.com/buffer/status/2120895078084292637) |
-| [Later](https://www.instagram.com/latermedia/) | Instagram | [营销与社媒](marketing-social.zh-CN.md) | 把创作者与品牌合作整理成案例拆解和定期合集。 | [完整报告](https://viewsocial.net/reports/instagram/975798655/report) · 原帖例子 [1](https://www.instagram.com/reel/Df5nT5klFya/) · [2](https://www.instagram.com/p/Dfue84TgkrM/) |
-| [Hootsuite](https://x.com/hootsuite) | X | [营销与社媒](marketing-social.zh-CN.md) | 围绕社媒团队的具体工作流问题组织教育内容。 | [完整报告](https://viewsocial.net/reports/x/17093617/report) · 原帖例子 [1](https://x.com/hootsuite/status/2098069666522349887) · [2](https://x.com/hootsuite/status/2097377097387786561) |
-| [Sprout Social](https://x.com/SproutSocial) | X | [营销与社媒](marketing-social.zh-CN.md) | 把大型文化事件作为社媒舆情拆解的对象。 | [完整报告](https://viewsocial.net/reports/x/42793960/report) · 原帖例子 [1](https://x.com/SproutSocial/status/2065194035581460659) · [2](https://x.com/SproutSocial/status/2043757868730503604) |
-| [Semrush](https://x.com/semrush) | X | [营销与社媒](marketing-social.zh-CN.md) | 将研究观察与分步骤的内容工作流搭配发布。 | [完整报告](https://viewsocial.net/reports/x/21896072/report) · 原帖例子 [1](https://x.com/semrush/status/2123511643095048700) · [2](https://x.com/semrush/status/2123393860873134169) |
-| [Ahrefs](https://x.com/ahrefs) | X | [营销与社媒](marketing-social.zh-CN.md) | 把功能发布写成工具能回答哪些问题的短清单。 | [完整报告](https://viewsocial.net/reports/x/256999501/report) · 原帖例子 [1](https://x.com/ahrefs/status/2123340548442300676) · [2](https://x.com/ahrefs/status/2122993250633933137) |
+| 账号 | 平台 | 粉丝 | 已收录帖均赞 | 值得研究的问题 | 深入查看 |
+| --- | --- | ---: | ---: | --- | --- |
+| Buffer | X | 91.3万 | 26 | 一份研究怎样拆成信息流里就能读懂的多条内容？ | [完整报告](https://viewsocial.net/reports/x/197962366/report) |
+| Later | Instagram | 49.8万 | 254 | 创作者商业合作怎样变成值得追的周度行业合集？ | [完整报告](https://viewsocial.net/reports/instagram/975798655/report) |
+| Hootsuite | X | 613.6万 | 14 | 客户对话和空白日历，怎样变成社媒团队的教程选题？ | [完整报告](https://viewsocial.net/reports/x/17093617/report) |
+| Sprout Social | X | 11.6万 | 11 | 体育和音乐事件怎样成为社媒聆听能力的展示？ | [完整报告](https://viewsocial.net/reports/x/42793960/report) |
+| Semrush | X | 31.5万 | 32 | 搜索研究结果怎样接到实用的内容写作步骤？ | [完整报告](https://viewsocial.net/reports/x/21896072/report) |
+| Ahrefs | X | 17.4万 | 44 | 功能更新怎样写成客户真正要回答的问题？ | [完整报告](https://viewsocial.net/reports/x/256999501/report) |
 
 ### Buffer
 

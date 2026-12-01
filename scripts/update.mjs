@@ -1,13 +1,14 @@
 import {readFile, writeFile, mkdir} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 import {resolve, dirname} from 'node:path';
-import {renderAll} from './render.mjs';
+import {renderCollection} from './catalog.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 if (process.argv.slice(2).some(a => a !== '--check')) throw Error('Usage: node scripts/update.mjs [--check]');
 const data = JSON.parse(await readFile(resolve(root, 'data/snapshot.json'), 'utf8'));
 // Validate and render everything before the first write.
-const files = renderAll(data), changed = [];
+const catalog = JSON.parse(await readFile(resolve(root, 'data/catalog.json'), 'utf8'));
+const files = renderCollection(data, catalog), changed = [];
 for (const [path, content] of files) {
   const target = resolve(root, path);
   let before;
@@ -21,4 +22,4 @@ for (const [path, content] of files) {
 }
 if (process.argv.includes('--check') && changed.length) {
   console.error('Generated files differ:', changed.join(', ')); process.exitCode = 1;
-} else console.log(`${data.accounts.length} accounts; ${files.size} Markdown files; ${changed.length} changed.`);
+} else console.log(`${catalog.accounts.length} directory accounts; ${data.accounts.length} source-reviewed cases; ${files.size} Markdown files; ${changed.length} changed.`);

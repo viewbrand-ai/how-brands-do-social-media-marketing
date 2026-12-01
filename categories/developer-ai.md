@@ -8,12 +8,12 @@ Engineering education, workflows, and customer examples.
 
 Examples reviewed: 2026-11-30
 
-| Account | Platform | Field | What to learn | Explore |
-| --- | --- | --- | --- | --- |
-| [GitHub](https://x.com/github) | X | [Developer &amp; AI](developer-ai.md) | Introduce technical features through a problem and a concrete next action. | [Full report](https://viewsocial.net/en/reports/x/13334762/report) · Original examples [1](https://x.com/github/status/2123529293074465236) · [2](https://x.com/github/status/2123217310752342095) |
-| [Anthropic](https://x.com/AnthropicAI) | X | [Developer &amp; AI](developer-ai.md) | Use a short research premise to introduce a longer engineering explanation. | [Full report](https://viewsocial.net/en/reports/x/1353836358901501952/report) · Original examples [1](https://x.com/AnthropicAI/status/2121317227618340990) · [2](https://x.com/AnthropicAI/status/2118814753154064501) |
-| [Replit](https://x.com/Replit) | X | [Developer &amp; AI](developer-ai.md) | Alternate a concrete customer story with a concise product update roundup. | [Full report](https://viewsocial.net/en/reports/x/366289783/report) · Original examples [1](https://x.com/Replit/status/2125348770913112311) · [2](https://x.com/Replit/status/2124917356036321331) |
-| [Linear](https://x.com/linear) | X | [Developer &amp; AI](developer-ai.md) | Explain a feature once as a release and again as an everyday lifecycle. | [Full report](https://viewsocial.net/en/reports/x/1083130198042656768/report) · Original examples [1](https://x.com/linear/status/2123847125578707423) · [2](https://x.com/linear/status/2123480542377320543) |
+| Account | Platform | Followers | Avg. likes / saved post | Question to explore | Explore |
+| --- | --- | ---: | ---: | --- | --- |
+| GitHub | X | 2.7M | 462.5 | How are technical releases introduced as a decision or next action? | [Full report](https://viewsocial.net/en/reports/x/13334762/report) |
+| Anthropic | X | 1.9M | 8.1K | How does a research premise give readers a reason to open an engineering article? | [Full report](https://viewsocial.net/en/reports/x/1353836358901501952/report) |
+| Replit | X | 241K | 77.3 | How do customer stories and weekly roundups serve different reading needs? | [Full report](https://viewsocial.net/en/reports/x/366289783/report) |
+| Linear | X | 116.6K | 330.8 | How does a feature announcement become a story about a document’s lifecycle? | [Full report](https://viewsocial.net/en/reports/x/1083130198042656768/report) |
 
 ### GitHub
 
