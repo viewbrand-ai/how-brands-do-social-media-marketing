@@ -91,7 +91,7 @@ export function renderCollection(data,catalog){
    })].join('\n');
   };
   const featured=browseAccounts(data.accounts,c.accounts);
-  const curatedLinks=(groups,folder)=>groups.map(g=>`${mdlink(g[lang],`industries/${folder}/${g.key}${suffix}.md`)} (${featured.filter(a=>g.members.includes(identity(a))).length})`).join(' · ');
+  const curatedLinks=(groups,folder)=>groups.map(g=>mdlink(g[lang],`industries/${folder}/${g.key}${suffix}.md`)).join(' · ');
   for(const [groups,folder] of [[editorial.sectors,'selected'],[editorial.playbooks,'playbooks']]){
    for(const g of groups){
     const rows=featured.filter(a=>g.members.includes(identity(a)));
