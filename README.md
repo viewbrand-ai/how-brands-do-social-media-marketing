@@ -6,9 +6,7 @@ How do brands like Duolingo and Ryanair average over 10,000 likes per post? Expl
 
 **[Explore free brand marketing reports](https://viewsocial.net/en/reports?utm_source=github&utm_medium=readme)** · [Breakout posts & content ideas](https://viewsocial.net/en/posts) · [Content strategy breakdown](https://viewsocial.net/en/reports/x/3181020308/report) · [Brand marketing reports](https://viewsocial.net/en/reports)
 
-**Featured industries**：[Food &amp; drink](library/industries/selected/food-drink.md) · [Fashion &amp; sportswear](library/industries/selected/fashion.md) · [Consumer electronics](library/industries/selected/electronics.md) · [Software &amp; AI](library/industries/selected/software.md) · [Beauty](library/industries/selected/beauty.md) · [Automotive](library/industries/selected/automotive.md) · [Travel &amp; hospitality](library/industries/selected/travel.md) · [Entertainment &amp; toys](library/industries/selected/entertainment.md) · [Education](library/industries/selected/education.md)
-
-**Explore content tactics**：[Community content](library/industries/playbooks/community.md) · [Humor &amp; trends](library/industries/playbooks/humor.md) · [Stars &amp; IP collaborations](library/industries/playbooks/collaborations.md) · [Demos &amp; tutorials](library/industries/playbooks/education.md) · [People &amp; stories](library/industries/playbooks/stories.md) · [Launches &amp; events](library/industries/playbooks/launches.md)
+**Explore marketing examples by industry**：[Manufacturing](library/industries/c.md) (285) · [Media &amp; publishing](library/industries/j.md) (170) · [Technology &amp; software](library/industries/k.md) (64) · [Hospitality &amp; dining](library/industries/i.md) (47) · [Retail &amp; ecommerce](library/industries/g.md) (34) · [Sports &amp; entertainment](library/industries/s.md) (13) · [Transportation](library/industries/h.md) (9) · [Real estate](library/industries/m.md) (6) · [Agriculture](library/industries/a.md) (5) · [Construction](library/industries/f.md) (5) · [Education](library/industries/q.md) (5) · [Finance &amp; insurance](library/industries/l.md) (3) · [Public institutions](library/industries/p.md) (2) · [Business &amp; consumer services](library/industries/o.md) (1) · [Health &amp; care](library/industries/r.md) (1) · [Other services](library/industries/t.md) (1) · [Not yet classified](library/industries/unclassified.md) (107)
 
 ## 30 brands worth a closer look
 
@@ -46,9 +44,11 @@ How do brands like Duolingo and Ryanair average over 10,000 likes per post? Expl
 | Liquid Death | Food &amp; drink | 53.1K | 236.4 | How does canned water become horror comedy and limited-edition merch? → [View free report](https://viewsocial.net/en/reports/x/921836597569503233/report) |
 
 <details>
-<summary>Browse all accounts by industry</summary>
+<summary>Explore featured industries and content tactics</summary>
 
-[Manufacturing](library/industries/c.md) (285) · [Media &amp; publishing](library/industries/j.md) (170) · [Technology &amp; software](library/industries/k.md) (64) · [Hospitality &amp; dining](library/industries/i.md) (47) · [Retail &amp; ecommerce](library/industries/g.md) (34) · [Sports &amp; entertainment](library/industries/s.md) (13) · [Transportation](library/industries/h.md) (9) · [Real estate](library/industries/m.md) (6) · [Agriculture](library/industries/a.md) (5) · [Construction](library/industries/f.md) (5) · [Education](library/industries/q.md) (5) · [Finance &amp; insurance](library/industries/l.md) (3) · [Public institutions](library/industries/p.md) (2) · [Business &amp; consumer services](library/industries/o.md) (1) · [Health &amp; care](library/industries/r.md) (1) · [Other services](library/industries/t.md) (1) · [Not yet classified](library/industries/unclassified.md) (107)
+[Food &amp; drink](library/industries/selected/food-drink.md) · [Fashion &amp; sportswear](library/industries/selected/fashion.md) · [Consumer electronics](library/industries/selected/electronics.md) · [Software &amp; AI](library/industries/selected/software.md) · [Beauty](library/industries/selected/beauty.md) · [Automotive](library/industries/selected/automotive.md) · [Travel &amp; hospitality](library/industries/selected/travel.md) · [Entertainment &amp; toys](library/industries/selected/entertainment.md) · [Education](library/industries/selected/education.md)
+
+[Community content](library/industries/playbooks/community.md) · [Humor &amp; trends](library/industries/playbooks/humor.md) · [Stars &amp; IP collaborations](library/industries/playbooks/collaborations.md) · [Demos &amp; tutorials](library/industries/playbooks/education.md) · [People &amp; stories](library/industries/playbooks/stories.md) · [Launches &amp; events](library/industries/playbooks/launches.md)
 
 </details>
 
