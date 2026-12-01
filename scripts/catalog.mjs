@@ -37,6 +37,21 @@ export function validateCatalog(c){
  }
  return c;
 }
+export function browseAccounts(cases,catalog,limit=100){
+ const result=[...cases].slice(0,limit),seen=new Set(result.map(a=>a.platform+':'+a.platformAccountId));
+ const groups=industries.filter(i=>i.key!=='unclassified').map(i=>catalog.filter(a=>industryOf(a).id===i.id&&a.strategy?.en&&a.strategy?.['zh-CN']).sort((a,b)=>(b.followers??-1)-(a.followers??-1)));
+ while(result.length<limit){
+  let added=false;
+  for(const group of groups){
+   let a;
+   while(group.length){const next=group.shift();if(!seen.has(next.platform+':'+next.platformAccountId)){a=next;break;}}
+   if(a){result.push(a);seen.add(a.platform+':'+a.platformAccountId);added=true;}
+   if(result.length===limit)break;
+  }
+  if(!added)break;
+ }
+ return result;
+}
 export function renderCollection(data,catalog){
  const c=validateCatalog(catalog),files=renderAll(data),plats=[...new Set(c.accounts.map(a=>a.platform))].sort();
  const lookup=new Map(c.accounts.map(a=>[a.platform+':'+a.platformAccountId,a]));
@@ -47,19 +62,16 @@ export function renderCollection(data,catalog){
    const heads=zh?['账号','平台','粉丝','已收录帖均赞',research?'为什么看它？':'内容打法','深入查看']:['Account','Platform','Followers','Avg. likes / saved post',research?'Why explore this brand?':'Content approach','Explore'];
    return [`| ${heads.join(' | ')} |`,'| --- | --- | ---: | ---: | --- | --- |',...rows.map(a=>{
     const fact=lookup.get(a.platform+':'+a.platformAccountId)??a;
-    const text=research?(q[a.key]?.[zh?1:0]??a.finding[lang]):fact.strategy?.[lang];
+    const text=research?(q[a.key]?.[zh?1:0]??a.finding?.[lang]??fact.strategy?.[lang]):fact.strategy?.[lang];
     const description=text?esc(text):'—';
     return `| ${esc(a.name)} | ${names[a.platform]??esc(a.platform)} | ${number(fact.followers,zh)} | ${number(fact.averageLikes,zh)} | ${description} | ${mdlink(report,reportUrl(a,lang))} |`;
    })].join('\n');
   };
   const intro=zh?`${c.accounts.length.toLocaleString('en')} 个公开社媒账号，${plats.length} 个平台。查看品牌的粉丝规模、已收录帖表现与内容策略，找到值得继续拆解的同行和做法。`:`${c.accounts.length.toLocaleString('en')} public social accounts across ${plats.length} platforms. Compare audience size, saved-post performance, and content strategies to find brands and approaches worth studying.`;
   const industryGroups=industries.map(i=>({...i,rows:sorted.filter(a=>industryOf(a).id===i.id)})).filter(i=>i.rows.length).sort((a,b)=>a.key==='unclassified'?1:b.key==='unclassified'?-1:b.rows.length-a.rows.length);
-  const industryLinks=industryGroups.map(i=>`- ${mdlink(i[lang],`industries/${i.key}${suffix}.md`)} (${i.rows.length})`).join('\n');
+  const industryLinks=industryGroups.map(i=>`${mdlink(i[lang],`industries/${i.key}${suffix}.md`)} (${i.rows.length})`).join(' · ');
   const platformLinks=plats.map(p=>mdlink(`${names[p]??p} (${c.accounts.filter(a=>a.platform===p).length})`,`platforms/${p}${suffix}.md`)).join(' · ');
   const fields=data.categories.map(cat=>mdlink(cat.name[lang],`categories/${cat.key}${suffix}.md`)).join(' · ');
-  const patterns=[['instagram-gopro',zh?'用户投稿与固定栏目':'Customer submissions & recurring series'],['instagram-duolingo',zh?'品牌角色与热点梗':'Brand characters & pop culture'],['x-figma',zh?'发布会与产品教育':'Launch events & product education'],['x-buffer',zh?'数据研究与实用内容':'Research & practical education']].map(([key,title])=>{
-   const a=data.accounts.find(a=>a.key===key);return `- **${title}** — ${esc(a.name)}：${q[key][zh?1:0]} ${mdlink(report,reportUrl(a,lang))}`;
-  }).join('\n');
   for(const cat of data.categories){
    const path=`categories/${cat.key}${suffix}.md`;
    const current=files.get(path);
@@ -71,9 +83,8 @@ export function renderCollection(data,catalog){
    zh?'**同行在发什么，哪些做法值得你学？**':'**What are brands posting—and what can you learn from them?**',
    zh?'[English](README.md) · **简体中文**':'**English** · [简体中文](README.zh-CN.md)',intro,
    `${zh?'目录数据日期':'Directory checked'}：${c.observedAt.slice(0,10)} · ${zh?'逐帖核对的案例':'Source-reviewed case studies'}：${data.reviewedOn}`,
-   `## ${zh?'你想研究什么？':'What do you want to investigate?'}`,patterns,
    `## ${zh?'按行业找同行':'Find brands in your industry'}`,industryLinks,
-   `## ${zh?'从具体品牌问题开始':'Start with a specific brand question'}`,table(data.accounts,true),
+   `## ${zh?'100 个账号的内容打法':'Content approaches from 100 accounts'}`,table(browseAccounts(data.accounts,c.accounts),true),
    `## ${zh?'按粉丝规模浏览 30 个账号':'30 accounts to explore by audience size'}`,table(sorted.slice(0,30)),
    `## ${zh?'粉丝不到 10 万，也值得研究的账号':'Accounts under 100K followers to investigate'}`,
    ...['instagram','x','tiktok'].filter(p=>plats.includes(p)).flatMap(p=>{const rows=sorted.filter(a=>a.platform===p&&a.followers!==null&&a.followers<100000&&a.postCount>=30&&a.averageLikes!==null).sort((a,b)=>b.averageLikes-a.averageLikes).slice(0,5);return rows.length?[`### ${names[p]}`,table(rows)]:[];}),
