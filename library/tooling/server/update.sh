@@ -33,10 +33,10 @@ if test "$mode" = --dry-run; then
 fi
 git add -- README.md README.zh-CN.md library/industries library/languages library/tooling/data/catalog.json
 if git diff --cached --quiet; then
- echo 'No public data changes; no commit.'
+ echo 'No generated changes after refresh; no commit.'
  exit 0
 fi
-git -c user.name='ViewBrand data updater' -c user.email='viewbrand-ai@users.noreply.github.com' commit -m "data: refresh public accounts $(date -u +%F)"
+git -c user.name='ViewBrand data updater' -c user.email='viewbrand-ai@users.noreply.github.com' commit -m "data: refresh public accounts $(TZ=Asia/Shanghai date +%F)"
 git push origin HEAD:main
 printf 'Published commit: '
 git rev-parse HEAD

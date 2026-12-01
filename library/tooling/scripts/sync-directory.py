@@ -39,8 +39,10 @@ def sync():
   for i,a in enumerate(pool.map(account,rows),1):
    accounts.append(a)
    if i%100==0:print(f'{i}/{len(rows)} accounts read',flush=True)
- data=dict(version=1,observedAt=datetime.datetime.now(datetime.timezone.utc).isoformat(),source=BASE+'/v2/public/accounts',accounts=accounts)
- if not cache_path.exists() or json.loads(cache_path.read_text())['accounts']!=accounts:
-  cache_path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+ data=dict(version=1,observedAt=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat(),source=BASE+'/v2/public/accounts',accounts=accounts)
+ # Record every successful refresh, even when public account values are unchanged.
+ pending=cache_path.with_suffix('.json.tmp')
+ pending.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+ pending.replace(cache_path)
  print('Saved',len(accounts),'public accounts',flush=True)
 if __name__=='__main__':sync()
