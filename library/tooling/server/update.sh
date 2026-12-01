@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
+mode="${1:-publish}"
+case "$mode" in publish|--dry-run) ;; *) echo 'Usage: update.sh [--dry-run]' >&2; exit 2;; esac
 export GIT_TERMINAL_PROMPT=0
 export GIT_SSH_COMMAND='ssh -i /srv/github-playbooks/credentials/github_ed25519 -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=/srv/github-playbooks/credentials/known_hosts -o BatchMode=yes -o ConnectTimeout=15'
 cd /srv/github-playbooks/repository
@@ -11,10 +13,24 @@ if test -n "$(git status --porcelain)"; then
  echo 'Working tree needs review; update stopped.' >&2
  exit 1
 fi
-git pull --ff-only origin main
+if test "$mode" = --dry-run; then
+ git fetch https://github.com/viewbrand-ai/how-brands-do-social-media-marketing.git main
+ preview=$(mktemp -d /srv/github-playbooks/preview.XXXXXXXX)
+ cleanup() { git -C /srv/github-playbooks/repository worktree remove --force "$preview"; }
+ git worktree add --detach "$preview" FETCH_HEAD
+ trap cleanup EXIT
+ cd "$preview"
+else
+ git pull --ff-only origin main
+fi
 node library/tooling/scripts/refresh.mjs
 node library/tooling/scripts/update.mjs --check
 node library/tooling/scripts/verify-publication.mjs
+if test "$mode" = --dry-run; then
+ git diff --stat
+ echo 'DRY RUN PASSED: data refreshed and publication validated; no commit or push.'
+ exit 0
+fi
 git add -- README.md README.zh-CN.md library/industries library/languages library/tooling/data/catalog.json
 if git diff --cached --quiet; then
  echo 'No public data changes; no commit.'
