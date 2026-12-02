@@ -2,7 +2,7 @@
 
 [Back to industries](../../README.md)
 
-101 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
+102 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
@@ -107,5 +107,6 @@
 | Baby Shark - Pinkfong Kids’ Songs &amp; Stories | Not yet classified | — | 9.7K | — | [View report](https://viewsocial.net/en/reports/youtube/UCcdwLMPsaU2ezNSJU1nFoBQ/report) |
 | Greatandhra Talks | Not yet classified | — | 152.9 | — | [View report](https://viewsocial.net/en/reports/youtube/UCMe_6Z_Efwt6a3h2ZJTz06g/report) |
 | Aaj Tak | Not yet classified | — | 44.3 | — | [View report](https://viewsocial.net/en/reports/youtube/UCt4t-jeY85JegMlZ-E5UWtA/report) |
+| Peak Discipline | Not yet classified | — | 16 | — | [View report](https://viewsocial.net/en/reports/youtube/UCx2aUlmuc-WbiHLEKluXw9A/report) |
 
 Average likes use saved posts with known like counts. Collection periods and post counts differ by account. Audience-size ordering is a browsing aid; compare performance within each platform. Strategy summaries come from saved analyses; missing summaries appear as —.

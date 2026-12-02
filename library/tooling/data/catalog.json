@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observedAt": "2026-12-02T06:30:59.851648+08:00",
+  "observedAt": "2026-12-03T06:31:12.517450+08:00",
   "source": "https://viewsocial.net/v2/public/accounts",
   "accounts": [
     {
@@ -573,6 +573,24 @@
       ]
     },
     {
+      "key": "instagram-253160049",
+      "platform": "instagram",
+      "platformAccountId": "253160049",
+      "name": "Hande Erçel",
+      "username": "handemiyy",
+      "followers": 32122936.0,
+      "postCount": 156,
+      "averageLikes": 746604.2756410256,
+      "strategy": {
+        "en": "Maintain international fashion influence with high-quality fashion editorials and brand endorsement content; release trailers and behind-the-scenes content in concentrated bursts around the launch dates of film and television projects (Disney+, Prime Video); strengthen her celebrity image through magazine covers, film festivals, and award ceremony exposure; use brief personal captions and emojis to close the distance with fans; commercial collaboration posts generally include disclosure tags such as #işbirliği/#reklam.",
+        "zh-CN": "以高质感时尚大片与品牌代言内容维持国际时尚影响力；通过影视剧（Disney+、Prime Video）上线节点集中发布预告与幕后内容；借助杂志封面、电影节与颁奖礼曝光强化名人形象；用简短个人化文案与表情符号拉近粉丝距离，商业合作帖普遍标注 #işbirliği/#reklam 等披露标签。"
+      },
+      "industries": [
+        "isic5:S",
+        "isic5:J"
+      ]
+    },
+    {
       "key": "x-20536157",
       "platform": "x",
       "platformAccountId": "20536157",
@@ -630,18 +648,17 @@
       "platformAccountId": "24742040",
       "name": "XBOX",
       "username": "XBOX",
-      "followers": 26148941.0,
-      "postCount": 220,
-      "averageLikes": 8559.4,
+      "followers": 26133557.0,
+      "postCount": 222,
+      "averageLikes": 8485.09009009009,
       "strategy": {
-        "en": "Drive traffic through high-frequency game release, pre-order, and promotion information; maintain narrative rhythm with programmatic content such as This Week on XBOX, the XBOX Podcast, and official expo livestreams; create high engagement leveraging major IPs such as GTA VI, Call of Duty, and Gears of War; strengthen the player community with Q&As, polls, and UGC interactions; and consolidate brand equity with 25th anniversary milestone content and commemorative hardware.",
-        "zh-CN": "通过高频游戏发售、预售和促销信息导流；用This Week on XBOX、XBOX Podcast、官方展会直播等栏目化内容维持叙事节奏；借助GTA VI、使命召唤、Gears of War等大IP制造高互动；以问答、投票和UGC互动强化玩家社群；以25周年里程碑内容和硬件纪念版巩固品牌资产。"
+        "en": "Centered on product and game release promotion, with high-frequency posts on pre-orders, discounts, updates, and showcase content; sustained programming through podcasts, This Week on XBOX, Indie Selects, and similar segments; heavy use of polls/interactive posts, giveaways, and Q&As to boost engagement; concentrated build-up around gamescom, TGS, BlizzCon, and other moments; strengthening nostalgia and community emotional connection for the 25th anniversary.",
+        "zh-CN": "以产品与游戏发售推广为核心，高频发布预购、折扣、更新与发布会内容；通过播客、This Week on XBOX、Indie Selects 等栏目化内容持续运营；大量使用投票/互动贴、抽奖与问答提升参与；借 gamescom、TGS、BlizzCon 等节点集中造势；强化25周年怀旧与社区情感连接。"
       },
       "industries": [
         "isic5:C",
         "isic5:J",
-        "isic5:K",
-        "isic5:S"
+        "isic5:K"
       ]
     },
     {
@@ -817,6 +834,42 @@
       "industries": [
         "isic5:I",
         "isic5:J"
+      ]
+    },
+    {
+      "key": "instagram-1906837",
+      "platform": "instagram",
+      "platformAccountId": "1906837",
+      "name": "Michael Kors",
+      "username": "michaelkors",
+      "followers": 18989305.0,
+      "postCount": 156,
+      "averageLikes": 3022.0384615384614,
+      "strategy": {
+        "en": "Build the brand narrative around New York Fashion Week and seasonal collection launches, reinforcing design philosophy through designer quotes, backstage show content, and product close-ups; showcase core items such as handbags and footwear through brand ambassadors and celebrity street-style shots; extend brand warmth through holiday shopping, travel lifestyle, and philanthropic partnerships (Watch Hunger Stop, God's Love We Deliver) while directing audiences to follow @MichaelKorsCollection.",
+        "zh-CN": "围绕纽约时装周与季节性系列发布构建品牌叙事，通过设计师语录、秀场幕后与产品特写强化设计理念；借助品牌大使与明星街拍展示手袋鞋履等核心单品；以节日购物、旅行生活方式与公益合作（Watch Hunger Stop、God's Love We Deliver）延展品牌温度并引导关注 @MichaelKorsCollection。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "instagram-1536880036",
+      "platform": "instagram",
+      "platformAccountId": "1536880036",
+      "name": "Jay Shetty",
+      "username": "jayshetty",
+      "followers": 18914472.0,
+      "postCount": 156,
+      "averageLikes": 97457.2564102564,
+      "strategy": {
+        "en": "Maintain engagement with high-frequency daily short quotes and emotionally resonant image-text posts, paired with weekly podcast guest previews and long-form introductions to drive traffic for \"On Purpose\" to platforms such as Netflix and Spotify; reinforce healing and growth narratives through guest stories (celebrities, athletes, relationship experts), while interspersing personal tours, new program incubation at the company, and brand partnership content to achieve commercial conversion.",
+        "zh-CN": "以每日高频短句金句与情绪共鸣图文维持互动，配合每周播客嘉宾预告与长文导语为《On Purpose》引流至 Netflix、Spotify 等平台；通过嘉宾故事（名人、运动员、情感专家）强化疗愈与成长叙事，同时穿插个人巡演、公司新节目孵化与品牌合作内容实现商业转化。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:S"
       ]
     },
     {
@@ -1138,6 +1191,25 @@
       ]
     },
     {
+      "key": "instagram-50722961",
+      "platform": "instagram",
+      "platformAccountId": "50722961",
+      "name": "Mel Robbins",
+      "username": "melrobbins",
+      "followers": 13227539.0,
+      "postCount": 156,
+      "averageLikes": 59472.5,
+      "strategy": {
+        "en": "Uses podcast interview clips and guest quotes as the main content, paired with directly shareable short quote graphics and short videos, guiding listeners to the full episodes via keyword-triggered private messages in comments; meanwhile intersperses personal life narratives, new book and brand promotion, forming a closed loop of \"content traffic—episode listening—book/product conversion.\"",
+        "zh-CN": "以播客访谈片段和嘉宾金句为内容主体，配合可直接转发的短句图文与短视频，通过评论关键词私信引导收听完整节目；同时穿插个人生活叙事、新书与品牌推广，形成“内容引流—节目收听—书籍/产品转化”的闭环。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:R",
+        "isic5:C"
+      ]
+    },
+    {
       "key": "instagram-10145706",
       "platform": "instagram",
       "platformAccountId": "10145706",
@@ -1221,6 +1293,24 @@
       "strategy": {
         "en": "Around event moments such as the World Cup, Champions League, NBA and tennis Grand Slams, leverage signed players and celebrity appearances to create buzz; intersperse jersey/sneaker new product showcases, fashion collaborations and lifestyle humor content to strengthen a youthful brand image and drive engagement.",
         "zh-CN": "围绕世界杯、欧冠、NBA、网球大满贯等赛事节点，借签约球员与名人出镜制造话题；穿插球衣/球鞋新品展示、时尚联名与生活化幽默内容，强化年轻化品牌形象并引导互动。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "instagram-1024067",
+      "platform": "instagram",
+      "platformAccountId": "1024067",
+      "name": "Marc Jacobs",
+      "username": "marcjacobs",
+      "followers": 11833838.0,
+      "postCount": 156,
+      "averageLikes": 7785.974358974359,
+      "strategy": {
+        "en": "Centered on core handbag products (The Tote Bag, The Sack Bag, The Scene, etc.), continuously publishing campaign images featuring celebrities and models, alongside runway show launches, custom red-carpet looks at the Met Gala and similar events, behind-the-scenes footage, and short-film-style content marketing; posts consistently direct users to marcjacobs.com and in-store purchases, while interspersing media appearances by the brand founder and new beauty line launches to reinforce brand narrative and topicality.",
+        "zh-CN": "围绕核心手袋产品（The Tote Bag、The Sack Bag、The Scene 等）持续发布明星与模特演绎的系列广告大片，配合时装秀发布、Met Gala 等红毯定制造型曝光、幕后花絮与短剧式内容营销，并在帖文中统一引导至 marcjacobs.com 及门店购买；同时穿插品牌创始人媒体露出与美妆线新品发布，强化品牌叙事与话题度。"
       },
       "industries": [
         "isic5:C",
@@ -2068,6 +2158,24 @@
       ]
     },
     {
+      "key": "x-1179892477714718721",
+      "platform": "x",
+      "platformAccountId": "1179892477714718721",
+      "name": "Science girl",
+      "username": "sciencegirl",
+      "followers": 5655625.0,
+      "postCount": 210,
+      "averageLikes": 4374.614285714286,
+      "strategy": {
+        "en": "Attract a broad audience with high-visual-impact short videos and novelty natural/technological phenomena, interspersing AI and robotics product partnership promotions, guiding interaction through question-style copy, and covering diverse light popular-science topics such as science, animals, travel, and holidays.",
+        "zh-CN": "以高视觉冲击力的短视频和猎奇自然/科技现象吸引广泛受众，穿插AI与机器人产品合作推广，通过提问式文案引导互动，覆盖科学、动物、旅行与节日等多元轻科普话题。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:K"
+      ]
+    },
+    {
       "key": "instagram-2002821",
       "platform": "instagram",
       "platformAccountId": "2002821",
@@ -2629,6 +2737,24 @@
       ]
     },
     {
+      "key": "instagram-11157525",
+      "platform": "instagram",
+      "platformAccountId": "11157525",
+      "name": "TORY BURCH",
+      "username": "toryburch",
+      "followers": 3950940.0,
+      "postCount": 156,
+      "averageLikes": 15581.27564102564,
+      "strategy": {
+        "en": "Following a collection-based rhythm (PreFall, Resort, FW, SS, Holiday), it continuously posts runway shows, ad campaigns, product details, and celebrity/influencer outfits to reinforce item memory points such as Romy, Bunny Knot, and Charlie; intersperses founder stories, holiday greetings, offline events, and Tory Burch Foundation philanthropic content to shape the brand's personality and values; and boosts engagement through short videos, behind-the-scenes footage, and interactive copy.",
+        "zh-CN": "以系列为节奏（PreFall、Resort、FW、SS、Holiday）持续发布秀场、广告大片、产品细节与名人/网红穿搭，强化 Romy、Bunny Knot、Charlie 等单品记忆点；穿插创始人故事、节日问候、线下活动与 Tory Burch Foundation 公益内容塑造品牌人格与价值观；通过短视频、幕后花絮和互动式文案提升参与度。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-10175092967",
       "platform": "instagram",
       "platformAccountId": "10175092967",
@@ -2734,6 +2860,23 @@
       "industries": [
         "isic5:S",
         "isic5:J"
+      ]
+    },
+    {
+      "key": "instagram-1916827",
+      "platform": "instagram",
+      "platformAccountId": "1916827",
+      "name": "Beats by Dre",
+      "username": "beatsbydre",
+      "followers": 3727955.0,
+      "postCount": 156,
+      "averageLikes": 21123.4358974359,
+      "strategy": {
+        "en": "Daily product seeding that combines functional selling points (battery life, water resistance, secure fit, noise cancellation) with lifestyle scenarios; generating buzz through collaborations with celebrities and athletes such as JENNIE, Kendall Jenner, Shohei Ohtani, and Patrick Mahomes, as well as limited-edition designer partnerships; aligning with holidays, sports seasons, and new product launch cadences for release reminders and promotional guidance.",
+        "zh-CN": "以产品功能卖点（续航、防水、稳固佩戴、降噪）结合生活方式场景进行日常种草；通过 JENNIE、Kendall Jenner、大谷翔平、Patrick Mahomes 等明星与运动员联名及限量设计师合作制造话题；配合节日、赛季与新品发布节奏进行发售提醒与促销引导。"
+      },
+      "industries": [
+        "isic5:C"
       ]
     },
     {
@@ -3003,6 +3146,24 @@
       ]
     },
     {
+      "key": "instagram-1795119",
+      "platform": "instagram",
+      "platformAccountId": "1795119",
+      "name": "kate spade new york",
+      "username": "katespadeny",
+      "followers": 3444251.0,
+      "postCount": 156,
+      "averageLikes": 4169.839743589743,
+      "strategy": {
+        "en": "With product seeding and styling inspiration as the main thread, continuously output colorways, materials, and pairing scenarios around core bags such as Duo, Margot, 454, and Kayla; organize series launches and gift recommendations around summer, fall, and holiday moments; amplify reach through celebrity and influencer collaborations (such as Tyla, Bretman Rock, etc.) and offline pop-up events; intersperse brand archives and New York local culture content to strengthen brand storytelling and emotional connection.",
+        "zh-CN": "以产品种草与造型灵感为主线，围绕 Duo、Margot、454、Kayla 等核心包款持续输出配色、材质与搭配场景；结合夏季、秋季与假日节点做系列化上新与礼物推荐；借助明星与达人合作（如 Tyla、Bretman Rock 等）及线下快闪活动放大传播；穿插品牌档案与纽约本地文化内容强化品牌故事与情感联结。"
+      },
+      "industries": [
+        "isic5:G",
+        "isic5:C"
+      ]
+    },
+    {
       "key": "instagram-4721025",
       "platform": "instagram",
       "platformAccountId": "4721025",
@@ -3122,6 +3283,24 @@
       },
       "industries": [
         "isic5:J"
+      ]
+    },
+    {
+      "key": "instagram-145678112",
+      "platform": "instagram",
+      "platformAccountId": "145678112",
+      "name": "Dr. Martens",
+      "username": "drmartensofficial",
+      "followers": 3285793.0,
+      "postCount": 156,
+      "averageLikes": 5110.576923076923,
+      "strategy": {
+        "en": "Product seeding and styling demonstrations form the main axis, interspersed with designer and shoemaking craft explanations, artist/musician community stories, collaboration launches, and offline store events, reinforcing the cultural narrative and sense of community belonging of classic silhouettes, while driving conversion through release information and promotions.",
+        "zh-CN": "以产品种草与造型示范为主轴，穿插设计师与制鞋工艺解读、艺术家/音乐人社群故事、联名发布与线下门店活动，强化经典鞋型的文化叙事与社群归属感，并通过发售信息与促销引导转化。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -3445,6 +3624,24 @@
       "industries": []
     },
     {
+      "key": "instagram-7961360855",
+      "platform": "instagram",
+      "platformAccountId": "7961360855",
+      "name": "Adam Grant",
+      "username": "adamgrant",
+      "followers": 2823618.0,
+      "postCount": 156,
+      "averageLikes": 40348.17307692308,
+      "strategy": {
+        "en": "Using research papers and books as evidence sources, combined with illustrations, comics, and short videos, to translate academic findings into actionable life and work advice; maintaining interaction through podcast guest interview clips, new book releases, and tour events, with a small amount of personal life and opinion expression interspersed.",
+        "zh-CN": "以研究论文与书籍为证据来源，配合插画、漫画和短视频，将学术发现转化为可操作的生活与工作建议；通过播客嘉宾访谈片段、新书发布与巡回活动维持互动，并穿插少量个人生活与观点表达。"
+      },
+      "industries": [
+        "isic5:Q",
+        "isic5:J"
+      ]
+    },
+    {
       "key": "instagram-30588147",
       "platform": "instagram",
       "platformAccountId": "30588147",
@@ -3726,6 +3923,24 @@
       ]
     },
     {
+      "key": "instagram-22630023",
+      "platform": "instagram",
+      "platformAccountId": "22630023",
+      "name": "UGG®",
+      "username": "ugg",
+      "followers": 2518895.0,
+      "postCount": 156,
+      "averageLikes": 25135.576923076922,
+      "strategy": {
+        "en": "Centered on product lines and seasonal themes (such as UGG Season, fall/winter, and holiday gifting), combined with content featuring celebrities, stylists, and KOL collaborations to strengthen the fashion positioning; boosting trend buzz through collaborations (Willy Chavarria, JW Anderson, Aimé Leon Dore) and runway appearances; driving engagement and conversion with offline pop-ups, store events, and member/promotional information.",
+        "zh-CN": "以产品系列与季节主题（如UGG Season、秋冬与假日送礼）为主线，结合明星、造型师与KOL合作内容强化时尚属性；通过联名（Willy Chavarria、JW Anderson、Aimé Leon Dore）与秀场露出提升潮流声量；配合线下快闪、门店活动与会员/促销信息驱动互动与转化。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "x-209811713",
       "platform": "x",
       "platformAccountId": "209811713",
@@ -3924,6 +4139,23 @@
       ]
     },
     {
+      "key": "instagram-29009227",
+      "platform": "instagram",
+      "platformAccountId": "29009227",
+      "name": "Taco Bell",
+      "username": "tacobell",
+      "followers": 2170951.0,
+      "postCount": 156,
+      "averageLikes": 20234.95512820513,
+      "strategy": {
+        "en": "Use minimalist copy paired with visual product images to create a sense of buzz, drive in-store and App conversions through new product teasers, limited-time returns, collaborations, and holiday-moment promotions, and maintain stickiness with young audiences through meme culture and interactive questions.",
+        "zh-CN": "用极简文案配合视觉化产品图制造话题感，通过新品预告、限时回归、联名合作与节日节点促销驱动到店与 App 转化，并以梗文化和互动式提问维持年轻受众黏性。"
+      },
+      "industries": [
+        "isic5:I"
+      ]
+    },
+    {
       "key": "instagram-637317431",
       "platform": "instagram",
       "platformAccountId": "637317431",
@@ -4119,6 +4351,23 @@
       ]
     },
     {
+      "key": "instagram-264339926",
+      "platform": "instagram",
+      "platformAccountId": "264339926",
+      "name": "Burger King",
+      "username": "burgerking",
+      "followers": 2029325.0,
+      "postCount": 156,
+      "averageLikes": 8977.21794871795,
+      "strategy": {
+        "en": "High-frequency product seeding around Whopper Wednesday, new products, and limited-time collaborations (Star Wars, Hello Kitty, Peanuts, etc.); creating engagement with memes, polls, UGC calls, and influencer collaboration posts; interspersing customer call stories and store renovation content to reinforce the \"You Rule\" brand personality and listening to feedback.",
+        "zh-CN": "围绕Whopper Wednesday、新品与限时联名（星战、Hello Kitty、Peanuts等）做高频产品种草；用梗图、投票、UGC征集和达人合作帖制造互动；穿插顾客来电故事与门店改造内容，强化“You Rule”与倾听反馈的品牌人格。"
+      },
+      "industries": [
+        "isic5:I"
+      ]
+    },
+    {
       "key": "instagram-2024495",
       "platform": "instagram",
       "platformAccountId": "2024495",
@@ -4171,6 +4420,23 @@
       "industries": [
         "isic5:C",
         "isic5:G"
+      ]
+    },
+    {
+      "key": "instagram-378671112",
+      "platform": "instagram",
+      "platformAccountId": "378671112",
+      "name": "Domino's Pizza",
+      "username": "dominos",
+      "followers": 1955150.0,
+      "postCount": 156,
+      "averageLikes": 8057.2307692307695,
+      "strategy": {
+        "en": "Maintain high engagement with memes, short poems, pop culture references, and creator collaboration content; frequently post limited-time discounts (such as $9.99 any toppings, 50% off week) and giveaways to drive conversions; generate buzz through collaborations with Minecraft Dungeons II, Starface, Shinola, Trisha Paytas, and new products (Domino™, Slice Sauce, S'mores Lava Cakes); expand reach with UGC-style #ad creator content.",
+        "zh-CN": "以梗图、短诗、流行文化引用和创作者合作内容维持高互动；高频发布限时折扣（如9.99美元任意配料、五折周）与抽奖活动驱动转化；通过Minecraft Dungeons II、Starface、Shinola、Trisha Paytas等联名及新品（Domino™、Slice Sauce、S'mores Lava Cakes）制造话题；用UGC式#ad创作者内容扩大触达。"
+      },
+      "industries": [
+        "isic5:I"
       ]
     },
     {
@@ -4416,6 +4682,24 @@
       ]
     },
     {
+      "key": "instagram-53718307",
+      "platform": "instagram",
+      "platformAccountId": "53718307",
+      "name": "LONGCHAMP",
+      "username": "longchamp",
+      "followers": 1847906.0,
+      "postCount": 156,
+      "averageLikes": 7813.557692307692,
+      "strategy": {
+        "en": "Taking seasonal collections (Fall/Winter/Spring) looks and product content as the main thread, paired with continuous seeding of iconic bags such as Le Pliage, Le Smart, and Le Roseau; strengthening the narrative of creativity and French living through the Treasure Hunt city event, cultural sponsorships such as art festivals and ANDAM, artist collaborations, and brand ambassador partnerships; at the same time, conveying responsibility and sustainability concepts through CSR reports and B Corp status.",
+        "zh-CN": "以季节性系列（Fall/Winter/Spring）的造型与单品内容为主线，配合 Le Pliage、Le Smart、Le Roseau 等标志性包袋的持续种草；通过 Treasure Hunt 城市活动、艺术节与 ANDAM 等文化赞助、艺术家联名及品牌大使合作强化创意与法式生活叙事；同时以 CSR 报告与 B Corp 身份传递责任与可持续理念。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-11424159",
       "platform": "instagram",
       "platformAccountId": "11424159",
@@ -4526,6 +4810,59 @@
       ]
     },
     {
+      "key": "instagram-242570273",
+      "platform": "instagram",
+      "platformAccountId": "242570273",
+      "name": "Birkenstock",
+      "username": "birkenstock",
+      "followers": 1798180.0,
+      "postCount": 156,
+      "averageLikes": 5295.551282051282,
+      "strategy": {
+        "en": "With the functional narrative of the footbed as the core throughline, it repeatedly emphasizes the comfort and ergonomics of \"walking as nature intended\"; strengthens brand heritage and fashion discourse through classic silhouette anniversaries, archival re-creations, and collaborations; builds local community connections through global store openings, community workshops, urban \"People in Birks\" human stories, and offline events; and extends foot health scenarios with the Care Essentials care product line, forming a content matrix in which products, craftsmanship, community, and lifestyle run in parallel.",
+        "zh-CN": "以足床功能叙事为核心主线，反复强调“如自然所愿地行走”的舒适与人体工学；通过经典鞋型周年纪念、档案再创作与联名合作强化品牌遗产与时尚话语权；借助全球门店开业、社区工作坊、城市“People in Birks”人物故事与线下活动构建本地社群连接；并以Care Essentials护理产品线延伸足部健康场景，形成产品、工艺、社群与生活方式并行的内容矩阵。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "instagram-263243498",
+      "platform": "instagram",
+      "platformAccountId": "263243498",
+      "name": "FURLA",
+      "username": "furla",
+      "followers": 1793810.0,
+      "postCount": 156,
+      "averageLikes": 12474.77564102564,
+      "strategy": {
+        "en": "Centered on seasonal releases of product series (Iride, Tonie, Poppy, Debby, Sfera, Moonstone, Arizona, Lynette, etc.), complemented by #FurlaFam creator collaborations and ad posts to expand reach; conveys the brand value of \"real over shiny\" through serialized story posts featuring Bianca and Lia; reinforces Italian cultural connections through film festivals, fashion weeks, pop-up events (Furla Sun Bar, Furla Burraco, Small Talks, Cinemania) and media exposure; and drives website conversions with bag charms, collaborations and personalized styling.",
+        "zh-CN": "以产品系列（Iride、Tonie、Poppy、Debby、Sfera、Moonstone、Arizona、Lynette 等）分季发布为主轴，配合 #FurlaFam 达人合作与广告贴文扩大触达；通过 Bianca 与 Lia 的连续剧式故事贴文传递“真实胜于耀眼”的品牌价值观；借助电影节、时装周、快闪活动（Furla Sun Bar、Furla Burraco、Small Talks、Cinemania）与媒体露出强化意大利文化联结；并用包袋挂饰、联名与个性化搭配引导官网转化。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "instagram-1906037",
+      "platform": "instagram",
+      "platformAccountId": "1906037",
+      "name": "Pizza Hut 🍕",
+      "username": "pizzahut",
+      "followers": 1784469.0,
+      "postCount": 156,
+      "averageLikes": 9668.22435897436,
+      "strategy": {
+        "en": "Primarily using short copy and short videos/carousels, creating buzz around new products (Hand Tossed, Crispy Parm Pan, Stuffed Crust), collaborations (Space Jam, Dinner Service, Mountain Dew, Pepsi), and holidays/sports moments; driving engagement through questions, poll-style comment prompts, and UGC calls; interspersing brand nostalgia content and the BOOK IT! charitable reading program to strengthen emotional connection.",
+        "zh-CN": "以短文案和短视频/轮播为主，围绕新品（Hand Tossed、Crispy Parm Pan、Stuffed Crust）、联名（Space Jam、Dinner Service、Mountain Dew、Pepsi）和节日/赛事节点制造话题；通过提问、投票式评论引导和 UGC 征集提升互动；穿插品牌怀旧内容与 BOOK IT! 公益阅读活动强化情感连接。"
+      },
+      "industries": [
+        "isic5:I"
+      ]
+    },
+    {
       "key": "instagram-432464344",
       "platform": "instagram",
       "platformAccountId": "432464344",
@@ -4557,6 +4894,24 @@
       },
       "industries": [
         "isic5:C"
+      ]
+    },
+    {
+      "key": "instagram-20837706",
+      "platform": "instagram",
+      "platformAccountId": "20837706",
+      "name": "Four Seasons Hotels | Resorts",
+      "username": "fourseasons",
+      "followers": 1717000.0,
+      "postCount": 95,
+      "averageLikes": 5724.4631578947365,
+      "strategy": {
+        "en": "Present the global footprint through destination hotel openings and scenario-based content; extend the luxury lifestyle narrative through product lines such as dining, wellness, residences, and private jets/yachts; reinforce brand authority and emotional connection through awards and anniversaries; unify brand value expression through a \"care\"-themed content series.",
+        "zh-CN": "通过目的地酒店开业与场景化内容呈现全球版图；以餐饮、康养、住宅与私人飞机/游艇等产品线延展奢华生活方式叙事；借助奖项与周年纪念强化品牌权威与情感联结；以“关怀”主题系列内容统一品牌价值表达。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:M"
       ]
     },
     {
@@ -4649,6 +5004,24 @@
       ]
     },
     {
+      "key": "instagram-1426136117",
+      "platform": "instagram",
+      "platformAccountId": "1426136117",
+      "name": "RIMOWA",
+      "username": "rimowa",
+      "followers": 1642837.0,
+      "postCount": 156,
+      "averageLikes": 14916.147435897436,
+      "strategy": {
+        "en": "Centered on product line and seasonal colorway launches, combined with New Horizons photographer travel documentaries, the Design Prize design award, Design Houses architectural visits, brand ambassador and celebrity collaborations, co-branded limited editions, and store and pop-up events, to build a brand image that combines a sense of craftsmanship authority with cultural and artistic character.",
+        "zh-CN": "以产品系列与季节配色发布为主线，结合New Horizons摄影师旅行纪实、Design Prize设计奖项、Design Houses建筑探访、品牌大使与名人合作、联名限量款及门店与快闪活动，构建兼具工艺权威感与文化艺术气质的品牌形象。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-4785716062",
       "platform": "instagram",
       "platformAccountId": "4785716062",
@@ -4736,6 +5109,25 @@
       "industries": [
         "isic5:J",
         "isic5:K"
+      ]
+    },
+    {
+      "key": "instagram-261309217",
+      "platform": "instagram",
+      "platformAccountId": "261309217",
+      "name": "Trek Bicycle Company",
+      "username": "trekbikes",
+      "followers": 1615143.0,
+      "postCount": 156,
+      "averageLikes": 7568.333333333333,
+      "strategy": {
+        "en": "Centered on product line launches (road Domane, mountain Fuel/Top Fuel, e-bike Domane+/Borrego+, Project One custom paint), interspersed with race reports and athlete highlights from professional teams (Lidl-Trek, Trek Factory Racing), supplemented by 50th anniversary brand history archives, community events, and charitable initiatives, with links directing to the official website for purchases and content viewing.",
+        "zh-CN": "以产品线（公路 Domane、山地 Fuel/Top Fuel、电助力 Domane+/Borrego+、Project One 定制涂装）发布为主线，穿插职业车队（Lidl-Trek、Trek Factory Racing）赛事战报与运动员高光，辅以 50 周年品牌历史档案、社群活动与公益倡议，并通过链接引导至官网购买与内容观看。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G",
+        "isic5:S"
       ]
     },
     {
@@ -5039,6 +5431,24 @@
       ]
     },
     {
+      "key": "instagram-15444816",
+      "platform": "instagram",
+      "platformAccountId": "15444816",
+      "name": "Fossil",
+      "username": "fossil",
+      "followers": 1410175.0,
+      "postCount": 156,
+      "averageLikes": 3086.2948717948716,
+      "strategy": {
+        "en": "Use product lines (Townsman, Everett, Raquel, Carlie, Machine, Signature CS-1, etc.) as the main thread for high-frequency new releases and scenario-based seeding; create gifting and styling content around summer, graduation, back-to-school, holidays, and other moments; leverage IP collaborations with Marvel, Minecraft, Shelby, Bob's Burgers, Disney, etc. to generate buzz and collectibility; intersperse ASMR unboxings, creator and celebrity in-store visits, and offline pop-up events to enhance engagement and drive in-store conversion.",
+        "zh-CN": "以产品系列（Townsman、Everett、Raquel、Carlie、Machine、Signature CS-1 等）为主线做高频上新与场景化种草；围绕夏季、毕业、返校、节日等节点做礼赠与穿搭内容；借助 Marvel、Minecraft、Shelby、Bob's Burgers、Disney 等 IP 联名制造话题与收藏属性；穿插 ASMR 开箱、创作者与明星到店、线下快闪活动增强互动与到店转化。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-196729926",
       "platform": "instagram",
       "platformAccountId": "196729926",
@@ -5286,6 +5696,41 @@
       ]
     },
     {
+      "key": "instagram-200205275",
+      "platform": "instagram",
+      "platformAccountId": "200205275",
+      "name": "Jean Jullien",
+      "username": "jean_jullien",
+      "followers": 1221001.0,
+      "postCount": 156,
+      "averageLikes": 3828.378205128205,
+      "strategy": {
+        "en": "Continuously posts in the first person about exhibition previews and on-site views, behind-the-scenes creation (painting, sculpture, animation, music collaborations), brand and institutional collaborative merchandise, and daily inspiration such as life in Tokyo/Japan and surfing; through multilingual captions and @ collaborators, forms cross-regional (Japan, South Korea, France, Belgium) exhibition and commercial tie-ins.",
+        "zh-CN": "以第一人称持续发布展览预告与现场、创作幕后（绘画、雕塑、动画、音乐合作）、品牌与机构联名商品，以及东京/日本生活与冲浪等日常灵感；通过多语言文案与@合作方形成跨地区（日本、韩国、法国、比利时）的展览与商业联动。"
+      },
+      "industries": [
+        "isic5:S",
+        "isic5:J"
+      ]
+    },
+    {
+      "key": "instagram-1718048101",
+      "platform": "instagram",
+      "platformAccountId": "1718048101",
+      "name": "Seiko Watch Corporation",
+      "username": "seikowatchofficial",
+      "followers": 1215903.0,
+      "postCount": 156,
+      "averageLikes": 3665.230769230769,
+      "strategy": {
+        "en": "Publish new product and limited-edition information at a regular cadence, paired with official website product links; convey brand value through serialized storytelling (such as King Seiko's Tokyo roots and jazz culture, and Presage's Japanese traditional craftsmanship and aesthetics); expand influence through ambassadors (Shohei Ohtani) and sports and cultural events; content mainly focuses on product images, videos, and feature pages for traffic conversion.",
+        "zh-CN": "以固定节奏发布新品与限量款信息，配合官网产品链接；通过系列化叙事（如King Seiko的东京根源与爵士文化、Presage的日本传统工艺与美学）传递品牌价值；借助代言人（大谷翔平）与体育、文化活动扩大影响力；内容以产品图、视频与专题页面导流为主。"
+      },
+      "industries": [
+        "isic5:C"
+      ]
+    },
+    {
       "key": "instagram-1626291348",
       "platform": "instagram",
       "platformAccountId": "1626291348",
@@ -5465,6 +5910,24 @@
       ]
     },
     {
+      "key": "instagram-2320153",
+      "platform": "instagram",
+      "platformAccountId": "2320153",
+      "name": "Christoph Niemann",
+      "username": "abstractsunday",
+      "followers": 1145271.0,
+      "postCount": 156,
+      "averageLikes": 11071.044871794871,
+      "strategy": {
+        "en": "Build an artist persona through artwork display and narration of the creative process, interspersed with information about exhibitions, open studios, signings, and other events; direct audiences to the official store through limited-edition screen/letterpress prints, signed books, and calendars, forming a closed loop of content—events—e-commerce.",
+        "zh-CN": "以作品展示与创作过程叙述建立艺术家人格，穿插展览、开放工作室、签售等活动信息；通过限量丝网/活版版画、签名书籍与日历引导至官方商店，形成内容—活动—电商的闭环。"
+      },
+      "industries": [
+        "isic5:S",
+        "isic5:J"
+      ]
+    },
+    {
       "key": "instagram-2235860053",
       "platform": "instagram",
       "platformAccountId": "2235860053",
@@ -5609,6 +6072,23 @@
       "industries": [
         "isic5:J",
         "isic5:I"
+      ]
+    },
+    {
+      "key": "instagram-1349567446",
+      "platform": "instagram",
+      "platformAccountId": "1349567446",
+      "name": "Rado",
+      "username": "rado",
+      "followers": 1097639.0,
+      "postCount": 156,
+      "averageLikes": 19422.45512820513,
+      "strategy": {
+        "en": "Continuously publish visual content organized by product collection themes: use storytelling scenes and material craftsmanship explanations to highlight high-tech ceramic and design innovation; amplify reach through celebrity and athlete ambassadors (such as Ji Chang-wook, Tan Jianci, Katrina Kaif, Hrithik Roshan, Kagiso Rabada, Smriti Mandhana, etc.); combine official timekeeping partnerships for tennis and cricket events with holiday gifting themes to strengthen the brand's presence in fashion, sports, and lifestyle contexts.",
+        "zh-CN": "以产品系列分主题持续发布视觉化内容：用故事化场景与材质工艺讲解突出高科技陶瓷与设计创新；借助明星与运动员大使（如池昌旭、檀健次、Katrina Kaif、Hrithik Roshan、Kagiso Rabada、Smriti Mandhana等）放大传播；结合网球、板球赛事官方计时合作与节日礼赠主题，强化品牌在时尚、运动与生活方式场景中的存在感。"
+      },
+      "industries": [
+        "isic5:C"
       ]
     },
     {
@@ -5914,6 +6394,25 @@
       ]
     },
     {
+      "key": "instagram-2572665",
+      "platform": "instagram",
+      "platformAccountId": "2572665",
+      "name": "Marie Forleo • Entrepreneur",
+      "username": "marieforleo",
+      "followers": 936264.0,
+      "postCount": 156,
+      "averageLikes": 2086.378205128205,
+      "strategy": {
+        "en": "She builds emotional connection through high-frequency short posts and Reels that deliver motivational quotes and mindset reminders, intersperses personal stories and celebrity interviews to enhance credibility; uses comment keywords (SPRINT, BSCHOOL, COPY, WRITE, etc.) to guide direct messages for free courses or discounts, forming a funnel from content to course sales; and at the same time shapes a differentiated persona with values of \"anti-hustle, anti-perfectionism, and valuing rest and boundaries.\"",
+        "zh-CN": "以高频短帖与 Reel 传递励志金句和心态提醒建立情感连接，穿插个人故事与名人访谈增强可信度；用评论关键词（SPRINT、BSCHOOL、COPY、WRITE 等）引导私信领取免费课程或优惠，形成从内容到课程销售的漏斗；同时以“反内卷、反完美主义、重视休息与边界”的价值观塑造差异化人设。"
+      },
+      "industries": [
+        "isic5:Q",
+        "isic5:J",
+        "isic5:N"
+      ]
+    },
+    {
       "key": "x-1542862735",
       "platform": "x",
       "platformAccountId": "1542862735",
@@ -5946,6 +6445,23 @@
       "industries": [
         "isic5:C",
         "isic5:G"
+      ]
+    },
+    {
+      "key": "instagram-263358420",
+      "platform": "instagram",
+      "platformAccountId": "263358420",
+      "name": "Hamilton Watch",
+      "username": "hamiltonwatch",
+      "followers": 933778.0,
+      "postCount": 156,
+      "averageLikes": 5385.942307692308,
+      "strategy": {
+        "en": "Centered on series-based product launches and detailed interpretations, interwoven with film/game collaboration narratives (such as Resident Evil, Call of Duty, and Odyssey), stories of American-spirit figures, holiday and gifting moment marketing, and offline events (Behind the Camera Awards, Roadshow), while reinforcing collection and purchase motivation through question-based interactions and limited-edition information.",
+        "zh-CN": "以系列化产品发布与细节解读为主线，穿插影视/游戏联名叙事（如《生化危机》《使命召唤》《奥德赛》）、美国精神人物故事、节日与礼赠节点营销及线下活动（Behind the Camera Awards、Roadshow），并通过提问式互动与限量信息强化收藏与购买动机。"
+      },
+      "industries": [
+        "isic5:C"
       ]
     },
     {
@@ -5997,6 +6513,25 @@
       },
       "industries": [
         "isic5:K"
+      ]
+    },
+    {
+      "key": "instagram-1606733964",
+      "platform": "instagram",
+      "platformAccountId": "1606733964",
+      "name": "Kevin Stratvert",
+      "username": "kevinstratvert",
+      "followers": 919443.0,
+      "postCount": 156,
+      "averageLikes": 402.3974358974359,
+      "strategy": {
+        "en": "Using 'free/no coding/set up in minutes' as hooks, continuously publishing tutorials around AI tool reviews, office software tips, and automated workflows; heavily using brand partnerships and affiliate links (Microsoft, Zapier, Grammarly, Genspark, etc.) for monetization; using Reels short tips to drive traffic to full YouTube tutorials and email subscriptions, forming a content-traffic-monetization loop.",
+        "zh-CN": "以“免费/无需编程/几分钟上手”为钩子，围绕AI工具测评、办公软件技巧与自动化工作流持续输出教程；大量使用品牌合作与联盟链接（Microsoft、Zapier、Grammarly、Genspark等）实现商业化；用Reel短技巧引流至YouTube完整教程与邮件订阅，形成内容—流量—变现闭环。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:K",
+        "isic5:Q"
       ]
     },
     {
@@ -6431,6 +6966,24 @@
       ]
     },
     {
+      "key": "instagram-21908332",
+      "platform": "instagram",
+      "platformAccountId": "21908332",
+      "name": "Mulberry",
+      "username": "mulberryengland",
+      "followers": 816811.0,
+      "postCount": 156,
+      "averageLikes": 795.5897435897435,
+      "strategy": {
+        "en": "With product seeding as the main throughline, continuously launching classic bag styles (Bayswater, Alexa, Roxanne, Darley, Stevie, Delilah, etc.) and seasonal colorways; interspersing celebrity/stylist outfits, artisan and Somerset factory stories, pop-up events, and Fashion Week content (including the Christopher Kane debut); creating gift and charity raffle interactions around holiday moments to reinforce brand heritage and community engagement.",
+        "zh-CN": "以产品种草为主线，持续推出经典包款（Bayswater、Alexa、Roxanne、Darley、Stevie、Delilah 等）与季节配色；穿插名人/造型师穿搭、工匠与萨默塞特工厂故事、快闪活动与时装周（含 Christopher Kane 首秀）内容；节日节点做礼品与慈善抽奖互动，强化品牌传承与社群参与。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-201645204",
       "platform": "instagram",
       "platformAccountId": "201645204",
@@ -6445,6 +6998,24 @@
       },
       "industries": [
         "isic5:I"
+      ]
+    },
+    {
+      "key": "instagram-10846752",
+      "platform": "instagram",
+      "platformAccountId": "10846752",
+      "name": "Skullcandy",
+      "username": "skullcandy",
+      "followers": 807597.0,
+      "postCount": 156,
+      "averageLikes": 3935.5641025641025,
+      "strategy": {
+        "en": "Product launches and colorway/collaboration drops as the main thread, paired with unboxings, feature explainers, and user reviews; generating buzz through skateboarding events (Crusher Cup), music festivals (Kilby Block Party), artist collaborations (Jae Tips, Baker Skateboards, Peanuts), and charity partnerships (TWLOHA); driving conversion with promo codes, giveaways, comment interactions, and the Soundlab membership early-access mechanism.",
+        "zh-CN": "以产品发布与配色/联名上新为主线，配合开箱、卖点科普与用户测评；通过滑板赛事（Crusher Cup）、音乐节（Kilby Block Party）、艺术家联名（Jae Tips、Baker Skateboards、Peanuts）与公益合作（TWLOHA）制造话题；用促销码、抽奖、评论互动与 Soundlab 会员早鸟机制驱动转化。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -6696,6 +7267,24 @@
       ]
     },
     {
+      "key": "instagram-290133345",
+      "platform": "instagram",
+      "platformAccountId": "290133345",
+      "name": "Giant Bicycles",
+      "username": "giantbicycles",
+      "followers": 726294.0,
+      "postCount": 156,
+      "averageLikes": 2848.0897435897436,
+      "strategy": {
+        "en": "Use professional race reports and athlete stories to build competitive credibility, intersperse new product launches and product technology breakdowns to drive interest, and supplement with store experiences, grassroots development programs, charity rides, and online cycling events to maintain the community and direct traffic to the official website link.",
+        "zh-CN": "以职业赛事战报与运动员故事建立竞技背书，穿插新品发布与产品技术解析完成种草，辅以门店体验、草根培养计划、公益骑行与线上骑行活动维系社群并引导至官网链接。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-182084478",
       "platform": "instagram",
       "platformAccountId": "182084478",
@@ -6767,6 +7356,24 @@
       "industries": [
         "isic5:G",
         "isic5:C"
+      ]
+    },
+    {
+      "key": "instagram-976219053",
+      "platform": "instagram",
+      "platformAccountId": "976219053",
+      "name": "Moment",
+      "username": "moment",
+      "followers": 708843.0,
+      "postCount": 156,
+      "averageLikes": 980.2179487179487,
+      "strategy": {
+        "en": "Centered on brand new product releases and product selling point explanations, interspersed with creators' real-shot cases, filter/lens effect comparisons, and travel and outdoor shooting guides, and maintaining community interaction and content co-creation through #MomentMonday featured works and the monthly #MomentChallenge themed call for submissions.",
+        "zh-CN": "以品牌新品发布和产品卖点讲解为核心，穿插创作者实拍案例、滤镜/镜头效果对比、旅行与户外拍摄指南，并通过 #MomentMonday 作品精选与每月 #MomentChallenge 主题征集维持社区互动与内容共创。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -6904,6 +7511,24 @@
       "industries": []
     },
     {
+      "key": "instagram-378873944",
+      "platform": "instagram",
+      "platformAccountId": "378873944",
+      "name": "Timex",
+      "username": "timex",
+      "followers": 663584.0,
+      "postCount": 155,
+      "averageLikes": 4961.974193548387,
+      "strategy": {
+        "en": "Centered on product launches and collaboration projects, complemented by holiday gifting guides, promotional moments (Black Friday, Cyber Monday), and collaborations with watch media/influencers, continuously reinforcing the Analog Life lifestyle narrative and collectibility.",
+        "zh-CN": "以产品发布与联名企划为核心节奏，配合节日礼赠指南、促销节点（黑五、网一）与腕表媒体/达人合作内容，持续强化 Analog Life 生活方式叙事与收藏属性。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-198077796",
       "platform": "instagram",
       "platformAccountId": "198077796",
@@ -6919,6 +7544,59 @@
       "industries": [
         "isic5:K",
         "isic5:C"
+      ]
+    },
+    {
+      "key": "instagram-1316098744",
+      "platform": "instagram",
+      "platformAccountId": "1316098744",
+      "name": "Papa Johns",
+      "username": "papajohns",
+      "followers": 653861.0,
+      "postCount": 156,
+      "averageLikes": 2168.474358974359,
+      "strategy": {
+        "en": "Uses new products and offers (sandwiches, garlic sauce, stuffed crust pizza, BOGO promotions, Papa Rewards) as core conversion content; intersperses sports sponsorships (NFL/college sports/soccer), movie collaborations (Toy Story 5), and holiday and community gifting activities to generate buzz; heavily uses short meme copy, comment-section interaction, and repost-style calls to action to boost engagement.",
+        "zh-CN": "以产品新品与优惠（三明治、蒜香酱、夹心披萨、BOGO 促销、Papa Rewards）为核心转化内容；穿插体育赞助（NFL/大学体育/足球）、电影联名（玩具总动员5）、节日与社区赠礼活动制造话题；大量使用短梗文案、评论区互动和转发式号召提升参与度。"
+      },
+      "industries": [
+        "isic5:I"
+      ]
+    },
+    {
+      "key": "instagram-746714719",
+      "platform": "instagram",
+      "platformAccountId": "746714719",
+      "name": "the Design Museum",
+      "username": "designmuseum",
+      "followers": 642969.0,
+      "postCount": 156,
+      "averageLikes": 2622.897435897436,
+      "strategy": {
+        "en": "Using exhibitions as the core, carry out long-cycle teasers, openings, countdowns, and closing reviews; use regular columns (Design of the Week, ArchitectureFriday, OnThisDay, ShopSaturday) to continuously output design history and architecture education; intersperse curator interviews, audience submission reposts, co-branded giveaways, and shop promotions to drive ticket purchases, membership conversions, and in-person visits.",
+        "zh-CN": "以展览为核心做长周期预热、开幕、倒计时与闭展回顾；用固定栏目（Design of the Week、ArchitectureFriday、OnThisDay、ShopSaturday）持续输出设计史与建筑科普；穿插策展人访谈、观众投稿转发、联名抽奖与商店促销，引导购票、会员转化与到店参观。"
+      },
+      "industries": [
+        "isic5:S",
+        "isic5:J"
+      ]
+    },
+    {
+      "key": "instagram-16275349",
+      "platform": "instagram",
+      "platformAccountId": "16275349",
+      "name": "Teva",
+      "username": "teva",
+      "followers": 642506.0,
+      "postCount": 156,
+      "averageLikes": 512.8397435897435,
+      "strategy": {
+        "en": "Using product series (Hydratrek, Hurricane XLT3, Aventrail R2T, Trailpeak, ReEmber, Grandview Max, etc.) as the main line, combined with athlete and KOL collaboration content (Teva Bureau of Adventure, #tevapartner) for scenario-based seeding; interspersed with races and community events (Tuck Fest, Riverrock, Seattle Running Collective, community runs), environmental protection and public lands philanthropy (Runners4PublicLands, river cleanups), collaborations and promotions (Urban Outfitters, Nocs, Black Friday/Cyber Week), as well as behind-the-scenes product design explanations, forming a content matrix of \"product + community + philanthropy + lifestyle.\"",
+        "zh-CN": "以产品系列（Hydratrek、Hurricane XLT3、Aventrail R2T、Trailpeak、ReEmber、Grandview Max 等）为主线，结合运动员与 KOL 合作内容（Teva Bureau of Adventure、#tevapartner）进行场景化种草；穿插赛事与社区活动（Tuck Fest、Riverrock、Seattle Running Collective、社区跑）、环保与公共土地公益（Runners4PublicLands、河流清理）、联名与促销（Urban Outfitters、Nocs、黑五/网络周）以及产品设计幕后解读，形成“产品+社群+公益+生活方式”的内容矩阵。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -7116,6 +7794,24 @@
       ]
     },
     {
+      "key": "instagram-1090354235",
+      "platform": "instagram",
+      "platformAccountId": "1090354235",
+      "name": "popeyes",
+      "username": "popeyes",
+      "followers": 596479.0,
+      "postCount": 156,
+      "averageLikes": 7484.878205128205,
+      "strategy": {
+        "en": "Uses humorous, colloquial copy and primarily short videos/carousels to run intensive limited-time promotions around new products (such as the Luffy Bento Bundle, Honey Chicken Biscuit, and Big Box); expands reach through anime collaborations, music festivals, sports, and celebrity partnerships; drives in-store and online orders with coupons, member exclusives, and holiday moments; and maintains community activity by interspersing interactive questions and user co-created content.",
+        "zh-CN": "以幽默口语化文案和短视频/轮播为主，围绕新品（如 Luffy Bento Bundle、Honey Chicken Biscuit、Big Box）做密集限时推广；借助动漫联名、音乐节、体育与名人合作扩大声量；用优惠券、会员专享与节日节点驱动到店与线上下单；穿插互动提问与用户共创内容维持社群活跃。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-374048382",
       "platform": "instagram",
       "platformAccountId": "374048382",
@@ -7148,6 +7844,24 @@
       "industries": []
     },
     {
+      "key": "instagram-20933664",
+      "platform": "instagram",
+      "platformAccountId": "20933664",
+      "name": "TUMI",
+      "username": "tumitravel",
+      "followers": 588992.0,
+      "postCount": 156,
+      "averageLikes": 2029.7884615384614,
+      "strategy": {
+        "en": "Continuously publish new product and detail-craftsmanship content centered on product lines (19 Degree Aluminum, Alpha, Ventra, Harrison, Adatto, Axis, etc.); leverage brand ambassadors (Lando Norris, Nelly Korda, Ludvig Åberg) and the McLaren F1 collaboration to generate race and personality-story topics; combine seasonal colorways, holiday gifting, and personalization services to drive shopping scenarios; intersperse behind-the-scenes and lifestyle content to add warmth to the brand.",
+        "zh-CN": "以产品系列（19 Degree Aluminum、Alpha、Ventra、Harrison、Adatto、Axis 等）为主线持续发布新品与细节工艺内容；借助品牌大使（Lando Norris、Nelly Korda、Ludvig Åberg）及 McLaren F1 合作制造赛事与人物故事话题；结合季节色系、节日礼赠与个性化服务推动购物场景；穿插幕后花絮与生活方式内容增强品牌温度。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-319701897",
       "platform": "instagram",
       "platformAccountId": "319701897",
@@ -7163,6 +7877,24 @@
       "industries": [
         "isic5:I",
         "isic5:S"
+      ]
+    },
+    {
+      "key": "instagram-1133248173",
+      "platform": "instagram",
+      "platformAccountId": "1133248173",
+      "name": "Thule",
+      "username": "thule",
+      "followers": 582603.0,
+      "postCount": 156,
+      "averageLikes": 949.9871794871794,
+      "strategy": {
+        "en": "Centered on product feature demonstrations and new product launches, combined with athlete/ambassador stories, offline store events and outdoor festivals, public welfare and community partnerships, it reinforces safety, design awards, and testing standard endorsements, and guides user participation and in-store experiences through interactive questions and giveaways.",
+        "zh-CN": "以产品功能演示与新品发布为核心，结合运动员/大使故事、线下门店活动与户外节庆、公益与社群合作，强化安全、设计奖项与测试标准背书，并通过互动提问与抽奖引导用户参与和到店体验。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -7197,6 +7929,57 @@
       },
       "industries": [
         "isic5:I"
+      ]
+    },
+    {
+      "key": "instagram-5132676",
+      "platform": "instagram",
+      "platformAccountId": "5132676",
+      "name": "SFMOMA",
+      "username": "sfmoma",
+      "followers": 574343.0,
+      "postCount": 156,
+      "averageLikes": 67924.35256410256,
+      "strategy": {
+        "en": "Using special exhibitions (Matisse, RM x SFMOMA, Graciela Iturbide, etc.) as the main thread to continuously publish artist interpretations, exhibition display details, and audience interaction content; paired with previews and recaps of events such as Art Bash, Rooftop Radio, and free community days; enhancing participation through audience submissions, Q&As, guess-the-artwork, and other interactive formats, while guiding ticket purchases, membership, and store conversions.",
+        "zh-CN": "以特展（Matisse、RM x SFMOMA、Graciela Iturbide等）为主线持续输出艺术家解读、展陈细节与观众互动内容；配合Art Bash、Rooftop Radio、免费社区日等活动预告与回顾；通过观众投稿、问答、猜作品等互动形式增强参与感，并引导购票、会员与商店转化。"
+      },
+      "industries": [
+        "isic5:S"
+      ]
+    },
+    {
+      "key": "instagram-349355403",
+      "platform": "instagram",
+      "platformAccountId": "349355403",
+      "name": "Jollibee",
+      "username": "jollibee",
+      "followers": 574333.0,
+      "postCount": 156,
+      "averageLikes": 9724.73717948718,
+      "strategy": {
+        "en": "Product promotions and new product launches form the main thread, combined with holiday moments such as Christmas, Valentine's Day, Mother's Day, and National Day, as well as sports, entertainment, and pop culture collaborations to create buzz; heavy use of local languages, UGC reposts, and creator co-created content strengthens the sense of belonging in the #JolliFAM community and the emotional resonance of the \"Bida ang saya\" style.",
+        "zh-CN": "以产品促销与新品发布为主线，结合圣诞、情人节、母亲节、国庆等节日节点和体育、娱乐、流行文化联名制造话题；大量使用本地语言、UGC转发与达人共创内容，强化#JolliFAM社群归属感和“Bida ang saya”式情感共鸣。"
+      },
+      "industries": [
+        "isic5:I"
+      ]
+    },
+    {
+      "key": "instagram-1166197590",
+      "platform": "instagram",
+      "platformAccountId": "1166197590",
+      "name": "Fondation Louis Vuitton",
+      "username": "fondationlv",
+      "followers": 573875.0,
+      "postCount": 156,
+      "averageLikes": 1586.679487179487,
+      "strategy": {
+        "en": "Centered on interpretation of works by exhibiting artists, guided tours, and behind-the-scenes content, paired with exhibition countdowns, opening and closing milestones, short videos from audience and staff perspectives, and venue experience content such as the architecture, terraces, and VR experiences; interaction is enhanced through audience submissions, giveaways, Nocturne evenings, family festivals, and concerts, while impact is expanded through collaboration with Espace Louis Vuitton spaces abroad and collection loan projects.",
+        "zh-CN": "以在展艺术家的作品解读、导览与幕后花絮为主线，配合展览倒计时、开幕与闭幕节点、观众与员工视角的短视频，以及建筑、露台、VR 体验等场馆体验内容；同时通过观众投稿、抽奖、Nocturne 夜场、家庭节与音乐会等活动增强互动，并联动 Espace Louis Vuitton 海外空间与馆藏外借项目扩大影响。"
+      },
+      "industries": [
+        "isic5:S"
       ]
     },
     {
@@ -7256,6 +8039,23 @@
       ]
     },
     {
+      "key": "instagram-260823360",
+      "platform": "instagram",
+      "platformAccountId": "260823360",
+      "name": "Palais de Tokyo",
+      "username": "palaisdetokyo",
+      "followers": 559980.0,
+      "postCount": 156,
+      "averageLikes": 178.1153846153846,
+      "strategy": {
+        "en": "Centered on the exhibition season, it continuously promotes contemporary art and encourages visits and interaction through interpretations of works, artist interviews, event previews, guided tours and workshops, and collaborative giveaways.",
+        "zh-CN": "以展览季为主线，通过作品解读、艺术家访谈、活动预告、导览与工作坊、合作抽奖等方式持续推广当代艺术并引导到访与互动。"
+      },
+      "industries": [
+        "isic5:S"
+      ]
+    },
+    {
       "key": "instagram-5217796",
       "platform": "instagram",
       "platformAccountId": "5217796",
@@ -7271,6 +8071,42 @@
       "industries": [
         "isic5:S",
         "isic5:J"
+      ]
+    },
+    {
+      "key": "instagram-25874470",
+      "platform": "instagram",
+      "platformAccountId": "25874470",
+      "name": "Barbican Centre",
+      "username": "barbicancentre",
+      "followers": 558165.0,
+      "postCount": 156,
+      "averageLikes": 2109.474358974359,
+      "strategy": {
+        "en": "Follow the rhythm of exhibition and performance schedules, linking content through short videos, behind-the-scenes footage, artist and curator interviews, audience interaction topics, and photo calls; create serialized narratives around specific themed seasons (such as Pan-African culture, future imaginaries, and minimalist painting), and guide visits and ticket purchases through partner and sponsor features, ticketing links, and the young members program.",
+        "zh-CN": "以展览与演出档期为节奏，用短视频、幕后花絮、艺术家与策展人访谈、观众互动话题和摄影征集串联内容；围绕特定主题季（如泛非文化、未来想象、极简主义绘画）做系列化叙事，并通过合作方与赞助方露出、票务链接和青年会员计划引导到访与购票。"
+      },
+      "industries": [
+        "isic5:S",
+        "isic5:J"
+      ]
+    },
+    {
+      "key": "instagram-28462166",
+      "platform": "instagram",
+      "platformAccountId": "28462166",
+      "name": "Merrell",
+      "username": "merrell",
+      "followers": 548456.0,
+      "postCount": 156,
+      "averageLikes": 952.1666666666666,
+      "strategy": {
+        "en": "Maintain commercial exposure through product launches and collaborations (Snow Peak, FP Movement, YMC, Harris Tweed, Sweaty Betty, etc.); convey the outdoor spirit through athlete and creator stories; strengthen community and lifestyle identity through the \"Outside in the City\" urban series and offline events; supplement with holiday, promotional, and gifting content to drive conversions.",
+        "zh-CN": "通过产品发布与联名合作（Snow Peak、FP Movement、YMC、Harris Tweed、Sweaty Betty 等）维持商业曝光；以运动员与创作者人物故事传递户外精神；以“Outside in the City”城市系列和线下活动强化社区与生活方式认同；辅以节日、促销与赠礼内容驱动转化。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -7523,6 +8359,24 @@
       ]
     },
     {
+      "key": "instagram-185162165",
+      "platform": "instagram",
+      "platformAccountId": "185162165",
+      "name": "Serpentine",
+      "username": "serpentineuk",
+      "followers": 507758.0,
+      "postCount": 156,
+      "averageLikes": 2712.9102564102564,
+      "strategy": {
+        "en": "Centering on exhibitions and individual artist cases, it produces in-depth content through work detail images, artist interview videos, curator interpretations, and publication features; it builds long-term anticipation and on-site presentation around the Serpentine Pavilion's annual commission; it simultaneously promotes the Serpentine Reader, art and technology archive exhibitions, and fellowship programs, forming a communication structure that links exhibitions, publishing, research, and public events.",
+        "zh-CN": "以展览与艺术家个案为核心，通过作品细节图、艺术家访谈视频、策展人解读和出版物推介进行深度内容输出；围绕蛇形馆年度委托做长线预热与现场呈现；同步推广Serpentine Reader、艺术科技档案展与奖学金项目，形成展览、出版、研究与公共活动联动的传播结构。"
+      },
+      "industries": [
+        "isic5:S",
+        "isic5:J"
+      ]
+    },
+    {
       "key": "instagram-184989416",
       "platform": "instagram",
       "platformAccountId": "184989416",
@@ -7570,6 +8424,24 @@
         "zh-CN": null
       },
       "industries": []
+    },
+    {
+      "key": "instagram-226819065",
+      "platform": "instagram",
+      "platformAccountId": "226819065",
+      "name": "Helly Hansen",
+      "username": "hellyhansen",
+      "followers": 490703.0,
+      "postCount": 156,
+      "averageLikes": 901.9487179487179,
+      "strategy": {
+        "en": "Connect content through seasonal and global offline events (the Open Mountain Month hike series, Summit Sleepover, sailing race partnerships); extensively use first-person narratives and high-quality outdoor photography from brand ambassadors, guides, mountain rescue teams, and professional athletes; drive engagement and conversion through giveaways, gifts, and discount codes; at the same time intersperse product technology (LIFALOFT, RECCO, Lifa Merino) and sustainable care content to reinforce professional credibility and community belonging.",
+        "zh-CN": "以季节性与全球化的线下活动（Open Mountain Month 徒步系列、Summit Sleepover、帆船赛事合作）串联内容；大量使用品牌大使、向导、山地救援与专业运动员的第一人称叙事和高质量户外摄影；通过抽奖、赠品与折扣码驱动互动与转化；同时穿插产品科技（LIFALOFT、RECCO、Lifa Merino）与可持续养护内容，强化专业可信与社群归属。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
     },
     {
       "key": "instagram-4183124599",
@@ -7623,6 +8495,24 @@
         "isic5:Q",
         "isic5:J",
         "isic5:K"
+      ]
+    },
+    {
+      "key": "instagram-238438317",
+      "platform": "instagram",
+      "platformAccountId": "238438317",
+      "name": "MAGNA-TILES® | Magnetic Tiles",
+      "username": "magnatiles",
+      "followers": 483929.0,
+      "postCount": 156,
+      "averageLikes": 569.6025641025641,
+      "strategy": {
+        "en": "Frequently showcase new sets and building play ideas through short videos and carousels, and reinforce the brand IP with recurring segments such as Henry the Engineer and MAGNA-TALES animations; drive interaction and conversion through comment-keyword link delivery, free Play Guide downloads, co-branded giveaways, and holiday discounts, while building a professional image of learning through play with educational research white papers and the Learning Hub.",
+        "zh-CN": "以短视频与轮播图高频展示新品套装和搭建玩法，结合 Henry the Engineer、MAGNA-TALES 动画等固定栏目强化品牌 IP；通过评论关键词领取链接、免费 Play Guide 下载、联名抽奖与节日折扣引导互动与转化，并借助教育研究白皮书与 Learning Hub 塑造玩中学的专业形象。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -7889,6 +8779,24 @@
       ]
     },
     {
+      "key": "instagram-237750213",
+      "platform": "instagram",
+      "platformAccountId": "237750213",
+      "name": "Nando's UK & Ireland",
+      "username": "nandosuk",
+      "followers": 458306.0,
+      "postCount": 156,
+      "averageLikes": 2848.1858974358975,
+      "strategy": {
+        "en": "Use short copy and emojis to spark interactive questions, post limited-time information around new products and holiday menus, expand buzz through Baller League, Saka, music and film/TV collaborations, and drive in-store and online conversions through giveaways, Rewards membership and store events.",
+        "zh-CN": "以短文案和表情符号制造互动提问，围绕新品与节日菜单发布限时信息，借 Baller League、Saka、音乐与影视联名扩大话题，并通过抽奖、Rewards 会员和门店活动引导到店与线上转化。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-20166847",
       "platform": "instagram",
       "platformAccountId": "20166847",
@@ -8078,6 +8986,24 @@
       ]
     },
     {
+      "key": "instagram-233837591",
+      "platform": "instagram",
+      "platformAccountId": "233837591",
+      "name": "Melissa & Doug",
+      "username": "melissaanddougtoys",
+      "followers": 422706.0,
+      "postCount": 156,
+      "averageLikes": 740.974358974359,
+      "strategy": {
+        "en": "Use short videos to demonstrate toy play and parent-child scenarios, highlighting developmental value such as imagination, sensory, and fine motor skills; continuously launch new products through series and collaborations such as Cheery Lane, Farmers Market, Disney, PAW Patrol, Mo Willems, and Ms. Rachel; drive interaction and conversion through influencer partnerships, giveaways, holidays, and promotional moments (Prime Day, Black Friday, holiday gifts); at the same time publish brand trust information such as safety recalls.",
+        "zh-CN": "以短视频展示玩具玩法与亲子场景，突出想象力、感官与精细动作等发展价值；通过 Cheery Lane、Farmers Market、Disney、PAW Patrol、Mo Willems、Ms. Rachel 等系列与联名持续上新；借助达人合作、抽奖、节日与促销节点（Prime Day、黑五、节日礼物）驱动互动与转化；同时发布安全召回等品牌信任信息。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-530857584",
       "platform": "instagram",
       "platformAccountId": "530857584",
@@ -8131,6 +9057,24 @@
       ]
     },
     {
+      "key": "instagram-288809046",
+      "platform": "instagram",
+      "platformAccountId": "288809046",
+      "name": "Peak Design",
+      "username": "peakdesign",
+      "followers": 397429.0,
+      "postCount": 156,
+      "averageLikes": 873.7435897435897,
+      "strategy": {
+        "en": "With product launches and explanations of functional selling points at the core, it combines Kickstarter crowdfunding campaigns, limited-time promotions (Black Friday/anniversary sales), ambassador and user-shot content, offline stores and community events, environmental public welfare initiatives, and transparent communication such as CEO Q&As to reinforce brand perceptions of design, durability, and lifetime warranty and to drive purchases and community engagement.",
+        "zh-CN": "以产品发布与功能卖点讲解为核心，配合 Kickstarter 众筹造势、限时促销（黑五/周年庆）、大使与用户实拍内容、线下门店与社区活动、环保公益倡议及 CEO 问答等透明沟通方式，强化设计感、耐用性与终身保修的品牌认知并驱动购买与社群参与。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "x-16347964",
       "platform": "x",
       "platformAccountId": "16347964",
@@ -8146,6 +9090,25 @@
       "industries": [
         "isic5:K",
         "isic5:P"
+      ]
+    },
+    {
+      "key": "instagram-218691645",
+      "platform": "instagram",
+      "platformAccountId": "218691645",
+      "name": "Rosewood",
+      "username": "rosewoodhotels",
+      "followers": 394582.0,
+      "postCount": 156,
+      "averageLikes": 7505.198717948718,
+      "strategy": {
+        "en": "Centered on destination storytelling, linking global properties around seasonal themes (Discovery Green, Wonder in a New Light); through artist and designer collaborations, on-site Art Week and Design Week content, Travel Desk and Guided by Rosewood itineraries, transforming hotel services into cultural experiences and travel inspiration; complemented by awards and honors, holiday gifting and retail items to reinforce brand prestige and lifestyle extension.",
+        "zh-CN": "以目的地叙事为主线，围绕季节主题（Discovery Green、Wonder in a New Light）串联全球物业；通过艺术家与设计师联名、艺术周与设计周现场、Travel Desk与Guided by Rosewood行程指南等内容，将酒店服务转化为文化体验与旅行灵感；辅以奖项荣誉、节日礼赠与零售单品强化品牌声望与生活方式延伸。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:M",
+        "isic5:S"
       ]
     },
     {
@@ -8187,6 +9150,23 @@
       ]
     },
     {
+      "key": "instagram-1119933913",
+      "platform": "instagram",
+      "platformAccountId": "1119933913",
+      "name": "Grand Seiko",
+      "username": "grandseikoofficial",
+      "followers": 378756.0,
+      "postCount": 156,
+      "averageLikes": 2778.99358974359,
+      "strategy": {
+        "en": "Primarily single-watch image carousels, telling the story of dial design around Japanese natural motifs such as seasons, mountains and rivers, lakes, and cherry blossoms; interspersed with movement technology explainer series (Spring Drive Five Stories, Grand Seiko Movements), the Tokyo city series, boutique and exhibition events, design awards, and ambassador collaborations, reinforcing the brand philosophy \"The Nature of Time.\"",
+        "zh-CN": "以单款腕表图文轮播为主，围绕季节、山川、湖泊、樱花等日本自然意象讲述表盘设计；穿插机芯技术科普系列（Spring Drive Five Stories、Grand Seiko Movements）、东京城市系列、门店与展会活动、设计奖项与代言人合作，强化品牌哲学“The Nature of Time”。"
+      },
+      "industries": [
+        "isic5:C"
+      ]
+    },
+    {
       "key": "instagram-10291941",
       "platform": "instagram",
       "platformAccountId": "10291941",
@@ -8219,6 +9199,24 @@
       },
       "industries": [
         "isic5:J"
+      ]
+    },
+    {
+      "key": "instagram-22477304",
+      "platform": "instagram",
+      "platformAccountId": "22477304",
+      "name": "KEEN",
+      "username": "keen",
+      "followers": 369814.0,
+      "postCount": 156,
+      "averageLikes": 797.5512820512821,
+      "strategy": {
+        "en": "Centered on product line and collaboration launch announcements, interspersed with trail runners' and ambassadors' stories, community runs and outdoor activities, public land policy advocacy, and environmental material education; expanding into urban fashion audiences through fashion collaborations and creative arts partnerships, while reinforcing a values-driven brand image through public welfare actions.",
+        "zh-CN": "以产品系列与联名企划发布为主线，穿插越野跑运动员与大使故事、社区跑步与户外活动、公共土地政策倡议及环保材料科普；通过时尚联名与创意艺术合作拓展城市潮流人群，同时用公益行动强化价值观驱动的品牌形象。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -8557,6 +9555,24 @@
       ]
     },
     {
+      "key": "instagram-2209896",
+      "platform": "instagram",
+      "platformAccountId": "2209896",
+      "name": "David Lebovitz",
+      "username": "davidlebovitz",
+      "followers": 332819.0,
+      "postCount": 156,
+      "averageLikes": 1836.7179487179487,
+      "strategy": {
+        "en": "Using first-person lifestyle narratives to connect baking instruction, restaurant and market visits, travel food records, and book promotion; driving traffic through recipes and a newsletter, expanding reach through collaborations with chefs, bookstores, and brand events, with content centered on pastry baking and extending into French food culture and travel.",
+        "zh-CN": "以第一人称生活化叙事串联烘焙教学、餐厅与市集探店、旅行饮食记录和图书推广；通过食谱与 newsletter 导流，借助合作厨师、书店与品牌活动扩大影响，内容以甜点烘焙为核心并向法式饮食文化与旅行延伸。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:J"
+      ]
+    },
+    {
       "key": "x-32499999",
       "platform": "x",
       "platformAccountId": "32499999",
@@ -8571,6 +9587,24 @@
       },
       "industries": [
         "isic5:K"
+      ]
+    },
+    {
+      "key": "instagram-639216879",
+      "platform": "instagram",
+      "platformAccountId": "639216879",
+      "name": "Victorinox",
+      "username": "victorinox",
+      "followers": 331555.0,
+      "postCount": 156,
+      "averageLikes": 841.8461538461538,
+      "strategy": {
+        "en": "Operate on two tracks: product series and scenario-based content. Use short videos/photo galleries to showcase new products and functional details (such as the Concept One watch, Swiss Tool, Huntsman, and Spectra Pro luggage), combined with lifestyle scenarios such as outdoor hiking, camping, kitchen meal prep, DIY repairs, and holiday gifting to drive interest; expand reach through collaborations with chefs, outdoor creators, and design schools; strengthen Swiss heritage and emotional value through personalization, limited editions, and brand history storytelling, and use the bio link to guide traffic to the official website for conversion.",
+        "zh-CN": "以产品系列与场景化内容双线运营：用短视频/图集展示新品与功能细节（如 Concept One 腕表、Swiss Tool、Huntsman、Spectra Pro 箱包），结合户外徒步、露营、厨房备餐、DIY 维修与节日礼赠等生活场景做种草；借助厨师、户外创作者与设计院校联名合作扩大圈层；通过个性化定制、限量版与品牌历史故事强化瑞士传承与情感价值，并以 bio 链接引导至官网转化。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -8643,6 +9677,24 @@
       "industries": [
         "isic5:K",
         "isic5:N"
+      ]
+    },
+    {
+      "key": "instagram-7534454220",
+      "platform": "instagram",
+      "platformAccountId": "7534454220",
+      "name": "Tineco",
+      "username": "tinecoglobal",
+      "followers": 310368.0,
+      "postCount": 156,
+      "averageLikes": 955.4294871794872,
+      "strategy": {
+        "en": "Centered on product functional selling points (strong suction, steam, self-cleaning, tangle-free, long battery life), reinforced by influencer reviews, real user stories, and UGC campaigns to build reputation; driving engagement and conversion through the Tineco Club membership program, giveaways, and holiday promotions (Prime Day, Black Friday, IFA trade show); and expanding scenario-based awareness through pet, baby/mom, and home lifestyle content.",
+        "zh-CN": "以产品功能卖点（大吸力、蒸汽、自清洁、防缠绕、长续航）为主线，结合达人测评、用户真实故事与UGC征集强化口碑；通过Tineco Club会员体系、抽奖与节日促销（Prime Day、黑五、IFA展会）驱动互动与转化；并借宠物、母婴、家居生活方式内容拓展场景化认知。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -8747,6 +9799,42 @@
       "industries": []
     },
     {
+      "key": "instagram-338586894",
+      "platform": "instagram",
+      "platformAccountId": "338586894",
+      "name": "Rab",
+      "username": "rab.equipment",
+      "followers": 300647.0,
+      "postCount": 156,
+      "averageLikes": 1993.5641025641025,
+      "strategy": {
+        "en": "With athlete and adventure narratives as the main thread, intersperse new product and collection releases, equipment technology explanations, outdoor safety and skills tutorials, and showcase supply chain compliance, environmental certifications, and charitable partnerships to strengthen professional credibility and community identity.",
+        "zh-CN": "以运动员与探险叙事为主轴，穿插新品与系列发布、装备技术讲解、户外安全与技能教学，并展示供应链合规、环保认证与公益合作，强化专业可信与社群认同。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "instagram-3417607",
+      "platform": "instagram",
+      "platformAccountId": "3417607",
+      "name": "Jenna Ezarik",
+      "username": "jennaezarik",
+      "followers": 298259.0,
+      "postCount": 156,
+      "averageLikes": 1060.5641025641025,
+      "strategy": {
+        "en": "Mainly first-person experiential content, doing unboxing, hands-on, and comparisons around phones, laptops, headphones, smart home, electric vehicles, and gaming devices; achieving commercialization through brand sponsorships and event invitations (such as TCL, Snapdragon, Sony, John Deere, Capital One); using travel and daily vlogs to enhance personalized storytelling, and using short, quick tech news roundups to maintain update frequency and interaction.",
+        "zh-CN": "以第一人称体验式内容为主，围绕手机、笔记本、耳机、智能家居、电动车与游戏设备做开箱、上手和对比；通过品牌赞助与活动邀请（如TCL、Snapdragon、Sony、John Deere、Capital One）实现商业化；用旅行与日常vlog增强人格化叙事，并用短平快的科技新闻盘点维持更新频率与互动。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:K"
+      ]
+    },
+    {
       "key": "x-102812444",
       "platform": "x",
       "platformAccountId": "102812444",
@@ -8762,6 +9850,40 @@
       "industries": [
         "isic5:K",
         "isic5:L"
+      ]
+    },
+    {
+      "key": "instagram-3908589",
+      "platform": "instagram",
+      "platformAccountId": "3908589",
+      "name": "Bowers & Wilkins",
+      "username": "bowerswilkins",
+      "followers": 292842.0,
+      "postCount": 156,
+      "averageLikes": 1483.371794871795,
+      "strategy": {
+        "en": "Continuously publish exterior and craftsmanship details by product series (800/700/600 Series, Nautilus, Zeppelin, Pi8/Px7/Px8) in themed topics, combined with collaborations and in-car partnerships with Abbey Road, McLaren F1, Aston Martin, Polestar, Volvo, BMW, and others, interspersed with music album recommendations, musician interviews, and brand history content to reinforce the image of high-end acoustics and music culture.",
+        "zh-CN": "以产品系列（800/700/600 Series、Nautilus、Zeppelin、Pi8/Px7/Px8）分主题持续发布外观与工艺细节，结合 Abbey Road、McLaren F1、Aston Martin、Polestar、Volvo、BMW 等联名与车载合作，并穿插音乐专辑推荐、音乐人访谈与品牌历史内容，强化高端声学与音乐文化形象。"
+      },
+      "industries": [
+        "isic5:C"
+      ]
+    },
+    {
+      "key": "instagram-384067547",
+      "platform": "instagram",
+      "platformAccountId": "384067547",
+      "name": "Din Tai Fung",
+      "username": "dintaifungusa",
+      "followers": 292149.0,
+      "postCount": 156,
+      "averageLikes": 2219.9423076923076,
+      "strategy": {
+        "en": "Build quality perception through dish close-ups and craftsmanship (the golden ratio of 18 folds); create buzz using holiday moments (Mid-Autumn Festival, Lunar New Year, Halloween, Thanksgiving, Christmas) and store openings/anniversaries; extend brand scenarios through collaboration cocktails, the After Dark nighttime experience, and merchandise gifts; drive in-store and online conversions with giveaways, comment engagement, and reservation/delivery links.",
+        "zh-CN": "以菜品特写与制作工艺（18褶黄金比例）建立品质认知；用节日节点（中秋、农历新年、万圣节、感恩节、圣诞）与门店开业/周年制造话题；通过联名鸡尾酒、After Dark 夜间体验与周边礼品延伸品牌场景；以抽奖、评论互动和预订/外卖链接驱动到店与线上转化。"
+      },
+      "industries": [
+        "isic5:I"
       ]
     },
     {
@@ -8783,6 +9905,24 @@
       ]
     },
     {
+      "key": "instagram-1441367692",
+      "platform": "instagram",
+      "platformAccountId": "1441367692",
+      "name": "Staub USA",
+      "username": "staub_usa",
+      "followers": 286708.0,
+      "postCount": 156,
+      "averageLikes": 2281.6666666666665,
+      "strategy": {
+        "en": "Build professional and practical value with classic French recipes (such as Coq au Vin, Tarte Tatin, Aligot) and cookware cleaning and care tips; strengthen collectibility and gifting appeal through color series (Citron, Pistachio, Matte Espresso, etc.), novelty-shaped pots (tomato, pumpkin) and animal-shaped knobs; drive engagement and purchase conversion through influencer collaborations, partnerships (Clare V., Smitten Kitchen), giveaways, and limited-time discounts.",
+        "zh-CN": "以法式经典食谱（如红酒炖鸡、Tarte Tatin、Aligot）和锅具清洁养护技巧建立专业与实用价值；通过色彩系列（Citron、Pistachio、Matte Espresso 等）、异形锅（番茄、南瓜）与动物锅钮强化收藏与礼品属性；配合达人合作、联名（Clare V.、Smitten Kitchen）与抽奖、限时折扣引导互动与购买转化。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-2319062",
       "platform": "instagram",
       "platformAccountId": "2319062",
@@ -8799,6 +9939,23 @@
         "isic5:C",
         "isic5:G",
         "isic5:I"
+      ]
+    },
+    {
+      "key": "instagram-2447371",
+      "platform": "instagram",
+      "platformAccountId": "2447371",
+      "name": "Sarah Kieffer",
+      "username": "sarah_kieffer",
+      "followers": 282191.0,
+      "postCount": 156,
+      "averageLikes": 1822.0448717948718,
+      "strategy": {
+        "en": "Showcase recipes with high-quality finished dessert photos/short videos; in the captions, tell the recipe's origin, texture details, and family/coffee shop work experience to reinforce personal narrative and professional credibility; consistently direct to the personal homepage link to get the full recipe; schedule themed content around holidays (Christmas cookies, Valentine's Day, autumn pumpkin, Thanksgiving) and seasonal ingredients (citrus, berries, apples, pumpkin); intersperse new book preorders, book signings, giveaways, and brand collaborations (e.g., Plugrà butter, Nordic Ware baking pans) to drive commercial conversion.",
+        "zh-CN": "以高质感甜点成品图/短视频展示食谱，正文讲述配方来源、口感细节与家庭/咖啡店工作经历，强化个人叙事与专业可信度；统一引导至个人主页链接获取完整食谱；围绕节日（圣诞曲奇、情人节、秋季南瓜、感恩节）与季节食材（柑橘、莓果、苹果、南瓜）做主题化内容排期；穿插新书预售、签售活动、赠品抽奖与品牌合作（如Plugrà黄油、Nordic Ware烤盘）实现商业转化。"
+      },
+      "industries": [
+        "isic5:J"
       ]
     },
     {
@@ -8927,6 +10084,23 @@
       ]
     },
     {
+      "key": "instagram-292557371",
+      "platform": "instagram",
+      "platformAccountId": "292557371",
+      "name": "wagamama_uk",
+      "username": "wagamama_uk",
+      "followers": 256147.0,
+      "postCount": 156,
+      "averageLikes": 694.9807692307693,
+      "strategy": {
+        "en": "Drives engagement through food visuals and humorous copy, paired with soul club membership and student discounts, Deliveroo/Uber Eats delivery collaborations, holiday limited-time menus, and offline event partnerships such as HYROX and Pride, while expanding reach through influencer collaboration posts.",
+        "zh-CN": "以菜品视觉与幽默文案驱动互动，配合 soul club 会员与学生折扣、Deliveroo/Uber Eats 外卖联名、节日限定菜单及 HYROX、Pride 等线下活动合作，并通过达人合作帖扩大触达。"
+      },
+      "industries": [
+        "isic5:I"
+      ]
+    },
+    {
       "key": "instagram-6255671",
       "platform": "instagram",
       "platformAccountId": "6255671",
@@ -8981,6 +10155,24 @@
       ]
     },
     {
+      "key": "instagram-1566062203",
+      "platform": "instagram",
+      "platformAccountId": "1566062203",
+      "name": "Hatch",
+      "username": "hatchforsleep",
+      "followers": 251721.0,
+      "postCount": 156,
+      "averageLikes": 633.6474358974359,
+      "strategy": {
+        "en": "Use lighthearted, humorous short videos and image memes to convey the brand message that \"sleep matters,\" and showcase the product ecosystem through sleep-aid audio content (stories, meditations, sound baths, alarm sounds); drive gifting and promotional conversions around holidays and seasonal moments (Mother's Day, Father's Day, back to school, Halloween, Black Friday, Christmas); frequently use giveaways and brand collaborations (Juicy Couture, Olipop, AllModern, Crown Affair, etc.) to drive engagement; leverage creator partnerships and celebrity (Olivia Munn) content for product seeding, and reinforce community belonging through UGC segments such as \"Hatch sightings.\"",
+        "zh-CN": "以轻松幽默的短视频与图文梗图传递“睡眠很重要”的品牌主张，结合助眠音频内容（故事、冥想、音浴、闹钟音效）展示产品生态；通过节日与季节节点（母亲节、父亲节、返校、万圣节、黑五、圣诞）做送礼与促销转化；频繁使用赠品抽奖与品牌联名（Juicy Couture、Olipop、AllModern、Crown Affair 等）拉动互动；借助达人合作与名人（Olivia Munn）内容做产品种草，并用“Hatch sightings”等 UGC 栏目强化社区归属感。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-1001630659",
       "platform": "instagram",
       "platformAccountId": "1001630659",
@@ -9013,6 +10205,23 @@
       "industries": [
         "isic5:M",
         "isic5:L"
+      ]
+    },
+    {
+      "key": "instagram-299079809",
+      "platform": "instagram",
+      "platformAccountId": "299079809",
+      "name": "Manfrotto Imagine More",
+      "username": "manfrottoimaginemore",
+      "followers": 247405.0,
+      "postCount": 156,
+      "averageLikes": 948.5128205128206,
+      "strategy": {
+        "en": "Continue to build momentum with the ONE series (Hybrid/Photo/Video) and the XCHANGE quick-release system at the core, demonstrate the value of products in real workflows through creator shot cases, behind-the-scenes breakdowns, and shooting technique tutorials, and expand influence in the professional community through trade shows, awards, collaborative contests, and influencer partnerships.",
+        "zh-CN": "以 ONE 系列（Hybrid/Photo/Video）与 XCHANGE 快拆系统为核心持续造势，通过创作者实拍案例、幕后拆解与拍摄技巧教程展示产品在真实工作流中的价值，并结合展会、奖项、联名竞赛与达人合作扩大专业社区影响力。"
+      },
+      "industries": [
+        "isic5:C"
       ]
     },
     {
@@ -9222,6 +10431,40 @@
       "industries": [
         "isic5:C",
         "isic5:G"
+      ]
+    },
+    {
+      "key": "instagram-178523000",
+      "platform": "instagram",
+      "platformAccountId": "178523000",
+      "name": "Devialet",
+      "username": "devialet",
+      "followers": 223979.0,
+      "postCount": 156,
+      "averageLikes": 74804.47435897436,
+      "strategy": {
+        "en": "Continue to build desire through product-line-specific themes: elevate brand prestige through collaborations and celebrity partnerships with the Paris Opera, Balmain, Fendi, Roland-Garros, F1 drivers, and others; establish professional credibility with acoustic technical specifications and manufacturing craft details; and use scenario-based lifestyle content (home, travel, outdoor, holiday gifting) to drive purchases and pre-order conversions.",
+        "zh-CN": "以产品系列分主题持续种草：通过巴黎歌剧院、Balmain、Fendi、Roland-Garros、F1 车手等联名与明星合作提升品牌格调；用声学技术参数与制造工艺细节建立专业可信度；借助场景化生活方式内容（家居、旅行、户外、节日礼赠）推动购买与预订转化。"
+      },
+      "industries": [
+        "isic5:C"
+      ]
+    },
+    {
+      "key": "instagram-32286323855",
+      "platform": "instagram",
+      "platformAccountId": "32286323855",
+      "name": "Dreame Global",
+      "username": "dreame_tech",
+      "followers": 223223.0,
+      "postCount": 156,
+      "averageLikes": 216.1346153846154,
+      "strategy": {
+        "en": "Mainly product feature scenario-based short videos and carousel posts, with lifestyle demonstrations around selling points such as suction power, steam, and edge cleaning; interspersed with holiday and sports event tie-ins, giveaways, endorser content, and exhibition launches, balancing brand awareness, user engagement, and new product exposure.",
+        "zh-CN": "以产品功能场景化短视频与轮播图为主，围绕吸力、蒸汽、边角清洁等卖点做生活化演示；穿插节日与赛事借势、抽奖互动、代言人内容及展会发布，兼顾品牌声量、用户互动与新品曝光。"
+      },
+      "industries": [
+        "isic5:C"
       ]
     },
     {
@@ -9585,6 +10828,24 @@
       ]
     },
     {
+      "key": "instagram-5732999302",
+      "platform": "instagram",
+      "platformAccountId": "5732999302",
+      "name": "Miku Pro Smart Baby Monitor",
+      "username": "mikucare",
+      "followers": 195067.0,
+      "postCount": 156,
+      "averageLikes": 53.43589743589744,
+      "strategy": {
+        "en": "Centered on product feature education (no socks/no straps/no wearables, SensorFusion technology, real-time viewing via the app), interspersed with baby sleep knowledge and mom-relatable humor content to build emotional connection, combined with baby registry recommendations, HSA/FSA eligibility explanations, Black Friday and Cyber Monday promotions, and influencer discount codes for conversion, while leveraging the Good Housekeeping award and real family usage scenarios to reinforce trust.",
+        "zh-CN": "以产品功能科普（无袜子/无绑带/无穿戴、SensorFusion 技术、App 实时查看）为核心，穿插育儿睡眠知识与妈妈共鸣式幽默内容建立情感连接，配合婴儿清单推荐、HSA/FSA 资格说明、黑五与网络星期一促销及达人优惠码进行转化，并借 Good Housekeeping 奖项与真实家庭使用场景强化信任。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-5951707208",
       "platform": "instagram",
       "platformAccountId": "5951707208",
@@ -9600,6 +10861,24 @@
       "industries": [
         "isic5:G",
         "isic5:C"
+      ]
+    },
+    {
+      "key": "instagram-611688406",
+      "platform": "instagram",
+      "platformAccountId": "611688406",
+      "name": "Brompton Bicycle",
+      "username": "bromptonbicycle",
+      "followers": 190261.0,
+      "postCount": 156,
+      "averageLikes": 1314.8974358974358,
+      "strategy": {
+        "en": "Continuously generate buzz through product lines (P Line, T Line, G Line, Electric, Classic Edition) and co-branded limited editions; strengthen community belonging through owned or partnered events such as the Brompton World Championship, Everesting challenge and TransAfrica long-distance ride; extensively repost #LifeUnfolded and #BromptonSuperpower stories from users and KOLs, highlighting folding portability and urban multimodal travel scenarios; supplement with conversion guidance such as in-store test rides, subscription partnerships and gift guides.",
+        "zh-CN": "以产品线（P Line、T Line、G Line、Electric、Classic Edition）与联名限量款持续制造话题；通过Brompton World Championship、Everesting挑战、TransAfrica长途骑行等自有或合作活动强化社群归属；大量转发用户与KOL的#LifeUnfolded、#BromptonSuperpower故事，突出折叠便携与城市多模态出行场景；辅以门店试骑、订阅合作与礼品指南等转化引导。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -9727,6 +11006,60 @@
       "industries": []
     },
     {
+      "key": "instagram-509591",
+      "platform": "instagram",
+      "platformAccountId": "509591",
+      "name": "Sara Dietschy",
+      "username": "saradietschy",
+      "followers": 170004.0,
+      "postCount": 156,
+      "averageLikes": 5215.044871794872,
+      "strategy": {
+        "en": "Build professional credibility through first-person authentic experiences and tutorial-style reviews, and achieve commercialization through brand collaborations (Sony, Samsung, Dell, Norton, etc.); drive traffic to YouTube with practical content such as camera buying guides and software learning challenges, and intersperse life narratives such as weddings, parenting, and travel to enhance approachability and interaction.",
+        "zh-CN": "以第一人称真实体验和教程式测评建立专业可信度，用品牌合作（索尼、三星、戴尔、诺顿等）实现商业化；通过相机选购指南、软件学习挑战等实用内容引流至YouTube，并穿插婚礼、育儿、旅行等生活叙事增强亲近感与互动。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:K"
+      ]
+    },
+    {
+      "key": "instagram-9960677",
+      "platform": "instagram",
+      "platformAccountId": "9960677",
+      "name": "Dorie Greenspan",
+      "username": "doriegreenspan",
+      "followers": 166001.0,
+      "postCount": 156,
+      "averageLikes": 357.46794871794873,
+      "strategy": {
+        "en": "Use warm first-person storytelling to connect recipe stories, book promotion, and book tour events; build emotional connection through a monthly \"Friendship Food\" recipe paired with charitable donations; frequently direct readers to the Substack newsletter and book purchase links, and expand reach through content from partners such as bookstores, podcasts, and baking communities.",
+        "zh-CN": "以亲切的第一人称叙事串联食谱故事、新书宣传与出版巡回活动；通过每月“Friendship Food”食谱搭配公益捐赠建立情感联结；高频引导至Substack通讯与购书链接，并借助书店、播客、烘焙社群等合作方内容扩大传播。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:I"
+      ]
+    },
+    {
+      "key": "instagram-1720747770",
+      "platform": "instagram",
+      "platformAccountId": "1720747770",
+      "name": "Nanit",
+      "username": "get_nanit",
+      "followers": 165506.0,
+      "postCount": 156,
+      "averageLikes": 1039.2307692307693,
+      "strategy": {
+        "en": "Through diverse content such as Feature Friday feature education, the U Sleep sleep course, Cammies accessory marketing, user submissions (Caught on Nanit), Giveaway interactions, maternal and infant expert content, and New York Marathon sponsorship, it strengthens product practicality and emotional brand connection, covering family scenarios from pregnancy to the toddler stage.",
+        "zh-CN": "通过 Feature Friday 等功能科普、U Sleep 睡眠课程、Cammies 配件营销、用户投稿（Caught on Nanit）、Giveaway 互动、母婴专家内容与纽约马拉松赞助等多元内容，强化产品实用性与品牌情感连接，覆盖孕期到幼儿阶段的家庭场景。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-3601063025",
       "platform": "instagram",
       "platformAccountId": "3601063025",
@@ -9830,6 +11163,24 @@
       ]
     },
     {
+      "key": "instagram-13338995135",
+      "platform": "instagram",
+      "platformAccountId": "13338995135",
+      "name": "Anker eufy",
+      "username": "eufyofficial",
+      "followers": 156306.0,
+      "postCount": 156,
+      "averageLikes": 2310.6923076923076,
+      "strategy": {
+        "en": "Use new product launches and trade shows (the New York fall launch event, Security Essen) to generate buzz, combine product selling-point breakdowns, unboxing and ASMR short videos, real user stories, and fun content captured by doorbells/cameras to increase engagement, and drive conversions with Prime Day, fall promotions, Black Friday and Cyber Monday discounts, and giveaway campaigns.",
+        "zh-CN": "以新品发布与展会（纽约秋季发布会、Security Essen）制造声量，配合产品卖点拆解、开箱与 ASMR 短视频、真实用户故事和门铃/摄像头抓拍趣味内容提升互动，并用 Prime Day、秋季促销、黑五与网一折扣及抽奖活动驱动转化。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "x-15825547",
       "platform": "x",
       "platformAccountId": "15825547",
@@ -9902,6 +11253,40 @@
       "industries": [
         "isic5:J",
         "isic5:K"
+      ]
+    },
+    {
+      "key": "instagram-6682965",
+      "platform": "instagram",
+      "platformAccountId": "6682965",
+      "name": "OM SYSTEM",
+      "username": "omsystem.cameras",
+      "followers": 149090.0,
+      "postCount": 156,
+      "averageLikes": 1687.6474358974358,
+      "strategy": {
+        "en": "Consistently output as an official brand account: showcase camera and lens products and new releases (such as OM-3 ASTRO, OM SYSTEM PEN, TG-7, OM-5 Mark II), repost OM SYSTEM Ambassador and user photography works and encourage submissions with the #OMSYSTEM hashtag, provide shooting techniques and themed activities (OM Snapshots, OM Summer School, Macro Month) around genres such as wildlife, birds, macro, landscape, street, travel, and astrophotography, and guide to the store or videos via the bio link and comment keywords.",
+        "zh-CN": "以官方品牌账号持续输出：展示相机与镜头产品及新品发布（如 OM-3 ASTRO、OM SYSTEM PEN、TG-7、OM-5 Mark II），转发 OM SYSTEM Ambassador 与用户摄影作品并鼓励带 #OMSYSTEM 标签投稿，围绕野生动物、鸟类、微距、风光、街头、旅行与天文等题材提供拍摄技巧与主题活动（OM Snapshots、OM Summer School、Macro Month），并通过 bio 链接与评论关键词引导至商店或视频。"
+      },
+      "industries": [
+        "isic5:C"
+      ]
+    },
+    {
+      "key": "instagram-11095685967",
+      "platform": "instagram",
+      "platformAccountId": "11095685967",
+      "name": "Accor Group",
+      "username": "accor",
+      "followers": 145303.0,
+      "postCount": 156,
+      "averageLikes": 768.7179487179487,
+      "strategy": {
+        "en": "With brand and opening updates, the ALL Accor loyalty ecosystem, sustainable development and responsible hospitality, employee and employer stories, food and design cultural experiences, and industry forums and executive perspectives as the main content pillars, combined with video interview series (Hospitality Talks, Loyal-Tea, Decoding Legal) and interactive quizzes, to strengthen the professional image and emotional connection of a global hotel group.",
+        "zh-CN": "以品牌与开业动态、ALL Accor忠诚度生态、可持续发展与责任 hospitality、员工与雇主故事、餐饮与设计文化体验、行业论坛与高管观点为主要内容支柱，配合视频访谈系列（Hospitality Talks、Loyal-Tea、Decoding Legal）与互动竞猜，强化全球酒店集团的专业形象与情感连接。"
+      },
+      "industries": [
+        "isic5:I"
       ]
     },
     {
@@ -10174,6 +11559,24 @@
       ]
     },
     {
+      "key": "instagram-198222315",
+      "platform": "instagram",
+      "platformAccountId": "198222315",
+      "name": "LoweproBags",
+      "username": "loweprobags",
+      "followers": 125575.0,
+      "postCount": 156,
+      "averageLikes": 224.3653846153846,
+      "strategy": {
+        "en": "Centered on product lines (ProTactic, PhotoSport, Pro Trekker, Flipside, Whistler, Fastpack), combined with ambassador real-world shots, outdoor and travel scenarios, recycled eco-friendly material narratives, and Workshop Tips care tutorials, continuously directing to the official website and blog, and strengthening photography community identity through questions and topic interactions.",
+        "zh-CN": "以产品系列（ProTactic、PhotoSport、Pro Trekker、Flipside、Whistler、Fastpack）为主线，结合大使实拍、户外与旅行场景、环保再生材料叙事及 Workshop Tips 养护教程，持续引导至官网与博客，并通过提问与话题互动强化摄影社群认同。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-24903952",
       "platform": "instagram",
       "platformAccountId": "24903952",
@@ -10276,6 +11679,24 @@
       },
       "industries": [
         "isic5:K"
+      ]
+    },
+    {
+      "key": "instagram-46090920",
+      "platform": "instagram",
+      "platformAccountId": "46090920",
+      "name": "JOBY",
+      "username": "jobyinc",
+      "followers": 116488.0,
+      "postCount": 156,
+      "averageLikes": 392.0833333333333,
+      "strategy": {
+        "en": "Centered on product feature demonstrations and scenarized creative angles, combined with creator/UGC collaborations, giveaways and challenge campaigns, trade shows (NAB), and promotions through retail channels (Best Buy, Amazon), continuously reinforcing the #FindYourAngle brand hashtag and driving purchases.",
+        "zh-CN": "以产品功能演示与场景化创意角度为核心，结合创作者/UGC 合作、赠品与挑战赛活动、展会（NAB）与零售渠道（Best Buy、Amazon）促销，持续强化 #FindYourAngle 品牌标签并引导购买。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -10763,6 +12184,24 @@
       ]
     },
     {
+      "key": "instagram-51201238153",
+      "platform": "instagram",
+      "platformAccountId": "51201238153",
+      "name": "雨宮@中華美女の教科書《メイク･髪･ダイエット》",
+      "username": "amamiya_china_make",
+      "followers": 85280.0,
+      "postCount": 156,
+      "averageLikes": 8592.807692307691,
+      "strategy": {
+        "en": "With Chinese influencer makeup tutorials as core content, reducing production costs through translation and authorized reposting; continuously outputting imitable steps around segmented techniques such as eye makeup, nose makeup, contouring and highlighting, and lip makeup; interspersing skincare, aesthetic medicine, and brand collaboration reviews, and guiding to purchase channels such as Rakuten, Qoo10, and Amazon as well as platforms like Threads/X.",
+        "zh-CN": "以中国网红妆容教程为核心内容，通过翻译与转载授权内容降低制作成本；围绕眼妆、鼻妆、阴影高光、唇妆等细分技巧持续输出可模仿步骤；穿插护肤、美容医疗与品牌合作测评，并引导至乐天、Qoo10、Amazon等购买渠道及Threads/X等平台。"
+      },
+      "industries": [
+        "isic5:G",
+        "isic5:R"
+      ]
+    },
+    {
       "key": "instagram-193987071",
       "platform": "instagram",
       "platformAccountId": "193987071",
@@ -10812,6 +12251,24 @@
       ]
     },
     {
+      "key": "instagram-815084975",
+      "platform": "instagram",
+      "platformAccountId": "815084975",
+      "name": "Javier Mariscal",
+      "username": "mariscaloficial",
+      "followers": 72711.0,
+      "postCount": 156,
+      "averageLikes": 174.09615384615384,
+      "strategy": {
+        "en": "Centered on images of works and the creative process, continuously posting paintings, ceramics, design projects, and exhibition information; expanding influence through brand collaborations (Swatch, BMW, HEREU, etc.), media interviews, and documentary features; guiding collection and visits through studio open days and an online store.",
+        "zh-CN": "以作品图像与创作过程为主线，持续发布绘画、陶瓷、设计项目及展览信息；通过品牌联名（Swatch、BMW、HEREU等）、媒体采访与纪录片露出扩大影响；借助工作室开放与线上商店引导收藏与到访。"
+      },
+      "industries": [
+        "isic5:S",
+        "isic5:C"
+      ]
+    },
+    {
       "key": "x-32519755",
       "platform": "x",
       "platformAccountId": "32519755",
@@ -10844,6 +12301,25 @@
       "industries": [
         "isic5:C",
         "isic5:G"
+      ]
+    },
+    {
+      "key": "instagram-21566466",
+      "platform": "instagram",
+      "platformAccountId": "21566466",
+      "name": "Juan & Ale",
+      "username": "brosmind",
+      "followers": 68449.0,
+      "postCount": 156,
+      "averageLikes": 265.4294871794872,
+      "strategy": {
+        "en": "With studio work releases as the main thread, interspersing the weekly Brosmind TV program and Brosmind Friends interviews to drive traffic to YouTube; using behind-the-scenes sketches, the creative process, and a narrative of returning to handmade work to reinforce the authors' identity; maintaining continuous exposure and converting commercial collaborations through picture book signings, exhibitions, workshops, and brand collaborations (Balvi, Bandai Namco, Cadillac F1, Supercell, etc.).",
+        "zh-CN": "以工作室作品发布为主线，穿插 Brosmind TV 周更节目与 Brosmind Friends 访谈引流至 YouTube；用幕后草图、创作过程与手工回归叙事强化作者身份；通过绘本签售、展览、工作坊与品牌联名（Balvi、Bandai Namco、Cadillac F1、Supercell 等）持续曝光并转化商业合作。"
+      },
+      "industries": [
+        "isic5:S",
+        "isic5:J",
+        "isic5:N"
       ]
     },
     {
@@ -11005,6 +12481,24 @@
       ]
     },
     {
+      "key": "instagram-3112178819",
+      "platform": "instagram",
+      "platformAccountId": "3112178819",
+      "name": "Briggs & Riley",
+      "username": "briggsandriley",
+      "followers": 55728.0,
+      "postCount": 156,
+      "averageLikes": 198.01923076923077,
+      "strategy": {
+        "en": "Centered on product lines (Baseline, Sympatico, ZDX, Rhapsody, At Work) and limited-edition colorways (Glossy Ruby, Chocolate, Ivory, Plum, Olive), combined with holiday gifting, seasonal travel, brand collaborations (Arnold Palmer Invitational, World Cup), and traveler co-creation (UGC calls) for continuous output; amplifies exposure through influencer partnerships and giveaway campaigns, reinforcing the brand mindset of the \"Gold Standard\" and lifetime warranty.",
+        "zh-CN": "以产品系列（Baseline、Sympatico、ZDX、Rhapsody、At Work）与限量配色（Glossy Ruby、Chocolate、Ivory、Plum、Olive）为核心，结合节日礼赠、季节旅行、品牌联名（Arnold Palmer Invitational、世界杯）与旅行者共创（UGC 征集）持续输出；通过达人合作与赠品活动放大曝光，强化“金标准”与终身保修的品牌心智。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-47390850",
       "platform": "instagram",
       "platformAccountId": "47390850",
@@ -11018,6 +12512,25 @@
         "zh-CN": null
       },
       "industries": []
+    },
+    {
+      "key": "instagram-2311094679",
+      "platform": "instagram",
+      "platformAccountId": "2311094679",
+      "name": "Noma Bar",
+      "username": "noma_bar",
+      "followers": 54437.0,
+      "postCount": 156,
+      "averageLikes": 1783.9358974358975,
+      "strategy": {
+        "en": "Publishes single concept illustrations with source media and creative notes, continuously producing around current news, social issues, book covers, and brand collaborations; strengthens professional image and industry influence by thanking editors and teams, noting awards and exhibitions, and sharing personal projects.",
+        "zh-CN": "以单幅概念插画配合来源媒体与创作说明发布，围绕新闻时事、社会议题、书籍封面与品牌合作持续输出；通过致谢编辑与团队、标注奖项与展览、分享个人项目来强化专业形象与行业影响力。"
+      },
+      "industries": [
+        "isic5:S",
+        "isic5:J",
+        "isic5:N"
+      ]
     },
     {
       "key": "x-24035747",
@@ -11242,6 +12755,24 @@
       "industries": [
         "isic5:G",
         "isic5:C"
+      ]
+    },
+    {
+      "key": "instagram-1502374513",
+      "platform": "instagram",
+      "platformAccountId": "1502374513",
+      "name": "Arlo Smart Home",
+      "username": "arlosmarthome",
+      "followers": 37932.0,
+      "postCount": 156,
+      "averageLikes": 1839.8910256410256,
+      "strategy": {
+        "en": "Using user-submitted #CaughtOnArlo fun clips (pets, deliveries, family daily life) as the main line of high-engagement content, interspersed with product feature introductions, new product launches, holiday and seasonal marketing, promotional traffic-driving for Amazon Prime Day/Black Friday, etc., and complemented by creator collaborations (#ArloPartner) and giveaways to expand reach and conversion.",
+        "zh-CN": "以用户投稿的 #CaughtOnArlo 趣味片段（宠物、快递、家人日常）作为高互动内容主线，穿插产品功能介绍、新品发布、节日与节点营销、Amazon Prime Day/黑五等促销导流，并配合达人合作（#ArloPartner）与抽奖活动扩大触达与转化。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -12015,6 +13546,26 @@
       "industries": []
     },
     {
+      "key": "instagram-10274830952",
+      "platform": "instagram",
+      "platformAccountId": "10274830952",
+      "name": "Building Tomorrow Together - Amaravati",
+      "username": "buildingtomorrow.amaravati",
+      "followers": 345.0,
+      "postCount": 60,
+      "averageLikes": 33.8,
+      "strategy": {
+        "en": "With \"Amaravati/Andhra Pradesh under construction\" as the main thread, select specific projects such as airports, roads, railways, quantum technology, schools, hospitals, and industrial parks as content anchors, and present progress using data and project lists; in the narrative, emphasize spillover effects such as employment, investment, and housing demand, guide the audience to pay attention to real estate and investment opportunities in the capital region, and use tags of political figures and well-known enterprises to expand reach.",
+        "zh-CN": "以“建设中的阿马拉瓦蒂/安得拉邦”为主线，选取机场、道路、铁路、量子科技、学校、医院、产业园区等具体项目作为内容锚点，用数据与项目清单呈现进展；在叙述中强调就业、投资与住房需求等外溢效应，引导受众关注首都区房地产与投资机会，并借助政治人物与知名企业标签扩大传播。"
+      },
+      "industries": [
+        "isic5:F",
+        "isic5:M",
+        "isic5:P",
+        "isic5:H"
+      ]
+    },
+    {
       "key": "xiaohongshu-672a2fc4000000001d02f376",
       "platform": "xiaohongshu",
       "platformAccountId": "672a2fc4000000001d02f376",
@@ -12369,6 +13920,23 @@
       "industries": [
         "isic5:J",
         "isic5:R"
+      ]
+    },
+    {
+      "key": "youtube-UCx2aUlmuc-WbiHLEKluXw9A",
+      "platform": "youtube",
+      "platformAccountId": "UCx2aUlmuc-WbiHLEKluXw9A",
+      "name": "Peak Discipline",
+      "username": "LoveQissa-c9h",
+      "followers": null,
+      "postCount": 55,
+      "averageLikes": 15.981818181818182,
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
+      "industries": [
+        "pending"
       ]
     },
     {

@@ -2,7 +2,7 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 45 个公开账号，按粉丝规模排列。
+本页列出 46 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -46,6 +46,7 @@
 | Aaj Tak | 待归类 | — | 44 | — | [查看报告](https://viewsocial.net/reports/youtube/UCt4t-jeY85JegMlZ-E5UWtA/report) |
 | Vlad and Niki | 媒体与内容 | — | 25.9万 | 以固定儿童角色与家庭场景持续产出短剧与合集长视频，围绕玩具、游戏、节日与生活好习惯等主题构建系列化内容；穿插品牌玩具、儿童智能设备与游戏应用的商业合作，并借助自有App、线下活动与多语言频道矩阵扩展IP影响力。 | [查看报告](https://viewsocial.net/reports/youtube/UCvlE5gTbOvjiolFlEm-c_Ow/report) |
 | Bispo Bruno Leonardo | 媒体与内容 | — | 15.9万 | 通过高频定时祷告视频与短视频（Shorts）持续输出信仰内容，结合圣经经文（如诗篇91、诗篇23）和灵性劝勉，引导观众分享、订阅并加入WhatsApp/Telegram社群；同时提供奉献渠道与教会账户信息，实现内容传播与事工支持。 | [查看报告](https://viewsocial.net/reports/youtube/UCVNouUw3d3l5JYVCxhAQXKA/report) |
+| Peak Discipline | 待归类 | — | 16 | — | [查看报告](https://viewsocial.net/reports/youtube/UCx2aUlmuc-WbiHLEKluXw9A/report) |
 | MrBeast 野兽先生 | 零售与电商 | — | 511.7万 | 以夸张奖金与极限场景制造强钩子内容，通过明星/运动员联动与系列化竞赛节目（Beast Games）扩大受众；视频内高频植入赞助商与自有品牌（Feastables、Lunchly、MrBeast Lab、Viewstats），并借慈善项目（种树、净水、助残、救助动物、建学校）强化正面形象与话题度；用Shorts做高频轻量分发引流至长视频与商业转化。 | [查看报告](https://viewsocial.net/reports/youtube/UCX6OQ3DkcsbYNE6H8uQQuVA/report) |
 | Mark Rober | 媒体与内容 | — | 179.5万 | 以每月大型工程建造与科学实验视频为主轴，配合短视频科普与挑战内容；通过CrunchLabs订阅盒、课程与联名合作实现商业转化，并穿插公益募捐与品牌赞助内容扩大影响力。 | [查看报告](https://viewsocial.net/reports/youtube/UCY1kMZp36IQSyNx_9h4mpCg/report) |
 | Zhong | 媒体与内容 | — | 10.3万 | 以高概念挑战与悬念式叙事（隐藏、伪装、寻人解谜）串联朋友、家人与知名YouTuber联动；大量使用KPop Demon Hunters等热门IP与Squishy Dumpling等病毒玩具作为内容钩子；长视频与Shorts双线更新，并通过品牌赞助与FIFA世界杯等热点合作扩大触达。 | [查看报告](https://viewsocial.net/reports/youtube/UCyagEfIN1okQ-s996XAqCFQ/report) |

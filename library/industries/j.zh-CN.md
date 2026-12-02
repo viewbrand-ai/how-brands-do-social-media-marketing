@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-173 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+189 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -17,11 +17,13 @@
 | WWE | 媒体与内容 | 3533.7万 | 10.2万 | 以短平快的比赛片段和悬念式文案驱动互动，按节目线（Raw/NXT/SmackDown）与大赛节点（如 Survivor Series、WarGames、Rock30 周年）集中造势；穿插明星人物故事、纪念致敬与品牌联名内容，强化粉丝情感连接并导流至 Netflix、CW、USA、ESPN 等播出平台及官方商店。 | [查看报告](https://viewsocial.net/reports/instagram/45145019/report) |
 | Rockstar Games | 媒体与内容 | 3478.8万 | 107.9万 | 以高密度官方物料驱动新作宣发：预告片与截图造势、预购与预载节点提醒、发售倒计时；同步用音乐专辑、时尚联名、体育与艺术跨界合作扩大文化声量，并引导至官网、Newswire 与商店链接。 | [查看报告](https://viewsocial.net/reports/instagram/184595688/report) |
 | NFL | 媒体与内容 | 3294.6万 | 10.3万 | 围绕比赛日与节假日节点高频发布赛况集锦、球星表现、比分结果与转播入口信息；穿插中场表演、社区公益、国际腰旗橄榄球推广及多语种本地化内容，强化联盟品牌与球迷社群连接。 | [查看报告](https://viewsocial.net/reports/instagram/205593849/report) |
+| Hande Erçel | 媒体与内容 | 3212.3万 | 74.7万 | 以高质感时尚大片与品牌代言内容维持国际时尚影响力；通过影视剧（Disney+、Prime Video）上线节点集中发布预告与幕后内容；借助杂志封面、电影节与颁奖礼曝光强化名人形象；用简短个人化文案与表情符号拉近粉丝距离，商业合作帖普遍标注 #işbirliği/#reklam 等披露标签。 | [查看报告](https://viewsocial.net/reports/instagram/253160049/report) |
 | Netflix | 娱乐与玩具 | 2933.2万 | 8,397 | 以高频短视频和剧照为主，围绕新片上线倒计时、首映红毯、演员花絮、经典作品纪念日与月度片单进行持续曝光；用幽默梗图和互动式文案带动讨论，同时穿插直播拳击与 NFL 赛事预告，强化平台作为影视与娱乐内容聚合入口的品牌形象。 | [查看报告](https://viewsocial.net/reports/x/16573941/report) |
 | NBA | 媒体与内容 | 2750.0万 | 3.2万 | 以球员个人高光与趣味瞬间为核心素材，配合比赛全场集锦、数据里程碑、历史经典回顾和节日/联盟活动话题，持续高频更新并借助球星标签与话题标签扩大传播。 | [查看报告](https://viewsocial.net/reports/tiktok/134941634731003904/report) |
 | Spotify | 娱乐与玩具 | 2172.0万 | 2,602 | 以高频互动提问和投票式文案拉动评论与转发，配合 New Music Friday、Music Video Charts、Billions Club 等固定栏目做新内容分发；穿插艺人访谈、幕后系列与产品功能（Taste Profile、SongDNA、Prompted Playlist）介绍，并用 Reserved 门票等权益强化 Premium 用户黏性。 | [查看报告](https://viewsocial.net/reports/x/17230018/report) |
 | Marvel Entertainment | 媒体与内容 | 1968.1万 | 1.1万 | 以短视频和图片为主，混合官方物料宣发与轻量玩梗、角色名场面、粉丝互动内容；围绕电影上映、剧集上线、游戏发售与漫展活动形成周期性宣传节奏，并穿插漫画与IP历史内容强化品牌资产。 | [查看报告](https://viewsocial.net/reports/x/15687962/report) |
 | Fortnite | 媒体与内容 | 1962.6万 | 1.9万 | 以高频短帖配合预告图/视频制造悬念，围绕赛季更新、限时活动、商店上新与流行文化/IP联动持续造势；通过倒计时、时间窗口提示与社区共创内容引导玩家回流与消费。 | [查看报告](https://viewsocial.net/reports/x/425871040/report) |
+| Jay Shetty | 媒体与内容 | 1891.4万 | 9.7万 | 以每日高频短句金句与情绪共鸣图文维持互动，配合每周播客嘉宾预告与长文导语为《On Purpose》引流至 Netflix、Spotify 等平台；通过嘉宾故事（名人、运动员、情感专家）强化疗愈与成长叙事，同时穿插个人巡演、公司新节目孵化与品牌合作内容实现商业转化。 | [查看报告](https://viewsocial.net/reports/instagram/1536880036/report) |
 | Duolingo | 媒体与内容 | 1870.0万 | 18.1万 | 以 Duo 第一人称玩梗、催更式提醒用户完成课程与保持连胜（streak），穿插产品功能与活动官宣（Chess 课程、Avatar Suits、Duo Cup、Duolingo Music、SS27 时装系列、品牌联名）；通过与 LE SSERAFIM、NCT、SEVENTEEN、Brawl Stars、Tinder、Taco Bell、WEBTOON、MrBeast 等 IP 互动合作扩大触达，并用动画短剧、meme 与用户互动话题维持高互动率。 | [查看报告](https://viewsocial.net/reports/tiktok/6917704832925746181/report) |
 | Nickelodeon | 媒体与内容 | 1600.0万 | 2.9万 | 以短句配文和强互动提问驱动评论与转发；高频围绕 KCA 提名、投票、主持人与表演嘉宾做倒计时式预热和直播后二次传播；穿插经典节目怀旧、节日主题（万圣节、感恩节）与 NFL/影视联动内容，并引导至 Paramount+、CBS 等播出平台。 | [查看报告](https://viewsocial.net/reports/tiktok/224687357474627584/report) |
 | Disney | 媒体与内容 | 1580.0万 | 9.5万 | 以经典动画与皮克斯影片片段、歌曲和角色梗为内容主体，配合母亲节、万圣节、公主周、D23粉丝大会等节点做主题化运营；通过Disney+观看引导、乐园活动预告、新片定档与周边联名（F1、NFL、Kingdom Hearts等）实现内容与商业转化，同时用幕后花絮、粉丝互动和趋势梗维持年轻化传播。 | [查看报告](https://viewsocial.net/reports/tiktok/6843911691744379909/report) |
@@ -35,6 +37,7 @@
 | Jordi Koalitic 🐨📸 | 媒体与内容 | 720.0万 | 73.1万 | 以“日常物件+实拍特效”的创意摄影教程为核心，通过1/2/3投票、TAG好友、SAVE &amp; SHARE等互动话术提升参与；高频展示拍摄参数与幕后花絮强化专业可信度；结合品牌合作（手机、相机、汽车、影视）与节日/赛事节点做主题化内容，并导流至器材链接与Koalitic Creators学院。 | [查看报告](https://viewsocial.net/reports/instagram/1187948664/report) |
 | Paul Nicklen | 媒体与内容 | 694.9万 | 2.8万 | 以高冲击力的野生动物与极地影像建立情感连接，围绕新书《Reverence》的预售、出版、巡展与签售持续运营；穿插摄影教学产品、限量版画销售与品牌合作（Sony、Rolex等），并借环保议题与纪念日倡导保护行动。 | [查看报告](https://viewsocial.net/reports/instagram/195976455/report) |
 | Spotify | 媒体与内容 | 580.0万 | 3,597 | 以编辑视角拆解新歌与专辑（New Music Friday、Liner Notes、Billions Club 等栏目），结合艺人访谈与现场演出片段制造话题；穿插产品功能科普（Taste Profile、SongDNA、Reserved 门票）与大型活动/品牌联名（VMAs、Portola、Coach Tabby Tour、巴萨）扩大触达，并通过提问式文案引导评论互动。 | [查看报告](https://viewsocial.net/reports/tiktok/6820482046029890565/report) |
+| Science girl | 媒体与内容 | 565.6万 | 4,375 | 以高视觉冲击力的短视频和猎奇自然/科技现象吸引广泛受众，穿插AI与机器人产品合作推广，通过提问式文案引导互动，覆盖科学、动物、旅行与节日等多元轻科普话题。 | [查看报告](https://viewsocial.net/reports/x/1179892477714718721/report) |
 | Science News | 媒体与内容 | 534.7万 | 59 | 以短句提炼研究结论并附原文链接，围绕单一论文或发现进行多帖连续推送；选题横跨学科，兼顾趣味性动物行为、健康政策与前沿技术，并穿插杂志谜题、书单等栏目化内容以维持互动。 | [查看报告](https://viewsocial.net/reports/x/19402238/report) |
 | Tieghan Gerard | 媒体与内容 | 534.5万 | 8,044 | 以高频短视频食谱展示为主，配合季节与节庆主题合集轮播帖；通过“评论HBH获取食谱”引导互动并沉淀私信/邮件订阅，同时为网站食谱与食谱书预售导流；内容强调简单、应季、家庭共享与个人家庭故事。 | [查看报告](https://viewsocial.net/reports/instagram/252840057/report) |
 | Marques Brownlee | 媒体与内容 | 529.8万 | 11.7万 | 用短文案加图片/短视频制造悬念和观点，引导粉丝前往 YouTube 观看完整测评；穿插品牌合作与自有周边推广，并以飞盘赛事、生日和幕后花絮维持人格化表达。 | [查看报告](https://viewsocial.net/reports/instagram/28943446/report) |
@@ -56,6 +59,7 @@
 | Mark Rober | 媒体与内容 | 308.4万 | 16.2万 | 用夸张实验、世界纪录式挑战和名人联动制造传播点；以“像工程师一样思考”为价值主张，将内容流量导向CrunchLabs订阅盒、免费课程与公益项目；穿插品牌合作与影视节目宣发实现商业化。 | [查看报告](https://viewsocial.net/reports/instagram/2535829435/report) |
 | Riot Games | 媒体与内容 | 305.1万 | 3,260 | 以官方第一人称口吻高频发布游戏更新与活动信息，结合电竞赛事节点（Worlds、Champions、Evo、PAX、Anime Expo）组织线下观赛与社区聚会；大量转发/展示社区同人、Cosplay 与艺术家作品以强化玩家共创；通过反作弊、账号安全、家长控制等长文说明进行透明化沟通；用轻松玩梗与短句互动维持品牌亲和力。 | [查看报告](https://viewsocial.net/reports/x/20523846/report) |
 | Guggenheim New York | 媒体与内容 | 286.7万 | 3,981 | 以展览与馆藏作品解读为核心，配合策展人、修复师与艺术家视角的短视频和图文；穿插会员、门票、夜间活动与家庭/青少年项目等参观转化内容；借体育、节日与城市话题做轻量联动，并持续输出建筑遗产与全球古根海姆网络叙事。 | [查看报告](https://viewsocial.net/reports/instagram/104944069/report) |
+| Adam Grant | 媒体与内容 | 282.4万 | 4.0万 | 以研究论文与书籍为证据来源，配合插画、漫画和短视频，将学术发现转化为可操作的生活与工作建议；通过播客嘉宾访谈片段、新书发布与巡回活动维持互动，并穿插少量个人生活与观点表达。 | [查看报告](https://viewsocial.net/reports/instagram/7961360855/report) |
 | Lewis Hilsenteger | 媒体与内容 | 280.1万 | 1.7万 | 以悬念式标题和“Link in Bio”引导转化，围绕新品首发、对比测试与新奇科技产品做高频短视频更新；覆盖手机、音频、影像、PC与智能家居等多品类，通过品牌合作视频与专属折扣码实现商业合作，并借助CES等展会节点集中曝光新品。 | [查看报告](https://viewsocial.net/reports/instagram/30588147/report) |
 | Casey Neistat | 媒体与内容 | 277.0万 | 16.0万 | 以短文案配合照片、轮播和短视频，围绕个人叙事展开：高频记录家庭与伴侣时刻、马拉松训练与赛事、冲浪滑雪等户外运动、纽约城市生活，并穿插品牌赞助合作（如Brooks、Meta、Mercedes-AMG）与影视娱乐互动，用幽默自嘲的口吻维持亲近感与创作者人设。 | [查看报告](https://viewsocial.net/reports/instagram/31027484/report) |
 | nature | 媒体与内容 | 274.9万 | 169 | 以短文本加链接的形式高频推送最新研究论文与科学新闻，兼顾播客、书评、讣告、职业与科研政策等栏目；通过跨学科选题和热点议题（AI、基因编辑、气候、数学难题）吸引广泛受众，并引导至官网与简报订阅。 | [查看报告](https://viewsocial.net/reports/x/15862891/report) |
@@ -71,22 +75,29 @@
 | SPACE.com | 媒体与内容 | 158.1万 | 70 | 以高频短帖加外链形式覆盖航天任务、天文研究与观星指南，同时穿插太空题材影视游戏内容和望远镜、投影仪等观星装备的促销导购，借助直播预告与里程碑事件吸引互动。 | [查看报告](https://viewsocial.net/reports/x/15431856/report) |
 | Nikita Bier | 媒体与内容 | 135.7万 | 1.4万 | 以第一人称高频发帖，围绕X产品发布、算法与反垃圾治理、创作者激励等话题做官方口径解读；穿插段子、生活日常与对科技/商业趋势的评论，塑造亲历者与内部视角的公共发声者形象。 | [查看报告](https://viewsocial.net/reports/x/636513296/report) |
 | Sally McKenney | 媒体与内容 | 130.3万 | 8,602 | 以高频率、强实用性的甜点与烘焙食谱内容吸引家庭烘焙者，用“评论关键词自动私信食谱链接”的方式把社媒流量导向自有网站；通过季节性主题（南瓜季、派周、饼干节）、月度烘焙挑战和食谱书推广建立社区参与与长期信任。 | [查看报告](https://viewsocial.net/reports/instagram/14323455/report) |
+| Jean Jullien | 媒体与内容 | 122.1万 | 3,828 | 以第一人称持续发布展览预告与现场、创作幕后（绘画、雕塑、动画、音乐合作）、品牌与机构联名商品，以及东京/日本生活与冲浪等日常灵感；通过多语言文案与@合作方形成跨地区（日本、韩国、法国、比利时）的展览与商业联动。 | [查看报告](https://viewsocial.net/reports/instagram/200205275/report) |
 | Alan Schaller | 媒体与内容 | 119.0万 | 1.3万 | 以高频率的黑白街头摄影系列持续输出，按光影、几何、倒影、负空间、剪影、动物等主题化策展；穿插 Irys 社区精选与 Spotlight 赛事强化平台影响力，并通过新书《Street Safari》、限量版画、展览及与 Leica、Steve McCurry 等合作的工作坊实现内容与商业转化。 | [查看报告](https://viewsocial.net/reports/instagram/1943562512/report) |
 | Ali Abdaal | 媒体与内容 | 117.7万 | 3,433 | 以短视频与图文持续输出可操作的个人成长与创业建议，用关键词评论引导私信获取免费资源（工作坊、模板、书单、GPT），再导向付费课程、社群与订阅产品；同时穿插品牌合作内容与个人生活动态维持亲近感。 | [查看报告](https://viewsocial.net/reports/instagram/30779928/report) |
 | Android Authority | 媒体与内容 | 116.5万 | 268 | 以快讯、爆料、教程、投票互动和编辑观点混合发布，围绕Pixel、三星、Google生态与Android系统更新制造讨论；通过黑五等节点发布优惠与联盟链接内容，引导点击与互动。 | [查看报告](https://viewsocial.net/reports/x/95438524/report) |
 | MIT Technology Review | 媒体与内容 | 116.2万 | 12 | 以短引文加链接的方式高频分发自家报道与The Download通讯，围绕AI安全与治理、数据中心与能源、气候科技、生物医学突破、太空与机器人等议题持续输出；穿插订阅活动、直播对谈与榜单内容，强化媒体品牌与订阅转化。 | [查看报告](https://viewsocial.net/reports/x/15808647/report) |
+| Christoph Niemann | 媒体与内容 | 114.5万 | 1.1万 | 以作品展示与创作过程叙述建立艺术家人格，穿插展览、开放工作室、签售等活动信息；通过限量丝网/活版版画、签名书籍与日历引导至官方商店，形成内容—活动—电商的闭环。 | [查看报告](https://viewsocial.net/reports/instagram/2320153/report) |
 | B E N J A M I N | 媒体与内容 | 113.7万 | 4.6万 | 以冰岛、斯瓦尔巴、格陵兰与南极的实地探险影像持续输出，围绕冰川、极地野生动物与高地地貌构建系列化内容；穿插器材与滤镜测评、品牌合作与行程招募，并通过线上课程与YouTube长视频延伸内容价值。 | [查看报告](https://viewsocial.net/reports/instagram/1289776707/report) |
 | 9to5Mac | 媒体与内容 | 106.1万 | 80 | 高频发布苹果相关新闻与传闻，结合系统版本更新教程、产品对比选购指南、播客节目与赞助商促销内容，形成资讯与导购并重的编辑型内容矩阵。 | [查看报告](https://viewsocial.net/reports/x/15944436/report) |
 | Chris Do—Personal Branding/Sales Coach | 媒体与内容 | 105.2万 | 2,261 | 以短口播与金句式观点持续输出可操作框架，围绕个人品牌、定价与销售、内容与故事、创意与 AI 工具四条主线；用评论关键词私信、课程与工作坊报名、线下活动与品牌合作帖实现转化；借助播客访谈、活动演讲与他人转发扩大影响，并穿插个人生活与旅行内容强化真实感。 | [查看报告](https://viewsocial.net/reports/instagram/31959105/report) |
 | Duolingo | 媒体与内容 | 105.0万 | 5,898 | 采用人格化虚拟角色与高密度流行文化梗进行内容营销；借势体育赛事、明星、影视与游戏IP制造话题与互动；以 streak、lesson 等产品机制为梗进行软性提醒与转化；通过品牌联名与跨界合作拓展曝光；以轻松对话式口吻维持高频互动与社群感。 | [查看报告](https://viewsocial.net/reports/x/107238136/report) |
 | Renan Ozturk | 媒体与内容 | 97.1万 | 7,743 | 以第一人称叙事结合高质量影像，围绕高海拔攀登与极地探险展开；通过幕后花絮、器材与技术细节、合作品牌与影片宣发，串联个人经历、团队协作与自然保护议题，强化探险叙事与影像创作的专业形象。 | [查看报告](https://viewsocial.net/reports/instagram/4326362/report) |
+| Marie Forleo • Entrepreneur | 媒体与内容 | 93.6万 | 2,086 | 以高频短帖与 Reel 传递励志金句和心态提醒建立情感连接，穿插个人故事与名人访谈增强可信度；用评论关键词（SPRINT、BSCHOOL、COPY、WRITE 等）引导私信领取免费课程或优惠，形成从内容到课程销售的漏斗；同时以“反内卷、反完美主义、重视休息与边界”的价值观塑造差异化人设。 | [查看报告](https://viewsocial.net/reports/instagram/2572665/report) |
+| Kevin Stratvert | 媒体与内容 | 91.9万 | 402 | 以“免费/无需编程/几分钟上手”为钩子，围绕AI工具测评、办公软件技巧与自动化工作流持续输出教程；大量使用品牌合作与联盟链接（Microsoft、Zapier、Grammarly、Genspark等）实现商业化；用Reel短技巧引流至YouTube完整教程与邮件订阅，形成内容—流量—变现闭环。 | [查看报告](https://viewsocial.net/reports/instagram/1606733964/report) |
 | Adobe | 媒体与内容 | 76.9万 | 2,006 | 以 Adobe Summit/MAX 等活动为内容主轴，穿插产品技巧、创作者故事、体育与娱乐品牌联名、教育公益项目，用短视频与互动话题驱动品牌认知与创作者社群参与。 | [查看报告](https://viewsocial.net/reports/tiktok/6927680531289146374/report) |
 | Hardware Unboxed | 媒体与内容 | 76.7万 | 806 | 以自建测试数据与长期跟踪（如多年份显卡对比、OLED 烧屏长测、驱动更新后复测）为内容基础，通过评测视频与播客引流至 X 平台；围绕显卡定价、显存容量、驱动支持周期等争议话题持续发声并公开与厂商的往来信息，同时以投票和问答与受众互动，维护独立评测的立场。 | [查看报告](https://viewsocial.net/reports/x/3177332587/report) |
 | Android Police | 媒体与内容 | 69.0万 | 42 | 以第一人称体验式评测和实用技巧为主，结合新品与系统更新快讯、应用替代与对比内容，并穿插赞助推广帖；内容覆盖手机、可穿戴、车载与智能家居等 Android 相关场景。 | [查看报告](https://viewsocial.net/reports/x/98335997/report) |
+| the Design Museum | 媒体与内容 | 64.3万 | 2,623 | 以展览为核心做长周期预热、开幕、倒计时与闭展回顾；用固定栏目（Design of the Week、ArchitectureFriday、OnThisDay、ShopSaturday）持续输出设计史与建筑科普；穿插策展人访谈、观众投稿转发、联名抽奖与商店促销，引导购票、会员转化与到店参观。 | [查看报告](https://viewsocial.net/reports/instagram/746714719/report) |
 | Skillshare | 媒体与内容 | 62.4万 | 36 | 以轻松幽默的文案和话题标签包装课程推荐，通过 Featured Teachers、Top Teacher 与学员作品展示建立可信度；用创意挑战、投票提问和评论领取链接等方式提升互动；结合节日、流行文化热点与促销节点（如黑五）推动转化，并强调“人类创作”与兴趣养成的品牌调性。 | [查看报告](https://viewsocial.net/reports/instagram/285661836/report) |
 | Tyler Mitchell | 媒体与内容 | 55.8万 | 1.7万 | 以高质量影像作品为主体，穿插展览开幕与闭幕、杂志与书籍出版、品牌合作及个人荣誉信息；通过幕后团队署名与策展人致谢强化专业身份，并借助时尚媒体与美术馆合作扩大艺术与商业双重影响力。 | [查看报告](https://viewsocial.net/reports/instagram/5217796/report) |
+| Barbican Centre | 媒体与内容 | 55.8万 | 2,109 | 以展览与演出档期为节奏，用短视频、幕后花絮、艺术家与策展人访谈、观众互动话题和摄影征集串联内容；围绕特定主题季（如泛非文化、未来想象、极简主义绘画）做系列化叙事，并通过合作方与赞助方露出、票务链接和青年会员计划引导到访与购票。 | [查看报告](https://viewsocial.net/reports/instagram/25874470/report) |
 | Sebastian Raschka | 媒体与内容 | 54.6万 | 1,254 | 以开源权重模型发布为节奏，第一时间做架构拆解与横向对比（注意力变体、MoE、混合架构、位置编码等），配套从零PyTorch实现与可复现代码；用书籍早期访问章节、视频讲座与GitHub仓库形成“文章—代码—课程”闭环；穿插对基准评测、行业趋势与AI使用方式的评论，维持技术深度与教学可读性并重。 | [查看报告](https://viewsocial.net/reports/x/865622395/report) |
 | Veritasium | 媒体与内容 | 52.0万 | 379 | 以高频短视频发布为主，用提问式标题和话题标签吸引对科学好奇的受众；内容上混合硬核物理解释、数学谜题、科学史人物故事与工程材料话题，穿插品牌合作广告和桌游推广，并通过系列化主题（如反物质、石棉、拉链、LED）持续输出。 | [查看报告](https://viewsocial.net/reports/x/168987151/report) |
+| Serpentine | 媒体与内容 | 50.8万 | 2,713 | 以展览与艺术家个案为核心，通过作品细节图、艺术家访谈视频、策展人解读和出版物推介进行深度内容输出；围绕蛇形馆年度委托做长线预热与现场呈现；同步推广Serpentine Reader、艺术科技档案展与奖学金项目，形成展览、出版、研究与公共活动联动的传播结构。 | [查看报告](https://viewsocial.net/reports/instagram/185162165/report) |
 | Brilliant.org | 媒体与内容 | 48.5万 | 2,510 | 以“每日一题”式选择题和视觉化数学/科学解释作为主要内容钩子，引导用户前往主页链接体验互动课程；穿插新课程上线、产品功能（如深色模式、个性化练习、Premium）与品牌合作/达人推荐内容，并用少量幽默梗图和价值观表态维持品牌人格。 | [查看报告](https://viewsocial.net/reports/instagram/1521308007/report) |
 | Babbel | 媒体与内容 | 45.9万 | 4,950 | 以语言趣味对比、方言差异、俚语与表情包式幽默吸引语言爱好者互动；通过提问式文案和投票引导评论；结合世界杯、骄傲月、世界环境日等热点话题；穿插用户/达人使用 Babbel 的场景与折扣码进行转化。 | [查看报告](https://viewsocial.net/reports/instagram/2220527477/report) |
 | Live Science | 媒体与内容 | 42.8万 | 10 | 以短讯加外链导流的形式高频发布研究进展与考古发现，覆盖天文、生物、地质、医学与人工智能等多元科学议题，并通过投票与互动提问增强读者参与。 | [查看报告](https://viewsocial.net/reports/x/15428397/report) |
@@ -96,6 +107,8 @@
 | Matt D'Avella | 媒体与内容 | 35.5万 | 1.1万 | 以个人叙事和实用建议混合的方式持续输出短视频与图文，用极简主义、生产力、习惯与创作者心态等主题建立信任；通过课程（Master YouTube、Simple Habits）、免费工具（Goodbye Metrics）与 Newsletter 将受众转化为付费用户，并借助访谈、播客与跨创作者合作扩大影响力。 | [查看报告](https://viewsocial.net/reports/instagram/180604936/report) |
 | Beautynesia | 媒体与内容 | 35.2万 | 950 | 以短图文轮播与Reels为主，采用清单、教程、问答互动和星座话题提升参与度；内容围绕美妆产品推荐、OOTD灵感、明星动态与人生事件、女性权益与自我成长、餐饮与生活消费展开，兼顾品牌合作与活动推广。 | [查看报告](https://viewsocial.net/reports/instagram/1749576295/report) |
 | Canva | 媒体与内容 | 34.1万 | 188 | 以产品功能演示、AI 新功能发布、设计技巧与模板玩法、社区互动提问、Design School 学习内容及 Canva World Tour 线下活动为主线，穿插节日与流行文化梗图维持亲和力，并通过与 ChatGPT、Claude、Gemini、Copilot 等 AI 平台的集成合作扩大使用场景。 | [查看报告](https://viewsocial.net/reports/x/36542528/report) |
+| Jenna Ezarik | 媒体与内容 | 29.8万 | 1,061 | 以第一人称体验式内容为主，围绕手机、笔记本、耳机、智能家居、电动车与游戏设备做开箱、上手和对比；通过品牌赞助与活动邀请（如TCL、Snapdragon、Sony、John Deere、Capital One）实现商业化；用旅行与日常vlog增强人格化叙事，并用短平快的科技新闻盘点维持更新频率与互动。 | [查看报告](https://viewsocial.net/reports/instagram/3417607/report) |
+| Sarah Kieffer | 媒体与内容 | 28.2万 | 1,822 | 以高质感甜点成品图/短视频展示食谱，正文讲述配方来源、口感细节与家庭/咖啡店工作经历，强化个人叙事与专业可信度；统一引导至个人主页链接获取完整食谱；围绕节日（圣诞曲奇、情人节、秋季南瓜、感恩节）与季节食材（柑橘、莓果、苹果、南瓜）做主题化内容排期；穿插新书预售、签售活动、赠品抽奖与品牌合作（如Plugrà黄油、Nordic Ware烤盘）实现商业转化。 | [查看报告](https://viewsocial.net/reports/instagram/2447371/report) |
 | hackaday | 媒体与内容 | 27.4万 | 31 | 以高频短标题加外链的形式分发站内教程与项目报道，覆盖嵌入式与单片机、逆向工程、3D打印与创客制作、复古计算与游戏硬件、无线电与航天科学等垂直话题，并通过播客、每周安全综述与链接合集形成栏目化内容。 | [查看报告](https://viewsocial.net/reports/x/14607140/report) |
 | Simon Willison | 媒体与内容 | 26.3万 | 951 | 以第一手实验和产品试用为核心：发布新模型评测（含标志性的“骑自行车鹈鹕”测试）、开源工具与插件更新、技术博客与演讲整理，并穿插对 AI 行业事件、安全事件和平台产品的评论与提问式互动。 | [查看报告](https://viewsocial.net/reports/x/12497/report) |
 | Timothy Goodman | 媒体与内容 | 25.6万 | 8,243 | 以高辨识度的手绘壁画与商业联名（Nike、Adidas、Aldo、Adobe等）展示创作过程；用诗歌、affirmations与生活记录建立情感连接；通过抽奖、限量版画与工作室开放日推动作品销售；围绕艺术家生存、AI冲击、医疗与政治议题表达立场，强化纽约本地身份与公共艺术形象。 | [查看报告](https://viewsocial.net/reports/instagram/6255671/report) |
@@ -112,6 +125,7 @@
 | Gemma O'Brien | 媒体与内容 | 20.2万 | 4,098 | 通过发布作品过程、展览与委托项目、工作坊及演讲活动，展示从手绘草图到大型壁画的创作方法，并借助品牌合作与画廊渠道推广个人艺术实践与版画销售。 | [查看报告](https://viewsocial.net/reports/instagram/6600016/report) |
 | UploadVR | 媒体与内容 | 18.5万 | 60 | 以高频快讯跟进VR/AR新品发布、游戏上线与更新、平台系统迭代和行业商业动态；通过上手体验与完整评测建立编辑公信力；辅以月度发售汇总、节日专题与直播节目（VR Gamescast、VR Download、VR Spotlight）增强社区互动，并承接赞助内容与自办Showcase活动。 | [查看报告](https://viewsocial.net/reports/x/2858533652/report) |
 | Ahrefs | 媒体与内容 | 17.4万 | 44 | 以高频产品更新帖为主轴，配合功能演示视频与截图、AI 搜索（AI Overviews、ChatGPT、Perplexity、Gemini、Copilot、Claude、Grok）可见性追踪、关键词与反链数据能力、API/MCP 生态集成，以及网络研讨会与认证等社区运营内容，形成产品驱动的内容矩阵。 | [查看报告](https://viewsocial.net/reports/x/256999501/report) |
+| Sara Dietschy | 媒体与内容 | 17.0万 | 5,215 | 以第一人称真实体验和教程式测评建立专业可信度，用品牌合作（索尼、三星、戴尔、诺顿等）实现商业化；通过相机选购指南、软件学习挑战等实用内容引流至YouTube，并穿插婚礼、育儿、旅行等生活叙事增强亲近感与互动。 | [查看报告](https://viewsocial.net/reports/instagram/509591/report) |
 | 数字生命卡兹克 | 媒体与内容 | 15.8万 | 666 | 以第一人称实测和热点速递为主，围绕新模型/新产品发布做解读与对比，穿插Prompt技巧、AI视频与生图创作、Agent与编程实践，并用个人经历和社群活动增强互动。 | [查看报告](https://viewsocial.net/reports/xiaohongshu/62c98736000000001501e075/report) |
 | Tom's Hardware | 媒体与内容 | 14.9万 | 17 | 以硬件评测与产业新闻建立专业权威，同时高频发布黑五/网一促销与硬件导购内容驱动流量与转化；辅以AI、芯片供应链与政策监管话题维持科技前沿讨论度。 | [查看报告](https://viewsocial.net/reports/x/17064514/report) |
 | TapNow | 媒体与内容 | 13.9万 | 1,060 | 以产品功能上新与模型首发为核心内容，配合实操演示、创作案例与幕后解析降低使用门槛；同时高频组织全球创作大赛、黑客松与电影节合作，借助创作者作品和赛事话题扩大品牌影响力与用户参与。 | [查看报告](https://viewsocial.net/reports/xiaohongshu/6785e463000000000403924e/report) |
@@ -119,8 +133,10 @@
 | Sprout Social | 媒体与内容 | 11.6万 | 11 | 以社交媒体营销专业内容为核心，围绕 AI 与社交数据、社交客户服务、影响者营销、社交 ROI 与团队协作等主题持续发布教育性内容、研究报告、播客与网络研讨会；结合客户案例与产品更新展示业务价值，并通过行业活动、奖项与社区互动强化品牌专业形象。 | [查看报告](https://viewsocial.net/reports/x/42793960/report) |
 | The Register | 媒体与内容 | 10.1万 | 5 | 以快讯式链接导流为主，围绕微软/AWS/英伟达等大厂动态、安全漏洞与数据泄露、AI监管与算力供应链、超算与航天等议题高频发布；辅以Who Me?、On Call、PWNED、Kettle播客等固定栏目塑造编辑人格与社区互动。 | [查看报告](https://viewsocial.net/reports/x/78012548/report) |
 | Association for Computing Machinery | 媒体与内容 | 7.3万 | 17 | 以计算史与图灵奖人物纪念建立专业权威与社区认同；以奖项、选举、CEO 任命等组织动态强化机构形象；以会议报名、读书会、播客、Newsletter 订阅引导参与和内容分发；围绕 AI 治理、软件工程、网络安全、可访问性等议题输出观点与政策讨论，并借纪念月活动呈现多元与全球社区。 | [查看报告](https://viewsocial.net/reports/x/115763683/report) |
+| Juan &amp; Ale | 媒体与内容 | 6.8万 | 265 | 以工作室作品发布为主线，穿插 Brosmind TV 周更节目与 Brosmind Friends 访谈引流至 YouTube；用幕后草图、创作过程与手工回归叙事强化作者身份；通过绘本签售、展览、工作坊与品牌联名（Balvi、Bandai Namco、Cadillac F1、Supercell 等）持续曝光并转化商业合作。 | [查看报告](https://viewsocial.net/reports/instagram/21566466/report) |
 | James Victore | 媒体与内容 | 5.8万 | 406 | 以挑衅式金句与个人故事建立创意权威，围绕新书《Hey, Weirdo!》、限量版画与线上商店做产品化变现；用播客、Substack、直播与线下静修营沉淀社群；同时以反AI、政治与社会议题发声强化立场与话题度。 | [查看报告](https://viewsocial.net/reports/instagram/384497661/report) |
 | InfoQ | 媒体与内容 | 5.8万 | 2 | 以高频技术新闻与深度文章覆盖 AI/智能体、云原生与架构、编程语言与框架、DevOps/SRE 及工程团队文化等主题，并穿插 QCon 会议与 InfoQ 认证课程的推广内容，形成内容传播与培训业务联动的运营方式。 | [查看报告](https://viewsocial.net/reports/x/14073560/report) |
+| Noma Bar | 媒体与内容 | 5.4万 | 1,784 | 以单幅概念插画配合来源媒体与创作说明发布，围绕新闻时事、社会议题、书籍封面与品牌合作持续输出；通过致谢编辑与团队、标注奖项与展览、分享个人项目来强化专业形象与行业影响力。 | [查看报告](https://viewsocial.net/reports/instagram/2311094679/report) |
 | Nick Carver | 媒体与内容 | 4.9万 | 2,446 | 以胶片摄影作品与拍摄过程为核心内容，围绕个人项目（如Dead Inside、Previously Taco Bell、Chapman Avenue、American Desert）持续输出系列；通过YouTube视频导流，配合课程、限量版画、摄影志与线下展览实现商业转化，并穿插器材与打印技术分享。 | [查看报告](https://viewsocial.net/reports/instagram/44463314/report) |
 | Rob Walling | 媒体与内容 | 4.2万 | 55 | 以个人品牌为核心，围绕播客《Startups for the Rest of Us》、MicroConf会议、TinySeed基金与系列书籍形成内容矩阵；用观点短帖、嘉宾访谈、活动直播与书籍推广相互导流，强调B2B SaaS、自力更生与长期主义。 | [查看报告](https://viewsocial.net/reports/x/86174269/report) |
 | The New Stack | 媒体与内容 | 4.2万 | 1 | 以高频短帖聚合行业动态与厂商发布，围绕 AI 编码代理、Kubernetes/云原生、数据与检索、AI 成本与安全治理等议题输出观点与访谈；大量引用赞助商与合作伙伴内容，并通过直播、线下活动和订阅导流实现商业化。 | [查看报告](https://viewsocial.net/reports/x/2327560616/report) |

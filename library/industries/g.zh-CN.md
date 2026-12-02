@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-35 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+38 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -31,10 +31,13 @@
 | Alison Roman | 零售与电商 | 82.6万 | 8,845 | 以食谱与烹饪技巧为内容主轴，通过 newsletter、新书、播客与线下店铺/快闪活动形成自有媒体与商业闭环；穿插家庭生活、时尚穿搭与品牌合作帖维持人格化亲近感，并用问答、活动预告与购物链接引导订阅和购买。 | [查看报告](https://viewsocial.net/reports/instagram/12279985/report) |
 | Petco | 零售与电商 | 79.9万 | 1,671 | 以萌宠短视频和表情包式文案维持高频互动，穿插门店活动（Petcoween、免费 pup cup、生日抽奖）、商品与会员推广（Well &amp; Good、Petco Perks、黑五促销）、宠物健康与安全科普，并通过与 JSX 航空、Padres 棒球队等联名合作强化宠物友好生活方式定位。 | [查看报告](https://viewsocial.net/reports/instagram/22480985/report) |
 | Tim Hortons | 零售与电商 | 63.7万 | 5,216 | 以产品上新与限时促销驱动日常互动，用提问式文案和梗文化提升评论参与；通过 Camp Day、Smile Cookie、Orange Sprinkle Donut 等公益节点强化社区责任感；借助 NHL 球星、Timbits 青少年体育与 Crocs、adidas、ELF、Harry Potter 等联名制造话题与收藏热度。 | [查看报告](https://viewsocial.net/reports/instagram/14357195/report) |
+| popeyes | 零售与电商 | 59.6万 | 7,485 | 以幽默口语化文案和短视频/轮播为主，围绕新品（如 Luffy Bento Bundle、Honey Chicken Biscuit、Big Box）做密集限时推广；借助动漫联名、音乐节、体育与名人合作扩大声量；用优惠券、会员专享与节日节点驱动到店与线上下单；穿插互动提问与用户共创内容维持社群活跃。 | [查看报告](https://viewsocial.net/reports/instagram/1090354235/report) |
 | Malika Favre | 零售与电商 | 56.5万 | 3,440 | 以作品发布与幕后创作故事建立艺术家个人品牌，通过限量版画、签名版与季节性促销实现直接销售；借助New Yorker、Théâtre des Champs-Élysées、Montreux Jazz Festival等知名机构合作提升权威性；并以Bazaar策展、艺术家访谈与 newsletter 构建设计爱好者社群，形成内容与电商闭环。 | [查看报告](https://viewsocial.net/reports/instagram/22443601/report) |
+| Nando's UK &amp; Ireland | 零售与电商 | 45.8万 | 2,848 | 以短文案和表情符号制造互动提问，围绕新品与节日菜单发布限时信息，借 Baller League、Saka、音乐与影视联名扩大话题，并通过抽奖、Rewards 会员和门店活动引导到店与线上转化。 | [查看报告](https://viewsocial.net/reports/instagram/237750213/report) |
 | Shopify | 零售与电商 | 45.8万 | 213 | 以产品功能与版本更新发布为主线，穿插商家成就、节日大促数据与创业者共鸣式幽默内容；重点突出 AI 代理商务、Sidekick、Shop Pay 与全渠道销售能力，用短视频、图文梗和创始人/高管讲解混合传播。 | [查看报告](https://viewsocial.net/reports/x/17136315/report) |
 | Blank Street | 零售与电商 | 21.6万 | 4,748 | 通过季节限定新品预告与上市节奏维持高频曝光，结合门店开业、快闪活动、时尚与音乐跨界联名及周边商品发售，强化品牌调性与到店转化；同时用生活化视觉与用户投稿内容营造轻松亲切的社区氛围。 | [查看报告](https://viewsocial.net/reports/instagram/33976778715/report) |
 | Jessica Hische | 零售与电商 | 20.2万 | 3,454 | 以项目案例复盘和过程展示建立专业信任，穿插个人生活与家庭叙事拉近距离；持续为书籍、品牌合作与自有店铺/软件导流，并通过教学、演讲与社群活动强化行业影响力。 | [查看报告](https://viewsocial.net/reports/instagram/13956495/report) |
+| 雨宮@中華美女の教科書《メイク･髪･ダイエット》 | 零售与电商 | 8.5万 | 8,593 | 以中国网红妆容教程为核心内容，通过翻译与转载授权内容降低制作成本；围绕眼妆、鼻妆、阴影高光、唇妆等细分技巧持续输出可模仿步骤；穿插护肤、美容医疗与品牌合作测评，并引导至乐天、Qoo10、Amazon等购买渠道及Threads/X等平台。 | [查看报告](https://viewsocial.net/reports/instagram/51201238153/report) |
 | Starbucks | 零售与电商 | — | 3,446 | 以新品与季节菜单发布为主线，结合节日/时令话题、生活化幽默文案与互动提问，穿插公益与社会议题倡导及联名活动，强化品牌亲和力与到店消费场景。 | [查看报告](https://viewsocial.net/reports/x/30973/report) |
 | A4 | 零售与电商 | — | 89.1万 | 以夸张挑战与剧情化整蛊制造强娱乐性，用固定团队角色（Марк、Риви等）和流行IP（鱿鱼游戏、Ronaldo、Ballerina Cappuccino）维持话题度；长视频与Shorts双线更新，通过订阅号召与多平台导流沉淀粉丝；内容中高频植入A4自有品牌及Burger King、Magnit等赞助合作实现变现。 | [查看报告](https://viewsocial.net/reports/youtube/UC2tsySbe9TNrI-xh2lximHA/report) |
 | Toys and Colors | 零售与电商 | — | 4.4万 | 通过高饱和度色彩、夸张剧情和角色扮演故事传递分享、安全、健康饮食等儿童教育主题；在视频描述中嵌入Target/Walmart等零售渠道链接进行自有玩具销售转化；与PAW Patrol、KIDZ BOP等IP合作进行品牌联动。 | [查看报告](https://viewsocial.net/reports/youtube/UCgFXm4TI8htWmCyJ6cVPG_A/report) |

@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文** · [Español](library/languages/README.es.md) · [Português (Brasil)](library/languages/README.pt-BR.md) · [Français](library/languages/README.fr.md) · [Deutsch](library/languages/README.de.md) · [日本語](library/languages/README.ja.md) · [Русский](library/languages/README.ru.md) · [हिन्दी](library/languages/README.hi.md) · [Bahasa Indonesia](library/languages/README.id.md)
 
-Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 758 个社媒账号，覆盖 6 个平台，更新于 2026-12-02。
+Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 846 个社媒账号，覆盖 6 个平台，更新于 2026-12-03。
 
 **[查看品牌营销报告](https://viewsocial.net/reports?utm_source=github&utm_medium=readme)** · [爆款帖子与选题](https://viewsocial.net/posts) · [内容策略拆解](https://viewsocial.net/reports/x/3181020308/report) · [品牌营销报告](https://viewsocial.net/reports)
 
-**按行业看营销案例**：[制造业](library/industries/c.zh-CN.md) (287) · [媒体与内容](library/industries/j.zh-CN.md) (173) · [科技与软件](library/industries/k.zh-CN.md) (64) · [住宿与餐饮](library/industries/i.zh-CN.md) (47) · [零售与电商](library/industries/g.zh-CN.md) (35) · [体育与娱乐](library/industries/s.zh-CN.md) (13) · [交通运输](library/industries/h.zh-CN.md) (9) · [房地产](library/industries/m.zh-CN.md) (6) · [农林渔业](library/industries/a.zh-CN.md) (5) · [建筑](library/industries/f.zh-CN.md) (5) · [教育](library/industries/q.zh-CN.md) (5) · [金融与保险](library/industries/l.zh-CN.md) (3) · [公共机构](library/industries/p.zh-CN.md) (2) · [企业与生活服务](library/industries/o.zh-CN.md) (1) · [医疗健康](library/industries/r.zh-CN.md) (1) · [其他服务](library/industries/t.zh-CN.md) (1) · [待归类](library/industries/unclassified.zh-CN.md) (101)
+**按行业看营销案例**：[制造业](library/industries/c.zh-CN.md) (338) · [媒体与内容](library/industries/j.zh-CN.md) (189) · [科技与软件](library/industries/k.zh-CN.md) (64) · [住宿与餐饮](library/industries/i.zh-CN.md) (60) · [零售与电商](library/industries/g.zh-CN.md) (38) · [体育与娱乐](library/industries/s.zh-CN.md) (16) · [交通运输](library/industries/h.zh-CN.md) (9) · [建筑](library/industries/f.zh-CN.md) (6) · [房地产](library/industries/m.zh-CN.md) (6) · [农林渔业](library/industries/a.zh-CN.md) (5) · [教育](library/industries/q.zh-CN.md) (5) · [金融与保险](library/industries/l.zh-CN.md) (3) · [公共机构](library/industries/p.zh-CN.md) (2) · [企业与生活服务](library/industries/o.zh-CN.md) (1) · [医疗健康](library/industries/r.zh-CN.md) (1) · [其他服务](library/industries/t.zh-CN.md) (1) · [待归类](library/industries/unclassified.zh-CN.md) (102)
 
 ## 30 个值得拆解的品牌
 
@@ -93,11 +93,11 @@ Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的�
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
+| 雨宮@中華美女の教科書《メイク･髪･ダイエット》 | 零售与电商 | 8.5万 | 8,593 | 以中国网红妆容教程为核心内容，通过翻译与转载授权内容降低制作成本；围绕眼妆、鼻妆、阴影高光、唇妆等细分技巧持续输出可模仿步骤；穿插护肤、美容医疗与品牌合作测评，并引导至乐天、Qoo10、Amazon等购买渠道及Threads/X等平台。 | [查看报告](https://viewsocial.net/reports/instagram/51201238153/report) |
 | Mark Valencia | 农林渔业 | 9.0万 | 5,549 | 以高密度短视频教程和趣味种植实验为核心，围绕番茄、土豆、西兰花等具体作物给出可操作步骤；穿插农庄动物、堆肥与土壤改良等自给自足生活片段；通过新书推广、园艺应用订阅、联盟折扣码与品牌合作（如太阳能储能、园艺床、割草机）进行商业化；借助线下粉丝见面会、园艺展与创作者联动扩大社群影响力。 | [查看报告](https://viewsocial.net/reports/instagram/1646280631/report) |
 | Nick Carver | 媒体与内容 | 4.9万 | 2,446 | 以胶片摄影作品与拍摄过程为核心内容，围绕个人项目（如Dead Inside、Previously Taco Bell、Chapman Avenue、American Desert）持续输出系列；通过YouTube视频导流，配合课程、限量版画、摄影志与线下展览实现商业转化，并穿插器材与打印技术分享。 | [查看报告](https://viewsocial.net/reports/instagram/44463314/report) |
-| Visit Japan Singapore | 公共机构 | 3.5万 | 1,238 | 以四季花期与红叶等时令景观为内容主线，按都道府县与地区持续输出景点、交通方式与行程建议；结合节庆活动、美食与温泉等体验型内容；通过SJ60新日建交60周年、GO Japan Lah!等 campaign、抽奖与线下展会活动进行受众互动与转化引导。 | [查看报告](https://viewsocial.net/reports/instagram/47847394027/report) |
-| Further | 房地产 | 9.1万 | 1,095 | 以案例复盘形式发布客户品牌重塑项目，围绕策略洞察、视觉系统、字体与动态设计展开叙事；穿插团队文化、行业活动与人才招募内容，强化创意权威与雇主品牌。 | [查看报告](https://viewsocial.net/reports/instagram/687905999/report) |
-| Zendesk | 待归类 | 5.5万 | 914 | — | [查看报告](https://viewsocial.net/reports/instagram/47390850/report) |
+| Arlo Smart Home | 制造业 | 3.8万 | 1,840 | 以用户投稿的 #CaughtOnArlo 趣味片段（宠物、快递、家人日常）作为高互动内容主线，穿插产品功能介绍、新品发布、节日与节点营销、Amazon Prime Day/黑五等促销导流，并配合达人合作（#ArloPartner）与抽奖活动扩大触达与转化。 | [查看报告](https://viewsocial.net/reports/instagram/1502374513/report) |
+| Noma Bar | 媒体与内容 | 5.4万 | 1,784 | 以单幅概念插画配合来源媒体与创作说明发布，围绕新闻时事、社会议题、书籍封面与品牌合作持续输出；通过致谢编辑与团队、标注奖项与展览、分享个人项目来强化专业形象与行业影响力。 | [查看报告](https://viewsocial.net/reports/instagram/2311094679/report) |
 
 ### X
 
@@ -116,7 +116,7 @@ Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的�
 <details>
 <summary>按平台浏览</summary>
 
-[Facebook (6)](library/industries/platforms/facebook.zh-CN.md) · [Instagram (465)](library/industries/platforms/instagram.zh-CN.md) · [TikTok (40)](library/industries/platforms/tiktok.zh-CN.md) · [X (192)](library/industries/platforms/x.zh-CN.md) · [小红书 (10)](library/industries/platforms/xiaohongshu.zh-CN.md) · [YouTube (45)](library/industries/platforms/youtube.zh-CN.md)
+[Facebook (6)](library/industries/platforms/facebook.zh-CN.md) · [Instagram (551)](library/industries/platforms/instagram.zh-CN.md) · [TikTok (40)](library/industries/platforms/tiktok.zh-CN.md) · [X (193)](library/industries/platforms/x.zh-CN.md) · [小红书 (10)](library/industries/platforms/xiaohongshu.zh-CN.md) · [YouTube (46)](library/industries/platforms/youtube.zh-CN.md)
 
 </details>
 

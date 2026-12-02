@@ -2,11 +2,11 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語** · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md)
 
-DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平均1万件以上のいいねを獲得できるのでしょうか。コンテンツ戦略、ヒット投稿、ユーザーとの交流施策を読み解き、自社のマーケティングに役立つヒントを探しましょう。6プラットフォームの758アカウントを掲載。更新日：2026-12-02。
+DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平均1万件以上のいいねを獲得できるのでしょうか。コンテンツ戦略、ヒット投稿、ユーザーとの交流施策を読み解き、自社のマーケティングに役立つヒントを探しましょう。6プラットフォームの846アカウントを掲載。更新日：2026-12-03。
 
 **[ブランドのマーケティングレポートを見る](https://viewsocial.net/ja/reports?utm_source=github&utm_medium=readme)** · [ヒット投稿と企画のヒント](https://viewsocial.net/ja/posts) · [コンテンツ戦略を分析](https://viewsocial.net/ja/reports/x/3181020308/report) · [ブランドマーケティングレポート](https://viewsocial.net/ja/reports)
 
-**業界別のマーケティング事例**：[製造業](../industries/c.md) (287) · [メディアと出版](../industries/j.md) (173) · [テクノロジーとソフトウェア](../industries/k.md) (64) · [宿泊・飲食](../industries/i.md) (47) · [小売と e コマース](../industries/g.md) (35) · [スポーツ＆エンターテイメント](../industries/s.md) (13) · [交通機関](../industries/h.md) (9) · [不動産](../industries/m.md) (6) · [農業](../industries/a.md) (5) · [建設](../industries/f.md) (5) · [教育](../industries/q.md) (5) · [金融と保険](../industries/l.md) (3) · [公的機関](../industries/p.md) (2) · [法人・生活関連サービス](../industries/o.md) (1) · [医療・ヘルスケア](../industries/r.md) (1) · [その他のサービス](../industries/t.md) (1) · [未分類](../industries/unclassified.md) (101)
+**業界別のマーケティング事例**：[製造業](../industries/c.md) (338) · [メディアと出版](../industries/j.md) (189) · [テクノロジーとソフトウェア](../industries/k.md) (64) · [宿泊・飲食](../industries/i.md) (60) · [小売と e コマース](../industries/g.md) (38) · [スポーツ＆エンターテイメント](../industries/s.md) (16) · [交通機関](../industries/h.md) (9) · [建設](../industries/f.md) (6) · [不動産](../industries/m.md) (6) · [農業](../industries/a.md) (5) · [教育](../industries/q.md) (5) · [金融と保険](../industries/l.md) (3) · [公的機関](../industries/p.md) (2) · [法人・生活関連サービス](../industries/o.md) (1) · [医療・ヘルスケア](../industries/r.md) (1) · [その他のサービス](../industries/t.md) (1) · [未分類](../industries/unclassified.md) (102)
 
 ## 詳しく研究したい30のブランド
 
@@ -93,11 +93,11 @@ DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平�
 
 | アカウント | 業界 | フォロワー | 投稿あたりの平均いいね数 | コンテンツアプローチ | 詳しく見る |
 | --- | --- | ---: | ---: | --- | --- |
+| 雨宮@中華美女の教科書《メイク･髪･ダイエット》 | 小売と e コマース | 85.3K | 8.6K | With Chinese influencer makeup tutorials as core content, reducing production costs through translation and authorized reposting; continuously outputting imitable steps around segmented techniques such as eye makeup, nose makeup, contouring and highlighting, and lip makeup; interspersing skincare, aesthetic medicine, and brand collaboration reviews, and guiding to purchase channels such as Rakuten, Qoo10, and Amazon as well as platforms like Threads/X. | [レポートを見る](https://viewsocial.net/ja/reports/instagram/51201238153/report) |
 | Mark Valencia | 農業 | 90.1K | 5.5K | 高密度の短いビデオチュートリアルと楽しい栽培実験を中心に、トマト、ジャガイモ、ブロッコリーなどの特定の作物に関する実用的な手順を提供します。自給自足のライフスタイル分野、例えば家畜、堆肥化、土壌改良などが点在する。新刊本のプロモーション、ガーデニングアプリの購読、アフィリエイト割引コード、ブランドコラボレーション（太陽エネルギー貯蔵、ガーデンベッド、芝刈り機など）を通じて商品化する。オフラインのファンミートアップ、ガーデンショー、クリエイターのコラボレーションを通じてコミュニティの影響力を拡大します。 | [レポートを見る](https://viewsocial.net/ja/reports/instagram/1646280631/report) |
 | Nick Carver | メディアと出版 | 49.3K | 2.4K | フィルム写真作品と撮影プロセスをコアコンテンツとして使用し、個人プロジェクトを中心としたシリーズを継続的に制作しています (Dead Inside、旧 Taco Bell、Chapman Avenue、American Desert など)。 YouTube ビデオを通じてトラフィックを促進し、コース、限定版プリント、フォト ジン、対面展示を通じて商業化を達成し、機器や印刷技術の共有を分散させます。 | [レポートを見る](https://viewsocial.net/ja/reports/instagram/44463314/report) |
-| Visit Japan Singapore | 公的機関 | 35.4K | 1.2K | 四季折々に咲く花々や紅葉など、四季折々の風景をメインコンテンツとして、都道府県別・地域別の見どころや交通手段、旅程の提案を継続的に掲載。祭りやイベント、食や温泉などの体験型コンテンツを盛り込む。日本・シンガポール外交関係樹立60周年を記念したSJ60やGO Japan Lah!などのキャンペーン、プレゼント企画、オフライン展示イベントを通じて視聴者を魅了し、コンバージョンを誘導。 | [レポートを見る](https://viewsocial.net/ja/reports/instagram/47847394027/report) |
-| Further | 不動産 | 91.4K | 1.1K | 戦略的洞察、ビジュアル システム、タイポグラフィー、モーション デザインを中心に構築された物語を含む、クライアントのリブランディング プロジェクトを事例の回顧展の形式で公開します。チーム文化、業界イベント、人材採用コンテンツを散りばめ、クリエイティブな権限と雇用主のブランドを強化します。 | [レポートを見る](https://viewsocial.net/ja/reports/instagram/687905999/report) |
-| Zendesk | 未分類 | 54.6K | 914.3 | — | [レポートを見る](https://viewsocial.net/ja/reports/instagram/47390850/report) |
+| Arlo Smart Home | 製造業 | 37.9K | 1.8K | Using user-submitted #CaughtOnArlo fun clips (pets, deliveries, family daily life) as the main line of high-engagement content, interspersed with product feature introductions, new product launches, holiday and seasonal marketing, promotional traffic-driving for Amazon Prime Day/Black Friday, etc., and complemented by creator collaborations (#ArloPartner) and giveaways to expand reach and conversion. | [レポートを見る](https://viewsocial.net/ja/reports/instagram/1502374513/report) |
+| Noma Bar | メディアと出版 | 54.4K | 1.8K | Publishes single concept illustrations with source media and creative notes, continuously producing around current news, social issues, book covers, and brand collaborations; strengthens professional image and industry influence by thanking editors and teams, noting awards and exhibitions, and sharing personal projects. | [レポートを見る](https://viewsocial.net/ja/reports/instagram/2311094679/report) |
 
 ### X
 
@@ -116,7 +116,7 @@ DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平�
 <details>
 <summary>プラットフォーム別に閲覧する</summary>
 
-[Facebook (6)](../industries/platforms/facebook.md) · [Instagram (465)](../industries/platforms/instagram.md) · [TikTok (40)](../industries/platforms/tiktok.md) · [X (192)](../industries/platforms/x.md) · [小紅書（RED） (10)](../industries/platforms/xiaohongshu.md) · [YouTube (45)](../industries/platforms/youtube.md)
+[Facebook (6)](../industries/platforms/facebook.md) · [Instagram (551)](../industries/platforms/instagram.md) · [TikTok (40)](../industries/platforms/tiktok.md) · [X (193)](../industries/platforms/x.md) · [小紅書（RED） (10)](../industries/platforms/xiaohongshu.md) · [YouTube (46)](../industries/platforms/youtube.md)
 
 </details>
 

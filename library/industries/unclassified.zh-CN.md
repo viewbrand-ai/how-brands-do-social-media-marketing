@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-101 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+102 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -107,5 +107,6 @@
 | Baby Shark - Pinkfong Kids’ Songs &amp; Stories | 待归类 | — | 9,716 | — | [查看报告](https://viewsocial.net/reports/youtube/UCcdwLMPsaU2ezNSJU1nFoBQ/report) |
 | Greatandhra Talks | 待归类 | — | 153 | — | [查看报告](https://viewsocial.net/reports/youtube/UCMe_6Z_Efwt6a3h2ZJTz06g/report) |
 | Aaj Tak | 待归类 | — | 44 | — | [查看报告](https://viewsocial.net/reports/youtube/UCt4t-jeY85JegMlZ-E5UWtA/report) |
+| Peak Discipline | 待归类 | — | 16 | — | [查看报告](https://viewsocial.net/reports/youtube/UCx2aUlmuc-WbiHLEKluXw9A/report) |
 
 均赞按各账号已收录且有点赞数据的帖子计算，采集时期与帖子数量因账号而异。粉丝规模排序用于浏览；不同平台的表现请分别查看。报告策略摘要来自已保存分析，缺少摘要时显示 —。
