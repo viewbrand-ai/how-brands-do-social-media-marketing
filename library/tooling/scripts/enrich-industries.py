@@ -1,7 +1,7 @@
 """Read existing account industry tags; never generate analysis."""
 import concurrent.futures,json,pathlib,urllib.request
 ROOT=pathlib.Path(__file__).resolve().parent.parent
-BASE='https://viewsocial.net'
+BASE='https://viewbrand.net'
 def get(path):
  with urllib.request.urlopen(BASE+path,timeout=20) as r:return json.load(r)
 def main():

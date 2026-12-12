@@ -7,7 +7,7 @@ export function escapeText(value) {
     .replace(/[\\`*_[\]|~$]/g, c => `\\${c}`).trim();
 }
 
-const SITE = 'https://viewsocial.net';
+const SITE = 'https://viewbrand.net';
 const keyPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const copy = {
   en: {

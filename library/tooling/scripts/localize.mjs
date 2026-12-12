@@ -15,7 +15,7 @@ const introKey='How do brands like Duolingo and Ryanair average over 10,000 like
 function render(source,locale,file,translate){
  let code=false;
  const rewriteUrl=href=>{
-  if(href.startsWith('https://viewsocial.net/en'))return href.replace('https://viewsocial.net/en',`https://viewsocial.net/${prefixes[locale]}`);
+  if(href.startsWith('https://viewbrand.net/en'))return href.replace('https://viewbrand.net/en',`https://viewbrand.net/${prefixes[locale]}`);
   if(/^(https?:|#)/.test(href))return href;
   return path.posix.relative(path.posix.dirname(file),href);
  };

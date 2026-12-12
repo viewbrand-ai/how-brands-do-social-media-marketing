@@ -1,7 +1,7 @@
 """Read public account facts and saved report summaries. No AI generation."""
 import concurrent.futures,datetime,json,pathlib,urllib.request
 ROOT=pathlib.Path(__file__).resolve().parent.parent
-BASE='https://viewsocial.net'
+BASE='https://viewbrand.net'
 def get(path):
  for attempt in range(3):
   try:

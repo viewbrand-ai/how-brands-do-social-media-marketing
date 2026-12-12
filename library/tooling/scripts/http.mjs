@@ -6,7 +6,7 @@ const exec = promisify(execFile);
 // system curl in proxy-managed environments; never print proxy values.
 export async function publicRead(raw, method = 'GET') {
   const url = new URL(raw);
-  if (url.origin !== 'https://viewsocial.net' || url.username || url.password || !['GET', 'HEAD'].includes(method)) throw Error('Only public ViewSocial reads are allowed');
+  if (url.origin !== 'https://viewbrand.net' || url.username || url.password || !['GET', 'HEAD'].includes(method)) throw Error('Only public ViewBrand reads are allowed');
   if (process.env.HTTPS_PROXY || process.env.https_proxy || process.env.HTTP_PROXY || process.env.http_proxy) {
     const args = ['--silent', '--show-error', '--retry', '2', '--retry-all-errors', '--retry-delay', '1', '--max-time', '30', '--connect-timeout', '10', '--write-out', '\n%{http_code}'];
     if (method === 'HEAD') args.push('--head');

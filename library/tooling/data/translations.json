@@ -1391,6 +1391,66 @@
       "ru": "viewsocial.net",
       "hi": "viewsocial.net",
       "id": "viewsocial.net"
+    },
+    "Mining": {
+      "es": "Minería",
+      "pt-BR": "Mineração",
+      "fr": "Industries extractives",
+      "de": "Bergbau",
+      "ja": "鉱業",
+      "ru": "Горнодобывающая промышленность",
+      "hi": "खनन",
+      "id": "Pertambangan"
+    },
+    "Energy": {
+      "es": "Energía",
+      "pt-BR": "Energia",
+      "fr": "Énergie",
+      "de": "Energie",
+      "ja": "エネルギー",
+      "ru": "Энергетика",
+      "hi": "ऊर्जा",
+      "id": "Energi"
+    },
+    "Water &amp; environment": {
+      "es": "Agua y medio ambiente",
+      "pt-BR": "Água e meio ambiente",
+      "fr": "Eau et environnement",
+      "de": "Wasser und Umwelt",
+      "ja": "水道・環境",
+      "ru": "Водоснабжение и экология",
+      "hi": "जल और पर्यावरण",
+      "id": "Air dan lingkungan"
+    },
+    "Professional services": {
+      "es": "Servicios profesionales",
+      "pt-BR": "Serviços profissionais",
+      "fr": "Services professionnels",
+      "de": "Freiberufliche Dienstleistungen",
+      "ja": "専門サービス",
+      "ru": "Профессиональные услуги",
+      "hi": "पेशेवर सेवाएँ",
+      "id": "Jasa profesional"
+    },
+    "Household services": {
+      "es": "Servicios para el hogar",
+      "pt-BR": "Serviços domésticos",
+      "fr": "Services à domicile",
+      "de": "Haushaltsdienstleistungen",
+      "ja": "家事サービス",
+      "ru": "Бытовые услуги",
+      "hi": "घरेलू सेवाएँ",
+      "id": "Jasa rumah tangga"
+    },
+    "International institutions": {
+      "es": "Organizaciones internacionales",
+      "pt-BR": "Organizações internacionais",
+      "fr": "Organisations internationales",
+      "de": "Internationale Organisationen",
+      "ja": "国際機関",
+      "ru": "Международные организации",
+      "hi": "अंतरराष्ट्रीय संस्थाएँ",
+      "id": "Organisasi internasional"
     }
   },
   "dynamic": [

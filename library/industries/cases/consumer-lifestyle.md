@@ -10,12 +10,12 @@ Examples reviewed: 2026-11-30
 
 | Brand | Industry | Followers | Avg. likes / post | Why explore it? |
 | --- | --- | ---: | ---: | --- |
-| GoPro | Consumer electronics | 20M | 23.6K | How do daily picks, Friday collections, and awards keep customer work coming? → [View report](https://viewsocial.net/en/reports/instagram/28902942/report) |
-| Duolingo | Education | 5.4M | 116.1K | How does a language-learning brand turn lesson reminders into pop-culture jokes? → [View report](https://viewsocial.net/en/reports/instagram/231373492/report) |
-| LEGO | Entertainment &amp; toys | 14.2M | 103.5K | How are F1 drivers and race weekends turned into a connected product story? → [View report](https://viewsocial.net/en/reports/instagram/196743444/report) |
-| Red Bull | Food &amp; drink | 34.7M | 325.4K | How do athlete moments carry the story with only a short caption? → [View report](https://viewsocial.net/en/reports/instagram/476322/report) |
-| Airbnb | Travel &amp; hospitality | 7.5M | 17.6K | Before selling the stay, sell the trip: how does Airbnb pair homes with local guides to make a destination feel real? → [View report](https://viewsocial.net/en/reports/instagram/639837/report) |
-| Patagonia | Fashion &amp; sportswear | 5.5M | 10.8K | How do athlete use and design decisions explain why gear details matter? → [View report](https://viewsocial.net/en/reports/instagram/143939018/report) |
+| GoPro | Consumer electronics | 20M | 23.6K | How do daily picks, Friday collections, and awards keep customer work coming? → [View report](https://viewbrand.net/en/reports/instagram/28902942/report) |
+| Duolingo | Education | 5.4M | 116.1K | How does a language-learning brand turn lesson reminders into pop-culture jokes? → [View report](https://viewbrand.net/en/reports/instagram/231373492/report) |
+| LEGO | Entertainment &amp; toys | 14.2M | 103.5K | How are F1 drivers and race weekends turned into a connected product story? → [View report](https://viewbrand.net/en/reports/instagram/196743444/report) |
+| Red Bull | Food &amp; drink | 34.7M | 325.4K | How do athlete moments carry the story with only a short caption? → [View report](https://viewbrand.net/en/reports/instagram/476322/report) |
+| Airbnb | Travel &amp; hospitality | 7.5M | 17.6K | Before selling the stay, sell the trip: how does Airbnb pair homes with local guides to make a destination feel real? → [View report](https://viewbrand.net/en/reports/instagram/639837/report) |
+| Patagonia | Fashion &amp; sportswear | 5.5M | 10.8K | How do athlete use and design decisions explain why gear details matter? → [View report](https://viewbrand.net/en/reports/instagram/143939018/report) |
 
 ### GoPro
 
@@ -27,7 +27,7 @@ A named series gives contributors a recognizable place to appear. GoPro pairs it
 
 - [Photo Dump Friday](https://www.instagram.com/p/DfsYw7zm_9M/) · Posted 2026-11-13
 
-[Full report](https://viewsocial.net/en/reports/instagram/28902942/report)
+[Full report](https://viewbrand.net/en/reports/instagram/28902942/report)
 
 ### Duolingo
 
@@ -39,7 +39,7 @@ The GTA joke and the math-lesson reminder both keep the learning action inside a
 
 - [Math lesson reminder](https://www.instagram.com/p/DfpwjIlheuV/) · Posted 2026-11-12
 
-[Full report](https://viewsocial.net/en/reports/instagram/231373492/report)
+[Full report](https://viewbrand.net/en/reports/instagram/231373492/report)
 
 ### LEGO
 
@@ -51,7 +51,7 @@ The Las Vegas Grand Prix posts show both set details and drivers as minifigures.
 
 - [Drivers as minifigures](https://www.instagram.com/reel/Df52Y1GNgYZ/) · Posted 2026-11-19
 
-[Full report](https://viewsocial.net/en/reports/instagram/196743444/report)
+[Full report](https://viewbrand.net/en/reports/instagram/196743444/report)
 
 ### Red Bull
 
@@ -63,7 +63,7 @@ A Rampage bike run and a drifting clip foreground the athlete, with credit and a
 
 - [Drifting clip](https://www.instagram.com/reel/Df4xzJ8hZQe/) · Posted 2026-11-18
 
-[Full report](https://viewsocial.net/en/reports/instagram/476322/report)
+[Full report](https://viewbrand.net/en/reports/instagram/476322/report)
 
 ### Airbnb
 
@@ -75,7 +75,7 @@ An Edinburgh stay has a direct booking cue, while a separate post lists local pl
 
 - [Edinburgh destination guide](https://www.instagram.com/reel/DfxlvVChZB-/) · Posted 2026-11-15
 
-[Full report](https://viewsocial.net/en/reports/instagram/639837/report)
+[Full report](https://viewbrand.net/en/reports/instagram/639837/report)
 
 ### Patagonia
 
@@ -87,6 +87,6 @@ A backcountry layering video shows how athletes dress; the surf vest post explai
 
 - [Surf vest design decision](https://www.instagram.com/p/DfuuCmMHNU6/) · Posted 2026-11-14
 
-[Full report](https://viewsocial.net/en/reports/instagram/143939018/report)
+[Full report](https://viewbrand.net/en/reports/instagram/143939018/report)
 
 Curated by [ViewBrand](https://github.com/viewbrand-ai).

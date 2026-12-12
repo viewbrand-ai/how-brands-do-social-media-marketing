@@ -10,10 +10,10 @@
 
 | 品牌 | 行业 | 粉丝 | 每帖均赞 | 为什么看它？ |
 | --- | --- | ---: | ---: | --- |
-| GitHub | 科技与软件 | 274.2万 | 462 | 技术发布怎样变成读者要做的判断与下一步？ → [查看报告](https://viewsocial.net/reports/x/13334762/report) |
-| Anthropic | 软件与 AI | 191.8万 | 8,052 | 工程长文也能让人想点开？看 Anthropic 怎样先抛出一个值得追问的研究问题。 → [查看报告](https://viewsocial.net/reports/x/1353836358901501952/report) |
-| Replit | 科技与软件 | 24.1万 | 77 | 客户故事和每周更新合集分别满足什么阅读需求？ → [查看报告](https://viewsocial.net/reports/x/366289783/report) |
-| Linear | 科技与软件 | 11.7万 | 331 | 一条功能公告怎样改写成文档从私密到分享的过程？ → [查看报告](https://viewsocial.net/reports/x/1083130198042656768/report) |
+| GitHub | 科技与软件 | 274.2万 | 462 | 技术发布怎样变成读者要做的判断与下一步？ → [查看报告](https://viewbrand.net/reports/x/13334762/report) |
+| Anthropic | 软件与 AI | 191.8万 | 8,052 | 工程长文也能让人想点开？看 Anthropic 怎样先抛出一个值得追问的研究问题。 → [查看报告](https://viewbrand.net/reports/x/1353836358901501952/report) |
+| Replit | 科技与软件 | 24.1万 | 77 | 客户故事和每周更新合集分别满足什么阅读需求？ → [查看报告](https://viewbrand.net/reports/x/366289783/report) |
+| Linear | 科技与软件 | 11.7万 | 331 | 一条功能公告怎样改写成文档从私密到分享的过程？ → [查看报告](https://viewbrand.net/reports/x/1083130198042656768/report) |
 
 ### GitHub
 
@@ -25,7 +25,7 @@ Dependabot 帖先问漏洞代码能否被调用，连接器帖说明如何接入
 
 - [Copilot 连接器介绍](https://x.com/github/status/2123217310752342095) · 发布于 2026-11-19
 
-[完整报告](https://viewsocial.net/reports/x/13334762/report)
+[完整报告](https://viewbrand.net/reports/x/13334762/report)
 
 ### Anthropic
 
@@ -37,7 +37,7 @@ Dependabot 帖先问漏洞代码能否被调用，连接器帖说明如何接入
 
 - [记忆机制工程文章](https://x.com/AnthropicAI/status/2118814753154064501) · 发布于 2026-11-06
 
-[完整报告](https://viewsocial.net/reports/x/1353836358901501952/report)
+[完整报告](https://viewbrand.net/reports/x/1353836358901501952/report)
 
 ### Replit
 
@@ -49,7 +49,7 @@ Teamworks 故事介绍组织内的使用方式，周度合集则归纳多项更�
 
 - [周度产品更新合集](https://x.com/Replit/status/2124917356036321331) · 发布于 2026-11-23
 
-[完整报告](https://viewsocial.net/reports/x/366289783/report)
+[完整报告](https://viewbrand.net/reports/x/366289783/report)
 
 ### Linear
 
@@ -61,6 +61,6 @@ Teamworks 故事介绍组织内的使用方式，周度合集则归纳多项更�
 
 - [个人文档发布](https://x.com/linear/status/2123480542377320543) · 发布于 2026-11-19
 
-[完整报告](https://viewsocial.net/reports/x/1083130198042656768/report)
+[完整报告](https://viewbrand.net/reports/x/1083130198042656768/report)
 
 由 [ViewBrand](https://github.com/viewbrand-ai) 整理。

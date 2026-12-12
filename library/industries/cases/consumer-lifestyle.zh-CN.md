@@ -10,12 +10,12 @@
 
 | 品牌 | 行业 | 粉丝 | 每帖均赞 | 为什么看它？ |
 | --- | --- | ---: | ---: | --- |
-| GoPro | 消费电子 | 1995.5万 | 2.4万 | 每天发用户拍的照片：GoPro 怎样用署名、奖励和栏目组织内容来源？ → [查看报告](https://viewsocial.net/reports/instagram/28902942/report) |
-| Duolingo | 教育 | 543.3万 | 11.6万 | 一个学语言的品牌，为什么满屏都是游戏、明星和梗？ → [查看报告](https://viewsocial.net/reports/instagram/231373492/report) |
-| LEGO | 娱乐与玩具 | 1416.6万 | 10.3万 | F1 车手和比赛周末，怎样串成产品内容故事？ → [查看报告](https://viewsocial.net/reports/instagram/196743444/report) |
-| Red Bull | 食品饮料与餐饮 | 3473.5万 | 32.5万 | 运动员的一个瞬间，怎样配上短文案就构成故事？ → [查看报告](https://viewsocial.net/reports/instagram/476322/report) |
-| Airbnb | 旅行与住宿 | 751.8万 | 1.8万 | 先让人想去，再让人想住：Airbnb 怎样用房源和本地指南勾起旅行欲望？ → [查看报告](https://viewsocial.net/reports/instagram/639837/report) |
-| Patagonia | 服饰与运动 | 551.9万 | 1.1万 | 运动员使用场景和设计决策，怎样解释装备细节的价值？ → [查看报告](https://viewsocial.net/reports/instagram/143939018/report) |
+| GoPro | 消费电子 | 1995.5万 | 2.4万 | 每天发用户拍的照片：GoPro 怎样用署名、奖励和栏目组织内容来源？ → [查看报告](https://viewbrand.net/reports/instagram/28902942/report) |
+| Duolingo | 教育 | 543.3万 | 11.6万 | 一个学语言的品牌，为什么满屏都是游戏、明星和梗？ → [查看报告](https://viewbrand.net/reports/instagram/231373492/report) |
+| LEGO | 娱乐与玩具 | 1416.6万 | 10.3万 | F1 车手和比赛周末，怎样串成产品内容故事？ → [查看报告](https://viewbrand.net/reports/instagram/196743444/report) |
+| Red Bull | 食品饮料与餐饮 | 3473.5万 | 32.5万 | 运动员的一个瞬间，怎样配上短文案就构成故事？ → [查看报告](https://viewbrand.net/reports/instagram/476322/report) |
+| Airbnb | 旅行与住宿 | 751.8万 | 1.8万 | 先让人想去，再让人想住：Airbnb 怎样用房源和本地指南勾起旅行欲望？ → [查看报告](https://viewbrand.net/reports/instagram/639837/report) |
+| Patagonia | 服饰与运动 | 551.9万 | 1.1万 | 运动员使用场景和设计决策，怎样解释装备细节的价值？ → [查看报告](https://viewbrand.net/reports/instagram/143939018/report) |
 
 ### GoPro
 
@@ -27,7 +27,7 @@
 
 - [周五照片合集](https://www.instagram.com/p/DfsYw7zm_9M/) · 发布于 2026-11-13
 
-[完整报告](https://viewsocial.net/reports/instagram/28902942/report)
+[完整报告](https://viewbrand.net/reports/instagram/28902942/report)
 
 ### Duolingo
 
@@ -39,7 +39,7 @@ GTA 玩笑与数学课提醒都把学习动作放进轻松的文案里。可借�
 
 - [数学课提醒](https://www.instagram.com/p/DfpwjIlheuV/) · 发布于 2026-11-12
 
-[完整报告](https://viewsocial.net/reports/instagram/231373492/report)
+[完整报告](https://viewbrand.net/reports/instagram/231373492/report)
 
 ### LEGO
 
@@ -51,7 +51,7 @@ GTA 玩笑与数学课提醒都把学习动作放进轻松的文案里。可借�
 
 - [车手迷你人仔](https://www.instagram.com/reel/Df52Y1GNgYZ/) · 发布于 2026-11-19
 
-[完整报告](https://viewsocial.net/reports/instagram/196743444/report)
+[完整报告](https://viewbrand.net/reports/instagram/196743444/report)
 
 ### Red Bull
 
@@ -63,7 +63,7 @@ Rampage 骑行和漂移短片都以运动员为主角，文案用简短反应配
 
 - [漂移短片](https://www.instagram.com/reel/Df4xzJ8hZQe/) · 发布于 2026-11-18
 
-[完整报告](https://viewsocial.net/reports/instagram/476322/report)
+[完整报告](https://viewbrand.net/reports/instagram/476322/report)
 
 ### Airbnb
 
@@ -75,7 +75,7 @@ Rampage 骑行和漂移短片都以运动员为主角，文案用简短反应配
 
 - [爱丁堡目的地指南](https://www.instagram.com/reel/DfxlvVChZB-/) · 发布于 2026-11-15
 
-[完整报告](https://viewsocial.net/reports/instagram/639837/report)
+[完整报告](https://viewbrand.net/reports/instagram/639837/report)
 
 ### Patagonia
 
@@ -87,6 +87,6 @@ Rampage 骑行和漂移短片都以运动员为主角，文案用简短反应配
 
 - [冲浪背心设计决策](https://www.instagram.com/p/DfuuCmMHNU6/) · 发布于 2026-11-14
 
-[完整报告](https://viewsocial.net/reports/instagram/143939018/report)
+[完整报告](https://viewbrand.net/reports/instagram/143939018/report)
 
 由 [ViewBrand](https://github.com/viewbrand-ai) 整理。

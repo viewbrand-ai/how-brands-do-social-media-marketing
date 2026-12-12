@@ -10,12 +10,12 @@ Examples reviewed: 2026-11-30
 
 | Brand | Industry | Followers | Avg. likes / post | Why explore it? |
 | --- | --- | ---: | ---: | --- |
-| Figma | Software &amp; AI | 580.7K | 1.4K | How does Config become a sequence of launches, demos, and community showcases? → [View report](https://viewsocial.net/en/reports/x/3181020308/report) |
-| Canva | Software &amp; AI | 2.7M | 2.9K | Can a template launch become a game? Canva asks followers to pick a Hot Wheels design—and make their own. → [View report](https://viewsocial.net/en/reports/instagram/538713927/report) |
-| Adobe Express | Software &amp; AI | 692.8K | 3.2K | From a year-end campaign to a Reels ad: how does Adobe Express turn marketing tasks into swipe-through tutorials? → [View report](https://viewsocial.net/en/reports/instagram/2131004076/report) |
-| Grammarly | Not yet classified | 589.4K | 255.6 | How do email sign-offs and writing habits become audience conversation starters? → [View report](https://viewsocial.net/en/reports/instagram/540212300/report) |
-| Notion | Technology &amp; software | 537.3K | 544.8 | How are new features explained through mobile work and familiar tools? → [View report](https://viewsocial.net/en/reports/x/708915428454576128/report) |
-| Framer | Technology &amp; software | 203.5K | 139.6 | How are creator examples paired with product tips readers can try? → [View report](https://viewsocial.net/en/reports/x/1056838028/report) |
+| Figma | Software &amp; AI | 580.7K | 1.4K | How does Config become a sequence of launches, demos, and community showcases? → [View report](https://viewbrand.net/en/reports/x/3181020308/report) |
+| Canva | Software &amp; AI | 2.7M | 2.9K | Can a template launch become a game? Canva asks followers to pick a Hot Wheels design—and make their own. → [View report](https://viewbrand.net/en/reports/instagram/538713927/report) |
+| Adobe Express | Software &amp; AI | 692.8K | 3.2K | From a year-end campaign to a Reels ad: how does Adobe Express turn marketing tasks into swipe-through tutorials? → [View report](https://viewbrand.net/en/reports/instagram/2131004076/report) |
+| Grammarly | Not yet classified | 589.4K | 255.6 | How do email sign-offs and writing habits become audience conversation starters? → [View report](https://viewbrand.net/en/reports/instagram/540212300/report) |
+| Notion | Technology &amp; software | 537.3K | 544.8 | How are new features explained through mobile work and familiar tools? → [View report](https://viewbrand.net/en/reports/x/708915428454576128/report) |
+| Framer | Technology &amp; software | 203.5K | 139.6 | How are creator examples paired with product tips readers can try? → [View report](https://viewbrand.net/en/reports/x/1056838028/report) |
 
 ### Figma
 
@@ -27,7 +27,7 @@ The Config India roundup explains new capabilities, while the community post sho
 
 - [Made in Figma for Config India](https://x.com/figma/status/2110740219335188512) · Posted 2026-10-15
 
-[Full report](https://viewsocial.net/en/reports/x/3181020308/report)
+[Full report](https://viewbrand.net/en/reports/x/3181020308/report)
 
 ### Canva
 
@@ -39,7 +39,7 @@ A Hot Wheels template challenge and a creator’s product-photo workflow make tw
 
 - [Product photo editing example](https://www.instagram.com/reel/DfVFN-dN-iN/) · Posted 2026-11-04
 
-[Full report](https://viewsocial.net/en/reports/instagram/538713927/report)
+[Full report](https://viewbrand.net/en/reports/instagram/538713927/report)
 
 ### Adobe Express
 
@@ -51,7 +51,7 @@ Both captions walk through templates and brand customization. Structure a tutori
 
 - [Meta Reels ad walkthrough](https://www.instagram.com/p/Df2d_4ppS50/) · Posted 2026-11-17
 
-[Full report](https://viewsocial.net/en/reports/instagram/2131004076/report)
+[Full report](https://viewbrand.net/en/reports/instagram/2131004076/report)
 
 ### Grammarly
 
@@ -63,7 +63,7 @@ Email sign-offs and a writing-habits Halloween post give the audience something 
 
 - [Writing habits at Halloween](https://www.instagram.com/p/DfFXq2SG1kl/) · Posted 2026-10-29
 
-[Full report](https://viewsocial.net/en/reports/instagram/540212300/report)
+[Full report](https://viewbrand.net/en/reports/instagram/540212300/report)
 
 ### Notion
 
@@ -75,7 +75,7 @@ The ChatGPT plugin post describes editing a page in conversation; the calendar p
 
 - [Calendar workflow update](https://x.com/NotionHQ/status/2118407963723567512) · Posted 2026-11-05
 
-[Full report](https://viewsocial.net/en/reports/x/708915428454576128/report)
+[Full report](https://viewbrand.net/en/reports/x/708915428454576128/report)
 
 ### Framer
 
@@ -87,6 +87,6 @@ One post describes a creator moving from exported video to coded animations; ano
 
 - [Accessibility check tip](https://x.com/framer/status/2122445096562143621) · Posted 2026-11-16
 
-[Full report](https://viewsocial.net/en/reports/x/1056838028/report)
+[Full report](https://viewbrand.net/en/reports/x/1056838028/report)
 
 Curated by [ViewBrand](https://github.com/viewbrand-ai).

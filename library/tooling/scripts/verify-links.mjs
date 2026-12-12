@@ -26,7 +26,7 @@ async function worker() {
   while (next < data.accounts.length) {
     const a = data.accounts[next++];
     for (const lang of ['en', 'zh-CN']) {
-      const api = `https://viewsocial.net/v2/public/reports/${a.platform}/${a.platformAccountId}/summary?locale=${lang}`;
+      const api = `https://viewbrand.net/v2/public/reports/${a.platform}/${a.platformAccountId}/summary?locale=${lang}`;
       const response = await publicRead(api);
       if (!response.ok) throw Error(`${a.key} ${lang}: summary HTTP ${response.status}`);
       const summary = await response.json();

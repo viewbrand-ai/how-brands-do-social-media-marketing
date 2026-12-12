@@ -10,12 +10,12 @@ Examples reviewed: 2026-11-30
 
 | Brand | Industry | Followers | Avg. likes / post | Why explore it? |
 | --- | --- | ---: | ---: | --- |
-| Buffer | Technology &amp; software | 913.4K | 26 | How does one research study become multiple useful feed posts? → [View report](https://viewsocial.net/en/reports/x/197962366/report) |
-| Later | Not yet classified | 498K | 254.1 | How are creator partnerships turned into weekly editorial roundups? → [View report](https://viewsocial.net/en/reports/instagram/975798655/report) |
-| Hootsuite | Technology &amp; software | 6.1M | 13.6 | How do customer conversations and blank calendars become educational topics? → [View report](https://viewsocial.net/en/reports/x/17093617/report) |
-| Sprout Social | Media &amp; publishing | 115.8K | 11.4 | How do sports and music events become demonstrations of social listening? → [View report](https://viewsocial.net/en/reports/x/42793960/report) |
-| Semrush | Technology &amp; software | 314.9K | 31.8 | How are search research findings connected to practical writing workflows? → [View report](https://viewsocial.net/en/reports/x/21896072/report) |
-| Ahrefs | Media &amp; publishing | 173.8K | 43.7 | How do release notes turn into a list of customer questions answered? → [View report](https://viewsocial.net/en/reports/x/256999501/report) |
+| Buffer | Technology &amp; software | 913.4K | 26 | How does one research study become multiple useful feed posts? → [View report](https://viewbrand.net/en/reports/x/197962366/report) |
+| Later | Not yet classified | 498K | 254.1 | How are creator partnerships turned into weekly editorial roundups? → [View report](https://viewbrand.net/en/reports/instagram/975798655/report) |
+| Hootsuite | Technology &amp; software | 6.1M | 13.6 | How do customer conversations and blank calendars become educational topics? → [View report](https://viewbrand.net/en/reports/x/17093617/report) |
+| Sprout Social | Media &amp; publishing | 115.8K | 11.4 | How do sports and music events become demonstrations of social listening? → [View report](https://viewbrand.net/en/reports/x/42793960/report) |
+| Semrush | Technology &amp; software | 314.9K | 31.8 | How are search research findings connected to practical writing workflows? → [View report](https://viewbrand.net/en/reports/x/21896072/report) |
+| Ahrefs | Media &amp; publishing | 173.8K | 43.7 | How do release notes turn into a list of customer questions answered? → [View report](https://viewbrand.net/en/reports/x/256999501/report) |
 
 ### Buffer
 
@@ -27,7 +27,7 @@ Buffer presents its Reels length findings as a readable summary and a follow-up 
 
 - [Follow-up research breakdown](https://x.com/buffer/status/2120895078084292637) · Posted 2026-11-12
 
-[Full report](https://viewsocial.net/en/reports/x/197962366/report)
+[Full report](https://viewbrand.net/en/reports/x/197962366/report)
 
 ### Later
 
@@ -39,7 +39,7 @@ Later breaks down one collaboration and groups several creator-brand moves in a 
 
 - [Weekly creator-brand roundup](https://www.instagram.com/p/Dfue84TgkrM/) · Posted 2026-11-14
 
-[Full report](https://viewsocial.net/en/reports/instagram/975798655/report)
+[Full report](https://viewbrand.net/en/reports/instagram/975798655/report)
 
 ### Hootsuite
 
@@ -51,7 +51,7 @@ A flagged customer conversation and an empty content calendar each become the st
 
 - [Content calendar workflow](https://x.com/hootsuite/status/2097377097387786561) · Posted 2026-09-08
 
-[Full report](https://viewsocial.net/en/reports/x/17093617/report)
+[Full report](https://viewbrand.net/en/reports/x/17093617/report)
 
 ### Sprout Social
 
@@ -63,7 +63,7 @@ World Cup trend tracking and a Coachella recap give an industry tool a timely ed
 
 - [Coachella social deep dive](https://x.com/SproutSocial/status/2043757868730503604) · Posted 2026-04-13
 
-[Full report](https://viewsocial.net/en/reports/x/42793960/report)
+[Full report](https://viewbrand.net/en/reports/x/42793960/report)
 
 ### Semrush
 
@@ -75,7 +75,7 @@ One post summarizes a local-search study; another offers an AI-assisted writing 
 
 - [AI writing workflow](https://x.com/semrush/status/2123393860873134169) · Posted 2026-11-19
 
-[Full report](https://viewsocial.net/en/reports/x/21896072/report)
+[Full report](https://viewbrand.net/en/reports/x/21896072/report)
 
 ### Ahrefs
 
@@ -87,6 +87,6 @@ Site Audit and Social Media Manager updates both connect new controls to diagnos
 
 - [Social performance update](https://x.com/ahrefs/status/2122993250633933137) · Posted 2026-11-18
 
-[Full report](https://viewsocial.net/en/reports/x/256999501/report)
+[Full report](https://viewbrand.net/en/reports/x/256999501/report)
 
 Curated by [ViewBrand](https://github.com/viewbrand-ai).
