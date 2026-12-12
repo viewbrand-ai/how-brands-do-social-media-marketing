@@ -2,17 +2,17 @@
 
 [English](README.md) · **简体中文** · [Español](library/languages/README.es.md) · [Português (Brasil)](library/languages/README.pt-BR.md) · [Français](library/languages/README.fr.md) · [Deutsch](library/languages/README.de.md) · [日本語](library/languages/README.ja.md) · [Русский](library/languages/README.ru.md) · [हिन्दी](library/languages/README.hi.md) · [Bahasa Indonesia](library/languages/README.id.md)
 
-Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 846 个社媒账号，覆盖 6 个平台，更新于 2026-12-03。
+Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 1,195 个社媒账号，覆盖 6 个平台，更新于 2026-12-12。
 
 **[查看品牌营销报告](https://viewbrand.net/reports?utm_source=github&utm_medium=readme)** · [爆款帖子与选题](https://viewbrand.net/posts) · [内容策略拆解](https://viewbrand.net/reports/x/3181020308/report) · [品牌营销报告](https://viewbrand.net/reports)
 
-**按行业看营销案例**：[制造业](library/industries/c.zh-CN.md) (338) · [媒体与内容](library/industries/j.zh-CN.md) (189) · [科技与软件](library/industries/k.zh-CN.md) (64) · [住宿与餐饮](library/industries/i.zh-CN.md) (60) · [零售与电商](library/industries/g.zh-CN.md) (38) · [体育与娱乐](library/industries/s.zh-CN.md) (16) · [交通运输](library/industries/h.zh-CN.md) (9) · [建筑](library/industries/f.zh-CN.md) (6) · [房地产](library/industries/m.zh-CN.md) (6) · [农林渔业](library/industries/a.zh-CN.md) (5) · [教育](library/industries/q.zh-CN.md) (5) · [金融与保险](library/industries/l.zh-CN.md) (3) · [公共机构](library/industries/p.zh-CN.md) (2) · [企业与生活服务](library/industries/o.zh-CN.md) (1) · [医疗健康](library/industries/r.zh-CN.md) (1) · [其他服务](library/industries/t.zh-CN.md) (1) · [待归类](library/industries/unclassified.zh-CN.md) (102)
+**按行业看营销案例**：[制造业](library/industries/c.zh-CN.md) (426) · [媒体与内容](library/industries/j.zh-CN.md) (308) · [零售与电商](library/industries/g.zh-CN.md) (91) · [住宿与餐饮](library/industries/i.zh-CN.md) (75) · [科技与软件](library/industries/k.zh-CN.md) (74) · [交通运输](library/industries/h.zh-CN.md) (21) · [建筑](library/industries/f.zh-CN.md) (20) · [体育与娱乐](library/industries/s.zh-CN.md) (18) · [教育](library/industries/q.zh-CN.md) (13) · [房地产](library/industries/m.zh-CN.md) (7) · [农林渔业](library/industries/a.zh-CN.md) (6) · [金融与保险](library/industries/l.zh-CN.md) (4) · [专业服务](library/industries/n.zh-CN.md) (2) · [公共机构](library/industries/p.zh-CN.md) (2) · [医疗健康](library/industries/r.zh-CN.md) (2) · [企业与生活服务](library/industries/o.zh-CN.md) (1) · [其他服务](library/industries/t.zh-CN.md) (1) · [待归类](library/industries/unclassified.zh-CN.md) (124)
 
 ## 30 个值得拆解的品牌
 
 | 品牌 | 行业 | 粉丝 | 每帖均赞 | 为什么看它？ |
 | --- | --- | ---: | ---: | --- |
-| Duolingo | 教育 | 543.3万 | 11.6万 | 一个学语言的品牌，为什么满屏都是游戏、明星和梗？ → [查看报告](https://viewbrand.net/reports/instagram/231373492/report) |
+| Duolingo | 教育 | 548.8万 | 11.9万 | 一个学语言的品牌，为什么满屏都是游戏、明星和梗？ → [查看报告](https://viewbrand.net/reports/instagram/231373492/report) |
 | Ryanair | 旅行与住宿 | 290.0万 | 3.7万 | 行李费、腿部空间都能被吐槽：Ryanair 怎么把这些变成自己的梗？ → [查看报告](https://viewbrand.net/reports/tiktok/6749056172269421573/report) |
 | Wendy’s | 食品饮料与餐饮 | 354.3万 | 3,409 | 卖汉堡之外，Wendy’s 为什么还做游戏、直播和满屏的梗？ → [查看报告](https://viewbrand.net/reports/x/59553554/report) |
 | Nike | 服饰与运动 | 950.0万 | 2.7万 | 先讲运动员，再讲鞋：Nike 怎样让产品进入人物故事？ → [查看报告](https://viewbrand.net/reports/tiktok/208464585232822272/report) |
@@ -56,10 +56,13 @@ Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的�
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
+| Elon Musk | 制造业 | 2.4亿 | 4.1万 | 以短文本、表情和转发式回应为主，密集推广自家产品与里程碑（Grok Bot、FSD、Robotaxi、Starlink、Starship、Neuralink、X Money），穿插对USAID、Bill Gates、主流媒体和监管体系的批评，塑造技术乐观主义与反建制叙事，并借助高粉丝量放大传播。 | [查看报告](https://viewbrand.net/reports/x/44196397/report) |
 | Real Madrid C.F. | 待归类 | 1.8亿 | 38.3万 | — | [查看报告](https://viewbrand.net/reports/instagram/290023231/report) |
+| Khabane lame | 媒体与内容 | 1.6亿 | 152.8万 | 以高频、短平快的无对白喜剧维持大众娱乐属性；围绕日常场景（工作、健身、交通、家居、运动）制造反差笑点；通过品牌联名（三星、百事、索尼影业、Binance、Holafly、乐高等）与影视、体育、公益跨界合作扩展商业与社会影响力；用固定标签#learnfromkhaby与#comedy强化系列识别。 | [查看报告](https://viewbrand.net/reports/tiktok/127905465618821121/report) |
 | FC Barcelona | 体育与娱乐 | 1.5亿 | 61.3万 | 以比赛日节奏为核心：赛前阵容与氛围预热、赛中进球与战报快讯、赛后集锦与球员表彰；穿插球员生日、续约、青训首秀、传奇致敬与公益内容强化俱乐部身份；通过Spotify、Amiri、Google Gemini等联名合作及音乐人跨界内容拓展品牌与年轻受众。 | [查看报告](https://viewbrand.net/reports/instagram/260375673/report) |
 | TikTok | 媒体与内容 | 9730.0万 | 3.6万 | 以轻松玩梗的短视频串联音乐、影视、体育、美食、图书、艺术等站内热门垂类，突出创作者与社区故事；借助TikTok Awards、LIVE Fest、In The Mix等自有活动及品牌合作进行集中曝光，同时穿插平台功能、安全与透明度说明。 | [查看报告](https://viewbrand.net/reports/tiktok/107955/report) |
 | NBA | 待归类 | 8789.5万 | 6.5万 | — | [查看报告](https://viewbrand.net/reports/instagram/20824486/report) |
+| Zach King | 媒体与内容 | 8670.0万 | 112.8万 | 以15秒左右的视觉错觉/魔术短片为主线，围绕节日、旅行、美食、游戏与流行文化话题做轻剧情化演绎；穿插幕后制作与拍摄揭秘，强化创意可信度；通过品牌定制短片与联名合作实现商业化，并用互动提问、系列化线索和悬念结尾提升完播与讨论。 | [查看报告](https://viewbrand.net/reports/tiktok/68616495085350913/report) |
 | YouTube | 媒体与内容 | 6868.6万 | 3,782 | 以短句、强情绪和提问式文案驱动互动，集中为 Coachella、FIFA 世界杯、NFL、Met Gala、品牌活动及创作者企划导流至 YouTube 直播或点播内容；穿插轻松玩梗与生活化提问维持日常活跃度。 | [查看报告](https://viewbrand.net/reports/x/10228272/report) |
 | Manchester United | 零售与电商 | 6602.8万 | 9.3万 | 围绕比赛日节奏高频发布赛前预热、首发与实时战报、赛后反应及球员教练采访；穿插训练花絮、历史经典与名宿纪念强化情感认同；通过基金会公益、社区与多元节日内容塑造俱乐部社会责任形象；并以球衣、训练装备与会员折扣等官方商店促销实现内容到商业的转化。 | [查看报告](https://viewbrand.net/reports/instagram/491527077/report) |
 | ESPN | 媒体与内容 | 6220.0万 | 5.1万 | 以高频短视频聚合多项目赛事高光与戏剧性瞬间，用话题标签和球队/球员关键词强化搜索与推荐；穿插幽默、暖心与粉丝互动类内容提升传播，并通过ESPN App与ESPN Unlimited订阅导流。 | [查看报告](https://viewbrand.net/reports/tiktok/6663294979903422470/report) |
@@ -83,9 +86,6 @@ Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的�
 | WWE | 媒体与内容 | 3533.7万 | 10.2万 | 以短平快的比赛片段和悬念式文案驱动互动，按节目线（Raw/NXT/SmackDown）与大赛节点（如 Survivor Series、WarGames、Rock30 周年）集中造势；穿插明星人物故事、纪念致敬与品牌联名内容，强化粉丝情感连接并导流至 Netflix、CW、USA、ESPN 等播出平台及官方商店。 | [查看报告](https://viewbrand.net/reports/instagram/45145019/report) |
 | MrBeast | 制造业 | 3500.0万 | 3.8万 | 内容策略为多平台引流+强互动+使命叙事：①用极具悬念和争议性的提问/挑战预告（奖金、按钮困境、点赞抽奖）驱动回复与转发；②同步发布YouTube新视频、Beast Games（Prime Video）、Feastables产品、主题公园、直播等跨平台内容；③持续输出慈善里程碑（种树、净水、供餐、建学校、救助动物/病童）塑造“做好事”的品牌价值；④穿插个人生活（婚礼、生日、成长回顾）与创作者行业观点，拉近粉丝关系并强化个人IP；⑤通过招聘/征稿/品牌合作征集等帖子实现内容生产和商业合作招募。 | [查看报告](https://viewbrand.net/reports/x/2455740283/report) |
 | Rockstar Games | 媒体与内容 | 3478.8万 | 107.9万 | 以高密度官方物料驱动新作宣发：预告片与截图造势、预购与预载节点提醒、发售倒计时；同步用音乐专辑、时尚联名、体育与艺术跨界合作扩大文化声量，并引导至官网、Newswire 与商店链接。 | [查看报告](https://viewbrand.net/reports/instagram/184595688/report) |
-| Red Bull | 食品饮料与餐饮 | 3473.5万 | 32.5万 | — | [查看报告](https://viewbrand.net/reports/instagram/476322/report) |
-| Porsche | 汽车 | 3371.3万 | 18.5万 | 以#PorscheMoment社区投稿和摄影师合作为高频内容支柱，持续展示911、Taycan、Cayenne等车型与Sonderwunsch/Paint to Sample个性化定制；穿插Formula E与赛车运动战报、Sportscar Together Day等社群活动、Porsche Travel Experience旅行路线及La Marzocco等品牌联名，强化性能、设计与社群归属感。 | [查看报告](https://viewbrand.net/reports/instagram/462752227/report) |
-| Prada | 制造业 | 3356.4万 | 8.9万 | 以系列化视觉叙事与名人/大使背书为核心，围绕时装秀与广告 campaign 分阶段密集发布；穿插红毯与编辑大片造型展示、门店开业与 Prada Galleria/Pradasphere 文化项目、Re-Nylon/Re-Cashmere 等材料叙事，以及 Prada Linea Rossa 与 Red Bull 的极限运动联名，统一导流至官网与预约链接。 | [查看报告](https://viewbrand.net/reports/instagram/304662892/report) |
 
 ## 粉丝不到 10 万，也值得研究的账号
 
@@ -104,10 +104,20 @@ Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的�
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
 | Shu | 科技与软件 | 6.7万 | 525 | 以第一人称发布技术更新与自研工具（Satori、SWR、COBE、gpu-lexer 等），结合代码片段、演示视频和博客链接讲解原理；同时转发/点评团队产品进展与前端设计思考，形成开发者社区影响力。 | [查看报告](https://viewbrand.net/reports/x/517723461/report) |
+| KEIAI | 媒体与内容 | 300 | 279 | 以短周期原型开发与快速公开为核心节奏，围绕自有作品（如「らくがきおばけ」「B3F連絡通路」）做开发中预告、上线公告、更新与多语言化说明，并借助玩家反馈迭代功能（地图、排行榜、背景替换），同时尝试AI辅助3D与外部平台发布。 | [查看报告](https://viewbrand.net/reports/x/2107433525595230208/report) |
 | Sasha Rush | 科技与软件 | 8.8万 | 263 | 以第一人称研究者视角持续输出：解读前沿论文与模型（DeepSeek、Gemini、Composer 等），制作交互式教程与可视化（注意力、张量、Lean 形式化验证），分享会议、招聘与学术社区动态，并穿插个人化幽默评论与生活化互动，塑造兼具技术深度与亲和力的专家形象。 | [查看报告](https://viewbrand.net/reports/x/4558314927/report) |
 | Anthony Fu 🦋 @antfu.me | 待归类 | 6.3万 | 253 | — | [查看报告](https://viewbrand.net/reports/x/894590724322213888/report) |
 | Liquid Death | 食品饮料与餐饮 | 5.3万 | 236 | 以夸张恐怖与自嘲式幽默制造话题，围绕新品发布、限量联名周边、名人/运动员合作、抽奖与零售渠道促销持续输出；用梗图、短视频和挑衅式文案强化品牌人设并引导购买与互动。 | [查看报告](https://viewbrand.net/reports/x/921836597569503233/report) |
-| Yoshua Bengio | 科技与软件 | 5.7万 | 214 | 以个人权威身份持续输出AI风险警示与安全-by-design技术路线（Scientist AI/LawZero），通过转发访谈、报告、论文与政策评论连接科学界、政策制定者与公众，并借助国际组织与媒体扩大治理议题影响力。 | [查看报告](https://viewbrand.net/reports/x/1831398480700428289/report) |
+
+### TikTok
+
+| 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
+| --- | --- | ---: | ---: | --- | --- |
+| figma | 科技与软件 | 6.5万 | 1,592 | 以梗图、POV、短剧和 ASMR 等娱乐化内容承载产品功能演示与发布信息；围绕 Config 大会做系列预热、现场花絮与议程推广；通过设计师访谈栏目（Airing Dirty Laundry、Day in the Life、Source Material）和联名/社区活动强化设计社区认同；穿插周边商店与线下快闪店导流。 | [查看报告](https://viewbrand.net/reports/tiktok/6991950147644605445/report) |
+| Engadget | 媒体与内容 | 1.6万 | 1,107 | 围绕新品发布节点（Apple、Samsung、Google 等发布会与 CES）做快速开箱、上手和功能演示，配合评测结论与购买建议；穿插游戏产业话题、科技史与播客片段，用提问式文案引导评论互动，并把流量导向 Engadget.com 的完整评测与导购内容。 | [查看报告](https://viewbrand.net/reports/tiktok/6936212588376409093/report) |
+| Replit | 科技与软件 | 7.4万 | 691 | 用短视频与图文轮播混合呈现：产品功能发布与更新（Agent、Design、Free Mode、Canvas、安全扫描）、用户与创作者案例（母亲开发者、创业者、学生）、活动与线下场景（Vibecon、Web Summit、Red Bull Basement、BET Fan Fest）、创始人观点与访谈切片，并以提问式文案引导互动与转化到 replit.com。 | [查看报告](https://viewbrand.net/reports/tiktok/6916373516045812742/report) |
+| TechCrunch | 媒体与内容 | 6.2万 | 384 | 以展会现场（CES、GTC、Google I/O、WWDC、Disrupt）实拍与产品上手演示为核心内容，配合播客片段剪辑（Equity、Build Mode）输出创投与创业方法论，用短平快的科技新闻快讯维持高频更新并引导至官网与播客订阅。 | [查看报告](https://viewbrand.net/reports/tiktok/7114731194958840878/report) |
+| FLY BY JING | 制造业 | 2.9万 | 137 | 以轻松幽默的短视频和图文食谱展示辣椒脆与即食面条的多种吃法，结合 Costco、Target、Walmart 等零售渠道上新与路演、快闪店、联名与节日礼盒进行销售转化，同时穿插四川饮食文化与亚裔社群叙事强化品牌认同。 | [查看报告](https://viewbrand.net/reports/tiktok/6831616217494062085/report) |
 
 ## 逐帖拆解的案例
 
@@ -116,7 +126,7 @@ Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的�
 <details>
 <summary>按平台浏览</summary>
 
-[Facebook (6)](library/industries/platforms/facebook.zh-CN.md) · [Instagram (551)](library/industries/platforms/instagram.zh-CN.md) · [TikTok (40)](library/industries/platforms/tiktok.zh-CN.md) · [X (193)](library/industries/platforms/x.zh-CN.md) · [小红书 (10)](library/industries/platforms/xiaohongshu.zh-CN.md) · [YouTube (46)](library/industries/platforms/youtube.zh-CN.md)
+[Facebook (53)](library/industries/platforms/facebook.zh-CN.md) · [Instagram (646)](library/industries/platforms/instagram.zh-CN.md) · [TikTok (113)](library/industries/platforms/tiktok.zh-CN.md) · [X (218)](library/industries/platforms/x.zh-CN.md) · [小红书 (11)](library/industries/platforms/xiaohongshu.zh-CN.md) · [YouTube (154)](library/industries/platforms/youtube.zh-CN.md)
 
 </details>
 

@@ -11,7 +11,7 @@ Examples reviewed: 2026-11-30
 | Brand | Industry | Followers | Avg. likes / post | Why explore it? |
 | --- | --- | ---: | ---: | --- |
 | GoPro | Consumer electronics | 20M | 23.6K | How do daily picks, Friday collections, and awards keep customer work coming? → [View report](https://viewbrand.net/en/reports/instagram/28902942/report) |
-| Duolingo | Education | 5.4M | 116.1K | How does a language-learning brand turn lesson reminders into pop-culture jokes? → [View report](https://viewbrand.net/en/reports/instagram/231373492/report) |
+| Duolingo | Education | 5.5M | 119.4K | How does a language-learning brand turn lesson reminders into pop-culture jokes? → [View report](https://viewbrand.net/en/reports/instagram/231373492/report) |
 | LEGO | Entertainment &amp; toys | 14.2M | 103.5K | How are F1 drivers and race weekends turned into a connected product story? → [View report](https://viewbrand.net/en/reports/instagram/196743444/report) |
 | Red Bull | Food &amp; drink | 34.7M | 325.4K | How do athlete moments carry the story with only a short caption? → [View report](https://viewbrand.net/en/reports/instagram/476322/report) |
 | Airbnb | Travel &amp; hospitality | 7.5M | 17.6K | Before selling the stay, sell the trip: how does Airbnb pair homes with local guides to make a destination feel real? → [View report](https://viewbrand.net/en/reports/instagram/639837/report) |

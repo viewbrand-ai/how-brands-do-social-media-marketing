@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-102 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+124 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -16,8 +16,10 @@
 | NYX Professional Makeup | 待归类 | 1405.8万 | 6,871 | — | [查看报告](https://viewbrand.net/reports/instagram/9460276/report) |
 | e.l.f. Cosmetics | 待归类 | 764.8万 | 1.5万 | — | [查看报告](https://viewbrand.net/reports/instagram/207748343/report) |
 | Airbnb | 旅行与住宿 | 751.8万 | 1.8万 | — | [查看报告](https://viewbrand.net/reports/instagram/639837/report) |
+| CelsiusOfficial | 待归类 | 700.0万 | 1.6万 | — | [查看报告](https://viewbrand.net/reports/tiktok/6818548991569118214/report) |
 | Patagonia | 服饰与运动 | 551.9万 | 1.1万 | — | [查看报告](https://viewbrand.net/reports/instagram/143939018/report) |
-| Duolingo | 教育 | 543.3万 | 11.6万 | — | [查看报告](https://viewbrand.net/reports/instagram/231373492/report) |
+| Razer | 待归类 | 450.0万 | 5,970 | — | [查看报告](https://viewbrand.net/reports/tiktok/6728737019381892101/report) |
+| The Weather Channel | 待归类 | 380.0万 | 13.5万 | — | [查看报告](https://viewbrand.net/reports/tiktok/6683042468457677830/report) |
 | Barbie | 待归类 | 358.2万 | 3.2万 | — | [查看报告](https://viewbrand.net/reports/instagram/24903158/report) |
 | Oakley | 待归类 | 331.6万 | 2.2万 | — | [查看报告](https://viewbrand.net/reports/instagram/20161462/report) |
 | Crocs | 待归类 | 330.0万 | 2.8万 | — | [查看报告](https://viewbrand.net/reports/tiktok/6708781875098338309/report) |
@@ -33,6 +35,7 @@
 | lululemon | 待归类 | 150.0万 | 3,685 | — | [查看报告](https://viewbrand.net/reports/tiktok/6811569253520950278/report) |
 | KITKAT | 待归类 | 124.3万 | 1.1万 | — | [查看报告](https://viewbrand.net/reports/instagram/1284554863/report) |
 | M&amp;M’S | 待归类 | 120.2万 | 4,538 | — | [查看报告](https://viewbrand.net/reports/instagram/252575680/report) |
+| alo | 待归类 | 110.0万 | 7,418 | — | [查看报告](https://viewbrand.net/reports/tiktok/6703627301436916742/report) |
 | Black Diamond Equipment | 待归类 | 105.6万 | 4,655 | — | [查看报告](https://viewbrand.net/reports/instagram/42800652/report) |
 | Figma | 待归类 | 98.8万 | 6,309 | — | [查看报告](https://viewbrand.net/reports/instagram/2142602907/report) |
 | GamersNexus | 待归类 | 94.8万 | 1,759 | — | [查看报告](https://viewbrand.net/reports/x/81290806/report) |
@@ -59,6 +62,7 @@
 | Intuit Mailchimp | 待归类 | 30.1万 | 505 | — | [查看报告](https://viewbrand.net/reports/instagram/2018275/report) |
 | HARIBO Deutschland | 待归类 | 26.9万 | 2,091 | — | [查看报告](https://viewbrand.net/reports/instagram/1430896528/report) |
 | BleepingComputer | 待归类 | 26.6万 | 66 | — | [查看报告](https://viewbrand.net/reports/x/50026664/report) |
+| Caraway Home | 待归类 | 26.4万 | 2,395 | — | [查看报告](https://viewbrand.net/reports/tiktok/6826020867265299462/report) |
 | Sabine Hossenfelder | 待归类 | 24.3万 | 1,067 | — | [查看报告](https://viewbrand.net/reports/x/10666172/report) |
 | monday.com | 待归类 | 23.4万 | 273 | — | [查看报告](https://viewbrand.net/reports/instagram/635891533/report) |
 | SecurityWeek | 待归类 | 23.0万 | 6 | — | [查看报告](https://viewbrand.net/reports/x/41258937/report) |
@@ -103,10 +107,28 @@
 | Tally | 待归类 | 1,180 | 9 | — | [查看报告](https://viewbrand.net/reports/instagram/66346364688/report) |
 | Official ANKER 🤟🏼 | 待归类 | 92 | 3 | — | [查看报告](https://viewbrand.net/reports/instagram/27531472031/report) |
 | legotechnic | 待归类 | 19 | 1 | — | [查看报告](https://viewbrand.net/reports/instagram/402924788/report) |
+| عبدالحميد مشعل | 待归类 | — | — | 以简短宗教赞念与祈祷文维持日常更新，穿插长篇悼念文字表达对兄弟的思念，借助宗教话语与家庭情感引发关注者共鸣与互动。 | [查看报告](https://viewbrand.net/reports/facebook/100001145231146/report) |
+| السيد شكشك | 待归类 | — | — | 以简短宗教祈愿和悼念表达为主，围绕疫情与亲人离世抒发情感；偶发转发或发布本地社区服务与公共事务信息，整体为个人化、非商业化的日常表达。 | [查看报告](https://viewbrand.net/reports/facebook/100001275185257/report) |
+| Tatiana Trohymchuk | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/100002588851386/report) |
+| Janaalaa Janaalaa | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/100010379434409/report) |
+| Captain Burger restaurant | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/100057540364919/report) |
+| دكتــــور إم للبصريات Dr M Optics | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/100063914739033/report) |
+| Milano Steak House | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/61565746906086/report) |
+| Abo ALEZZ Optical | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/61590378369294/report) |
+| Lureya Beauty | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/61592307135526/report) |
 | nike | 待归类 | — | 26.2万 | — | [查看报告](https://viewbrand.net/reports/instagram/13460080/report) |
+| 怡仔 | 待归类 | — | 0 | 现有信息不足以归纳发布策略；帖子均为极短数字文本，无主题、无互动，暂无法识别稳定内容方向。 | [查看报告](https://viewbrand.net/reports/x/1722686619533099008/report) |
+| Saregama Music | 待归类 | — | 1,635 | — | [查看报告](https://viewbrand.net/reports/youtube/UC_A7K2dXFsTMAciGmnNxy-Q/report) |
+| SmarterEveryDay | 待归类 | — | 11.5万 | — | [查看报告](https://viewbrand.net/reports/youtube/UC6107grRI4m0o2-emgoDnAA/report) |
 | Baby Shark - Pinkfong Kids’ Songs &amp; Stories | 待归类 | — | 9,716 | — | [查看报告](https://viewbrand.net/reports/youtube/UCcdwLMPsaU2ezNSJU1nFoBQ/report) |
+| The Engineering Mindset | 待归类 | — | 2.5万 | — | [查看报告](https://viewbrand.net/reports/youtube/UCk0fGHsCEzGig-rSzkfCjMw/report) |
 | Greatandhra Talks | 待归类 | — | 153 | — | [查看报告](https://viewbrand.net/reports/youtube/UCMe_6Z_Efwt6a3h2ZJTz06g/report) |
+| Real Engineering | 待归类 | — | 7.5万 | — | [查看报告](https://viewbrand.net/reports/youtube/UCR1IuLEqb6UEA_zQ81kwXfg/report) |
+| Stand-up Maths | 待归类 | — | 2.4万 | — | [查看报告](https://viewbrand.net/reports/youtube/UCSju5G2aFaWMqn-_0YBtq5A/report) |
 | Aaj Tak | 待归类 | — | 44 | — | [查看报告](https://viewbrand.net/reports/youtube/UCt4t-jeY85JegMlZ-E5UWtA/report) |
+| DIY Perks | 待归类 | — | 11.0万 | — | [查看报告](https://viewbrand.net/reports/youtube/UCUQo7nzH1sXVpzL92VesANw/report) |
+| The Coding Train | 待归类 | — | 2,555 | — | [查看报告](https://viewbrand.net/reports/youtube/UCvjgXvBlbQiydffZU7m1_aw/report) |
 | Peak Discipline | 待归类 | — | 16 | — | [查看报告](https://viewbrand.net/reports/youtube/UCx2aUlmuc-WbiHLEKluXw9A/report) |
+| Technology Connections | 待归类 | — | 7.4万 | — | [查看报告](https://viewbrand.net/reports/youtube/UCy0tKL1T7wFoYcxCe0xjN6Q/report) |
 
 均赞按各账号已收录且有点赞数据的帖子计算，采集时期与帖子数量因账号而异。粉丝规模排序用于浏览；不同平台的表现请分别查看。报告策略摘要来自已保存分析，缺少摘要时显示 —。

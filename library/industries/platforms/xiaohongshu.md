@@ -2,7 +2,7 @@
 
 [Back to overview](../../../README.md)
 
-10 public accounts, ordered by audience size.
+11 public accounts, ordered by audience size.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
@@ -15,6 +15,7 @@
 | AhaCreator | Technology &amp; software | 5.4K | 80.5 | Centering on product features and end-to-end automation capabilities, it continuously communicates the value proposition of AI replacing repetitive influencer marketing work; it intersperses ranking awards, customer cases, major promotion moments (Black Friday, CES), and industry methodology content to strengthen the platform's credibility and professional image, and guides brands to learn about the platform's services and the scale of its influencer resources. | [View report](https://viewbrand.net/en/reports/xiaohongshu/69e07d30000000003201b52c/report) |
 | 叁拾壹Thirtyone | Media &amp; publishing | 339 | 112.6 | Continuously share web motion effects, UI interactions, data visualization, and design inspiration in the form of short videos. The content mostly comes from case observations and AI-assisted practice, emphasizing aesthetic accumulation and design learning, and is open to collaboration inquiries. | [View report](https://viewbrand.net/en/reports/xiaohongshu/672a2fc4000000001d02f376/report) |
 | 东坡聊AI | Technology &amp; software | 217 | 24.6 | Deep dives into AI products and figure interviews such as Claude Code, Codex, OpenAI, and Anthropic, combined with his own Big Tech engineering and team leadership experience to output career development, interview, and growth methods, interspersed with lifestyle content such as habit building, sleep, and exercise, shaping a professional personal IP of long-termism and lifelong growth. | [View report](https://viewbrand.net/en/reports/xiaohongshu/5fddc0a70000000001005c3b/report) |
+| Coco酱的百宝箱 | Technology &amp; software | 173 | 168.2 | Uses AI product case breakdowns as the main thread, doing horizontal inventories around user scale, traffic sources, advertising, and monetization methods; in the early period, accumulated engagement through recommendations of highly rated suspense films and TV shows, and recently has frequently produced business analyses of AI products, forming a content structure that combines tool reviews with industry observation. | [View report](https://viewbrand.net/en/reports/xiaohongshu/5b012dd011be102962a729a9/report) |
 | Romy的增长笔记 | Media &amp; publishing | 49 | 20 | By breaking down high-view App marketing cases, viral elements such as audio and hooks, and the product selection and content strategies of UGC creator matrices, output reusable growth methodologies and build a hands-on personal brand in the field of App overseas growth. | [View report](https://viewbrand.net/en/reports/xiaohongshu/6a58830c000000000c000801/report) |
 
 Average likes use saved posts with known like counts. Collection periods and post counts differ by account. Audience-size ordering is a browsing aid; compare performance within each platform. Strategy summaries come from saved analyses; missing summaries appear as —.

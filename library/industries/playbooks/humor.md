@@ -6,7 +6,7 @@ How do characters, humor, and everyday topics give a brand a recognizable voice?
 
 | Brand | Industry | Followers | Avg. likes / post | Why explore it? |
 | --- | --- | ---: | ---: | --- |
-| Duolingo | Education | 5.4M | 116.1K | How does a language-learning brand turn lesson reminders into pop-culture jokes? → [View report](https://viewbrand.net/en/reports/instagram/231373492/report) |
+| Duolingo | Education | 5.5M | 119.4K | How does a language-learning brand turn lesson reminders into pop-culture jokes? → [View report](https://viewbrand.net/en/reports/instagram/231373492/report) |
 | Ryanair | Travel &amp; hospitality | 2.9M | 36.7K | How does Ryanair turn baggage fees and cramped seats into running jokes? → [View report](https://viewbrand.net/en/reports/tiktok/6749056172269421573/report) |
 | Wendy’s | Food &amp; drink | 3.5M | 3.4K | How does Wendy’s weave product offers into memes, games, and live streams? → [View report](https://viewbrand.net/en/reports/x/59553554/report) |
 | Oatly | Food &amp; drink | 444.9K | 3.8K | How does oat milk become self-deprecating comedy, recipes, and pop-up experiences? → [View report](https://viewbrand.net/en/reports/instagram/270387220/report) |

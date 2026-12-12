@@ -2,10 +2,11 @@
 
 [Back to industries](../../README.md)
 
-6 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
+7 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
+| Alex Hormozi | Real estate | 5.3M | 22.2K | Publishes actionable business and sales methodologies through high-frequency short videos and image carousels, paired with motivational and entrepreneurial mindset content to expand reach; uses comment-section keywords to direct people to DMs or links to claim free resources, and concentrates on preheating the annual sales team course, forming a closed loop from content traffic to owned products. | [View report](https://viewbrand.net/en/reports/instagram/7547682342/report) |
 | Pentagram | Real estate | 1.1M | 2.9K | Uses long-form project case studies and behind-the-scenes processes as the main content, highlighting partner and team credits, design methods, and production details; intersperses lectures, workshops, exhibitions, and award news to reinforce professional authority and community connection; also promotes its own Osh Gallery exhibitions and Pentagram Paper publications, forming a communication structure in which work display, thought output, and offline events drive traffic to one another. | [View report](https://viewbrand.net/en/reports/instagram/55663052/report) |
 | Sotheby's International Realty | Real estate | 589.8K | 1.4K | With "daily featured luxury property" as the core content rhythm, paired with local affiliate brokers and specific property attributions for lead generation; interspersing content such as the brand's 50th anniversary, global networking events, and art and publishing collaborations to strengthen brand equity; guiding interaction and conversion through comment keywords, links and open houses. | [View report](https://viewbrand.net/en/reports/instagram/374048382/report) |
 | COLLINS | Real estate | 141.6K | 646.4 | Present project outcomes through case-study-style long-form posts and portfolios of work images, highlighting strategic insights, design systems, and brand storytelling; intersperse team culture content (music playlists, events, awards, hiring) to reinforce the image of a creative agency, and guide users to visit the official website to view complete case studies. | [View report](https://viewbrand.net/en/reports/instagram/1700798980/report) |

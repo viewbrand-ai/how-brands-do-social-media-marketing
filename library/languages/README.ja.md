@@ -2,17 +2,17 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語** · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md)
 
-DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平均1万件以上のいいねを獲得できるのでしょうか。コンテンツ戦略、ヒット投稿、ユーザーとの交流施策を読み解き、自社のマーケティングに役立つヒントを探しましょう。6プラットフォームの846アカウントを掲載。更新日：2026-12-03。
+DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平均1万件以上のいいねを獲得できるのでしょうか。コンテンツ戦略、ヒット投稿、ユーザーとの交流施策を読み解き、自社のマーケティングに役立つヒントを探しましょう。6プラットフォームの1,195アカウントを掲載。更新日：2026-12-12。
 
 **[ブランドのマーケティングレポートを見る](https://viewbrand.net/ja/reports?utm_source=github&utm_medium=readme)** · [ヒット投稿と企画のヒント](https://viewbrand.net/ja/posts) · [コンテンツ戦略を分析](https://viewbrand.net/ja/reports/x/3181020308/report) · [ブランドマーケティングレポート](https://viewbrand.net/ja/reports)
 
-**業界別のマーケティング事例**：[製造業](../industries/c.md) (338) · [メディアと出版](../industries/j.md) (189) · [テクノロジーとソフトウェア](../industries/k.md) (64) · [宿泊・飲食](../industries/i.md) (60) · [小売と e コマース](../industries/g.md) (38) · [スポーツ＆エンターテイメント](../industries/s.md) (16) · [交通機関](../industries/h.md) (9) · [建設](../industries/f.md) (6) · [不動産](../industries/m.md) (6) · [農業](../industries/a.md) (5) · [教育](../industries/q.md) (5) · [金融と保険](../industries/l.md) (3) · [公的機関](../industries/p.md) (2) · [法人・生活関連サービス](../industries/o.md) (1) · [医療・ヘルスケア](../industries/r.md) (1) · [その他のサービス](../industries/t.md) (1) · [未分類](../industries/unclassified.md) (102)
+**業界別のマーケティング事例**：[製造業](../industries/c.md) (426) · [メディアと出版](../industries/j.md) (308) · [小売と e コマース](../industries/g.md) (91) · [宿泊・飲食](../industries/i.md) (75) · [テクノロジーとソフトウェア](../industries/k.md) (74) · [交通機関](../industries/h.md) (21) · [建設](../industries/f.md) (20) · [スポーツ＆エンターテイメント](../industries/s.md) (18) · [教育](../industries/q.md) (13) · [不動産](../industries/m.md) (7) · [農業](../industries/a.md) (6) · [金融と保険](../industries/l.md) (4) · [専門サービス](../industries/n.md) (2) · [公的機関](../industries/p.md) (2) · [医療・ヘルスケア](../industries/r.md) (2) · [法人・生活関連サービス](../industries/o.md) (1) · [その他のサービス](../industries/t.md) (1) · [未分類](../industries/unclassified.md) (124)
 
 ## 詳しく研究したい30のブランド
 
 | ブランド | 業界 | フォロワー | 投稿あたりの平均いいね数 | 注目するポイント |
 | --- | --- | ---: | ---: | --- |
-| Duolingo | 教育 | 5.4M | 116.1K | 語学学習ブランドは、レッスンのリマインダーをどうポップカルチャーの笑いに変えているのでしょうか？ → [レポートを見る](https://viewbrand.net/ja/reports/instagram/231373492/report) |
+| Duolingo | 教育 | 5.5M | 119.4K | 語学学習ブランドは、レッスンのリマインダーをどうポップカルチャーの笑いに変えているのでしょうか？ → [レポートを見る](https://viewbrand.net/ja/reports/instagram/231373492/report) |
 | Ryanair | 旅行・宿泊 | 2.9M | 36.7K | Ryanairは手荷物料金や狭い座席への不満を、どう定番のネタに変えているのでしょうか？ → [レポートを見る](https://viewbrand.net/ja/reports/tiktok/6749056172269421573/report) |
 | Wendy’s | 食品・飲料 | 3.5M | 3.4K | Wendy’sは商品のお得情報を、ミーム、ゲーム、ライブ配信にどう織り込んでいるのでしょうか？ → [レポートを見る](https://viewbrand.net/ja/reports/x/59553554/report) |
 | Nike | ファッション＆スポーツウェア | 9.5M | 26.9K | Nikeはアスリートの物語の中で、どう自然に商品を伝えているのでしょうか？ → [レポートを見る](https://viewbrand.net/ja/reports/tiktok/208464585232822272/report) |
@@ -56,10 +56,13 @@ DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平�
 
 | アカウント | 業界 | フォロワー | 投稿あたりの平均いいね数 | コンテンツアプローチ | 詳しく見る |
 | --- | --- | ---: | ---: | --- | --- |
+| Elon Musk | 製造業 | 239.2M | 41.1K | Mainly short text, emojis, and repost-style responses, densely promoting his own products and milestones (Grok Bot, FSD, Robotaxi, Starlink, Starship, Neuralink, X Money), interspersed with criticism of USAID, Bill Gates, mainstream media, and the regulatory system, shaping a narrative of technological optimism and anti-establishment sentiment, and amplifying reach through a high follower count. | [レポートを見る](https://viewbrand.net/ja/reports/x/44196397/report) |
 | Real Madrid C.F. | 未分類 | 182.4M | 382.7K | — | [レポートを見る](https://viewbrand.net/ja/reports/instagram/290023231/report) |
+| Khabane lame | メディアと出版 | 163.1M | 1.5M | Maintain mass entertainment appeal through high-frequency, short and punchy dialogue-free comedy; create contrast-based punchlines around everyday scenarios (work, fitness, transportation, home, sports); expand commercial and social influence through brand collaborations (Samsung, Pepsi, Sony Pictures, Binance, Holafly, LEGO, etc.) and cross-industry partnerships in film, television, sports, and public welfare; reinforce series recognition with the fixed hashtags #learnfromkhaby and #comedy. | [レポートを見る](https://viewbrand.net/ja/reports/tiktok/127905465618821121/report) |
 | FC Barcelona | スポーツ＆エンターテイメント | 149.4M | 612.5K | 試合当日のリズムを中心に: 試合前のラインナップと雰囲気の構築、試合中のゴールとスコアの速報アップデート、試合後のハイライトと選手の認識。選手の誕生日、契約更新、ユースアカデミーデビュー、レジェンドへのトリビュート、クラブのアイデンティティを強化するチャリティーコンテンツが散りばめられています。 Spotify、Amiri、Google Gemini とのコラボレーション、ミュージシャンとのクロスオーバー コンテンツを通じて、ブランドと若い視聴者を拡大します。 | [レポートを見る](https://viewbrand.net/ja/reports/instagram/260375673/report) |
 | TikTok | メディアと出版 | 97.3M | 35.6K | 気軽でミーム主導の短いビデオを使用して、音楽、映画、テレビ、スポーツ、食べ物、書籍、アートなどのプラットフォーム上の人気分野を結び付け、クリエイターやコミュニティのストーリーを強調します。 TikTok Awards、LIVE Fest、In The Mix などの独自イベントやブランド パートナーシップを活用して、プラットフォームの機能、安全性、透明性についての説明を散りばめながら集中的に露出します。 | [レポートを見る](https://viewbrand.net/ja/reports/tiktok/107955/report) |
 | NBA | 未分類 | 87.9M | 64.6K | — | [レポートを見る](https://viewbrand.net/ja/reports/instagram/20824486/report) |
+| Zach King | メディアと出版 | 86.7M | 1.1M | Use short 15-second visual illusion/magic clips as the main line, presenting lightly dramatized interpretations around holidays, travel, food, games, and pop culture topics; intersperse behind-the-scenes production and filming reveals to strengthen creative credibility; achieve commercialization through brand custom short films and co-branded collaborations, and use interactive questions, serialized clues, and suspenseful endings to improve completion rates and discussion. | [レポートを見る](https://viewbrand.net/ja/reports/tiktok/68616495085350913/report) |
 | YouTube | メディアと出版 | 68.7M | 3.8K | 短い文、強い感情、質問形式のコピーでインタラクションを促進し、コーチェラ、FIFA ワールド カップ、NFL、メット ガラ、ブランド イベント、クリエイター プログラムのトラフィックを YouTube ライブストリームまたはオンデマンド コンテンツに集中させることに集中します。日々の活動を維持するために、気楽なミーム遊びや日常生活の一部の質問が散りばめられています。 | [レポートを見る](https://viewbrand.net/ja/reports/x/10228272/report) |
 | Manchester United | 小売と e コマース | 66M | 92.7K | 試合当日のリズムに合わせて高頻度で投稿: 試合前のビルドアップ、スターティングラインナップと試合のライブレポート、試合後の反応、選手とコーチのインタビュー。感情的な同一化を強化するために、トレーニング クリップ、歴史的な古典、伝説の記念碑が散りばめられています。財団慈善活動、コミュニティ、多文化ホリデーコンテンツを通じてクラブの社会的責任のイメージを形成する。そして、ジャージ、トレーニングギア、会員割引などの公式ストアのプロモーションを通じて、コンテンツを商業に変換します。 | [レポートを見る](https://viewbrand.net/ja/reports/instagram/491527077/report) |
 | ESPN | メディアと出版 | 62.2M | 51.4K | 複数のスポーツ イベントのハイライトや劇的な瞬間を高頻度の短いビデオで集約し、ハッシュタグやチーム/選手のキーワードを使用して検索と推奨を強化します。ユーモラスで心温まる、ファンとの交流コンテンツを散りばめて拡散を促進し、ESPN アプリと ESPN Unlimited サブスクリプションへのトラフィックを促進します。 | [レポートを見る](https://viewbrand.net/ja/reports/tiktok/6663294979903422470/report) |
@@ -83,9 +86,6 @@ DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平�
 | WWE | メディアと出版 | 35.3M | 102.4K | 短くパンチの効いた試合クリップとサスペンスフルなコピーでエンゲージメントを促進し、番組ライン (Raw/NXT/SmackDown) や主要なイベントの瞬間 (サバイバー シリーズ、ウォーゲーム、ザ ロック 30 周年など) を中心に集中的なバーストで誇大宣伝を構築します。スーパースターのパーソナリティーストーリー、追悼と追悼、ブランドコラボレーションコンテンツを散りばめ、ファンとの感情的なつながりを強化し、トラフィックを Netflix、CW、USA、ESPN などの放送プラットフォームや公式ストアに誘導します。 | [レポートを見る](https://viewbrand.net/ja/reports/instagram/45145019/report) |
 | MrBeast | 製造業 | 35M | 37.7K | コンテンツ戦略は、マルチプラットフォームのトラフィック ドライブ + 強力なインタラクション + ミッション ナラティブです。 ① 非常にサスペンスフルで物議を醸す質問やチャレンジのティーザー (賞金、ボタンのジレンマ、いいね! に応募するとプレゼント) を使用して、返信と再投稿を促進します。 ② 新しい YouTube ビデオ、Beast Games (Prime Video)、Feastables 製品、テーマパーク、ライブストリームなどのクロスプラットフォーム コンテンツを同時に公開します。 ③「良いことをしている」というブランド価値を形成するために、慈善活動のマイルストーン（植樹、きれいな水、食事の提供、学校の建設、動物や病気の子供たちの救出）を継続的に生み出す。 ④ 私生活（結婚式、誕生日、成長の回顧）とクリエイター業界の視点を散りばめ、ファンを近づけ、個人 IP を強化します。 ⑤採用・応募募集・ブランドコラボ募集などの投稿を活用し、コンテンツ制作や業務提携募集を実現します。 | [レポートを見る](https://viewbrand.net/ja/reports/x/2455740283/report) |
 | Rockstar Games | メディアと出版 | 34.8M | 1.1M | 高密度の公式アセットで新しいタイトルのプロモーションを推進します。誇大広告を構築するためのトレーラーやスクリーンショット、予約注文と事前ロードのマイルストーンのリマインダー、発売カウントダウンなど。同時に、音楽アルバム、ファッションコラボレーション、スポーツやアートにおける異業種パートナーシップを通じて文化的範囲を拡大し、ユーザーを公式 Web サイト、Newswire、ストア リンクに誘導します。 | [レポートを見る](https://viewbrand.net/ja/reports/instagram/184595688/report) |
-| Red Bull | 食品・飲料 | 34.7M | 325.4K | — | [レポートを見る](https://viewbrand.net/ja/reports/instagram/476322/report) |
-| Porsche | 自動車 | 33.7M | 184.6K | #PorscheMoment コミュニティへの投稿や写真家のコラボレーションを高頻度コンテンツの柱として、Sonderwunsch/Paint to Sample のパーソナライゼーションとともに 911、Taycan、Cayenne などのモデルを継続的に紹介します。フォーミュラ E やモータースポーツ レースのレポート、Sportscar Together Day などのコミュニティ イベント、ポルシェ トラベル エクスペリエンスの旅行ルート、ラ マルゾッコなどのブランド コラボレーションにより、パフォーマンス、デザイン、コミュニティへの帰属を強化します。 | [レポートを見る](https://viewbrand.net/ja/reports/instagram/462752227/report) |
-| Prada | 製造業 | 33.6M | 89.4K | 連載ビジュアルストーリーテリングと有名人/アンバサダーの支持を中心に、ファッションショーや広告キャンペーンを中心に段階的かつ集中的に投稿します。レッド カーペットやエディトリアル ルックのショーケース、店舗のオープンやプラダ ガレリア/プラダスフィアの文化プロジェクト、リ ナイロン/リ カシミアなどのマテリアル ナラティブ、プラダ リネア ロッサとレッド ブルのエクストリーム スポーツ コラボレーションなどが散りばめられ、トラフィックはすべて統一的に公式 Web サイトと予約リンクに誘導されます。 | [レポートを見る](https://viewbrand.net/ja/reports/instagram/304662892/report) |
 
 ## フォロワー10万人未満の注目アカウント
 
@@ -104,10 +104,20 @@ DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平�
 | アカウント | 業界 | フォロワー | 投稿あたりの平均いいね数 | コンテンツアプローチ | 詳しく見る |
 | --- | --- | ---: | ---: | --- | --- |
 | Shu | テクノロジーとソフトウェア | 66.9K | 525.4 | 技術アップデートと自作ツール (Satori、SWR、COBE、gpu-lexer など) を一人称で公開し、コード スニペット、デモ ビデオ、ブログ リンクで原則を説明します。また、開発者コミュニティでの影響力を築くために、チームの製品の進捗状況やフロントエンドの設計思考について再投稿/コメントします。 | [レポートを見る](https://viewbrand.net/ja/reports/x/517723461/report) |
+| KEIAI | メディアと出版 | 300 | 278.6 | Centering on short-cycle prototyping and rapid public disclosure, the core rhythm is to provide in-development previews, launch announcements, updates, and multilingual notes for own works (such as "Rakugaki Obake" and "B3F Corridor"), iterate features based on player feedback (maps, leaderboards, background replacement), and also experiment with AI-assisted 3D and external platform releases. | [レポートを見る](https://viewbrand.net/ja/reports/x/2107433525595230208/report) |
 | Sasha Rush | テクノロジーとソフトウェア | 87.8K | 262.9 | 研究者の一人称の視点から継続的に投稿します。フロンティア論文とモデル (DeepSeek、Gemini、Composer など) の解釈、インタラクティブなチュートリアルとビジュアライゼーション (注意、テンソル、リーン形式検証) の作成、カンファレンス、採用、学術コミュニティの最新情報の共有、パーソナライズされたユーモアのある解説とカジュアルな個人的なやり取りを散りばめ、技術的な深さと親しみやすさを組み合わせた専門家イメージを構築します。 | [レポートを見る](https://viewbrand.net/ja/reports/x/4558314927/report) |
 | Anthony Fu 🦋 @antfu.me | 未分類 | 62.9K | 253 | — | [レポートを見る](https://viewbrand.net/ja/reports/x/894590724322213888/report) |
 | Liquid Death | 食品・飲料 | 53.1K | 236.4 | 誇張したホラーや自虐的なユーモアを通じて話題を生み出し、新製品の発売、限定版のコラボ商品、有名人やアスリートのパートナーシップ、景品、小売チャネルのプロモーションなどを継続的に投稿します。ミーム、短いビデオ、挑発的なコピーを使用してブランドのペルソナを強化し、購入とエンゲージメントを促進します。 | [レポートを見る](https://viewbrand.net/ja/reports/x/921836597569503233/report) |
-| Yoshua Bengio | テクノロジーとソフトウェア | 57K | 214.5 | 個人的権威の立場から AI リスク警告と安全設計技術ロードマップ (Scientist AI/LawZero) を継続的に発行し、インタビュー、レポート、論文、政策解説を再投稿することで科学コミュニティ、政策立案者、一般大衆を結び付け、国際機関やメディアを活用してガバナンス問題の影響力を拡大します。 | [レポートを見る](https://viewbrand.net/ja/reports/x/1831398480700428289/report) |
+
+### TikTok
+
+| アカウント | 業界 | フォロワー | 投稿あたりの平均いいね数 | コンテンツアプローチ | 詳しく見る |
+| --- | --- | ---: | ---: | --- | --- |
+| figma | テクノロジーとソフトウェア | 65.2K | 1.6K | Use entertainment-driven content such as memes, POV, short skits, and ASMR to carry product feature demos and release information; run a series of teasers, behind-the-scenes clips, and agenda promotion around the Config conference; strengthen design community identity through designer interview series (Airing Dirty Laundry, Day in the Life, Source Material) and collab/community events; intersperse merchandise store and offline pop-up store traffic. | [レポートを見る](https://viewbrand.net/ja/reports/tiktok/6991950147644605445/report) |
+| Engadget | メディアと出版 | 16.5K | 1.1K | Around new product launch moments (Apple, Samsung, Google events and CES), produce quick unboxings, hands-ons and feature demos, paired with review conclusions and buying advice; intersperse gaming industry topics, tech history and podcast clips, use question-style copy to drive comment interaction, and funnel traffic to full reviews and buying guides on Engadget.com. | [レポートを見る](https://viewbrand.net/ja/reports/tiktok/6936212588376409093/report) |
+| Replit | テクノロジーとソフトウェア | 73.7K | 690.9 | A mix of short videos and image carousels: product feature launches and updates (Agent, Design, Free Mode, Canvas, security scanning), user and creator stories (mother developers, founders, students), events and offline scenes (Vibecon, Web Summit, Red Bull Basement, BET Fan Fest), founder perspectives and interview clips, with question-style copy to drive engagement and conversions to replit.com. | [レポートを見る](https://viewbrand.net/ja/reports/tiktok/6916373516045812742/report) |
+| TechCrunch | メディアと出版 | 61.6K | 384.4 | Centering on on-site event footage (CES, GTC, Google I/O, WWDC, Disrupt) and hands-on product demos, combined with edited podcast clips (Equity, Build Mode) to deliver venture capital and startup methodology, using quick, bite-sized tech news briefs to maintain high-frequency updates and drive traffic to the website and podcast subscriptions. | [レポートを見る](https://viewbrand.net/ja/reports/tiktok/7114731194958840878/report) |
+| FLY BY JING | 製造業 | 28.6K | 137.3 | Use lighthearted, humorous short videos and image-text recipes to show the many ways to enjoy chili crisp and instant noodles, combine new retail listings and roadshows at Costco, Target, Walmart, and other retail channels, pop-up stores, collaborations, and holiday gift boxes for sales conversion, while interspersing Sichuan food culture and Asian American community narratives to strengthen brand identity. | [レポートを見る](https://viewbrand.net/ja/reports/tiktok/6831616217494062085/report) |
 
 ## 元の投稿から読み解く事例
 
@@ -116,7 +126,7 @@ DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平�
 <details>
 <summary>プラットフォーム別に閲覧する</summary>
 
-[Facebook (6)](../industries/platforms/facebook.md) · [Instagram (551)](../industries/platforms/instagram.md) · [TikTok (40)](../industries/platforms/tiktok.md) · [X (193)](../industries/platforms/x.md) · [小紅書（RED） (10)](../industries/platforms/xiaohongshu.md) · [YouTube (46)](../industries/platforms/youtube.md)
+[Facebook (53)](../industries/platforms/facebook.md) · [Instagram (646)](../industries/platforms/instagram.md) · [TikTok (113)](../industries/platforms/tiktok.md) · [X (218)](../industries/platforms/x.md) · [小紅書（RED） (11)](../industries/platforms/xiaohongshu.md) · [YouTube (154)](../industries/platforms/youtube.md)
 
 </details>
 

@@ -2,7 +2,7 @@
 
 [Back to industries](../../README.md)
 
-102 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
+124 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
@@ -16,8 +16,10 @@
 | NYX Professional Makeup | Not yet classified | 14.1M | 6.9K | — | [View report](https://viewbrand.net/en/reports/instagram/9460276/report) |
 | e.l.f. Cosmetics | Not yet classified | 7.6M | 14.9K | — | [View report](https://viewbrand.net/en/reports/instagram/207748343/report) |
 | Airbnb | Travel &amp; hospitality | 7.5M | 17.6K | — | [View report](https://viewbrand.net/en/reports/instagram/639837/report) |
+| CelsiusOfficial | Not yet classified | 7M | 15.7K | — | [View report](https://viewbrand.net/en/reports/tiktok/6818548991569118214/report) |
 | Patagonia | Fashion &amp; sportswear | 5.5M | 10.8K | — | [View report](https://viewbrand.net/en/reports/instagram/143939018/report) |
-| Duolingo | Education | 5.4M | 116.1K | — | [View report](https://viewbrand.net/en/reports/instagram/231373492/report) |
+| Razer | Not yet classified | 4.5M | 6K | — | [View report](https://viewbrand.net/en/reports/tiktok/6728737019381892101/report) |
+| The Weather Channel | Not yet classified | 3.8M | 135.5K | — | [View report](https://viewbrand.net/en/reports/tiktok/6683042468457677830/report) |
 | Barbie | Not yet classified | 3.6M | 32K | — | [View report](https://viewbrand.net/en/reports/instagram/24903158/report) |
 | Oakley | Not yet classified | 3.3M | 21.8K | — | [View report](https://viewbrand.net/en/reports/instagram/20161462/report) |
 | Crocs | Not yet classified | 3.3M | 28.3K | — | [View report](https://viewbrand.net/en/reports/tiktok/6708781875098338309/report) |
@@ -33,6 +35,7 @@
 | lululemon | Not yet classified | 1.5M | 3.7K | — | [View report](https://viewbrand.net/en/reports/tiktok/6811569253520950278/report) |
 | KITKAT | Not yet classified | 1.2M | 11K | — | [View report](https://viewbrand.net/en/reports/instagram/1284554863/report) |
 | M&amp;M’S | Not yet classified | 1.2M | 4.5K | — | [View report](https://viewbrand.net/en/reports/instagram/252575680/report) |
+| alo | Not yet classified | 1.1M | 7.4K | — | [View report](https://viewbrand.net/en/reports/tiktok/6703627301436916742/report) |
 | Black Diamond Equipment | Not yet classified | 1.1M | 4.7K | — | [View report](https://viewbrand.net/en/reports/instagram/42800652/report) |
 | Figma | Not yet classified | 987.6K | 6.3K | — | [View report](https://viewbrand.net/en/reports/instagram/2142602907/report) |
 | GamersNexus | Not yet classified | 947.9K | 1.8K | — | [View report](https://viewbrand.net/en/reports/x/81290806/report) |
@@ -59,6 +62,7 @@
 | Intuit Mailchimp | Not yet classified | 301K | 505 | — | [View report](https://viewbrand.net/en/reports/instagram/2018275/report) |
 | HARIBO Deutschland | Not yet classified | 268.6K | 2.1K | — | [View report](https://viewbrand.net/en/reports/instagram/1430896528/report) |
 | BleepingComputer | Not yet classified | 266K | 66.1 | — | [View report](https://viewbrand.net/en/reports/x/50026664/report) |
+| Caraway Home | Not yet classified | 264.4K | 2.4K | — | [View report](https://viewbrand.net/en/reports/tiktok/6826020867265299462/report) |
 | Sabine Hossenfelder | Not yet classified | 243.2K | 1.1K | — | [View report](https://viewbrand.net/en/reports/x/10666172/report) |
 | monday.com | Not yet classified | 233.9K | 273.2 | — | [View report](https://viewbrand.net/en/reports/instagram/635891533/report) |
 | SecurityWeek | Not yet classified | 230.4K | 5.7 | — | [View report](https://viewbrand.net/en/reports/x/41258937/report) |
@@ -103,10 +107,28 @@
 | Tally | Not yet classified | 1.2K | 8.7 | — | [View report](https://viewbrand.net/en/reports/instagram/66346364688/report) |
 | Official ANKER 🤟🏼 | Not yet classified | 92 | 3 | — | [View report](https://viewbrand.net/en/reports/instagram/27531472031/report) |
 | legotechnic | Not yet classified | 19 | 1 | — | [View report](https://viewbrand.net/en/reports/instagram/402924788/report) |
+| عبدالحميد مشعل | Not yet classified | — | — | Maintain daily updates with brief religious remembrances and prayers, interspersed with long mourning texts expressing longing for a brother, using religious discourse and family emotion to resonate with and engage followers. | [View report](https://viewbrand.net/en/reports/facebook/100001145231146/report) |
+| السيد شكشك | Not yet classified | — | — | Primarily short religious supplications and mourning expressions, voicing emotions around the pandemic and the loss of loved ones; occasionally reposts or posts local community service and public affairs information, overall a personal, non-commercial daily expression. | [View report](https://viewbrand.net/en/reports/facebook/100001275185257/report) |
+| Tatiana Trohymchuk | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/100002588851386/report) |
+| Janaalaa Janaalaa | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/100010379434409/report) |
+| Captain Burger restaurant | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/100057540364919/report) |
+| دكتــــور إم للبصريات Dr M Optics | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/100063914739033/report) |
+| Milano Steak House | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/61565746906086/report) |
+| Abo ALEZZ Optical | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/61590378369294/report) |
+| Lureya Beauty | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/61592307135526/report) |
 | nike | Not yet classified | — | 261.9K | — | [View report](https://viewbrand.net/en/reports/instagram/13460080/report) |
+| 怡仔 | Not yet classified | — | 0 | The available information is insufficient to summarize a posting strategy; the posts are all extremely short numeric text with no theme and no interaction, so a stable content direction cannot currently be identified. | [View report](https://viewbrand.net/en/reports/x/1722686619533099008/report) |
+| Saregama Music | Not yet classified | — | 1.6K | — | [View report](https://viewbrand.net/en/reports/youtube/UC_A7K2dXFsTMAciGmnNxy-Q/report) |
+| SmarterEveryDay | Not yet classified | — | 115.3K | — | [View report](https://viewbrand.net/en/reports/youtube/UC6107grRI4m0o2-emgoDnAA/report) |
 | Baby Shark - Pinkfong Kids’ Songs &amp; Stories | Not yet classified | — | 9.7K | — | [View report](https://viewbrand.net/en/reports/youtube/UCcdwLMPsaU2ezNSJU1nFoBQ/report) |
+| The Engineering Mindset | Not yet classified | — | 24.7K | — | [View report](https://viewbrand.net/en/reports/youtube/UCk0fGHsCEzGig-rSzkfCjMw/report) |
 | Greatandhra Talks | Not yet classified | — | 152.9 | — | [View report](https://viewbrand.net/en/reports/youtube/UCMe_6Z_Efwt6a3h2ZJTz06g/report) |
+| Real Engineering | Not yet classified | — | 74.7K | — | [View report](https://viewbrand.net/en/reports/youtube/UCR1IuLEqb6UEA_zQ81kwXfg/report) |
+| Stand-up Maths | Not yet classified | — | 24.2K | — | [View report](https://viewbrand.net/en/reports/youtube/UCSju5G2aFaWMqn-_0YBtq5A/report) |
 | Aaj Tak | Not yet classified | — | 44.3 | — | [View report](https://viewbrand.net/en/reports/youtube/UCt4t-jeY85JegMlZ-E5UWtA/report) |
+| DIY Perks | Not yet classified | — | 109.7K | — | [View report](https://viewbrand.net/en/reports/youtube/UCUQo7nzH1sXVpzL92VesANw/report) |
+| The Coding Train | Not yet classified | — | 2.6K | — | [View report](https://viewbrand.net/en/reports/youtube/UCvjgXvBlbQiydffZU7m1_aw/report) |
 | Peak Discipline | Not yet classified | — | 16 | — | [View report](https://viewbrand.net/en/reports/youtube/UCx2aUlmuc-WbiHLEKluXw9A/report) |
+| Technology Connections | Not yet classified | — | 73.9K | — | [View report](https://viewbrand.net/en/reports/youtube/UCy0tKL1T7wFoYcxCe0xjN6Q/report) |
 
 Average likes use saved posts with known like counts. Collection periods and post counts differ by account. Audience-size ordering is a browsing aid; compare performance within each platform. Strategy summaries come from saved analyses; missing summaries appear as —.
