@@ -2,11 +2,11 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · **Русский** · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md)
 
-Как Duolingo, Ryanair и другие бренды получают в среднем более 10 000 лайков на пост? Изучите их контент-стратегии, популярные публикации и приёмы вовлечения, чтобы найти идеи для своего маркетинга. 1,195 аккаунтов на 6 платформах, обновлено 2026-12-12.
+Как Duolingo, Ryanair и другие бренды получают в среднем более 10 000 лайков на пост? Изучите их контент-стратегии, популярные публикации и приёмы вовлечения, чтобы найти идеи для своего маркетинга. 1,196 аккаунтов на 6 платформах, обновлено 2026-12-12.
 
 **[Смотреть маркетинговые отчёты брендов](https://viewbrand.net/ru/reports?utm_source=github&utm_medium=readme)** · [Популярные публикации и идеи для контента](https://viewbrand.net/ru/posts) · [Разбор контент-стратегии](https://viewbrand.net/ru/reports/x/3181020308/report) · [Отчеты по бренд-маркетингу](https://viewbrand.net/ru/reports)
 
-**Примеры маркетинга по отраслям**：[Производство](../industries/c.md) (426) · [СМИ и издательское дело](../industries/j.md) (308) · [Розничная торговля и электронная коммерция](../industries/g.md) (91) · [Гостеприимство и питание](../industries/i.md) (75) · [Технологии и программное обеспечение](../industries/k.md) (74) · [Транспорт](../industries/h.md) (21) · [Строительство](../industries/f.md) (20) · [Спорт и развлечения](../industries/s.md) (18) · [Образование](../industries/q.md) (13) · [Недвижимость](../industries/m.md) (7) · [Сельское хозяйство](../industries/a.md) (6) · [Финансы и страхование](../industries/l.md) (4) · [Профессиональные услуги](../industries/n.md) (2) · [Государственные учреждения](../industries/p.md) (2) · [Здоровье и уход](../industries/r.md) (2) · [Бизнес и потребительские услуги](../industries/o.md) (1) · [Другие услуги](../industries/t.md) (1) · [Еще не классифицировано](../industries/unclassified.md) (124)
+**Примеры маркетинга по отраслям**：[Производство](../industries/c.md) (426) · [СМИ и издательское дело](../industries/j.md) (308) · [Розничная торговля и электронная коммерция](../industries/g.md) (92) · [Гостеприимство и питание](../industries/i.md) (75) · [Технологии и программное обеспечение](../industries/k.md) (74) · [Транспорт](../industries/h.md) (21) · [Строительство](../industries/f.md) (20) · [Спорт и развлечения](../industries/s.md) (18) · [Образование](../industries/q.md) (13) · [Недвижимость](../industries/m.md) (7) · [Сельское хозяйство](../industries/a.md) (6) · [Финансы и страхование](../industries/l.md) (4) · [Профессиональные услуги](../industries/n.md) (2) · [Государственные учреждения](../industries/p.md) (2) · [Здоровье и уход](../industries/r.md) (2) · [Бизнес и потребительские услуги](../industries/o.md) (1) · [Другие услуги](../industries/t.md) (1) · [Еще не классифицировано](../industries/unclassified.md) (124)
 
 ## 30 брендов, которые стоит изучить
 
@@ -126,7 +126,7 @@
 <details>
 <summary>Просмотр по платформе</summary>
 
-[Facebook (53)](../industries/platforms/facebook.md) · [Instagram (646)](../industries/platforms/instagram.md) · [TikTok (113)](../industries/platforms/tiktok.md) · [X (218)](../industries/platforms/x.md) · [Xiaohongshu (11)](../industries/platforms/xiaohongshu.md) · [YouTube (154)](../industries/platforms/youtube.md)
+[Facebook (54)](../industries/platforms/facebook.md) · [Instagram (646)](../industries/platforms/instagram.md) · [TikTok (113)](../industries/platforms/tiktok.md) · [X (218)](../industries/platforms/x.md) · [Xiaohongshu (11)](../industries/platforms/xiaohongshu.md) · [YouTube (154)](../industries/platforms/youtube.md)
 
 </details>
 

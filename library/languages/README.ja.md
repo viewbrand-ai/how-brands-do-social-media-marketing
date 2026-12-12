@@ -2,11 +2,11 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語** · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md)
 
-DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平均1万件以上のいいねを獲得できるのでしょうか。コンテンツ戦略、ヒット投稿、ユーザーとの交流施策を読み解き、自社のマーケティングに役立つヒントを探しましょう。6プラットフォームの1,195アカウントを掲載。更新日：2026-12-12。
+DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平均1万件以上のいいねを獲得できるのでしょうか。コンテンツ戦略、ヒット投稿、ユーザーとの交流施策を読み解き、自社のマーケティングに役立つヒントを探しましょう。6プラットフォームの1,196アカウントを掲載。更新日：2026-12-12。
 
 **[ブランドのマーケティングレポートを見る](https://viewbrand.net/ja/reports?utm_source=github&utm_medium=readme)** · [ヒット投稿と企画のヒント](https://viewbrand.net/ja/posts) · [コンテンツ戦略を分析](https://viewbrand.net/ja/reports/x/3181020308/report) · [ブランドマーケティングレポート](https://viewbrand.net/ja/reports)
 
-**業界別のマーケティング事例**：[製造業](../industries/c.md) (426) · [メディアと出版](../industries/j.md) (308) · [小売と e コマース](../industries/g.md) (91) · [宿泊・飲食](../industries/i.md) (75) · [テクノロジーとソフトウェア](../industries/k.md) (74) · [交通機関](../industries/h.md) (21) · [建設](../industries/f.md) (20) · [スポーツ＆エンターテイメント](../industries/s.md) (18) · [教育](../industries/q.md) (13) · [不動産](../industries/m.md) (7) · [農業](../industries/a.md) (6) · [金融と保険](../industries/l.md) (4) · [専門サービス](../industries/n.md) (2) · [公的機関](../industries/p.md) (2) · [医療・ヘルスケア](../industries/r.md) (2) · [法人・生活関連サービス](../industries/o.md) (1) · [その他のサービス](../industries/t.md) (1) · [未分類](../industries/unclassified.md) (124)
+**業界別のマーケティング事例**：[製造業](../industries/c.md) (426) · [メディアと出版](../industries/j.md) (308) · [小売と e コマース](../industries/g.md) (92) · [宿泊・飲食](../industries/i.md) (75) · [テクノロジーとソフトウェア](../industries/k.md) (74) · [交通機関](../industries/h.md) (21) · [建設](../industries/f.md) (20) · [スポーツ＆エンターテイメント](../industries/s.md) (18) · [教育](../industries/q.md) (13) · [不動産](../industries/m.md) (7) · [農業](../industries/a.md) (6) · [金融と保険](../industries/l.md) (4) · [専門サービス](../industries/n.md) (2) · [公的機関](../industries/p.md) (2) · [医療・ヘルスケア](../industries/r.md) (2) · [法人・生活関連サービス](../industries/o.md) (1) · [その他のサービス](../industries/t.md) (1) · [未分類](../industries/unclassified.md) (124)
 
 ## 詳しく研究したい30のブランド
 
@@ -126,7 +126,7 @@ DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平�
 <details>
 <summary>プラットフォーム別に閲覧する</summary>
 
-[Facebook (53)](../industries/platforms/facebook.md) · [Instagram (646)](../industries/platforms/instagram.md) · [TikTok (113)](../industries/platforms/tiktok.md) · [X (218)](../industries/platforms/x.md) · [小紅書（RED） (11)](../industries/platforms/xiaohongshu.md) · [YouTube (154)](../industries/platforms/youtube.md)
+[Facebook (54)](../industries/platforms/facebook.md) · [Instagram (646)](../industries/platforms/instagram.md) · [TikTok (113)](../industries/platforms/tiktok.md) · [X (218)](../industries/platforms/x.md) · [小紅書（RED） (11)](../industries/platforms/xiaohongshu.md) · [YouTube (154)](../industries/platforms/youtube.md)
 
 </details>
 

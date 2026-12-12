@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md) · [Español](library/languages/README.es.md) · [Português (Brasil)](library/languages/README.pt-BR.md) · [Français](library/languages/README.fr.md) · [Deutsch](library/languages/README.de.md) · [日本語](library/languages/README.ja.md) · [Русский](library/languages/README.ru.md) · [हिन्दी](library/languages/README.hi.md) · [Bahasa Indonesia](library/languages/README.id.md)
 
-How do brands like Duolingo and Ryanair average over 10,000 likes per post? Explore their content strategies, breakout posts, and engagement tactics to find ideas for your own marketing. 1,195 social accounts across 6 platforms, updated 2026-12-12.
+How do brands like Duolingo and Ryanair average over 10,000 likes per post? Explore their content strategies, breakout posts, and engagement tactics to find ideas for your own marketing. 1,196 social accounts across 6 platforms, updated 2026-12-12.
 
 **[Explore brand marketing reports](https://viewbrand.net/en/reports?utm_source=github&utm_medium=readme)** · [Breakout posts & content ideas](https://viewbrand.net/en/posts) · [Content strategy breakdown](https://viewbrand.net/en/reports/x/3181020308/report) · [Brand marketing reports](https://viewbrand.net/en/reports)
 
-**Explore marketing examples by industry**：[Manufacturing](library/industries/c.md) (426) · [Media &amp; publishing](library/industries/j.md) (308) · [Retail &amp; ecommerce](library/industries/g.md) (91) · [Hospitality &amp; dining](library/industries/i.md) (75) · [Technology &amp; software](library/industries/k.md) (74) · [Transportation](library/industries/h.md) (21) · [Construction](library/industries/f.md) (20) · [Sports &amp; entertainment](library/industries/s.md) (18) · [Education](library/industries/q.md) (13) · [Real estate](library/industries/m.md) (7) · [Agriculture](library/industries/a.md) (6) · [Finance &amp; insurance](library/industries/l.md) (4) · [Professional services](library/industries/n.md) (2) · [Public institutions](library/industries/p.md) (2) · [Health &amp; care](library/industries/r.md) (2) · [Business &amp; consumer services](library/industries/o.md) (1) · [Other services](library/industries/t.md) (1) · [Not yet classified](library/industries/unclassified.md) (124)
+**Explore marketing examples by industry**：[Manufacturing](library/industries/c.md) (426) · [Media &amp; publishing](library/industries/j.md) (308) · [Retail &amp; ecommerce](library/industries/g.md) (92) · [Hospitality &amp; dining](library/industries/i.md) (75) · [Technology &amp; software](library/industries/k.md) (74) · [Transportation](library/industries/h.md) (21) · [Construction](library/industries/f.md) (20) · [Sports &amp; entertainment](library/industries/s.md) (18) · [Education](library/industries/q.md) (13) · [Real estate](library/industries/m.md) (7) · [Agriculture](library/industries/a.md) (6) · [Finance &amp; insurance](library/industries/l.md) (4) · [Professional services](library/industries/n.md) (2) · [Public institutions](library/industries/p.md) (2) · [Health &amp; care](library/industries/r.md) (2) · [Business &amp; consumer services](library/industries/o.md) (1) · [Other services](library/industries/t.md) (1) · [Not yet classified](library/industries/unclassified.md) (124)
 
 ## 30 brands worth a closer look
 
@@ -126,7 +126,7 @@ How do brands like Duolingo and Ryanair average over 10,000 likes per post? Expl
 <details>
 <summary>Browse by platform</summary>
 
-[Facebook (53)](library/industries/platforms/facebook.md) · [Instagram (646)](library/industries/platforms/instagram.md) · [TikTok (113)](library/industries/platforms/tiktok.md) · [X (218)](library/industries/platforms/x.md) · [小红书 (11)](library/industries/platforms/xiaohongshu.md) · [YouTube (154)](library/industries/platforms/youtube.md)
+[Facebook (54)](library/industries/platforms/facebook.md) · [Instagram (646)](library/industries/platforms/instagram.md) · [TikTok (113)](library/industries/platforms/tiktok.md) · [X (218)](library/industries/platforms/x.md) · [小红书 (11)](library/industries/platforms/xiaohongshu.md) · [YouTube (154)](library/industries/platforms/youtube.md)
 
 </details>
 

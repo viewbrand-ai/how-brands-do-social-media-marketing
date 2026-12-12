@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observedAt": "2026-12-12T20:10:11.716555+08:00",
+  "observedAt": "2026-12-12T20:14:52.664357+08:00",
   "source": "https://viewbrand.net/v2/public/accounts",
   "accounts": [
     {
@@ -18530,6 +18530,23 @@
       "industries": [
         "isic5:C",
         "isic5:J"
+      ]
+    },
+    {
+      "key": "facebook-100066951123400",
+      "platform": "facebook",
+      "platformAccountId": "100066951123400",
+      "name": "الدرينى للنظارات",
+      "username": "eldriny2",
+      "followers": null,
+      "postCount": 51,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Build professional trust through practical buying guides and eye-care knowledge, combine frame styles and color displays for fashion matching, and weave in store address, WhatsApp inquiries, and holiday greetings to drive in-store try-ons and repeat purchases.",
+        "zh-CN": "以实用选购指南与用眼护理知识建立专业信任，结合镜框款式与颜色展示时尚搭配，穿插门店地址、WhatsApp咨询与节日问候引导到店试戴和复购。"
+      },
+      "industries": [
+        "isic5:G"
       ]
     },
     {

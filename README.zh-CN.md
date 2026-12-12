@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文** · [Español](library/languages/README.es.md) · [Português (Brasil)](library/languages/README.pt-BR.md) · [Français](library/languages/README.fr.md) · [Deutsch](library/languages/README.de.md) · [日本語](library/languages/README.ja.md) · [Русский](library/languages/README.ru.md) · [हिन्दी](library/languages/README.hi.md) · [Bahasa Indonesia](library/languages/README.id.md)
 
-Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 1,195 个社媒账号，覆盖 6 个平台，更新于 2026-12-12。
+Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 1,196 个社媒账号，覆盖 6 个平台，更新于 2026-12-12。
 
 **[查看品牌营销报告](https://viewbrand.net/reports?utm_source=github&utm_medium=readme)** · [爆款帖子与选题](https://viewbrand.net/posts) · [内容策略拆解](https://viewbrand.net/reports/x/3181020308/report) · [品牌营销报告](https://viewbrand.net/reports)
 
-**按行业看营销案例**：[制造业](library/industries/c.zh-CN.md) (426) · [媒体与内容](library/industries/j.zh-CN.md) (308) · [零售与电商](library/industries/g.zh-CN.md) (91) · [住宿与餐饮](library/industries/i.zh-CN.md) (75) · [科技与软件](library/industries/k.zh-CN.md) (74) · [交通运输](library/industries/h.zh-CN.md) (21) · [建筑](library/industries/f.zh-CN.md) (20) · [体育与娱乐](library/industries/s.zh-CN.md) (18) · [教育](library/industries/q.zh-CN.md) (13) · [房地产](library/industries/m.zh-CN.md) (7) · [农林渔业](library/industries/a.zh-CN.md) (6) · [金融与保险](library/industries/l.zh-CN.md) (4) · [专业服务](library/industries/n.zh-CN.md) (2) · [公共机构](library/industries/p.zh-CN.md) (2) · [医疗健康](library/industries/r.zh-CN.md) (2) · [企业与生活服务](library/industries/o.zh-CN.md) (1) · [其他服务](library/industries/t.zh-CN.md) (1) · [待归类](library/industries/unclassified.zh-CN.md) (124)
+**按行业看营销案例**：[制造业](library/industries/c.zh-CN.md) (426) · [媒体与内容](library/industries/j.zh-CN.md) (308) · [零售与电商](library/industries/g.zh-CN.md) (92) · [住宿与餐饮](library/industries/i.zh-CN.md) (75) · [科技与软件](library/industries/k.zh-CN.md) (74) · [交通运输](library/industries/h.zh-CN.md) (21) · [建筑](library/industries/f.zh-CN.md) (20) · [体育与娱乐](library/industries/s.zh-CN.md) (18) · [教育](library/industries/q.zh-CN.md) (13) · [房地产](library/industries/m.zh-CN.md) (7) · [农林渔业](library/industries/a.zh-CN.md) (6) · [金融与保险](library/industries/l.zh-CN.md) (4) · [专业服务](library/industries/n.zh-CN.md) (2) · [公共机构](library/industries/p.zh-CN.md) (2) · [医疗健康](library/industries/r.zh-CN.md) (2) · [企业与生活服务](library/industries/o.zh-CN.md) (1) · [其他服务](library/industries/t.zh-CN.md) (1) · [待归类](library/industries/unclassified.zh-CN.md) (124)
 
 ## 30 个值得拆解的品牌
 
@@ -126,7 +126,7 @@ Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的�
 <details>
 <summary>按平台浏览</summary>
 
-[Facebook (53)](library/industries/platforms/facebook.zh-CN.md) · [Instagram (646)](library/industries/platforms/instagram.zh-CN.md) · [TikTok (113)](library/industries/platforms/tiktok.zh-CN.md) · [X (218)](library/industries/platforms/x.zh-CN.md) · [小红书 (11)](library/industries/platforms/xiaohongshu.zh-CN.md) · [YouTube (154)](library/industries/platforms/youtube.zh-CN.md)
+[Facebook (54)](library/industries/platforms/facebook.zh-CN.md) · [Instagram (646)](library/industries/platforms/instagram.zh-CN.md) · [TikTok (113)](library/industries/platforms/tiktok.zh-CN.md) · [X (218)](library/industries/platforms/x.zh-CN.md) · [小红书 (11)](library/industries/platforms/xiaohongshu.zh-CN.md) · [YouTube (154)](library/industries/platforms/youtube.zh-CN.md)
 
 </details>
 

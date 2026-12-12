@@ -2,11 +2,11 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · **Bahasa Indonesia**
 
-Bagaimana merek seperti Duolingo dan Ryanair meraih rata-rata lebih dari 10 ribu suka per postingan? Pelajari strategi konten, postingan populer, dan cara mereka melibatkan audiens untuk menemukan ide pemasaran Anda. 1,195 akun di 6 platform, diperbarui 2026-12-12.
+Bagaimana merek seperti Duolingo dan Ryanair meraih rata-rata lebih dari 10 ribu suka per postingan? Pelajari strategi konten, postingan populer, dan cara mereka melibatkan audiens untuk menemukan ide pemasaran Anda. 1,196 akun di 6 platform, diperbarui 2026-12-12.
 
 **[Lihat laporan pemasaran merek](https://viewbrand.net/id/reports?utm_source=github&utm_medium=readme)** · [Postingan populer & ide konten](https://viewbrand.net/id/posts) · [Analisis strategi konten](https://viewbrand.net/id/reports/x/3181020308/report) · [Laporan pemasaran merek](https://viewbrand.net/id/reports)
 
-**Contoh pemasaran menurut industri**：[Manufaktur](../industries/c.md) (426) · [Media & penerbitan](../industries/j.md) (308) · [Ritel & e-niaga](../industries/g.md) (91) · [Perhotelan & makan](../industries/i.md) (75) · [Teknologi & perangkat lunak](../industries/k.md) (74) · [Transportasi](../industries/h.md) (21) · [Konstruksi](../industries/f.md) (20) · [Olahraga & hiburan](../industries/s.md) (18) · [Pendidikan](../industries/q.md) (13) · [Real estat](../industries/m.md) (7) · [Pertanian](../industries/a.md) (6) · [Keuangan & asuransi](../industries/l.md) (4) · [Jasa profesional](../industries/n.md) (2) · [Institusi publik](../industries/p.md) (2) · [Kesehatan & perawatan](../industries/r.md) (2) · [Layanan bisnis & konsumen](../industries/o.md) (1) · [Layanan lainnya](../industries/t.md) (1) · [Belum diklasifikasikan](../industries/unclassified.md) (124)
+**Contoh pemasaran menurut industri**：[Manufaktur](../industries/c.md) (426) · [Media & penerbitan](../industries/j.md) (308) · [Ritel & e-niaga](../industries/g.md) (92) · [Perhotelan & makan](../industries/i.md) (75) · [Teknologi & perangkat lunak](../industries/k.md) (74) · [Transportasi](../industries/h.md) (21) · [Konstruksi](../industries/f.md) (20) · [Olahraga & hiburan](../industries/s.md) (18) · [Pendidikan](../industries/q.md) (13) · [Real estat](../industries/m.md) (7) · [Pertanian](../industries/a.md) (6) · [Keuangan & asuransi](../industries/l.md) (4) · [Jasa profesional](../industries/n.md) (2) · [Institusi publik](../industries/p.md) (2) · [Kesehatan & perawatan](../industries/r.md) (2) · [Layanan bisnis & konsumen](../industries/o.md) (1) · [Layanan lainnya](../industries/t.md) (1) · [Belum diklasifikasikan](../industries/unclassified.md) (124)
 
 ## 30 merek yang layak dipelajari
 
@@ -126,7 +126,7 @@ Bagaimana merek seperti Duolingo dan Ryanair meraih rata-rata lebih dari 10 ribu
 <details>
 <summary>Jelajahi berdasarkan platform</summary>
 
-[Facebook (53)](../industries/platforms/facebook.md) · [Instagram (646)](../industries/platforms/instagram.md) · [TikTok (113)](../industries/platforms/tiktok.md) · [X (218)](../industries/platforms/x.md) · [Xiaohongshu (11)](../industries/platforms/xiaohongshu.md) · [YouTube (154)](../industries/platforms/youtube.md)
+[Facebook (54)](../industries/platforms/facebook.md) · [Instagram (646)](../industries/platforms/instagram.md) · [TikTok (113)](../industries/platforms/tiktok.md) · [X (218)](../industries/platforms/x.md) · [Xiaohongshu (11)](../industries/platforms/xiaohongshu.md) · [YouTube (154)](../industries/platforms/youtube.md)
 
 </details>
 

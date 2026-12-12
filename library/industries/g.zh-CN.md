@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-91 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+92 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -74,6 +74,7 @@
 | المركز المتكامل لصيانة المحمول والكمبيوتر | 零售与电商 | — | — | 以Facebook发布促销报价、保修承诺与安装服务信息，突出低价、快速开通和赠品路由器，引导电话咨询下单。 | [查看报告](https://viewbrand.net/reports/facebook/100064220160683/report) |
 | Joly Optics | 零售与电商 | — | — | 以门店与新品导购为核心，结合设计师品牌（Ray-Ban、Prada、Police、FILA 等）造型内容、TOKAI 镜片科普（防蓝光、光致变色、近视管理）、季节性促销（买一赠一、黑五、返校季）与线下快闪活动，引导用户到店或线上购买。 | [查看报告](https://viewbrand.net/reports/facebook/100064392981377/report) |
 | Hamed Abdallah Optical | 零售与电商 | — | — | 以阿拉伯语短视频和图文持续输出产品种草与门店导购内容，围绕镜框风格、儿童配镜、功能性镜片（Blue Cut、PhotoGrey、高折射率、多焦点）做科普与互动问答，配合最高70%折扣促销和门店地址电话引导到店。 | [查看报告](https://viewbrand.net/reports/facebook/100064693086857/report) |
+| الدرينى للنظارات | 零售与电商 | — | — | 以实用选购指南与用眼护理知识建立专业信任，结合镜框款式与颜色展示时尚搭配，穿插门店地址、WhatsApp咨询与节日问候引导到店试戴和复购。 | [查看报告](https://viewbrand.net/reports/facebook/100066951123400/report) |
 | Sayed Badra | 零售与电商 | — | — | 通过逐条展示Lacoste、Ray-Ban、TomFord、Montblanc、Bvlgari、Burberry、Cartier、Police等品牌的正品与高仿眼镜，配合首单折扣（正品20%、高仿30%，后期正品40%限时）和电话、门店地址等联系方式，持续发布短视频与图文促销内容以促成线上咨询和到店转化。 | [查看报告](https://viewbrand.net/reports/facebook/100075880195627/report) |
 | Optical Club | 零售与电商 | — | — | 以高频单品图/轮播帖展示镜架外观与品牌（Versace、Lacoste、Prada、Disney 等），文案强调优雅、细节与品质，并固定附上门店地址、电话与地图链接，引导到店与私信咨询；同时用儿童镜架内容覆盖家庭客群。 | [查看报告](https://viewbrand.net/reports/facebook/100076348081100/report) |
 | SZ TECH | 零售与电商 | — | — | 以短视频和图文持续发布具体机型与价格促销，突出“最便宜”“限时”“仅少量”等稀缺卖点，配合电话直接下单、以旧换新和售后维修故事强化信任与复购。 | [查看报告](https://viewbrand.net/reports/facebook/100083864373019/report) |
