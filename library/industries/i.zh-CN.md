@@ -2,26 +2,34 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-75 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+87 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
+| Gordon Ramsay | 住宿与餐饮 | 4080.0万 | 21.9万 | 以短视频和图文展示菜谱与烹饪技巧，配合《Next Level Kitchen》《Secret Service》《Hell's Kitchen》《Kitchen Nightmares》等节目做播出宣传；穿插名人合作、品牌广告与节日问候，用幽默夸张的个人风格维持高互动。 | [查看报告](https://viewbrand.net/reports/tiktok/6747935906352907269/report) |
 | Gordon Ramsay | 住宿与餐饮 | 1957.4万 | 6.7万 | 以高辨识度的招牌菜（Beef Wellington、Sticky Toffee Pudding、Idiot Sandwich）和门店探店式短视频持续种草餐饮品牌；穿插电视节目播出提醒与预告维持娱乐曝光；用家庭、生日、慈善、体育赛事等个人化内容强化亲和人设并带动互动；通过 @ 品牌账号、合作标签与抽奖/促销引导预订与转化。 | [查看报告](https://viewbrand.net/reports/instagram/192815961/report) |
 | Dylan Lemay | 住宿与餐饮 | 1050.0万 | 8,875 | 围绕冰淇淋、冻酸奶、甜品与门店体验持续产出短视频，结合品牌合作、限时活动与到店服务预告，穿插高蛋白/健身饮食内容与粉丝互动话题，强化个人IP与本地美食地标关联。 | [查看报告](https://viewbrand.net/reports/tiktok/6798608364106204165/report) |
 | Jamie Oliver | 住宿与餐饮 | 1049.2万 | 1.4万 | 以高亲和力的第一人称口吻持续发布食谱、烹饪技巧与季节菜单，配合新书《20 Minute Meals》和Channel 4节目做系列化预热与上线推广；穿插家庭纪念日、公益与学校饮食倡议内容，并通过品牌合作帖（标注AD）实现商业化。 | [查看报告](https://viewbrand.net/reports/instagram/3532778/report) |
+| The Golden Balance | 住宿与餐饮 | 860.0万 | 12.3万 | 以高信息密度的配方视频为核心内容，覆盖中东、南亚、拉美、美式等多元菜系；通过品牌合作、联名餐品与餐厅引流实现商业化；穿插旅行探访、宗教节日与人生里程碑内容强化人设与社群连接。 | [查看报告](https://viewbrand.net/reports/tiktok/6682112346221167621/report) |
 | Joshua weissman | 住宿与餐饮 | 700.0万 | 23.2万 | 以短平快的烹饪过程与成品展示为核心，围绕汉堡、三明治、炸物、烘焙甜点等大众熟悉品类做创意升级与技巧演示；高频使用#fyp、#cooking、#chef等标签扩大分发，穿插品牌合作与探店/试吃内容，并逐步加入高蛋白、低卡等健康向选题。 | [查看报告](https://viewbrand.net/reports/tiktok/6719105897569993733/report) |
+| fitwaffle | 住宿与餐饮 | 580.0万 | 20.8万 | 以强视觉冲击的甜点（芝士蛋糕、曲奇派、巧克力类）作为流量主力，穿插空气炸锅快手餐与节令主题（情人节、复活节、万圣节、圣诞）内容维持更新节奏；通过完整配方文本、系列化栏目（如10分钟午餐）与个人生活叙事增强黏性，并借助食谱书发布与厨电品牌合作实现商业化。 | [查看报告](https://viewbrand.net/reports/tiktok/6546240203403564032/report) |
 | Australia | 住宿与餐饮 | 577.2万 | 2.3万 | 以高质量短视频与图集展示各州及领地的标志性景观与野生动物，结合季节花期、日出日落等时效话题制造向往感；持续嵌入原住民文化体验与可持续旅行叙事；穿插体育赛事、流行文化热点与品牌合作内容扩大触达；并单独面向会奖与商务活动客群推广特色场地与体验。 | [查看报告](https://viewbrand.net/reports/instagram/7199116/report) |
+| Booking.com | 住宿与餐饮 | 540.0万 | 5.0万 | 用梗图式、POV 和挑战类短视频降低旅行决策门槛；结合 NBA、MLB、WNBA 等体育赛事与 Disneyland Paris 等 IP 做联名和抽奖；以酒店/民宿实景植入预订入口，配合 Black Friday、情人节、节日等节点促销，并穿插目的地攻略内容引导站内转化。 | [查看报告](https://viewbrand.net/reports/tiktok/6696412509521937414/report) |
 | Shereen Pavlides | 住宿与餐饮 | 500.0万 | 2.9万 | 以短视频菜谱演示和系列化专题（如Simple Side Series、Peach Week、Back to School、Caesar Summer、感恩节系列）持续输出；结合意大利旅行与美食团推广、餐厅与隐藏小店推荐，并通过品牌合作帖实现商业化。 | [查看报告](https://viewbrand.net/reports/tiktok/6746332443361739782/report) |
 | Andy Cooks | 住宿与餐饮 | 470.6万 | 2.8万 | 以短视频菜谱与技巧演示为主，覆盖牛排、鸡蛋、米饭锅等高频主题；通过网站导流完整菜谱，结合品牌合作、电视节目露出与高尔夫等跨界内容扩展受众。 | [查看报告](https://viewbrand.net/reports/instagram/995900836/report) |
+| Poppy Cooks | 住宿与餐饮 | 470.0万 | 2.6万 | 以高辨识度的土豆主题和厨师专业身份建立记忆点；用配方教程、技巧清单与节日系列（如圣诞土豆12天）持续输出；穿插测评、排名与电视节目露出扩大话题；通过品牌合作（Walkers、Bill's、Ocado等）与食谱书、网站、YouTube实现多端转化。 | [查看报告](https://viewbrand.net/reports/tiktok/6804561428315571206/report) |
 | Nick DiGiovanni | 住宿与餐饮 | 466.5万 | 36.7万 | 以高频短视频展示烹饪过程与猎奇创意，结合世界纪录、名人合作与流行文化梗制造话题；通过品牌联名与自有产品（厨具、调味品）实现商业化，并用食谱与教程内容沉淀粉丝。 | [查看报告](https://viewbrand.net/reports/instagram/1756890536/report) |
 | Maya / plant-based food and recipes | 住宿与餐饮 | 389.4万 | 2.4万 | 以高频率短视频食谱为核心，采用统一的双语配方格式和强互动引导（评论关键词、投票、社区地图）；通过系列化栏目（wONEders 一锅料理、Community recipes、20-something diary）维持内容节奏；结合品牌合作（厨具、植物肉、补充剂、香料）与自制电影、快闪餐厅等线下项目实现商业化与影响力扩展。 | [查看报告](https://viewbrand.net/reports/instagram/10175092967/report) |
 | Visit Dubai | 住宿与餐饮 | 355.0万 | 6,944 | 以高质量摄影与短视频展示迪拜多元体验，结合酒店与景点合作内容、名人互动、季节性活动与邀请计划等推广城市旅游；通过话题标签与用户投稿征集强化社区参与。 | [查看报告](https://viewbrand.net/reports/instagram/286621184/report) |
 | Wendy’s | 食品饮料与餐饮 | 354.3万 | 3,409 | 以短句玩梗、网络热梗和体育/娱乐话题制造话题度，穿插新品与优惠（Frosty、鸡块、Biggie Bag、App 优惠）推广，并通过投票、抽奖、联名、Twitch 直播与 WendyQuest 小游戏等活动驱动参与和转化。 | [查看报告](https://viewbrand.net/reports/x/59553554/report) |
+| TIFFY COOKS 🥟 | 住宿与餐饮 | 350.0万 | 2.2万 | 以15-30分钟快手菜、高蛋白/高纤维健康餐和亚洲风味（台式、韩式、日式）为核心，配合系列化栏目（10-2-20、一起做晚餐、奶奶的日常）与节日/聚会场景；用家人故事与旅行vlog增强人格化连接，并以品牌合作内容变现，引导至博客获取完整食谱。 | [查看报告](https://viewbrand.net/reports/tiktok/6867669092834149381/report) |
 | Dunkin’ | 食品饮料与餐饮 | 348.6万 | 5.2万 | 以短句、梗图和互动式文案制造社交传播；高频发布限时促销与免费赠饮码驱动到店与 App 使用；通过 Barbie、Kylie、Marvel、L.L.Bean 等联名及周边掉落制造话题；结合节日与体育赛事做场景化营销，并穿插公益合作内容提升品牌好感。 | [查看报告](https://viewbrand.net/reports/instagram/26000969/report) |
 | Nigella | 住宿与餐饮 | 330.0万 | 9,538 | 以高频#RecipeOfTheDay食谱帖为核心，配合#CookbookCorner书评推荐、餐厅探店长文、Bake Off节目宣传及个人生活片段，通过链接引导至个人网站获取食谱，塑造亲切、有品味的美食生活引领者形象。 | [查看报告](https://viewbrand.net/reports/instagram/1405619074/report) |
 | Chipotle | 食品饮料与餐饮 | 300.0万 | 2.3万 | 用梗图式短文案和流行语制造互动，围绕限时新品（如 carne asada、chicken al pastor、brisket）、节日促销（Boorito、全国牛油果日）和联名周边（BÉIS、Wiz Khalifa、Cardi B）发布内容，并引导用户到 App、官网或门店参与活动。 | [查看报告](https://viewbrand.net/reports/tiktok/6646487634225135622/report) |
 | Marriott Bonvoy | 住宿与餐饮 | 264.8万 | 7,867 | 以大型体育赛事与车队合作（FIFA 世界杯、Mercedes-AMG F1、NFL、NCAA、澳网）制造话题与明星联动，配合创作者合作帖推广积分兑换、住宿促销与 Marriott Bonvoy Moments 体验；同时用城市指南、酒店与餐饮探店内容强化目的地旅行与生活方式定位。 | [查看报告](https://viewbrand.net/reports/instagram/9391866230/report) |
 | Joshua Weissman | 住宿与餐饮 | 242.9万 | 12.0万 | 以高完成度的食谱短视频和技巧演示为核心，穿插探店、健康减脂与生活化叙事，结合品牌合作与自有餐厅导流，强化专业厨师人设与粉丝互动。 | [查看报告](https://viewbrand.net/reports/instagram/185891091/report) |
+| Eitan Bernath | 住宿与餐饮 | 230.0万 | 1.5万 | 以易上手且视觉冲击强的食谱（如100瓣大蒜系列、两成分冰品、拉特克创意变体）维持高频更新；围绕犹太节日（新年、光明节、逾越节）构建文化叙事；穿插品牌赞助（厨具、食品、AI工具、宠物食品）与公益倡议，兼顾商业变现与个人形象。 | [查看报告](https://viewbrand.net/reports/tiktok/6535376645316940800/report) |
+| wishbonekitchen | 住宿与餐饮 | 230.0万 | 5.8万 | 以第一人称生活化短视频展示私厨工作、家常与节庆食谱、外出探店和旅行体验，穿插园艺、宠物与家庭日常增强亲近感；通过系列标签（如girlswhogrill、diml）与粉丝互动回复维持社群黏性，并以赞助内容实现商业化。 | [查看报告](https://viewbrand.net/reports/tiktok/6922166684971484166/report) |
 | Taco Bell | 住宿与餐饮 | 217.1万 | 2.0万 | 用极简文案配合视觉化产品图制造话题感，通过新品预告、限时回归、联名合作与节日节点促销驱动到店与 App 转化，并以梗文化和互动式提问维持年轻受众黏性。 | [查看报告](https://viewbrand.net/reports/instagram/29009227/report) |
 | Burger King | 住宿与餐饮 | 202.9万 | 8,977 | 围绕Whopper Wednesday、新品与限时联名（星战、Hello Kitty、Peanuts等）做高频产品种草；用梗图、投票、UGC征集和达人合作帖制造互动；穿插顾客来电故事与门店改造内容，强化“You Rule”与倾听反馈的品牌人格。 | [查看报告](https://viewbrand.net/reports/instagram/264339926/report) |
 | Domino's Pizza | 住宿与餐饮 | 195.5万 | 8,057 | 以梗图、短诗、流行文化引用和创作者合作内容维持高互动；高频发布限时折扣（如9.99美元任意配料、五折周）与抽奖活动驱动转化；通过Minecraft Dungeons II、Starface、Shinola、Trisha Paytas等联名及新品（Domino™、Slice Sauce、S'mores Lava Cakes）制造话题；用UGC式#ad创作者内容扩大触达。 | [查看报告](https://viewbrand.net/reports/instagram/378671112/report) |
@@ -70,16 +78,20 @@
 | Din Tai Fung | 住宿与餐饮 | 29.2万 | 2,220 | 以菜品特写与制作工艺（18褶黄金比例）建立品质认知；用节日节点（中秋、农历新年、万圣节、感恩节、圣诞）与门店开业/周年制造话题；通过联名鸡尾酒、After Dark 夜间体验与周边礼品延伸品牌场景；以抽奖、评论互动和预订/外卖链接驱动到店与线上转化。 | [查看报告](https://viewbrand.net/reports/instagram/384067547/report) |
 | Lauren Hom | 住宿与餐饮 | 27.2万 | 2.3万 | 以个人作品与创意项目建立专业形象，通过壁画、食物造型、手作与家居改造展示跨领域能力；持续推广在线课程、工作坊、一对一咨询与播客，将内容影响力转化为教学与商业合作。 | [查看报告](https://viewbrand.net/reports/instagram/21209084/report) |
 | wagamama\_uk | 住宿与餐饮 | 25.6万 | 695 | 以菜品视觉与幽默文案驱动互动，配合 soul club 会员与学生折扣、Deliveroo/Uber Eats 外卖联名、节日限定菜单及 HYROX、Pride 等线下活动合作，并通过达人合作帖扩大触达。 | [查看报告](https://viewbrand.net/reports/instagram/292557371/report) |
+| VisitScotland | 住宿与餐饮 | 18.4万 | 6,605 | 以高辨识度的高地牛、城堡与影视取景地、季节性景观和节庆活动为内容钩子，结合盖尔语词汇、历史故事与实用旅行贴士，采用提问互动、收藏引导和打卡地点标注等方式提升传播与转化。 | [查看报告](https://viewbrand.net/reports/tiktok/6955456585905112069/report) |
 | Dorie Greenspan | 住宿与餐饮 | 16.6万 | 357 | 以亲切的第一人称叙事串联食谱故事、新书宣传与出版巡回活动；通过每月“Friendship Food”食谱搭配公益捐赠建立情感联结；高频引导至Substack通讯与购书链接，并借助书店、播客、烘焙社群等合作方内容扩大传播。 | [查看报告](https://viewbrand.net/reports/instagram/9960677/report) |
 | citizenM Hotels | 住宿与餐饮 | 16.0万 | 467 | 以幽默、自嘲和网络梗为主的短文案配合图片与短视频，围绕新酒店开业、城市目的地、客房与公区体验、餐饮咖啡、艺术设计及 Marriott Bonvoy 合作展开内容；穿插住客与达人合作内容，强调可负担的奢华感与个性化旅行体验。 | [查看报告](https://viewbrand.net/reports/instagram/12306136/report) |
 | Accor Group | 住宿与餐饮 | 14.5万 | 769 | 以品牌与开业动态、ALL Accor忠诚度生态、可持续发展与责任 hospitality、员工与雇主故事、餐饮与设计文化体验、行业论坛与高管观点为主要内容支柱，配合视频访谈系列（Hospitality Talks、Loyal-Tea、Decoding Legal）与互动竞猜，强化全球酒店集团的专业形象与情感连接。 | [查看报告](https://viewbrand.net/reports/instagram/11095685967/report) |
 | David Zilber | 住宿与餐饮 | 14.4万 | 1,461 | 以长文科普与实操食谱建立专业权威，用微生物学、食品史与阅读笔记输出知识型内容；借助电视节目、播客、杂志访谈与品牌合作扩大曝光；穿插家庭生活与幽默梗图维持人格化亲近感，并以“Stay curious”形成统一记忆点。 | [查看报告](https://viewbrand.net/reports/instagram/589267365/report) |
+| Pick Up Limes | 住宿与餐饮 | 6.6万 | 2,567 | 以高频短视频展示易操作的纯素食谱，强调少食材、快上手与多国风味；用营养与饮食观念内容建立信任，引导用户前往官网与App获取完整食谱，并配合食谱书《Simply Plants》的预售与上市进行集中推广。 | [查看报告](https://viewbrand.net/reports/tiktok/6895676833452246021/report) |
 | Pret A Manger USA | 住宿与餐饮 | 2.9万 | 541 | 以新品与季节菜单（抹茶、草莓薰衣草、南瓜系列）制造话题，配合限时优惠、免费赠饮、抽奖与达人合作内容引流至门店和 App；同时穿插门店开业、社区公益与品牌联名活动，强化"现做、有机、日常可负担"的品牌形象。 | [查看报告](https://viewbrand.net/reports/instagram/233585935/report) |
+| Inspired by Iceland | 住宿与餐饮 | 2.9万 | 499 | 按地区（雷克雅内斯、南岸、东峡湾、西峡湾、北冰岛）与按月季节指南组织内容，穿插实用打包、路况安全与活动预订信息；结合节庆民俗、本地餐饮与冰岛生物科技/创新企业故事丰富国家形象，并用话题活动（如AI Knittaker）制造传播话题。 | [查看报告](https://viewbrand.net/reports/tiktok/6743872824698635269/report) |
 | Nami | 住宿与餐饮 | 1.4万 | 7 | 以“NEW!”统一格式高频发布博客新文章链接，配图与双语菜名强化辨识度；内容以食谱教程为核心，穿插日本各地旅行指南、厨具与食材测评清单、节日文化科普及品牌合作抽奖，形成从做菜到游日本的完整内容闭环并导流至自有站点。 | [查看报告](https://viewbrand.net/reports/x/239674860/report) |
 | Big Shawerma -بيج شاورما | 住宿与餐饮 | 4,552 | 129 | 以产品特写与口味悬念持续种草，配合开业、节日与竞赛活动拉动到店和外卖；用本地地名、门店地址与电话强化区域覆盖，借足球赛事和社区人物互动提升参与度，并通过顾客致谢与品质溯源内容维护信任。 | [查看报告](https://viewbrand.net/reports/instagram/66088391347/report) |
 | Four Seasons Hotels and Resorts | 住宿与餐饮 | — | — | 以新开业与即将开业酒店为核心内容，结合目的地风光、建筑文化、餐饮与康养体验进行场景化种草；同步推广四季游艇新业务与节日礼品卡，引导用户通过链接了解详情并预订。 | [查看报告](https://viewbrand.net/reports/facebook/100064731309114/report) |
 | بيج شاورما - BIG Shawerma | 住宿与餐饮 | — | — | 以菜品特写图片与短视频持续展示沙威玛、烤鸡、汉堡、卡夫塔等招牌菜，配合饥饿感与选择困难的幽默文案引导下单；通过门店所在城镇话题标签、电话与WhatsApp、外卖平台渠道做本地转化；借埃及国家队节日与阿赫利-扎马莱克德比等热点做互动抽奖与到店预订，并发布配送渠道与账号故障等运营通知。 | [查看报告](https://viewbrand.net/reports/facebook/61558635387409/report) |
 | مطبخ مروه | 住宿与餐饮 | — | — | 以视频和图文形式发布分步食谱，强调简单、省钱、成功率高，围绕节日（斋月、开斋节）与季节性备餐组织内容，并用标签与互动引导点赞、分享和关注。 | [查看报告](https://viewbrand.net/reports/facebook/61567258833240/report) |
 | Elmansouri - المنصوري | 住宿与餐饮 | — | — | 以开业与顾客反馈营造本地热度，持续用单品特写和口味化文案推介菜单，统一附上门店地址与订餐电话，并推出可跳转 WhatsApp 的互动菜单以简化下单流程。 | [查看报告](https://viewbrand.net/reports/facebook/61594875947035/report) |
+| Joshua Weissman Recipes | 住宿与餐饮 | — | — | 通过“在家做更好版本”的复刻与对比选题吸引美食爱好者，用长视频系统讲解完整菜谱、用短视频集中输出刀工、备料、厨具使用等实用技巧，并以免费公开全部秘诀的口吻建立信任与教学属性。 | [查看报告](https://viewbrand.net/reports/youtube/UCUAg71CJEvFdOnujmep1Svw/report) |
 
 均赞按各账号已收录且有点赞数据的帖子计算，采集时期与帖子数量因账号而异。粉丝规模排序用于浏览；不同平台的表现请分别查看。报告策略摘要来自已保存分析，缺少摘要时显示 —。

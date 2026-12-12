@@ -2,13 +2,14 @@
 
 [Back to industries](../../README.md)
 
-124 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
+126 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Real Madrid C.F. | Not yet classified | 182.4M | 382.7K | — | [View report](https://viewbrand.net/en/reports/instagram/290023231/report) |
 | NBA | Not yet classified | 87.9M | 64.6K | — | [View report](https://viewbrand.net/en/reports/instagram/20824486/report) |
 | Red Bull | Food &amp; drink | 34.7M | 325.4K | — | [View report](https://viewbrand.net/en/reports/instagram/476322/report) |
+| Red Bull | Not yet classified | 24.3M | 121.5K | — | [View report](https://viewbrand.net/en/reports/tiktok/160822079959736320/report) |
 | Sephora | Not yet classified | 22.8M | 16.1K | — | [View report](https://viewbrand.net/en/reports/instagram/23818608/report) |
 | GoPro | Consumer electronics | 20M | 23.6K | — | [View report](https://viewbrand.net/en/reports/instagram/28902942/report) |
 | Spotify | Not yet classified | 14.7M | 47.5K | — | [View report](https://viewbrand.net/en/reports/instagram/224223453/report) |
@@ -41,6 +42,7 @@
 | GamersNexus | Not yet classified | 947.9K | 1.8K | — | [View report](https://viewbrand.net/en/reports/x/81290806/report) |
 | Wix | Not yet classified | 905.8K | 1.7K | — | [View report](https://viewbrand.net/en/reports/instagram/42082859/report) |
 | The Modern House | Not yet classified | 899.7K | 1.8K | — | [View report](https://viewbrand.net/en/reports/instagram/208386672/report) |
+| On | Not yet classified | 839.1K | 38.2K | — | [View report](https://viewbrand.net/en/reports/tiktok/6839675144308442118/report) |
 | Adobe Express | Software &amp; AI | 692.8K | 3.2K | — | [View report](https://viewbrand.net/en/reports/instagram/2131004076/report) |
 | VentureBeat | Not yet classified | 686.1K | 8.4 | — | [View report](https://viewbrand.net/en/reports/x/60642052/report) |
 | HubSpot | Not yet classified | 665K | 428 | — | [View report](https://viewbrand.net/en/reports/instagram/12180963/report) |

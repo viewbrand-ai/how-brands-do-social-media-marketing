@@ -2,7 +2,7 @@
 
 [Back to industries](../../README.md)
 
-21 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
+22 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
@@ -25,6 +25,7 @@
 | Gold Stars Travel | Transportation | — | — | Publishes mainly in Arabic religious tourism itineraries and price breakdowns, Hajj lottery registration reminders, hotel and flight promotions, and installment payment convenience, interspersed with on-site Hajj group documentation and religious atmosphere content to build trust, and guides direct bookings via phone and WhatsApp. | [View report](https://viewbrand.net/en/reports/facebook/100064106227492/report) |
 | Doray Travel | Transportation | — | — | Using hotel facility checklist-style introductions (star rating, beach, water park, dining, and children's policies) combined with holiday and limited-time discount promotions, highlighting low prices and limited availability to create urgency; showcasing multi-day itineraries through travel-diary-style long posts, and maintaining community interaction through customer reviews, holiday greetings, and recruitment information, consistently guiding users to comment or call/WhatsApp to book. | [View report](https://viewbrand.net/en/reports/facebook/100066636702093/report) |
 | Wendover Productions | Transportation | — | 52.1K | Approach each episode through one specific question, combining public data and references for a structured breakdown; topics revolve around aviation, rail, shipping, supply chains, corporate business models, and geopolitics, with monetization through Nebula, sponsorships, and merchandise. | [View report](https://viewbrand.net/en/reports/youtube/UC9RM-iSvTu1uPJb8X5yp3EQ/report) |
+| Airbnb | Transportation | — | — | Through official product launch and feature update short videos, destination and host stories, celebrity and athlete collaboration experiences, humorous series short videos, and Airbnb.org public welfare narratives, promote accommodation, experiences, and travel-related services across multiple languages and markets, strengthening brand credibility and community connection. | [View report](https://viewbrand.net/en/reports/youtube/UCCww-R0oM_CQWXerBcNyKKw/report) |
 | RMTransit | Transportation | — | — | Centered on city/system case reviews, educational content on transit engineering and planning concepts, and commentary on policy and construction issues, alongside live Q&amp;A, creator behind-the-scenes, and audience interaction content, using short video clips to funnel viewers to long-form in-depth analysis. | [View report](https://viewbrand.net/en/reports/youtube/UCf4iKXL_SJQ5d0qsKkboRRQ/report) |
 | Booking Tours | Transportation | — | — | Publishes brand promotion and travel service-related videos via YouTube, and centrally displays contact information such as phone, email, official website, and Facebook in the bio to guide customers to inquire and book directly. | [View report](https://viewbrand.net/en/reports/youtube/UCfIGkov3DuHJJmFAs2ezHJg/report) |
 

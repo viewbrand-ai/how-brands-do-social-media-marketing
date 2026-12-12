@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-74 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+77 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -44,6 +44,7 @@
 | Percy Liang | 科技与软件 | 13.1万 | 325 | 以研究者和教育者视角持续输出：发布HELM等评测榜单与论文解读，围绕开放权重/开源/开放开发的概念辨析与政策讨论，介绍Marin等自研训练项目与工程细节，并穿插学生培养、招聘与个人感悟；用标准化评测和透明度指数建立专业权威。 | [查看报告](https://viewbrand.net/reports/x/86481377/report) |
 | Linear | 科技与软件 | 11.7万 | 331 | 以高频产品功能发布与迭代为核心，结合 AI 智能体集成、合作伙伴生态和客户案例，通过短平快文案、视频与教程强化产品认知；同时通过活动、招聘与工程博客内容塑造开发者品牌和思想领导力。 | [查看报告](https://viewbrand.net/reports/x/1083130198042656768/report) |
 | Tanner Linsley | 科技与软件 | 11.7万 | 313 | 以高频产品更新与功能预告驱动关注，围绕 TanStack 各库（Router、Start、Query、Table、Charts、AI、DB）做发布节奏化传播；通过转发/致谢合作伙伴与社区贡献者强化生态网络，穿插 AI 编码工作流实践、开源可持续性观点及少量个人生活内容维持人格化表达。 | [查看报告](https://viewbrand.net/reports/x/50136899/report) |
+| Coursera | 科技与软件 | 11.5万 | 85 | 以清单式、路线图式和速查表式内容输出数据、编程、AI、网络安全等硬技能要点，结合 Coursera Plus 折扣、合作证书与学员故事引导至简介链接完成转化。 | [查看报告](https://viewbrand.net/reports/tiktok/7155995379640157227/report) |
 | Atlassian | 科技与软件 | 10.7万 | 18 | 以产品功能发布与演示为主线，结合客户案例、行业报告、高管观点、生态伙伴集成（GitHub、Cursor、Claude、OpenAI、Microsoft 等）以及 Team 大会活动运营，持续强化“AI 代理与人类团队在同一工作流中协作”的品牌主张，并通过活动直播、点播与注册引导沉淀社区与线索。 | [查看报告](https://viewbrand.net/reports/x/18060279/report) |
 | Astro | 科技与软件 | 10.5万 | 268 | 以版本发布与功能亮点为核心内容，穿插 Starlight 更新、合作伙伴与赞助公告、线下活动与周边推广，并用幽默、太空主题文案强化品牌人格。 | [查看报告](https://viewbrand.net/reports/x/1376650370340986883/report) |
 | Sasha Rush | 科技与软件 | 8.8万 | 263 | 以第一人称研究者视角持续输出：解读前沿论文与模型（DeepSeek、Gemini、Composer 等），制作交互式教程与可视化（注意力、张量、Lean 形式化验证），分享会议、招聘与学术社区动态，并穿插个人化幽默评论与生活化互动，塑造兼具技术深度与亲和力的专家形象。 | [查看报告](https://viewbrand.net/reports/x/4558314927/report) |
@@ -70,8 +71,8 @@
 | Testimonial.to | 科技与软件 | 3,727 | 2 | 以产品功能更新、使用教程、模板与集成介绍为主，辅以证言收集方法、社会认同与转化率提升技巧、行业案例盘点，并通过互动回复与社区联动强化品牌认知。 | [查看报告](https://viewbrand.net/reports/x/1350528275496329217/report) |
 | Intercom | 科技与软件 | 1,997 | 32 | 以产品发布与功能更新为核心内容，通过强调“AI 时代帮助台”的行业趋势叙事引出 Intercom 2，并集中展示劳动力管理、实时问题检测、质量与绩效工具等一体化能力，引导用户点击了解详情。 | [查看报告](https://viewbrand.net/reports/instagram/74687238056/report) |
 | Socialinsider | 科技与软件 | 1,614 | 1 | 以高频短帖分享博客/报告链接为主，内容覆盖各平台（Facebook、Instagram、TikTok、X、LinkedIn、YouTube）的基准研究、指标与ROI、受众与竞品分析、内容与增长策略，并穿插产品功能、免费计算器、社群与 newsletter 推广及社媒经理梗图互动。 | [查看报告](https://viewbrand.net/reports/x/782557032704532480/report) |
+| Attio | 科技与软件 | 903 | 421 | 通过融资与增长动态展示产品定位和商业进展，突出 AI 原生 CRM 与可扩展平台叙事，强化企业级营收团队心智。 | [查看报告](https://viewbrand.net/reports/instagram/12520767279/report) |
 | 东坡聊AI | 科技与软件 | 217 | 25 | 围绕Claude Code、Codex、OpenAI、Anthropic等AI产品与人物访谈做深度拆解，结合自身大厂工程与带团队经历输出职场发展、面试与成长方法，并穿插习惯养成、睡眠运动等生活方式内容，塑造长期主义与终身成长的专业个人IP。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/5fddc0a70000000001005c3b/report) |
-| Coco酱的百宝箱 | 科技与软件 | 173 | 168 | 以AI产品案例拆解为主线，围绕用户规模、流量来源、投放与变现方式做横向盘点；早期以高分悬疑影视推荐积累互动，近期高频输出AI产品商业分析，形成工具测评与行业观察结合的内容结构。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/5b012dd011be102962a729a9/report) |
 | Mark Zuckerberg | 科技与软件 | — | — | 以高频、短平快的产品发布与战略长文（财报电话会转录、开源模型公告）传递 Meta 在 AI、智能眼镜、元宇宙方向的进展；穿插柔道/MMA、跑步、农场、家庭节日等个人化内容拉近距离；通过开源（Llama、SAM 等）与超级智能愿景塑造行业话语权。 | [查看报告](https://viewbrand.net/reports/facebook/4/report) |
 | Salem Academy | 科技与软件 | — | — | 以家长为主要沟通对象，通过免费体验课、限时折扣与互动问答引流；用学生作品、证书颁发、家长与学员反馈构建信任；穿插编程知识科普与节日问候维持日常活跃，并强调AI时代编程学习的长期价值。 | [查看报告](https://viewbrand.net/reports/facebook/61579346324009/report) |
 | OpenAI | 科技与软件 | — | 1.2万 | 以产品发布与模型迭代为主线，配合 Codex/ChatGPT 功能更新、企业级方案与定价调整；穿插安全对齐、网络安全防御、生命科学与数学科研突破等议题，通过播客、直播预告和开发者活动形成持续曝光。 | [查看报告](https://viewbrand.net/reports/x/4398626122/report) |
@@ -79,6 +80,8 @@
 | Microsoft | 科技与软件 | — | 955 | 以官方品牌口吻持续输出AI与Copilot、Azure云与数据中心、Surface等硬件、量子与科研、行业客户案例及Build/Ignite等活动内容，穿插#Microsoft50历史回顾与轻松互动帖，兼顾企业传播、开发者沟通与公众品牌维护。 | [查看报告](https://viewbrand.net/reports/x/74286565/report) |
 | Hugging Face | 科技与软件 | — | 381 | 以产品与生态更新为主线：持续发布 Hub 上的新模型与数据集、Transformers/Diffusers/Gradio/TRL 等工具库版本与功能、教程课程与直播、黑客松与线下聚会、平台里程碑与安全/政策公告，并用简短互动帖维持社区参与感。 | [查看报告](https://viewbrand.net/reports/x/778764142412984320/report) |
 | Corey Schafer | 科技与软件 | — | 9,669 | 通过系列化课程（Python基础、OOP、Flask/Django/FastAPI Web开发、数据科学工具、终端与开发环境）覆盖不同技能层级；结合真实项目案例与代码仓库链接增强实用性；以Patreon、频道会员等多元方式获取支持。 | [查看报告](https://viewbrand.net/reports/youtube/UCCezIgC97PvUuR4_gbFUs5g/report) |
+| Duolingo | 科技与软件 | — | 2.6万 | 内容策略高度娱乐化、梗化与模因化：以Duo猫头鹰、Lily等角色人格化运营，结合TikTok式短视频热梗、跨圈层IP联动（如Squid Game、Genshin Impact、Roblox、Tinder）、原创音乐/动画系列（Duo Bopz、Duolingo Anime、DuoTV）以及学习科学/学习技巧科普，持续制造社交传播与UGC互动；同时穿插产品功能发布、Duocon活动、招聘与用户见证，形成“品牌娱乐内容+产品教育内容”双轮驱动。 | [查看报告](https://viewbrand.net/reports/youtube/UCG98ruDeyp55THxbpBCIv3g/report) |
 | bitLabs | 科技与软件 | — | — | 以高频短视频发布企业招聘信息并引导至 bitLabs Jobs 平台；用学员与家长评价、CEO 访谈和办公室活动建立信任；以编程微课、软技能与职业建议内容吸引技术求职者；穿插职场梗与节日祝福提升互动与亲和力。 | [查看报告](https://viewbrand.net/reports/youtube/UCita18MXyz3diKgEmb-O9Cg/report) |
+| Attio | 科技与软件 | — | — | 通过系列化短视频教程（Workflows、PLG、Build with Attio、Behind the Build 等）展示产品能力与集成生态，覆盖数据模型、自动化、AI 属性、报告与序列等模块，并借助客户案例与行业场景（代理机构、VC、PLG 团队）说明落地价值，引导试用与开发者扩展。 | [查看报告](https://viewbrand.net/reports/youtube/UCmm608-FuzXG49WEnY7cZzQ/report) |
 
 均赞按各账号已收录且有点赞数据的帖子计算，采集时期与帖子数量因账号而异。粉丝规模排序用于浏览；不同平台的表现请分别查看。报告策略摘要来自已保存分析，缺少摘要时显示 —。

@@ -2,10 +2,11 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-92 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+100 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
+| MrBeast | 零售与电商 | 1.5亿 | 393.2万 | 以夸张挑战、巨额奖金与赠予类短视频维持高互动；通过 @ 名人、运动员与创作者联动制造话题；围绕 Beast Games 等节目做系列化宣发；将流量导向自有品牌产品与联名商品，并穿插公益募捐（#TeamWater）与品牌广告内容。 | [查看报告](https://viewbrand.net/reports/tiktok/6614519312189947909/report) |
 | Manchester United | 零售与电商 | 6602.8万 | 9.3万 | 围绕比赛日节奏高频发布赛前预热、首发与实时战报、赛后反应及球员教练采访；穿插训练花絮、历史经典与名宿纪念强化情感认同；通过基金会公益、社区与多元节日内容塑造俱乐部社会责任形象；并以球衣、训练装备与会员折扣等官方商店促销实现内容到商业的转化。 | [查看报告](https://viewbrand.net/reports/instagram/491527077/report) |
 | nick.digiovanni | 零售与电商 | 1390.0万 | 54.2万 | 用高视觉冲击的巨型/多层/极端烹饪创意与名人联动制造话题，穿插世界杯等体育热点做国家美食对决，并通过品牌广告与Osmo自有产品植入实现商业化。 | [查看报告](https://viewbrand.net/reports/tiktok/6758495542861808645/report) |
 | Amazon | 零售与电商 | 702.1万 | 4,036 | 围绕季节与购物节点（Labor Day、Prime Big Deal Days、万圣节、黑五网一、假日季）组织内容，大量使用 #AmazonFinds 与创作者合拍短视频做场景化种草，配合抽奖互动、配送员故事与影视娱乐内容提升亲和力与转化。 | [查看报告](https://viewbrand.net/reports/instagram/845447128/report) |
@@ -13,13 +14,16 @@
 | McDonald's | 零售与电商 | 452.4万 | 6,760 | 以幽默、自嘲和互动提问制造话题，配合新品与联名（迪士尼、宝可梦、KPop Demon Hunters、FIFA 世界杯、Nike 等）发布倒计时与上线信息；穿插游戏/影视 IP 联动内容与 App 内优惠引导，维持高频率日常更新与粉丝对话。 | [查看报告](https://viewbrand.net/reports/x/71026122/report) |
 | Walmart | 零售与电商 | 413.2万 | 7,613 | 以短平快的搞笑文案和短视频为主，围绕季节性促销、返校、节日、体育赛事（足球）和影视/音乐联名做内容；大量使用评论区关键词触发私信、链接导流和#WalmartPartner达人合作，穿插自有商品（如烤鸡包、Tap to Pay、Walmart+会员）的话题化营销。 | [查看报告](https://viewbrand.net/reports/instagram/391362994/report) |
 | Trader Joe's | 零售与电商 | 401.1万 | 3,150 | 内容以产品介绍和食谱教程为核心，高频展示新品、限定品与经典商品，结合节日与季节主题（如南瓜季、感恩节）进行场景化营销；同时通过播客片段、顾客/员工食谱竞赛和互动活动增强社区感与品牌亲和力。 | [查看报告](https://viewbrand.net/reports/instagram/1320529103/report) |
+| Dunkin' | 零售与电商 | 370.0万 | 6,555 | 以轻松幽默的短视频和图文轮播为主，结合网络热梗、节日与季节节点制造话题；高频发布新品与限时促销信息，借助 Barbie、Marvel、Kylie 等联名及明星合作扩大传播，并通过 Joy in Childhood Foundation 等公益活动塑造品牌温度。 | [查看报告](https://viewbrand.net/reports/tiktok/6516670705784869903/report) |
 | Starbucks | 食品饮料与餐饮 | 370.0万 | 4.3万 | 以短句梗和 POV 式文案制造共鸣，集中发布新品上市、限时活动与会员抢先购信息；通过联名 IP 周边、节日限定杯具和 TikTok Shop 导流促进到店与线上购买，并用达人/音乐人合作内容扩大传播。 | [查看报告](https://viewbrand.net/reports/tiktok/6717391402571039749/report) |
 | Yotam Ottolenghi | 零售与电商 | 312.7万 | 8,483 | 以每周食谱与食材主题（如豆类、芸苔属、香草、番茄）持续输出实用烹饪内容，通过Substack通讯、个人网站与NYT Cooking等外部链接导流；穿插餐厅开业、菜单上新、联名产品与新书《SIMPLE TOO》的预热、巡演和发布节奏，并用合作厨师、测试厨房与读者互动增强社群感。 | [查看报告](https://viewbrand.net/reports/instagram/23234166/report) |
 | Whole Foods Market | 零售与电商 | 310.1万 | 2,074 | 以短文案配合 reel/轮播为主，围绕应季食材、节日场景、食谱教程、月度商品推荐与门店服务卖点持续输出；通过提问式互动文案引导评论，并穿插品牌合作、公益与多元文化主题内容，兼顾产品种草与品牌价值传达。 | [查看报告](https://viewbrand.net/reports/instagram/9144270/report) |
 | Old Navy | 零售与电商 | 299.5万 | 6,599 | 以短视频和轮播为主，用生活化文案、网红/明星合作、评论关键词领取链接、限时折扣与节日主题（返校、万圣节、假日、Jingle Jet）驱动互动与转化；同时通过设计师联名、NFL 与 Disney 授权系列、Old Navy Sport 与 Beauty Co. 扩展品类叙事。 | [查看报告](https://viewbrand.net/reports/instagram/214412757/report) |
 | Sephora | 零售与电商 | 260.0万 | 1.6万 | 以轻松幽默的短视频和达人/创始人出镜内容展示产品与品牌合作，穿插新品发布、门店与快闪活动、会员福利与促销信息，并通过直播与 TikTok Shop 引导购买。 | [查看报告](https://viewbrand.net/reports/tiktok/279484737629323264/report) |
 | Costco | 零售与电商 | 258.9万 | 1.7万 | 以轻松幽默的短视频和图文展示新品、限时优惠、烘焙与食品广场单品，穿插会员权益、Costco Travel 旅行套餐、信用卡与公益募捐内容，并用互动提问和节日话题提升参与度。 | [查看报告](https://viewbrand.net/reports/instagram/1286044267/report) |
+| Wendy’s | 零售与电商 | 240.0万 | 6,411 | 用拟人化、梗文化与互动式文案制造话题；围绕新品与限时回归（辣味鸡堡、酸甜酱、Frosty 系列）做集中曝光；通过 Rewards 会员抽奖、周边 Drop、电影联名（Minions &amp; Monsters）、音乐专辑与 WendyQuest 小游戏等跨界活动拉动参与；以体育赞助（Trackhouse Racing）和节日营销扩展场景。 | [查看报告](https://viewbrand.net/reports/tiktok/6685907174969918469/report) |
 | REI | 零售与电商 | 235.0万 | 1,368 | 以产品与装备推荐、门店与会员活动、户外生活方式内容带动零售转化；通过合作达人（#REIPartner）、品牌联名与旅行产品扩展场景；同时以公共土地保护、无障碍户外与多元包容议题塑造价值观与社群认同。 | [查看报告](https://viewbrand.net/reports/instagram/201115954/report) |
+| expedia | 零售与电商 | 230.0万 | 4,645 | 以目的地灵感与旅行趋势内容引流，结合网红合作（IShowSpeed、旅行博主）、影视取景地“Set-Jetting”、迪士尼与邮轮等品牌联名、季节性榜单（Island Hot List、Unpack 报告）和促销节点（Black Friday、Bundle &amp; Save）驱动站内预订转化。 | [查看报告](https://viewbrand.net/reports/tiktok/6857249262214022150/report) |
 | Sephora | 零售与电商 | 213.4万 | 113 | 以新品与品牌合作为核心，结合季节/节日与网络梗进行轻量化社交互动，穿插促销、会员积分、礼品卡与线下门店/活动信息，并通过多元文化与公益内容塑造品牌形象。 | [查看报告](https://viewbrand.net/reports/x/46186400/report) |
 | Krispy Kreme Doughnuts | 零售与电商 | 208.4万 | 6,165 | 以新品与季节/节日限定系列为主线，配合联名IP（NASA、Milk Bar、Girl Scouts、Pokémon、Looney Tunes、Rudolph 等）制造话题；用投票、猜谜、表情互动和“发给好友”式号召提升评论与分享；穿插免费/低价促销（National Doughnut Day、生日、周五13号等）驱动到店与线上购买。 | [查看报告](https://viewbrand.net/reports/instagram/10243011/report) |
 | Red Bull | 零售与电商 | 184.8万 | 556 | 以高频互动提问和填空式文案拉动评论区参与，穿插极限运动与赛事视频（F1、足球、滑板、跳伞、攀岩、冲浪等）展示运动员与品牌赛事IP，并周期性推广产品口味、联名活动与Red Bull Basement、Wings for Life等品牌项目，形成品牌曝光与社群互动并重的运营节奏。 | [查看报告](https://viewbrand.net/reports/x/17540485/report) |
@@ -49,6 +53,7 @@
 | Lidl US | 零售与电商 | 20.3万 | 2,464 | 围绕季节性食品与节日场景（秋季风味、感恩节、万圣节、圣诞、复活节等）持续输出产品推荐与食谱灵感；以低价套餐、Lidl Plus 会员优惠和限时折扣强化性价比心智；通过 Middle of Lidl 非食品区、Parkside 工具、家居与礼品内容扩展“不只是杂货店”的定位；借助达人合作、赠品抽奖和梗图式内容提升互动与传播。 | [查看报告](https://viewbrand.net/reports/instagram/5310318684/report) |
 | Jessica Hische | 零售与电商 | 20.2万 | 3,454 | 以项目案例复盘和过程展示建立专业信任，穿插个人生活与家庭叙事拉近距离；持续为书籍、品牌合作与自有店铺/软件导流，并通过教学、演讲与社群活动强化行业影响力。 | [查看报告](https://viewbrand.net/reports/instagram/13956495/report) |
 | 雨宮@中華美女の教科書《メイク･髪･ダイエット》 | 零售与电商 | 8.5万 | 8,593 | 以中国网红妆容教程为核心内容，通过翻译与转载授权内容降低制作成本；围绕眼妆、鼻妆、阴影高光、唇妆等细分技巧持续输出可模仿步骤；穿插护肤、美容医疗与品牌合作测评，并引导至乐天、Qoo10、Amazon等购买渠道及Threads/X等平台。 | [查看报告](https://viewbrand.net/reports/instagram/51201238153/report) |
+| Blank Street | 零售与电商 | 4.0万 | 4,117 | 以季节菜单（抹茶、拿铁等）新品发布为主线，配合门店开业、快闪活动、联名合作与周边商品发售制造话题；通过悬念预告、限时福利和城市地标打卡吸引本地用户到店，并借助 TikTok 短视频与图文轮播维持高频更新。 | [查看报告](https://viewbrand.net/reports/tiktok/6820197733812192262/report) |
 | ELHELALY OPTICS | 零售与电商 | 1.1万 | 3 | 以品牌单品展示（Prada、BVLGARI、Cartier、Chopard等）结合时尚与优雅话术吸引注重外观的消费者，同时定期发布分店地址、电话与促销活动（如镜架赠送）引导到店；内容以产品图与短视频为主，配合本地化阿拉伯语与话题标签扩大触达。 | [查看报告](https://viewbrand.net/reports/instagram/54374155611/report) |
 | Josie Cullen | 零售与电商 | 7,717 | 456 | 通过穿搭公式、胶囊衣橱、季节生活指南与品牌合作内容，将时尚、旅行、美妆与生活方式体验串联，强调经典风格与慢生活理念，并借助UGC合作与活动曝光维持内容更新。 | [查看报告](https://viewbrand.net/reports/instagram/20192501/report) |
 | LORD LAPTOP | 零售与电商 | 6,041 | 17 | 以单机型深度种草帖为主，围绕工作站/商务本讲解处理器、Quadro/RTX 专业显卡、内存与散热对 CAD、3D 渲染、剪辑、编程和 AI 负载的意义；辅以机型对比、选购与验机教程、客户好评与售后保障内容建立信任，并引导至官网商品页、门店地址与电话咨询转化。 | [查看报告](https://viewbrand.net/reports/instagram/59881475193/report) |
@@ -67,7 +72,9 @@
 | Ottica Store | 零售与电商 | — | — | 以产品卖点（防蓝光、夜间驾驶、防眩光、时尚镜框）结合季节与节日节点做持续种草，配合折扣促销、门店地址与电话引导到店或私信咨询，并穿插招聘与顾客反馈征集以增强本地互动。 | [查看报告](https://viewbrand.net/reports/facebook/100063559525001/report) |
 | سنتر أبو المعاطي للأجهزة الكهربائية | 零售与电商 | — | — | 以Facebook为主阵地高频发布产品种草与促销内容：突出品牌授权（阿拉伯集团代理）、限时折扣与现金返还、零首付零利息分期、门店地址与电话引导到店及私信询价；结合世界杯等赛事做竞猜抽奖提升互动，并穿插招聘与节日问候维持账号活跃。 | [查看报告](https://viewbrand.net/reports/facebook/100063634880766/report) |
 | ميلانو للبصريات | 零售与电商 | — | — | 通过高频产品展示与限时折扣（如斋月、开学季、节日）驱动到店消费，配合节日祝福维系本地客户关系，并偶尔发布眼健康科普与互动抽奖提升参与度。 | [查看报告](https://viewbrand.net/reports/facebook/100063817573232/report) |
+| فنان سات | 零售与电商 | — | — | 以产品参数详解和套装优惠吸引家庭用户，结合卫星频道迁移、体育赛事转播与免费收视方案制造需求，通过电话与WhatsApp引导咨询和上门安装，兼顾批发预告与设备维护服务。 | [查看报告](https://viewbrand.net/reports/facebook/100063861440385/report) |
 | Vista Store | 零售与电商 | — | — | 以Facebook页面持续发布产品推荐、促销折扣、维修保养服务与使用技巧内容，结合开学季、夏季高温、考试季等场景化话题引导到店或线上购买；通过保修承诺、Grade A品质说明和客户评价建立信任，并与编程培训机构TeraByte合作拓展学生客群。 | [查看报告](https://viewbrand.net/reports/facebook/100063892757267/report) |
+| ال وجيه للشبكات وانظمة المراقبه | 零售与电商 | — | — | 通过Facebook持续发布产品推广帖，突出品牌代理（UNV、Dahua、TP-Link、IMOU等）、批量价格与限时库存，引导用户电话下单；辅以节日问候与场景化安防方案内容，强化“一站式采购+配送”的渠道形象。 | [查看报告](https://viewbrand.net/reports/facebook/100063951703719/report) |
 | المدنى للبصريات elmadny optical | 零售与电商 | — | — | 以品牌镜片技术科普（防蓝光、变色、抗反射、多焦点、驾驶镜片）建立专业形象，结合季节与开学等生活场景做内容营销，并用限时折扣、竞猜抽奖、买一送一等促销引流到线下两家门店，同时穿插隐形眼镜与儿童镜架等品类推广。 | [查看报告](https://viewbrand.net/reports/facebook/100063960816952/report) |
 | Samir labib optical co. | 零售与电商 | — | — | 以简短图文、话题标签和品牌合作（如ZEISS渐进镜片）展示光学产品；穿插发布本地房产销售与租赁信息，并附地图链接引导线下到店或联系。 | [查看报告](https://viewbrand.net/reports/facebook/100064053848217/report) |
 | Zoom Optics | 零售与电商 | — | — | 以品牌授权单品图与短视频高频展示 Nike、Adolfo Dominguez、Calvin Klein、Tommy Hilfiger、Gucci、Puma 等国际品牌镜架，强调设计、材质与佩戴舒适；穿插儿童与运动场景内容、门店服务与自有验配实验室叙事强化专业信任；以周年品牌故事塑造资历，并用黑五折扣等促销内容驱动到店与购买转化。 | [查看报告](https://viewbrand.net/reports/facebook/100064159237911/report) |
@@ -92,6 +99,7 @@
 | TronicsFix | 零售与电商 | — | — | 以短视频展示维修过程与结果，以长视频呈现完整修复挑战与淘货故事；围绕PlayStation、Xbox、Nintendo等主流游戏硬件及电动工具电池、笔记本等品类展开；通过'维修店说修不了'、'从垃圾堆/火灾/水灾中拯救'等叙事强化可维修理念，并结合电商平台淘货、二手交易与配件耗材内容实现商业合作与联盟推广。 | [查看报告](https://viewbrand.net/reports/youtube/UCfOrKQtC1tDfGf_fFVb8pYw/report) |
 | Toys and Colors | 零售与电商 | — | 4.4万 | 通过高饱和度色彩、夸张剧情和角色扮演故事传递分享、安全、健康饮食等儿童教育主题；在视频描述中嵌入Target/Walmart等零售渠道链接进行自有玩具销售转化；与PAW Patrol、KIDZ BOP等IP合作进行品牌联动。 | [查看报告](https://viewbrand.net/reports/youtube/UCgFXm4TI8htWmCyJ6cVPG_A/report) |
 | Like Nastya | 零售与电商 | — | 46.8万 | 以高频短视频与长视频并行更新，围绕Nastya与朋友/家人的情景故事展开；穿插热门舞蹈与音乐单曲发布维持流行度；通过Disney、Mattel、L.O.L. Surprise、Littlest Pet Shop等品牌合作与自有周边商店实现商业化；以线下见面会、演唱会与联名产品拓展IP影响力。 | [查看报告](https://viewbrand.net/reports/youtube/UCJplp5SjeGSdVdwsfb9Q7lQ/report) |
+| James Hoffmann | 零售与电商 | — | — | 以独立、非付费评测建立信任，通过器材横评、深度科普、实验性测试与直播品鉴持续输出；结合书籍、杂志与社群项目扩展影响力，并保持对咖啡行业与消费品牌的批判性观察。 | [查看报告](https://viewbrand.net/reports/youtube/UCMb0O2CdPBNi-QqPk5T3gsQ/report) |
 | Hugh Jeffreys | 零售与电商 | — | — | 通过高难度维修与拆解视频展示设备可维修性，结合二手/电子垃圾淘货与改装内容，持续批评厂商反维修做法并科普维修知识，引导观众参与DIY维修与环保消费。 | [查看报告](https://viewbrand.net/reports/youtube/UCQDhxkSxZA6lxdeXE19aoRA/report) |
 | ZAMZAM BROTHERS OFFICIAL | 零售与电商 | — | 1.2万 | 以高频短视频为主，混合房产与黄金签证/公民身份推广、电子产品门店日常、超跑与奢华生活方式、兄弟搞笑短剧及名人到访内容；用娱乐化与炫耀性画面吸引流量，再以品牌标签和门店/官网信息导流至各业务线。 | [查看报告](https://viewbrand.net/reports/youtube/UCrnQFuUabBHaw-BRhPo8xEA/report) |
 | Unbox Therapy | 零售与电商 | — | — | 围绕新品开箱与第一印象建立内容主线，覆盖手机、影像设备、音频与显示等多品类；以短小标题和悬念式表达吸引点击，穿插品牌合作与赞助内容，并通过对比、测试和猎奇产品维持观众兴趣。 | [查看报告](https://viewbrand.net/reports/youtube/UCsTcErHg8oDvUnTzoqsYeNw/report) |

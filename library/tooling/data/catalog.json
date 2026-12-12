@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observedAt": "2026-12-12T20:14:52.664357+08:00",
+  "observedAt": "2026-12-13T06:32:00.676328+08:00",
   "source": "https://viewbrand.net/v2/public/accounts",
   "accounts": [
     {
@@ -55,6 +55,25 @@
       "industries": [
         "isic5:J",
         "isic5:S"
+      ]
+    },
+    {
+      "key": "tiktok-6614519312189947909",
+      "platform": "tiktok",
+      "platformAccountId": "6614519312189947909",
+      "name": "MrBeast",
+      "username": "mrbeast",
+      "followers": 149900000.0,
+      "postCount": 103,
+      "averageLikes": 3932433.980582524,
+      "strategy": {
+        "en": "Maintain high engagement with exaggerated challenges, huge cash prizes, and giveaway short videos; create buzz through interactions with celebrities, athletes, and creators via @ mentions; carry out serialized promotion around shows such as Beast Games; direct traffic to owned-brand products and co-branded merchandise, interspersed with charitable fundraising (#TeamWater) and brand advertising content.",
+        "zh-CN": "以夸张挑战、巨额奖金与赠予类短视频维持高互动；通过 @ 名人、运动员与创作者联动制造话题；围绕 Beast Games 等节目做系列化宣发；将流量导向自有品牌产品与联名商品，并穿插公益募捐（#TeamWater）与品牌广告内容。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:S",
+        "isic5:G"
       ]
     },
     {
@@ -413,6 +432,25 @@
       ]
     },
     {
+      "key": "tiktok-6747935906352907269",
+      "platform": "tiktok",
+      "platformAccountId": "6747935906352907269",
+      "name": "Gordon Ramsay",
+      "username": "gordonramsayofficial",
+      "followers": 40800000.0,
+      "postCount": 114,
+      "averageLikes": 219419.8947368421,
+      "strategy": {
+        "en": "Use short videos and image-text posts to showcase recipes and cooking techniques, alongside broadcast promotion for shows such as \"Next Level Kitchen,\" \"Secret Service,\" \"Hell's Kitchen,\" and \"Kitchen Nightmares\"; intersperse celebrity collaborations, brand ads, and holiday greetings, maintaining high engagement through his humorous and exaggerated personal style.",
+        "zh-CN": "以短视频和图文展示菜谱与烹饪技巧，配合《Next Level Kitchen》《Secret Service》《Hell's Kitchen》《Kitchen Nightmares》等节目做播出宣传；穿插名人合作、品牌广告与节日问候，用幽默夸张的个人风格维持高互动。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:J",
+        "isic5:S"
+      ]
+    },
+    {
       "key": "instagram-25749975",
       "platform": "instagram",
       "platformAccountId": "25749975",
@@ -556,6 +594,24 @@
       "industries": []
     },
     {
+      "key": "tiktok-6799211962154976261",
+      "platform": "tiktok",
+      "platformAccountId": "6799211962154976261",
+      "name": "Devon Rodriguez",
+      "username": "devonrodriguezart",
+      "followers": 33900000.0,
+      "postCount": 114,
+      "averageLikes": 106196.26315789473,
+      "strategy": {
+        "en": "Using short videos of \"drawing portraits of celebrities/passersby and conversing with them\" as the main content format, interspersed with humorous reaction clips to maintain engagement; converting traffic into commercial revenue through limited-time releases of limited-edition prints, free drawing e-books, memoir pre-sales and book tours, and Art Mail Club subscriptions; expanding commercial monetization through brand collaborations (such as Powerade, Jaguar, Netflix, DraftKings, etc.), and strengthening emotional connection with a personal growth story.",
+        "zh-CN": "以“为名人/路人绘制肖像并对话”的短视频为主要内容形式，穿插幽默反应类短片维持互动；通过限量版画限时发售、免费绘画电子书、回忆录预售与图书巡展、Art Mail Club订阅等方式将流量转化为商业收入；借助品牌合作（如Powerade、Jaguar、Netflix、DraftKings等）拓展商业变现，并以个人成长故事强化情感连接。"
+      },
+      "industries": [
+        "isic5:S",
+        "isic5:J"
+      ]
+    },
+    {
       "key": "instagram-462752227",
       "platform": "instagram",
       "platformAccountId": "462752227",
@@ -680,6 +736,25 @@
       ]
     },
     {
+      "key": "tiktok-6740960667346404357",
+      "platform": "tiktok",
+      "platformAccountId": "6740960667346404357",
+      "name": "Zachery Dereniowski",
+      "username": "mdmotivator",
+      "followers": 28400000.0,
+      "postCount": 113,
+      "averageLikes": 1311553.982300885,
+      "strategy": {
+        "en": "Uses a narrative structure of \"first being helped by a stranger's kindness—then giving back in return\" to create emotional impact; posts short videos at high frequency, combining GoFundMe/Crowdfund crowdfunding links with brand sponsorships (Angi, Expedia, PRIME, Dell, Chime, etc.) to achieve both public welfare and commercial collaboration; leverages celebrities from the NBA, NFL, musicians, and others to expand reach; uses a unified slogan and hashtags to strengthen the \"kindness\" brand memory.",
+        "zh-CN": "以“先被陌生人善意帮助—再反向回馈”的叙事结构制造情感冲击；高频发布短视频，结合GoFundMe/Crowdfund众筹链接与品牌赞助（Angi、Expedia、PRIME、Dell、Chime等）实现公益与商业合作；借助NBA、NFL、音乐人等名人扩大传播；用统一口号与标签强化“善意”品牌记忆。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:R",
+        "isic5:T"
+      ]
+    },
+    {
       "key": "tiktok-134941634731003904",
       "platform": "tiktok",
       "platformAccountId": "134941634731003904",
@@ -768,6 +843,23 @@
         "isic5:C",
         "isic5:D",
         "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-160822079959736320",
+      "platform": "tiktok",
+      "platformAccountId": "160822079959736320",
+      "name": "Red Bull",
+      "username": "redbull",
+      "followers": 24300000.0,
+      "postCount": 113,
+      "averageLikes": 121544.5575221239,
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
+      "industries": [
+        "pending"
       ]
     },
     {
@@ -1179,6 +1271,24 @@
       ]
     },
     {
+      "key": "tiktok-6846745734751765509",
+      "platform": "tiktok",
+      "platformAccountId": "6846745734751765509",
+      "name": "ZARA",
+      "username": "zara",
+      "followers": 15100000.0,
+      "postCount": 112,
+      "averageLikes": 27372.026785714286,
+      "strategy": {
+        "en": "Continuously publish new products and seasonal themes (summer, autumn/winter, holidays, skiing, etc.) through serialized short videos; shape the brand image through model/influencer appearances, behind-the-scenes craftsmanship documentation (Into the Process), designer and brand collaborations (John Galliano, Caramel London, Fruit of the Loom, 0fr. Paris, etc.), music projects (ZARA Sessions), and store/city events; and guide conversion with gift cards and holiday shopping.",
+        "zh-CN": "以系列化短视频持续输出新品与季节性主题（夏季、秋冬、节日、滑雪等），通过模特/达人出镜、幕后工艺纪录（Into the Process）、设计师与品牌联名（John Galliano、Caramel London、Fruit of the Loom、0fr. Paris 等）、音乐企划（ZARA Sessions）与门店/城市活动塑造品牌形象，并配合礼物卡与节日购物引导转化。"
+      },
+      "industries": [
+        "isic5:G",
+        "isic5:C"
+      ]
+    },
+    {
       "key": "instagram-9445148",
       "platform": "instagram",
       "platformAccountId": "9445148",
@@ -1210,6 +1320,24 @@
         "zh-CN": null
       },
       "industries": []
+    },
+    {
+      "key": "tiktok-7202427239023526954",
+      "platform": "tiktok",
+      "platformAccountId": "7202427239023526954",
+      "name": "Minecraft",
+      "username": "minecraft",
+      "followers": 14400000.0,
+      "postCount": 107,
+      "averageLikes": 187580.79439252336,
+      "strategy": {
+        "en": "With official announcements and game content updates as the main thread, interspersing low-barrier meme-style short videos to drive spread; guiding off-platform conversion through livestream events such as Minecraft LIVE and TwitchCon with watch reward mechanisms; expanding reach through brand collaborations with the movie, LEGO, Crumbl, Shrek, and others, and incentivizing UGC participation through community challenges and build competitions.",
+        "zh-CN": "以官方公告与游戏内容更新为主线，穿插低门槛的梗图式短视频制造传播；通过Minecraft LIVE、TwitchCon等直播活动与观看奖励机制引导站外转化；借助电影、LEGO、Crumbl、Shrek等品牌联动扩展受众，并用社区挑战与建造比赛激励UGC参与。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:K"
+      ]
     },
     {
       "key": "tiktok-6685562103825548294",
@@ -1405,6 +1533,23 @@
       "industries": [
         "isic5:C",
         "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-6807099324976219142",
+      "platform": "tiktok",
+      "platformAccountId": "6807099324976219142",
+      "name": "Nara Smith",
+      "username": "naraazizasmith",
+      "followers": 12600000.0,
+      "postCount": 113,
+      "averageLikes": 671992.0353982301,
+      "strategy": {
+        "en": "She consistently posts home-cooking and dessert-making videos using casual question-style captions and hashtags such as #easyrecipe, #homecooking, and #momtok, interspersed with family life, garden harvests, and beauty and fashion content. She monetizes through brand partnerships (Chanel, Aveeno, Amazon, etc.) and promotes and converts sales for \"HOMEMADE\" through the new book launch, book-signing tours, and giveaway campaigns.",
+        "zh-CN": "以轻松提问式文案和 #easyrecipe、#homecooking、#momtok 等标签持续输出家常菜与甜点制作视频，穿插家庭生活、园艺收获与美妆穿搭内容；通过品牌合作（Chanel、Aveeno、Amazon 等）实现商业化，并借助新书发布、巡回签售与抽奖活动推动《HOMEMADE》的推广与转化。"
+      },
+      "industries": [
+        "isic5:J"
       ]
     },
     {
@@ -1640,6 +1785,23 @@
       ]
     },
     {
+      "key": "tiktok-6817712432317891590",
+      "platform": "tiktok",
+      "platformAccountId": "6817712432317891590",
+      "name": "B. Dylan Hollis",
+      "username": "bdylanhollis",
+      "followers": 10200000.0,
+      "postCount": 113,
+      "averageLikes": 331447.78761061945,
+      "strategy": {
+        "en": "Recreate era-specific recipes one by one in short-video format, using suspenseful titles and contrasting textures to create memorable moments; build serialized topics around holidays, U.S. state specialties, and classic desserts, while expanding topics with nostalgic content such as vintage utensils and old photos, and extending content through book and brand collaborations.",
+        "zh-CN": "以短视频形式逐条复刻年代感食谱，用悬念式标题和反差口感制造记忆点；围绕节日、美国各州特色与经典甜点形成系列化选题，同时用复古器物、老照片等怀旧内容扩展话题，并通过书籍与品牌合作实现内容延伸。"
+      },
+      "industries": [
+        "isic5:J"
+      ]
+    },
+    {
       "key": "instagram-6716197",
       "platform": "instagram",
       "platformAccountId": "6716197",
@@ -1801,6 +1963,24 @@
       ]
     },
     {
+      "key": "tiktok-6682112346221167621",
+      "platform": "tiktok",
+      "platformAccountId": "6682112346221167621",
+      "name": "The Golden Balance",
+      "username": "thegoldenbalance",
+      "followers": 8600000.0,
+      "postCount": 112,
+      "averageLikes": 123328.48214285714,
+      "strategy": {
+        "en": "Centering on high-information-density recipe videos, covering diverse cuisines such as Middle Eastern, South Asian, Latin American, and American; achieving commercialization through brand partnerships, co-branded menu items, and restaurant traffic; interspersing travel visits, religious holidays, and life milestones to strengthen persona and community connection.",
+        "zh-CN": "以高信息密度的配方视频为核心内容，覆盖中东、南亚、拉美、美式等多元菜系；通过品牌合作、联名餐品与餐厅引流实现商业化；穿插旅行探访、宗教节日与人生里程碑内容强化人设与社群连接。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:J"
+      ]
+    },
+    {
       "key": "x-64565898",
       "platform": "x",
       "platformAccountId": "64565898",
@@ -1925,6 +2105,23 @@
       },
       "industries": [
         "pending"
+      ]
+    },
+    {
+      "key": "tiktok-6785083340917720069",
+      "platform": "tiktok",
+      "platformAccountId": "6785083340917720069",
+      "name": "BBC",
+      "username": "bbc",
+      "followers": 7600000.0,
+      "postCount": 114,
+      "averageLikes": 9765.236842105263,
+      "strategy": {
+        "en": "Continuously drive traffic to iPlayer, BBC Sounds, and TV programs through series clips, behind-the-scenes footage, celebrity interviews, and interactive questions; boost engagement with humor, emotion, and hashtags, and intersperse nature documentaries and sports content to broaden the audience.",
+        "zh-CN": "通过剧集片段、幕后花絮、明星访谈与互动提问持续为iPlayer、BBC Sounds及电视节目引流；以幽默、情感和话题标签提升互动，并穿插自然纪录片与体育内容扩大受众面。"
+      },
+      "industries": [
+        "isic5:J"
       ]
     },
     {
@@ -2318,6 +2515,23 @@
       ]
     },
     {
+      "key": "instagram-1822638",
+      "platform": "instagram",
+      "platformAccountId": "1822638",
+      "name": "Reuters",
+      "username": "reuters",
+      "followers": 6175726.0,
+      "postCount": 84,
+      "averageLikes": 17456.880952380954,
+      "strategy": {
+        "en": "Cover global hotspots with breaking-news-style short videos and image carousels, focusing on geopolitical conflict, U.S. politics and justice, corporate and technology developments, extreme weather and disasters, and reinforce visual storytelling with photography features and year-in-review photo retrospectives; guide users through the bio link to the official website to read full reports.",
+        "zh-CN": "以快讯式短视频和图片轮播覆盖全球热点，聚焦地缘冲突、美国政治与司法、企业与科技动态、极端天气与灾害，并配合摄影专题和年度图片回顾强化视觉叙事；通过简介链接引导用户前往官网阅读完整报道。"
+      },
+      "industries": [
+        "isic5:J"
+      ]
+    },
+    {
       "key": "instagram-8300815",
       "platform": "instagram",
       "platformAccountId": "8300815",
@@ -2406,6 +2620,25 @@
       ]
     },
     {
+      "key": "tiktok-6743290193308451845",
+      "platform": "tiktok",
+      "platformAccountId": "6743290193308451845",
+      "name": "Monster Energy",
+      "username": "monsterenergy",
+      "followers": 5900000.0,
+      "postCount": 104,
+      "averageLikes": 46693.096153846156,
+      "strategy": {
+        "en": "Centered on athlete and event collaboration content, continuously posting highlight clips of extreme sports such as motocross, freestyle motocross, snowboarding, BMX, skateboarding, mountain biking, and racing, interspersed with product placements, holiday and lifestyle meme content, and collaborating via @ mentions of athletes, event organizers, and gaming IPs to maintain high-frequency updates and engagement with young audiences.",
+        "zh-CN": "以运动员与赛事合作内容为核心，持续发布越野摩托、自由式摩托、单板滑雪、BMX、滑板、山地车、赛车等极限运动高光片段，穿插产品露出、节日与生活化梗内容，并通过 @ 运动员、赛事方与游戏 IP 进行联动，维持高频更新与年轻受众互动。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G",
+        "isic5:S"
+      ]
+    },
+    {
       "key": "tiktok-6820482046029890565",
       "platform": "tiktok",
       "platformAccountId": "6820482046029890565",
@@ -2421,6 +2654,24 @@
       "industries": [
         "isic5:J",
         "isic5:K"
+      ]
+    },
+    {
+      "key": "tiktok-6546240203403564032",
+      "platform": "tiktok",
+      "platformAccountId": "6546240203403564032",
+      "name": "fitwaffle",
+      "username": "fitwaffle",
+      "followers": 5800000.0,
+      "postCount": 115,
+      "averageLikes": 208194.65217391305,
+      "strategy": {
+        "en": "Uses visually striking desserts (cheesecakes, cookie pies, chocolate items) as the main traffic drivers, interspersed with air fryer quick meals and seasonal themes (Valentine's Day, Easter, Halloween, Christmas) to maintain posting cadence; builds stickiness through full recipe text, serialized segments (such as 10-minute lunches) and personal life narratives, and achieves monetization through recipe book launches and kitchen appliance brand collaborations.",
+        "zh-CN": "以强视觉冲击的甜点（芝士蛋糕、曲奇派、巧克力类）作为流量主力，穿插空气炸锅快手餐与节令主题（情人节、复活节、万圣节、圣诞）内容维持更新节奏；通过完整配方文本、系列化栏目（如10分钟午餐）与个人生活叙事增强黏性，并借助食谱书发布与厨电品牌合作实现商业化。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:J"
       ]
     },
     {
@@ -2520,11 +2771,30 @@
       "postCount": 226,
       "averageLikes": 119363.11504424778,
       "strategy": {
-        "en": "1) Post short, punchy Reels and carousels at high frequency, with content heavily using internet memes, crossovers with K-pop/gaming/film and television/sports, and fan interaction; 2) Use 'complete your lesson' and 'continue your streak' as recurring calls to action, ritualizing and entertaining product use; 3) Expand reach through brand collaborations with Tinder, Brawl Stars, Pokémon GO, Taco Bell, and others, as well as appearances by celebrities/KOLs; 4) Create a sense of community participation through user-generated content, collaborations with fan artists, and comment interaction, downplaying the feel of traditional educational advertising.",
-        "zh-CN": "1) 高频发布短平快Reel和轮播图，内容大量使用网络迷因、K-pop/游戏/影视/体育等跨界联动与粉丝互动；2) 以‘完成课程’‘续streak’为反复出现的行动号召，将产品使用仪式化、娱乐化；3) 结合Tinder、Brawl Stars、Pokémon GO、Taco Bell等品牌合作及名人/KOL出现，扩大触达；4) 通过用户生成内容、二创艺术家合作和评论互动制造社群参与感，弱化传统教育广告感。"
+        "en": "The content heavily uses internet memes, pop culture, and crossovers with K-pop/sports/gaming to reinforce Duo's persona; it continuously drives user engagement through the streak mechanic and lesson reminders, and boosts reach via UGC calls, comment interaction, and meme-style content.",
+        "zh-CN": "内容上大量运用网络迷因、流行文化和 K -pop/体育/游戏等跨界联动，强化 Duo 人设；通过连胜机制和课程提醒持续驱动用户参与，并借助 UGC 征集、评论互动和表情包化内容提升传播。"
       },
       "industries": [
+        "isic5:J",
         "isic5:Q"
+      ]
+    },
+    {
+      "key": "tiktok-6696412509521937414",
+      "platform": "tiktok",
+      "platformAccountId": "6696412509521937414",
+      "name": "Booking.com",
+      "username": "bookingcom",
+      "followers": 5400000.0,
+      "postCount": 110,
+      "averageLikes": 50056.79090909091,
+      "strategy": {
+        "en": "Use meme-style, POV, and challenge short videos to lower the barrier to travel decisions; collaborate with sports events such as the NBA, MLB, and WNBA and IPs such as Disneyland Paris for co-branding and giveaways; embed booking entry points in real hotel/homestay scenes, pair with seasonal promotions such as Black Friday, Valentine's Day, and holidays, and intersperse destination guide content to drive on-site conversions.",
+        "zh-CN": "用梗图式、POV 和挑战类短视频降低旅行决策门槛；结合 NBA、MLB、WNBA 等体育赛事与 Disneyland Paris 等 IP 做联名和抽奖；以酒店/民宿实景植入预订入口，配合 Black Friday、情人节、节日等节点促销，并穿插目的地攻略内容引导站内转化。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:K"
       ]
     },
     {
@@ -2882,6 +3152,24 @@
       ]
     },
     {
+      "key": "tiktok-6804561428315571206",
+      "platform": "tiktok",
+      "platformAccountId": "6804561428315571206",
+      "name": "Poppy Cooks",
+      "username": "poppycooks",
+      "followers": 4700000.0,
+      "postCount": 115,
+      "averageLikes": 25666.93913043478,
+      "strategy": {
+        "en": "Build a memorable identity with a highly recognizable potato theme and professional chef status; maintain continuous output with recipe tutorials, tip lists, and holiday series (e.g., 12 Days of Christmas Potatoes); expand the conversation by interspersing reviews, rankings, and TV appearances; achieve multi-platform conversion through brand collaborations (Walkers, Bill's, Ocado, etc.) and a recipe book, website, and YouTube.",
+        "zh-CN": "以高辨识度的土豆主题和厨师专业身份建立记忆点；用配方教程、技巧清单与节日系列（如圣诞土豆12天）持续输出；穿插测评、排名与电视节目露出扩大话题；通过品牌合作（Walkers、Bill's、Ocado等）与食谱书、网站、YouTube实现多端转化。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:J"
+      ]
+    },
+    {
       "key": "instagram-1756890536",
       "platform": "instagram",
       "platformAccountId": "1756890536",
@@ -3165,6 +3453,24 @@
       ]
     },
     {
+      "key": "tiktok-6754449264095577093",
+      "platform": "tiktok",
+      "platformAccountId": "6754449264095577093",
+      "name": "Mark Rober",
+      "username": "markrober",
+      "followers": 4100000.0,
+      "postCount": 112,
+      "averageLikes": 215750.51785714287,
+      "strategy": {
+        "en": "Attract the general audience with strongly visual experiments and challenges (such as flash bombs, robots, and physical phenomena), then close with scientific principle explanations; intersperse celebrity collaborations, holiday/film and television marketing, and sponsored content for commercial monetization, while driving traffic to CrunchLabs subscription boxes and STEM education projects.",
+        "zh-CN": "用强视觉冲击的实验与挑战（如闪光炸弹、机器人、物理现象）吸引大众，再以科学原理解释收尾；穿插名人联动、节日/影视营销与赞助内容实现商业变现，同时为CrunchLabs订阅盒和STEM教育项目导流。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:S"
+      ]
+    },
+    {
       "key": "x-300114634",
       "platform": "x",
       "platformAccountId": "300114634",
@@ -3431,6 +3737,41 @@
       ]
     },
     {
+      "key": "tiktok-6820136413829792773",
+      "platform": "tiktok",
+      "platformAccountId": "6820136413829792773",
+      "name": "The Associated Press",
+      "username": "apnews",
+      "followers": 3700000.0,
+      "postCount": 111,
+      "averageLikes": 4914.387387387387,
+      "strategy": {
+        "en": "Leveraging the news agency's editorial resources, it rapidly publishes breaking news, election developments, extreme weather, investigations into tech giants, and human interest stories via short videos, emphasizing factual reporting and on-the-ground footage, and expanding reach through hashtags and series segments (such as Football Unfiltered).",
+        "zh-CN": "依托通讯社采编资源，以短视频快速发布突发新闻、选举动态、极端天气、科技巨头调查及人物故事，强调事实报道与现场画面，并通过标签和系列栏目（如Football Unfiltered）扩大触达。"
+      },
+      "industries": [
+        "isic5:J"
+      ]
+    },
+    {
+      "key": "tiktok-6516670705784869903",
+      "platform": "tiktok",
+      "platformAccountId": "6516670705784869903",
+      "name": "Dunkin'",
+      "username": "dunkin",
+      "followers": 3700000.0,
+      "postCount": 112,
+      "averageLikes": 6554.785714285715,
+      "strategy": {
+        "en": "Primarily lighthearted and humorous short videos and image-text carousels, combined with internet memes and holidays and seasonal moments to create conversation; high-frequency posting of new product and limited-time promotion information, leveraging collaborations with Barbie, Marvel, Kylie, and others as well as celebrity partnerships to expand reach, and shaping brand warmth through charitable initiatives such as the Joy in Childhood Foundation.",
+        "zh-CN": "以轻松幽默的短视频和图文轮播为主，结合网络热梗、节日与季节节点制造话题；高频发布新品与限时促销信息，借助 Barbie、Marvel、Kylie 等联名及明星合作扩大传播，并通过 Joy in Childhood Foundation 等公益活动塑造品牌温度。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "tiktok-6717391402571039749",
       "platform": "tiktok",
       "platformAccountId": "6717391402571039749",
@@ -3645,6 +3986,24 @@
       ]
     },
     {
+      "key": "tiktok-6867669092834149381",
+      "platform": "tiktok",
+      "platformAccountId": "6867669092834149381",
+      "name": "TIFFY COOKS 🥟",
+      "username": "tiffycooks",
+      "followers": 3500000.0,
+      "postCount": 112,
+      "averageLikes": 21823.848214285714,
+      "strategy": {
+        "en": "Centered on 15-30 minute quick dishes, high-protein/high-fiber healthy meals, and Asian flavors (Taiwanese, Korean, Japanese), paired with serialized segments (10-2-20, Cook Dinner Together, Grandma's Daily Life) and holiday/party occasions; using family stories and travel vlogs to strengthen personal connection, monetizing through brand partnership content, and directing to the blog for full recipes.",
+        "zh-CN": "以15-30分钟快手菜、高蛋白/高纤维健康餐和亚洲风味（台式、韩式、日式）为核心，配合系列化栏目（10-2-20、一起做晚餐、奶奶的日常）与节日/聚会场景；用家人故事与旅行vlog增强人格化连接，并以品牌合作内容变现，引导至博客获取完整食谱。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:J"
+      ]
+    },
+    {
       "key": "instagram-190864429",
       "platform": "instagram",
       "platformAccountId": "190864429",
@@ -3803,6 +4162,26 @@
       ]
     },
     {
+      "key": "tiktok-6690665153388332037",
+      "platform": "tiktok",
+      "platformAccountId": "6690665153388332037",
+      "name": "TED Talks",
+      "username": "tedtoks",
+      "followers": 3300000.0,
+      "postCount": 112,
+      "averageLikes": 7675.973214285715,
+      "strategy": {
+        "en": "Centering on quotes from celebrity/expert talks and TED-Ed educational animations, using podcasts and series (such as TED Intersections, Corner Piece, [re]connect, and Actually Possible) for cross-program traffic; using question-style copy and hashtags to spark discussion, funneling off-platform traffic through the bio link and comment interaction, and interspersing a small amount of promotion for its own products and events.",
+        "zh-CN": "以名人/专家演讲金句与 TED-Ed 科普动画为核心内容，配合播客与系列企划（如 TED Intersections、Corner Piece、[re]connect、Actually Possible）做跨栏目导流；用提问式文案与话题标签激发讨论，通过 bio 链接与评论互动沉淀站外流量，并穿插少量自有产品与活动推广。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:Q",
+        "isic5:R",
+        "isic5:S"
+      ]
+    },
+    {
       "key": "tiktok-6750371506155340805",
       "platform": "tiktok",
       "platformAccountId": "6750371506155340805",
@@ -3892,6 +4271,24 @@
       ]
     },
     {
+      "key": "tiktok-6714013419890852870",
+      "platform": "tiktok",
+      "platformAccountId": "6714013419890852870",
+      "name": "SKIMS",
+      "username": "skims",
+      "followers": 3200000.0,
+      "postCount": 112,
+      "averageLikes": 27560.946428571428,
+      "strategy": {
+        "en": "Driven by new product and collaboration release cadence, with concentrated buzz around holiday themes (Holiday Shop, 12 Days, Black Friday); heavy use of celebrities and creators appearing on camera to showcase outfits, emphasizing simultaneous in-store and online purchasing plus discount information.",
+        "zh-CN": "以新品与联名发布节奏驱动内容，配合节日主题（Holiday Shop、12 Days、Black Friday）集中造势；大量使用明星与达人出镜展示穿搭，强调门店与线上同步购买及折扣信息。"
+      },
+      "industries": [
+        "isic5:G",
+        "isic5:C"
+      ]
+    },
+    {
       "key": "instagram-1271608844",
       "platform": "instagram",
       "platformAccountId": "1271608844",
@@ -3961,6 +4358,23 @@
       },
       "industries": [
         "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-6936104115898549250",
+      "platform": "tiktok",
+      "platformAccountId": "6936104115898549250",
+      "name": "AstroKobi",
+      "username": "astrokobi",
+      "followers": 3100000.0,
+      "postCount": 112,
+      "averageLikes": 66784.04464285714,
+      "strategy": {
+        "en": "Centering topic selection on space and astronomy hot spots and counterintuitive questions, using question-style titles and visual explanations to attract general science audiences; continuously tracking and interpreting missions from agencies such as NASA, SpaceX, and ESA, interspersing stargazing and celestial phenomenon reminders and a small amount of branded collaboration content, and improving reach through interactive topics and poll-type content.",
+        "zh-CN": "以太空天文热点与反常识问题为选题核心，采用提问式标题和视觉化讲解吸引泛科普受众；围绕NASA、SpaceX、ESA等机构任务做持续追踪与解读，穿插观星天象提醒与少量品牌合作内容，并通过互动式话题与投票类内容提升传播。"
+      },
+      "industries": [
+        "isic5:J"
       ]
     },
     {
@@ -4262,6 +4676,25 @@
       "industries": [
         "isic5:J",
         "isic5:K"
+      ]
+    },
+    {
+      "key": "tiktok-6772219642304807941",
+      "platform": "tiktok",
+      "platformAccountId": "6772219642304807941",
+      "name": "Baked by Melissa",
+      "username": "bakedbymelissa",
+      "followers": 2800000.0,
+      "postCount": 115,
+      "averageLikes": 78607.17391304347,
+      "strategy": {
+        "en": "It maintains content supply and interaction with a large number of easy-to-follow family recipe short videos, intersperses brand mini cakes, holiday limited editions, and co-branded product launches, and drives conversion through TikTok Shop, links, and brand collaborations; at the same time, it reinforces brand memory through holidays and gifting scenarios.",
+        "zh-CN": "以大量易操作的家庭食谱短视频维持内容供给与互动，穿插品牌迷你蛋糕、节日限定与联名产品发布，并通过 TikTok Shop、链接与品牌合作实现转化；同时借助节日与送礼场景强化品牌记忆。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G",
+        "isic5:I"
       ]
     },
     {
@@ -4634,6 +5067,24 @@
       ]
     },
     {
+      "key": "tiktok-6685907174969918469",
+      "platform": "tiktok",
+      "platformAccountId": "6685907174969918469",
+      "name": "Wendy’s",
+      "username": "wendys",
+      "followers": 2400000.0,
+      "postCount": 112,
+      "averageLikes": 6411.348214285715,
+      "strategy": {
+        "en": "Use anthropomorphic, meme-culture, and interactive copywriting to create buzz; concentrate exposure around new products and limited-time returns (spicy chicken sandwiches, sweet and sour sauce, Frosty series); drive engagement through cross-industry activities such as Rewards member sweepstakes, merchandise drops, movie collaborations (Minions & Monsters), music albums, and the WendyQuest mini-game; expand reach through sports sponsorships (Trackhouse Racing) and holiday marketing.",
+        "zh-CN": "用拟人化、梗文化与互动式文案制造话题；围绕新品与限时回归（辣味鸡堡、酸甜酱、Frosty 系列）做集中曝光；通过 Rewards 会员抽奖、周边 Drop、电影联名（Minions & Monsters）、音乐专辑与 WendyQuest 小游戏等跨界活动拉动参与；以体育赞助（Trackhouse Racing）和节日营销扩展场景。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-355867731",
       "platform": "instagram",
       "platformAccountId": "355867731",
@@ -4756,6 +5207,62 @@
       },
       "industries": [
         "isic5:J"
+      ]
+    },
+    {
+      "key": "tiktok-6922166684971484166",
+      "platform": "tiktok",
+      "platformAccountId": "6922166684971484166",
+      "name": "wishbonekitchen",
+      "username": "wishbonekitchen",
+      "followers": 2300000.0,
+      "postCount": 113,
+      "averageLikes": 58026.0796460177,
+      "strategy": {
+        "en": "Uses first-person, slice-of-life short videos to showcase private chef work, home-style and holiday recipes, eating out and travel experiences, interspersed with gardening, pets, and family daily life to enhance approachability; maintains community stickiness through series hashtags (such as girlswhogrill, diml) and replies to fan interactions, and monetizes through sponsored content.",
+        "zh-CN": "以第一人称生活化短视频展示私厨工作、家常与节庆食谱、外出探店和旅行体验，穿插园艺、宠物与家庭日常增强亲近感；通过系列标签（如girlswhogrill、diml）与粉丝互动回复维持社群黏性，并以赞助内容实现商业化。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:J"
+      ]
+    },
+    {
+      "key": "tiktok-6535376645316940800",
+      "platform": "tiktok",
+      "platformAccountId": "6535376645316940800",
+      "name": "Eitan Bernath",
+      "username": "eitan",
+      "followers": 2300000.0,
+      "postCount": 112,
+      "averageLikes": 14524.38392857143,
+      "strategy": {
+        "en": "Maintain high-frequency updates with easy-to-follow and visually striking recipes (such as the 100-clove garlic series, two-ingredient frozen treats, and creative latke variations); build cultural narratives around Jewish holidays (New Year, Hanukkah, Passover); intersperse brand sponsorships (cookware, food, AI tools, pet food) and public welfare initiatives, balancing commercial monetization with personal image.",
+        "zh-CN": "以易上手且视觉冲击强的食谱（如100瓣大蒜系列、两成分冰品、拉特克创意变体）维持高频更新；围绕犹太节日（新年、光明节、逾越节）构建文化叙事；穿插品牌赞助（厨具、食品、AI工具、宠物食品）与公益倡议，兼顾商业变现与个人形象。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:J"
+      ]
+    },
+    {
+      "key": "tiktok-6857249262214022150",
+      "platform": "tiktok",
+      "platformAccountId": "6857249262214022150",
+      "name": "expedia",
+      "username": "expedia",
+      "followers": 2300000.0,
+      "postCount": 113,
+      "averageLikes": 4644.920353982301,
+      "strategy": {
+        "en": "Use destination inspiration and travel trend content to drive traffic, combined with influencer collaborations (IShowSpeed, travel bloggers), film and TV filming location \"Set-Jetting,\" brand collaborations with Disney and cruise lines, seasonal rankings (Island Hot List, Unpack report), and promotional moments (Black Friday, Bundle & Save) to drive on-site booking conversions.",
+        "zh-CN": "以目的地灵感与旅行趋势内容引流，结合网红合作（IShowSpeed、旅行博主）、影视取景地“Set-Jetting”、迪士尼与邮轮等品牌联名、季节性榜单（Island Hot List、Unpack 报告）和促销节点（Black Friday、Bundle & Save）驱动站内预订转化。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:H",
+        "isic5:G",
+        "isic5:M"
       ]
     },
     {
@@ -4955,6 +5462,23 @@
       ]
     },
     {
+      "key": "tiktok-6665748878039842822",
+      "platform": "tiktok",
+      "platformAccountId": "6665748878039842822",
+      "name": "The Washington Post",
+      "username": "washingtonpost",
+      "followers": 2100000.0,
+      "postCount": 115,
+      "averageLikes": 13721.226086956522,
+      "strategy": {
+        "en": "Leveraging the newsroom's editorial resources to distribute breaking political and policy news, court and election developments, and international hot topics in a short, quick format; meanwhile using soft content such as lifestyle and consumer affairs, health advice, food and restaurant visits, and animal and human-interest stories to expand reach, interspersed with podcast episodes and branded partnership content.",
+        "zh-CN": "依托报社采编资源，将突发政治与政策新闻、法庭与选举动态、国际热点以短平快形式分发；同时用生活消费、健康建议、美食探店、动物与人物故事等软性内容扩大触达，并穿插播客节目与品牌合作内容。"
+      },
+      "industries": [
+        "isic5:J"
+      ]
+    },
+    {
       "key": "tiktok-6826337401657885701",
       "platform": "tiktok",
       "platformAccountId": "6826337401657885701",
@@ -4970,6 +5494,24 @@
       "industries": [
         "isic5:C",
         "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-6625646531854893061",
+      "platform": "tiktok",
+      "platformAccountId": "6625646531854893061",
+      "name": "Yes Theory",
+      "username": "yestheory",
+      "followers": 2100000.0,
+      "postCount": 111,
+      "averageLikes": 3262.990990990991,
+      "strategy": {
+        "en": "Present high-impact travel destinations and adventure clips through short videos and image carousels, using question-based copy and emotional storytelling to drive comment interaction; form serialized content around fixed themes such as \"say YES,\" \"Love Over Fear,\" and \"stranger kindness\"; intersperse brand collaborations (Viator, Google, Tripadvisor, Kia, etc.) and team members' personal stories, balancing commercial monetization with community emotional maintenance.",
+        "zh-CN": "以短视频和图文轮播呈现高冲击力的旅行目的地与冒险片段，用提问式文案和情绪化叙事引导评论互动；围绕“说 YES”“Love Over Fear”“陌生人善意”等固定主题形成系列化内容；穿插品牌合作（Viator、Google、Tripadvisor、Kia 等）与团队成员个人故事，兼顾商业变现与社群情感维系。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:S"
       ]
     },
     {
@@ -5093,6 +5635,23 @@
       },
       "industries": [
         "pending"
+      ]
+    },
+    {
+      "key": "tiktok-6797787126237201413",
+      "platform": "tiktok",
+      "platformAccountId": "6797787126237201413",
+      "name": "npr",
+      "username": "npr",
+      "followers": 2000000.0,
+      "postCount": 112,
+      "averageLikes": 2728.3125,
+      "strategy": {
+        "en": "Centered on daily news briefs and clips from program interviews, covering topics such as political elections, policy and the judiciary, business and technology, healthcare, science and the environment, and celebrity culture; boosting engagement through host interviews, podcast referral, and news card formats, interspersed with member donation and brand promotion content.",
+        "zh-CN": "以每日新闻快讯和节目访谈切片为核心，覆盖政治选举、政策司法、商业科技、医疗健康、科学环境及名人文化等议题；通过主持人访谈、播客导流和新闻卡片形式提升互动，并穿插会员募捐与品牌推广内容。"
+      },
+      "industries": [
+        "isic5:J"
       ]
     },
     {
@@ -5250,6 +5809,42 @@
       "strategy": {
         "en": "Use short-sentence memes, suspense, and question-style copy to drive comments and shares; expand reach through collaborations with IShowSpeed, Jack Link's, Ruffles, F1, the FIFA World Cup, film tie-ins, and more; drive engagement with giveaways, UGC challenges, and limited-time product launches.",
         "zh-CN": "用短句梗、悬念和提问式文案引导评论与转发；通过 IShowSpeed、Jack Link's、Ruffles、F1、FIFA 世界杯、电影联名等合作扩大触达；以抽奖、UGC 挑战和限时产品发布驱动参与。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-6750113861032969221",
+      "platform": "tiktok",
+      "platformAccountId": "6750113861032969221",
+      "name": "Lenovo",
+      "username": "lenovo",
+      "followers": 1900000.0,
+      "postCount": 114,
+      "averageLikes": 25800.01754385965,
+      "strategy": {
+        "en": "Create lighthearted, humorous content using office daily life, workplace memes, and internet slang, interspersed with product selling points (TrackPoint, dual-screen, foldable screen, AI PC) and giveaway interactions; leverage its status as an official FIFA World Cup technology partner and celebrity collaborations such as with David Beckham for concentrated campaign-period communication, while expanding reach through creator collaborations such as with @The Hive Drive.",
+        "zh-CN": "用办公室日常、职场梗和网络流行语制造轻松幽默内容，穿插产品卖点（TrackPoint、双屏、折叠屏、AI PC）与抽奖互动；借助 FIFA 世界杯官方技术合作伙伴身份及贝克汉姆等名人合作进行赛事期集中传播，同时以 @The Hive Drive 等达人联动扩大触达。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:K"
+      ]
+    },
+    {
+      "key": "tiktok-6678712582402933766",
+      "platform": "tiktok",
+      "platformAccountId": "6678712582402933766",
+      "name": "Glow Recipe",
+      "username": "glowrecipe",
+      "followers": 1900000.0,
+      "postCount": 112,
+      "averageLikes": 3191.8035714285716,
+      "strategy": {
+        "en": "Build professional trust through educational content on product ingredients and efficacy, and generate buzz with new product teasers, limited-edition collaborations, and unboxing content; frequently tie in with Sephora/Ulta promotional moments, TikTok Shop livestreams, and offline pop-up events to drive conversion; at the same time, strengthen the sense of brand community through founder stories, community events, and user interaction.",
+        "zh-CN": "以产品成分与功效科普建立专业信任，用新品预告、限量联名与开箱内容制造话题；高频结合 Sephora/Ulta 促销节点、TikTok Shop 直播与线下快闪活动驱动转化；同时以创始人故事、社群活动与用户互动强化品牌社区感。"
       },
       "industries": [
         "isic5:C",
@@ -5538,6 +6133,23 @@
       ]
     },
     {
+      "key": "tiktok-6755627007647138817",
+      "platform": "tiktok",
+      "platformAccountId": "6755627007647138817",
+      "name": "ASUS",
+      "username": "asus",
+      "followers": 1800000.0,
+      "postCount": 111,
+      "averageLikes": 1340.2702702702702,
+      "strategy": {
+        "en": "Using short video memes and POV storytelling to lower the hardware barrier, operating by product line themes such as ProArt creators, TUF/ROG gamers, Zenbook mobile productivity, and WiFi routers; continuously driving traffic to official website landing pages through exhibitions like COMPUTEX, NAB, and IBC, T1 esports collaborations, and giveaway campaigns.",
+        "zh-CN": "以短视频梗图和POV叙事降低硬件门槛，按ProArt创作者、TUF/ROG游戏玩家、Zenbook移动办公、WiFi路由器等产品线分主题运营；结合COMPUTEX、NAB、IBC等展会与T1电竞联名、抽奖活动持续导流至官网落地页。"
+      },
+      "industries": [
+        "isic5:C"
+      ]
+    },
+    {
       "key": "instagram-974702434",
       "platform": "instagram",
       "platformAccountId": "974702434",
@@ -5726,6 +6338,24 @@
       "strategy": {
         "en": "Centered on new product and collaboration collection launches, combined with designer interviews, styling tutorials, holiday and seasonal themes, pet/children/dorm and other life scenarios, as well as influencer partnerships and promotional information, to build a home brand image of \"good-looking and easy to care for.\"",
         "zh-CN": "以新品与联名系列发布为核心，结合设计师访谈、搭配教程、节日与季节主题、宠物/儿童/宿舍等生活场景，以及达人合作与促销信息，塑造“好看又好打理”的家居品牌形象。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-6906659534874903558",
+      "platform": "tiktok",
+      "platformAccountId": "6906659534874903558",
+      "name": "Stanley 1913",
+      "username": "stanley1913",
+      "followers": 1700000.0,
+      "postCount": 112,
+      "averageLikes": 2185.2410714285716,
+      "strategy": {
+        "en": "Continuously publish new products and seasonal collections through high-frequency short videos and image carousels, and generate buzz through athletes, musicians, designers, and brand collaborations; use humorous copy, everyday scenarios, and holiday/sports event moments to drive engagement, and guide users to the official website or TikTok Shop to purchase.",
+        "zh-CN": "以高频短视频和图文轮播持续发布新品与季节性系列，通过运动员、音乐人、设计师及品牌联名制造话题；用幽默文案、生活化场景和节日/赛事节点推动互动，并引导用户前往官网或 TikTok Shop 购买。"
       },
       "industries": [
         "isic5:C",
@@ -6145,6 +6775,24 @@
       ]
     },
     {
+      "key": "tiktok-7039083778078344239",
+      "platform": "tiktok",
+      "platformAccountId": "7039083778078344239",
+      "name": "PBS",
+      "username": "pbs",
+      "followers": 1500000.0,
+      "postCount": 112,
+      "averageLikes": 4834.026785714285,
+      "strategy": {
+        "en": "Use program clips and trailers to drive traffic to the PBS app and YouTube; create knowledge-based content around historical commemorations, cultural months, and celebrity anniversaries; use humor, memes, and interactive questions to shape an approachable public media image, and intersperse behind-the-scenes and staff daily life to enhance brand warmth.",
+        "zh-CN": "以节目片段与预告引流至PBS app和YouTube；围绕历史纪念日、文化月与名人纪念做知识型内容；用幽默、梗与互动提问塑造亲和的公共媒体形象，并穿插幕后与员工日常增强品牌温度。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:S"
+      ]
+    },
+    {
       "key": "tiktok-6758530978003026950",
       "platform": "tiktok",
       "platformAccountId": "6758530978003026950",
@@ -6303,6 +6951,24 @@
       ]
     },
     {
+      "key": "tiktok-6870785044745077766",
+      "platform": "tiktok",
+      "platformAccountId": "6870785044745077766",
+      "name": "Nothing",
+      "username": "nothing",
+      "followers": 1400000.0,
+      "postCount": 110,
+      "averageLikes": 56695.645454545454,
+      "strategy": {
+        "en": "The main throughline is product unboxing, durability and feature tests, new product teasers, and brand ambassador content, interspersed with internet memes and entertainment-style short videos to reinforce memory points around Glyph lighting effects, design sensibility, and audio experience, while expanding reach through community co-creation and collaborations.",
+        "zh-CN": "以产品开箱、耐用性与功能测试、新品预告和品牌大使内容为主线，穿插网络梗与娱乐化短视频，强化 Glyph 灯效、设计感与音频体验的记忆点，并通过社区共创与联名扩大传播。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:K"
+      ]
+    },
+    {
       "key": "instagram-196729926",
       "platform": "instagram",
       "platformAccountId": "196729926",
@@ -6442,6 +7108,24 @@
       },
       "industries": [
         "isic5:J"
+      ]
+    },
+    {
+      "key": "tiktok-6709845108479493126",
+      "platform": "tiktok",
+      "platformAccountId": "6709845108479493126",
+      "name": "laneige_us",
+      "username": "laneige_us",
+      "followers": 1300000.0,
+      "postCount": 112,
+      "averageLikes": 3521.3125,
+      "strategy": {
+        "en": "Mainly product efficacy explanations and scenario-based short videos, continuously building interest around core products such as the lip sleeping mask, moisturizing cream, and eye masks; generating buzz through the Matin Kim collaboration, Jin endorsement, holiday exclusives, and gift sets; guiding discounts and gifts around Sephora promotions, Amazon Prime Day, Black Friday, and other key moments; frequently using giveaway interactions to boost comments and shares.",
+        "zh-CN": "以产品功效讲解与场景化短视频为主，围绕唇部睡眠面膜、保湿面霜、眼膜等核心单品持续种草；通过Matin Kim联名、Jin代言、节日限定与礼盒制造话题；配合Sephora促销、Amazon Prime Day、黑五等节点做折扣与赠品引导；高频使用抽奖互动提升评论与分享。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -6671,6 +7355,24 @@
       "industries": [
         "isic5:C",
         "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-6704129793568932869",
+      "platform": "tiktok",
+      "platformAccountId": "6704129793568932869",
+      "name": "Procreate",
+      "username": "procreate",
+      "followers": 1200000.0,
+      "postCount": 111,
+      "averageLikes": 7445.207207207207,
+      "strategy": {
+        "en": "With short video tutorials and feature demonstrations as the core, it continuously outputs operation tips on brushes, layers, color, timelines, and more; it builds anticipation, launches, and patch notes around version releases such as Procreate Dreams and Procreate 5.4; it intersperses artist interviews, offline pop-ups, and trade show events, reinforcing the brand stance of \"human creation, not AI-generated\" and directing to long-form YouTube videos and the official website.",
+        "zh-CN": "以短视频教程和功能演示为核心，持续输出笔刷、图层、色彩、时间轴等操作技巧；围绕 Procreate Dreams 与 Procreate 5.4 等版本发布做预热、上线与补丁说明；穿插艺术家访谈、线下快闪与展会活动，强化“人类创作、非 AI 生成”的品牌立场并引导至 YouTube 长视频与官网。"
+      },
+      "industries": [
+        "isic5:K",
+        "isic5:J"
       ]
     },
     {
@@ -7017,6 +7719,24 @@
       },
       "industries": [
         "isic5:I",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-6828520455265403909",
+      "platform": "tiktok",
+      "platformAccountId": "6828520455265403909",
+      "name": "Dove Beauty & Personal Care",
+      "username": "dove",
+      "followers": 1100000.0,
+      "postCount": 111,
+      "averageLikes": 1431.144144144144,
+      "strategy": {
+        "en": "Mainly short videos and image-text seeding, focusing on shower and body care routines, product displays and interactive questions around fragrance and seasonal limited-edition series; collaborating with women's sports events and athletes through hashtags such as #KeepHerConfident and #TheGameisOurs to convey body confidence and female empowerment; supplemented by celebrity/film and television IP collaborations, award endorsements and limited releases to generate buzz and conversions.",
+        "zh-CN": "以短视频/图文种草为主，围绕沐浴与身体护理routine、香氛与季节限定系列做产品展示与互动提问；通过#KeepHerConfident、#TheGameisOurs等话题与女子体育赛事及运动员合作，传递身体自信与女性赋权；辅以明星/影视IP联名、奖项背书与限量发售制造话题与转化。"
+      },
+      "industries": [
+        "isic5:C",
         "isic5:G"
       ]
     },
@@ -7553,6 +8273,23 @@
       ]
     },
     {
+      "key": "tiktok-6674273257631646726",
+      "platform": "tiktok",
+      "platformAccountId": "6674273257631646726",
+      "name": "The Guardian",
+      "username": "guardian",
+      "followers": 942800.0,
+      "postCount": 113,
+      "averageLikes": 9549.41592920354,
+      "strategy": {
+        "en": "Combining serious news with popular culture content through diverse formats such as reporter on-camera explainers, investigative report summaries, commentary, and film and book reviews; directing traffic to the website through hashtags, comment-section interaction, and \"link in bio,\" while focusing on promoting original content such as self-produced documentaries and podcasts.",
+        "zh-CN": "以记者出镜解说、调查报道摘要、评论与影评书评等多元形式，将严肃新闻与流行文化内容结合；通过话题标签、评论区互动和“链接在简介”导流至官网，并重点推广自制纪录片与播客等原创内容。"
+      },
+      "industries": [
+        "isic5:J"
+      ]
+    },
+    {
       "key": "instagram-2572665",
       "platform": "instagram",
       "platformAccountId": "2572665",
@@ -7675,6 +8412,23 @@
       ]
     },
     {
+      "key": "tiktok-6726922808008803333",
+      "platform": "tiktok",
+      "platformAccountId": "6726922808008803333",
+      "name": "SuperSaf",
+      "username": "supersaf",
+      "followers": 920200.0,
+      "postCount": 115,
+      "averageLikes": 23218.93913043478,
+      "strategy": {
+        "en": "Intensively produce unboxing and hands-on content around new product launch moments, covering major brands such as Apple, Samsung, Google, Xiaomi, OPPO, vivo, HONOR, Redmi, and POCO; create discussion points through side-by-side comparisons such as foldable screens and camera zoom, and use interactive topics such as ASMR, looping visuals, and color/version choices to improve completion rates and comments; some content is brand partnership promotion with purchase links attached.",
+        "zh-CN": "围绕新品发布节点密集产出开箱与上手内容，覆盖苹果、三星、谷歌、小米、OPPO、vivo、荣耀、Redmi、POCO等主流品牌；通过折叠屏与影像变焦等横向对比制造讨论点，并用ASMR、循环画面和颜色/版本选择等互动话题提升完播与评论；部分内容为品牌合作推广并附购买链接。"
+      },
+      "industries": [
+        "isic5:J"
+      ]
+    },
+    {
       "key": "instagram-1606733964",
       "platform": "instagram",
       "platformAccountId": "1606733964",
@@ -7726,6 +8480,23 @@
       },
       "industries": [
         "isic5:K"
+      ]
+    },
+    {
+      "key": "xiaohongshu-5ae96bae11be10518c71e6bd",
+      "platform": "xiaohongshu",
+      "platformAccountId": "5ae96bae11be10518c71e6bd",
+      "name": "DJI大疆创新",
+      "username": "49313485632",
+      "followers": 909782.0,
+      "postCount": 122,
+      "averageLikes": 508.5378151260504,
+      "strategy": {
+        "en": "Build product awareness through new product launches and firmware updates, paired with practical tutorials on camera movement, filters, and audio to lower the barrier to creation; extensively use scenario-based content such as aerial landscapes, extreme sports, travel destinations, and wildlife to demonstrate device performance, and boost fan engagement through interactive questions, giveaway perks, and topic challenges.",
+        "zh-CN": "以新品发布与固件更新建立产品认知，配合运镜、滤镜、收音等实用教程降低创作门槛；大量使用航拍风景、极限运动、旅行目的地与自然动物等场景化内容展示设备性能，并通过互动提问、抽奖福利与话题挑战提升粉丝参与度。"
+      },
+      "industries": [
+        "isic5:C"
       ]
     },
     {
@@ -8143,6 +8914,40 @@
       ]
     },
     {
+      "key": "tiktok-7088684338292048901",
+      "platform": "tiktok",
+      "platformAccountId": "7088684338292048901",
+      "name": "bbcearth",
+      "username": "bbcearth",
+      "followers": 839600.0,
+      "postCount": 114,
+      "averageLikes": 17854.684210526317,
+      "strategy": {
+        "en": "Attract nature enthusiasts with high-impact wildlife clips and behind-the-scenes documentary stories, and carry out program teasers, full-episode traffic funnels, and anniversary retrospectives around series such as Planet Earth, Blue Planet, and Evolution; intersperse EarthCapture user photography submissions, environmental action science communication, and brand collaboration content to form a content matrix and drive viewing conversion.",
+        "zh-CN": "以高冲击力的野生动物片段和纪录片幕后故事吸引自然爱好者，围绕《Planet Earth》《Blue Planet》《Evolution》等系列进行节目预热、正片引流与周年回顾；穿插 EarthCapture 用户摄影投稿、环保行动科普与品牌联名内容，形成内容矩阵与观看转化。"
+      },
+      "industries": [
+        "isic5:J"
+      ]
+    },
+    {
+      "key": "tiktok-6839675144308442118",
+      "platform": "tiktok",
+      "platformAccountId": "6839675144308442118",
+      "name": "On",
+      "username": "on",
+      "followers": 839100.0,
+      "postCount": 112,
+      "averageLikes": 38201.65178571428,
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
+      "industries": [
+        "pending"
+      ]
+    },
+    {
       "key": "instagram-12279985",
       "platform": "instagram",
       "platformAccountId": "12279985",
@@ -8230,6 +9035,23 @@
       "industries": [
         "isic5:C",
         "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-6668017157539037190",
+      "platform": "tiktok",
+      "platformAccountId": "6668017157539037190",
+      "name": "HP",
+      "username": "hp",
+      "followers": 816500.0,
+      "postCount": 108,
+      "averageLikes": 1531.3425925925926,
+      "strategy": {
+        "en": "Product seeding and purchase guidance (back-to-school season, holiday gifts, promotional moments) as the main thread, combined with creator scenario-based demonstrations, PC tips, and cleaning/maintenance content; leveraging sports sponsorships (Ferrari F1, Real Madrid, Wrexham) and events like CES/HP Imagine to generate buzz, while using humorous interactions, nostalgic archives, and environmental topics to shape the brand personality.",
+        "zh-CN": "以产品种草与购买引导（返校季、节日礼品、促销节点）为主线，配合创作者场景化演示、PC使用技巧与清洁维护内容；通过体育赞助（法拉利F1、皇马、雷克瑟姆）和CES/HP Imagine等活动制造话题，并用幽默互动、怀旧档案与环保议题塑造品牌人格。"
+      },
+      "industries": [
+        "isic5:C"
       ]
     },
     {
@@ -8695,6 +9517,24 @@
       ]
     },
     {
+      "key": "tiktok-6820631844339516421",
+      "platform": "tiktok",
+      "platformAccountId": "6820631844339516421",
+      "name": "riotgames",
+      "username": "riotgames",
+      "followers": 705100.0,
+      "postCount": 112,
+      "averageLikes": 43729.107142857145,
+      "strategy": {
+        "en": "Maintains high-frequency updates with short, punchy game memes, champion and skin showcases, Cosplay, and creator co-created content; produces on-site and behind-the-scenes content around event and convention moments such as Champions, Worlds, Anime Expo, and PAX; expands IP influence through cross-media projects such as Arcane, K/DA, and Heartsteel, while interspersing brand information on anti-cheat, account security, recruiting, and charity.",
+        "zh-CN": "以短平快的游戏梗、角色与皮肤展示、Cosplay 与创作者共创内容维持高频更新；围绕 Champions、Worlds、Anime Expo、PAX 等赛事与展会节点做现场与幕后内容；通过 Arcane、K/DA、Heartsteel 等跨媒介企划扩展 IP 影响力，并穿插反作弊、账号安全、招聘与公益等品牌信息。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:S"
+      ]
+    },
+    {
       "key": "instagram-366605186",
       "platform": "instagram",
       "platformAccountId": "366605186",
@@ -8726,6 +9566,24 @@
       },
       "industries": [
         "isic5:H"
+      ]
+    },
+    {
+      "key": "tiktok-6871333175256957957",
+      "platform": "tiktok",
+      "platformAccountId": "6871333175256957957",
+      "name": "Logitech G",
+      "username": "logitechg",
+      "followers": 701300.0,
+      "postCount": 112,
+      "averageLikes": 2101.098214285714,
+      "strategy": {
+        "en": "Focuses on product seeding and scenario-based short videos, combined with esports player/streamer endorsements, game collaborations and event partnerships, giveaways and AR filter challenges, holiday promotions and gift guides, and boosts engagement through comment-section interaction and GIF callouts; content cadence is high-frequency, balancing new product launches, community memes, and e-commerce conversion.",
+        "zh-CN": "以产品种草与场景化短视频为主，结合电竞选手/主播背书、游戏联名与赛事合作、抽奖与 AR 滤镜挑战、节日促销与礼物指南，并通过评论区互动与 GIF 征集提升参与度；内容节奏高频，兼顾新品发布、社区玩梗与电商转化。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -8814,6 +9672,23 @@
       ]
     },
     {
+      "key": "tiktok-6709090992655909893",
+      "platform": "tiktok",
+      "platformAccountId": "6709090992655909893",
+      "name": "FNATIC",
+      "username": "fnatic",
+      "followers": 684800.0,
+      "postCount": 115,
+      "averageLikes": 22992.11304347826,
+      "strategy": {
+        "en": "Using VALORANT as the primary content vehicle, it blends match reports and championship celebrations, player-personality interactions and memes, practical tips and patch analysis, and intersperses brand sponsorship content, using lighthearted, humorous short-video language to maintain fan loyalty and tournament engagement.",
+        "zh-CN": "以《无畏契约》为主要内容载体，混合赛事战报与冠军庆祝、选手人格化互动与搞笑梗、实用技巧与版本解读，并穿插品牌赞助合作内容，用轻松幽默的短视频语言维持粉丝粘性与赛事关注度。"
+      },
+      "industries": [
+        "isic5:R"
+      ]
+    },
+    {
       "key": "tiktok-6743556182600320005",
       "platform": "tiktok",
       "platformAccountId": "6743556182600320005",
@@ -8863,6 +9738,24 @@
         "zh-CN": null
       },
       "industries": []
+    },
+    {
+      "key": "tiktok-6813472246297379845",
+      "platform": "tiktok",
+      "platformAccountId": "6813472246297379845",
+      "name": "Vuori",
+      "username": "vuoriclothing",
+      "followers": 663900.0,
+      "postCount": 112,
+      "averageLikes": 901.2767857142857,
+      "strategy": {
+        "en": "Use athlete and celebrity collaboration content (Tom Holland, Colston Loveland, Arch Manning, Miles McBride, Ashtin Earle, etc.) to generate buzz and engagement; use behind-the-scenes footage, Q&As, and challenge-style short videos to enhance entertainment value; combine new product launches, limited-edition colorways, unboxings, and promotional campaigns to drive conversions; and build a brand lifestyle image around sports scenarios such as running, basketball, golf, surfing, and tennis, as well as travel and store events.",
+        "zh-CN": "以运动员与名人合作内容（Tom Holland、Colston Loveland、Arch Manning、Miles McBride、Ashtin Earle 等）制造话题与互动；用幕后花絮、问答、挑战类短视频增强娱乐性；结合新品发布、限量配色、开箱与促销活动推动转化；围绕跑步、篮球、高尔夫、冲浪、网球等运动场景及旅行、门店活动塑造品牌生活方式形象。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
     },
     {
       "key": "instagram-378873944",
@@ -8915,6 +9808,24 @@
       },
       "industries": [
         "isic5:I"
+      ]
+    },
+    {
+      "key": "tiktok-6832444268734530566",
+      "platform": "tiktok",
+      "platformAccountId": "6832444268734530566",
+      "name": "BÉIS",
+      "username": "beis",
+      "followers": 645000.0,
+      "postCount": 112,
+      "averageLikes": 825.6071428571429,
+      "strategy": {
+        "en": "Frequently publish short videos for product seeding and colorway launches, creating slice-of-life narratives around airports, packing, and travel scenarios; intersperse creator collaborations and brand partnerships (such as Capital One) to expand reach; concentrate discount and promotional information around Black Friday, Cyber Monday, and other key dates to drive on-platform purchases and add-to-cart actions.",
+        "zh-CN": "以短视频高频发布产品种草与配色上新，围绕机场、打包、出行场景制造生活化叙事；穿插达人合作与品牌联名（如 Capital One）扩大触达；在黑色星期五、网络星期一等节点集中发布折扣与促销信息，引导站内购买与加购。"
+      },
+      "industries": [
+        "isic5:G",
+        "isic5:C"
       ]
     },
     {
@@ -9044,6 +9955,24 @@
       ]
     },
     {
+      "key": "tiktok-6701380635921040390",
+      "platform": "tiktok",
+      "platformAccountId": "6701380635921040390",
+      "name": "AMNH",
+      "username": "naturalhistorymuseum",
+      "followers": 619600.0,
+      "postCount": 113,
+      "averageLikes": 26982.504424778763,
+      "strategy": {
+        "en": "Centered on collection specimens and scientists appearing on camera to explain, it outputs \"did you know\"-style science content around themes such as dinosaurs and paleontology, marine life, mammals and birds, and climate and Earth science; it connects content with holidays, sports events, and pop culture trends; at the same time, it intersperses practical visitor information such as exhibition openings, member events, opening hours, and ticket purchase reminders, guiding offline visits and membership conversion.",
+        "zh-CN": "以馆藏标本和科学家出镜讲解为核心，围绕恐龙与古生物、海洋生物、哺乳动物与鸟类、气候与地球科学等主题输出“你知道吗”式科普；结合节日、体育赛事与流行文化热点做内容嫁接；同时穿插展览开幕、会员活动、开放时间与购票提示等参观服务信息，引导线下到访与会员转化。"
+      },
+      "industries": [
+        "isic5:S",
+        "isic5:Q"
+      ]
+    },
+    {
       "key": "x-25401953",
       "platform": "x",
       "platformAccountId": "25401953",
@@ -9090,6 +10019,24 @@
       "strategy": {
         "en": "Mainly product-scenario short videos and image-text carousels, using the lifestyle narrative of \"work/study/create anywhere\" to showcase the Swift series' portability and AI performance; using questions, polls, quizzes, and other interactive formats to boost comments; interspersing launch events such as IFA and 50th-anniversary brand stories to shape an image of technology for all; expanding reach through creator collaboration posts and promotional giveaways.",
         "zh-CN": "以产品场景化短视频与图文轮播为主，围绕“随时随地办公/学习/创作”的生活方式叙事展示Swift系列轻薄与AI性能；用提问、投票、猜谜等互动形式提升评论；穿插IFA等发布会与50周年品牌故事塑造科技普惠形象；借助达人合作帖与促销抽奖扩大覆盖。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-6818591741119005702",
+      "platform": "tiktok",
+      "platformAccountId": "6818591741119005702",
+      "name": "Vaseline",
+      "username": "vaselinebrand",
+      "followers": 614200.0,
+      "postCount": 111,
+      "averageLikes": 10124.693693693695,
+      "strategy": {
+        "en": "Mainly short videos and image carousels, combining holidays (Valentine's Day, Halloween, holiday season), sports events, music/celebrity collaborations, and retail channels (Target, Walmart, Amazon, Ulta) for product seeding and promotions; heavy use of internet memes, interactive questions, and comment-section prompts to reinforce daily-use scenarios for the lip-care Cuties line and body lotion/glow jelly oil.",
+        "zh-CN": "以短视频和图文轮播为主，结合节日（情人节、万圣节、假日季）、体育赛事、音乐/明星联名与零售渠道（Target、Walmart、Amazon、Ulta）做产品种草与促销；大量使用网络热梗、互动提问和评论区引导，强化唇部护理 Cuties 系列与身体乳/闪亮凝胶油的日常使用场景。"
       },
       "industries": [
         "isic5:C",
@@ -9217,6 +10164,24 @@
       },
       "industries": [
         "isic5:I",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-6851581894924960774",
+      "platform": "tiktok",
+      "platformAccountId": "6851581894924960774",
+      "name": "Arc’teryx",
+      "username": "arcteryx",
+      "followers": 594100.0,
+      "postCount": 112,
+      "averageLikes": 2512.1339285714284,
+      "strategy": {
+        "en": "Running four content lines in parallel—athlete and community stories, Academy offline events, product launches, and the ReBIRD repair/circularity program—using short videos to demonstrate equipment performance in extreme environments, reinforcing professional performance and sustainability concepts, and guiding interaction and conversion through film series and store/resale information.",
+        "zh-CN": "以运动员与社群故事、Academy 线下活动、产品发布与 ReBIRD 维修/循环计划四条内容线并行，用短视频呈现极限环境中的装备表现，强化专业性能与可持续理念，并通过系列影片与门店/转售信息引导互动与转化。"
+      },
+      "industries": [
+        "isic5:C",
         "isic5:G"
       ]
     },
@@ -9440,6 +10405,24 @@
       "strategy": {
         "en": "Centered on storytelling-style product introductions, combined with new product launches, designer interviews, features on materials and sustainable craftsmanship, real spaces and community user content, promotional campaigns, and offline exhibition events such as 3daysofdesign, it continuously reinforces the brand's design philosophy and lifestyle associations, and guides conversion through links and subscriptions.",
         "zh-CN": "以产品故事化介绍为主线，结合新品发布、设计师访谈、材料与可持续工艺专题、真实空间与社群用户内容、促销活动及 3daysofdesign 等线下展览事件，持续强化品牌设计理念与生活方式联想，并通过链接与订阅引导转化。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-6941074232089789446",
+      "platform": "tiktok",
+      "platformAccountId": "6941074232089789446",
+      "name": "Shark Home",
+      "username": "sharkhome",
+      "followers": 568200.0,
+      "postCount": 112,
+      "averageLikes": 3536.2053571428573,
+      "strategy": {
+        "en": "The account focuses on scenario-based short skits of product functions, cleaning ASMR, creator collaborations, and new product teasers, paired with promotional moments (Black Friday, Cyber Monday, holiday gifting) and discount codes driving traffic to in-site links; it uses a lighthearted, meme-savvy tone to reinforce the brand personality of \"good-looking and good to use.\"",
+        "zh-CN": "以产品功能场景化短剧、清洁 ASMR、达人合作与新品预告为主，配合促销节点（黑五、网一、节日礼赠）和折扣码导流至站内链接；用轻松玩梗的语气强化“好看又好用”的品牌人格。"
       },
       "industries": [
         "isic5:C",
@@ -9699,6 +10682,23 @@
       ]
     },
     {
+      "key": "tiktok-6841535130964624389",
+      "platform": "tiktok",
+      "platformAccountId": "6841535130964624389",
+      "name": "Bose",
+      "username": "bose",
+      "followers": 521300.0,
+      "postCount": 111,
+      "averageLikes": 1520.3063063063064,
+      "strategy": {
+        "en": "Using music content to drive brand communication: collaborating with musicians and creators through series such as Perfect Pitch, If You Like You'll Love, SoundCheck Ibiza, and APT B to build a music context around album recommendations, live performances, and behind-the-scenes stories; interspersing new product and colorway launches, collaborations, and giveaway campaigns, while showcasing product use in sports and fashion scenarios.",
+        "zh-CN": "以音乐内容驱动品牌沟通：用 Perfect Pitch、If You Like You'll Love、SoundCheck Ibiza、APT B 等系列栏目与音乐人及创作者合作，围绕专辑推荐、现场演出和幕后故事建立音乐语境；穿插新品与配色发布、联名与赠品活动，并借助体育与时尚场景展示产品使用方式。"
+      },
+      "industries": [
+        "isic5:C"
+      ]
+    },
+    {
       "key": "x-168987151",
       "platform": "x",
       "platformAccountId": "168987151",
@@ -9890,6 +10890,24 @@
         "zh-CN": null
       },
       "industries": []
+    },
+    {
+      "key": "tiktok-6808266324616725509",
+      "platform": "tiktok",
+      "platformAccountId": "6808266324616725509",
+      "name": "Olaplex",
+      "username": "olaplex",
+      "followers": 497700.0,
+      "postCount": 114,
+      "averageLikes": 912.0526315789474,
+      "strategy": {
+        "en": "Product line education is the main thread: reinforcing \"repair + styling\" awareness through comparison explanations, lab tests, hairstylist and celebrity demonstrations, wash-and-care routine checklists, and ASMR texture content; supporting conversion with new product launches, livestreams, holiday gift sets, and platform major sales (Amazon, Sephora, Ulta), while expanding reach through red carpets, fashion weeks, and creator collaborations.",
+        "zh-CN": "以产品线教育为主线：通过对比讲解、实验室测试、发型师与明星示范、洗护流程清单和 ASMR 质感内容强化“修护+造型”认知；配合新品发布、直播、节日礼盒与平台大促（Amazon、Sephora、Ulta）推动转化，并借助红毯、时装周与达人合作扩大声量。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
     },
     {
       "key": "instagram-11636449096",
@@ -10313,6 +11331,24 @@
       "industries": []
     },
     {
+      "key": "tiktok-6683499988422689797",
+      "platform": "tiktok",
+      "platformAccountId": "6683499988422689797",
+      "name": "Brandon Woelfel",
+      "username": "brandon_woelfel",
+      "followers": 461000.0,
+      "postCount": 115,
+      "averageLikes": 35226.19130434783,
+      "strategy": {
+        "en": "Showcases finished shots and the shooting process through signature visual styles such as dreamy lighting, fairy lights, colored gels, and mixed media; delivers practical content through lens/lighting comparison challenges, gear unboxing, shoot checklists, and post-processing tips; expands influence through brand collaborations with Nikon, Adobe, Lexar, Aputure, Xero, and offline photography events, while maintaining engagement through nostalgic and aesthetic topics.",
+        "zh-CN": "以梦幻光影、仙女灯、彩色凝胶、混合媒介等标志性视觉风格展示成片与拍摄过程；通过镜头/灯光对比挑战、器材开箱、拍摄清单与后期技巧输出实用内容；结合 Nikon、Adobe、Lexar、Aputure、Xero 等品牌合作与线下摄影活动扩大影响，并用怀旧与美学话题维持互动。"
+      },
+      "industries": [
+        "isic5:S",
+        "isic5:J"
+      ]
+    },
+    {
       "key": "instagram-2220527477",
       "platform": "instagram",
       "platformAccountId": "2220527477",
@@ -10485,6 +11521,24 @@
       },
       "industries": [
         "isic5:C"
+      ]
+    },
+    {
+      "key": "tiktok-6958139662795981829",
+      "platform": "tiktok",
+      "platformAccountId": "6958139662795981829",
+      "name": "NOVA PBS",
+      "username": "novapbs",
+      "followers": 436300.0,
+      "postCount": 114,
+      "averageLikes": 30571.30701754386,
+      "strategy": {
+        "en": "Pack single-point scientific knowledge with strong visual hooks and suspenseful headlines, and continuously update around high-frequency topics such as space exploration, archaeological discoveries, evolutionary biology, and physics experiments; intersperse character stories, historical archives, and podcast clips, and use collaborating creators and sponsored content to expand the narrative, guiding viewers to follow the show and the full podcast.",
+        "zh-CN": "以强视觉钩子和悬念式标题包装单点科学知识，围绕太空探索、考古发现、演化生物学与物理实验等高频主题持续更新；穿插人物故事、历史档案与播客片段，并借助合作创作者与赞助内容扩展叙事，引导观众关注节目与完整播客。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:Q"
       ]
     },
     {
@@ -10805,6 +11859,25 @@
         "isic5:S",
         "isic5:K",
         "isic5:I"
+      ]
+    },
+    {
+      "key": "tiktok-6799649064335148038",
+      "platform": "tiktok",
+      "platformAccountId": "6799649064335148038",
+      "name": "PBS Digital Studios",
+      "username": "pbsdigitalstudios",
+      "followers": 392100.0,
+      "postCount": 112,
+      "averageLikes": 9398.526785714286,
+      "strategy": {
+        "en": "Use short clips featuring hosts to dive into a single piece of knowledge or historical topic, with themed programming tied to holidays and heritage months (Pride Month, Juneteenth, Native American Heritage Month, Hispanic Heritage Month); use question-style copy and comment-section interaction to spark discussion, and clearly point to the corresponding sub-channel or full program in the copy.",
+        "zh-CN": "以主持人出镜的短片段切入单一知识点或历史议题，配合节日与纪念月（骄傲月、六月节、原住民历史月、西语裔传统月）做主题编排；用提问式文案与评论区互动引导讨论，并在文案中明确指向对应子频道或完整节目。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:Q",
+        "isic5:S"
       ]
     },
     {
@@ -11336,6 +12409,24 @@
       ]
     },
     {
+      "key": "tiktok-6644515443921485829",
+      "platform": "tiktok",
+      "platformAccountId": "6644515443921485829",
+      "name": "BARK",
+      "username": "bark",
+      "followers": 332000.0,
+      "postCount": 114,
+      "averageLikes": 8816.973684210527,
+      "strategy": {
+        "en": "Use anthropomorphic dog perspectives and internet memes to create light humorous content that maintains daily interaction, interspersing introductions to products such as BarkBox, All Treats Box, and Licksters as well as collaboration campaigns, while using the celebrity interview show \"Who's A Good Guest?\" and brand partnerships with Liquid Death, Crocs, and others to drive topical traffic.",
+        "zh-CN": "以拟人化狗视角和网络梗制造轻量幽默内容维持日更互动，穿插 BarkBox、All Treats Box、Licksters 等产品介绍与联名活动，同时用《Who's A Good Guest?》明星访谈节目和 Liquid Death、Crocs 等品牌合作做话题引流。"
+      },
+      "industries": [
+        "isic5:G",
+        "isic5:C"
+      ]
+    },
+    {
       "key": "instagram-639216879",
       "platform": "instagram",
       "platformAccountId": "639216879",
@@ -11664,6 +12755,24 @@
       "strategy": {
         "en": "Using official short videos and image-text posts to showcase product play, combined with LittleTikeOfTheWeek user submissions, parent-child holiday content, creator collaborations (#ad/#LittleTikesPartner), and retailer (Walmart, Amazon, Target, Costco, etc.) promotions and giveaways, to reinforce brand nostalgia and penetration into family scenarios.",
         "zh-CN": "以官方短视频与图文展示产品玩法，结合 LittleTikeOfTheWeek 用户投稿、亲子节日内容、达人合作（#ad/#LittleTikesPartner）与零售商（Walmart、Amazon、Target、Costco 等）促销及抽奖活动，强化品牌怀旧感与家庭场景渗透。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-6807573460060832774",
+      "platform": "tiktok",
+      "platformAccountId": "6807573460060832774",
+      "name": "Chomps",
+      "username": "gochomps",
+      "followers": 294000.0,
+      "postCount": 112,
+      "averageLikes": 113.73214285714286,
+      "strategy": {
+        "en": "Use scenario-based short videos (school drop-off and pick-up, fitness, commuting, holidays) to showcase the selling points of portable protein snacks, paired with flavor polls, blind taste tests, and meme-style playful content to boost interaction; drive purchases and repeat purchases through livestreams, limited-time promotions, holiday gift boxes, and retailer partnerships (Target, 7-Eleven, Casey's, Starbucks, etc.).",
+        "zh-CN": "以场景化短视频（上学接送、健身、通勤、节日）展示便携蛋白零食卖点，配合口味投票、盲测、表情包式玩梗提升互动；通过直播、限时促销、节日礼盒与零售商合作（Target、7-Eleven、Casey's、Starbucks 等）推动购买与复购。"
       },
       "industries": [
         "isic5:C",
@@ -12591,6 +13700,23 @@
       ]
     },
     {
+      "key": "tiktok-6794778545149445125",
+      "platform": "tiktok",
+      "platformAccountId": "6794778545149445125",
+      "name": "Rijksmuseum",
+      "username": "rijksmuseum",
+      "followers": 210500.0,
+      "postCount": 112,
+      "averageLikes": 4316.017857142857,
+      "strategy": {
+        "en": "Packages art history content in question-style copy and popular memes, repeatedly posting around masterpieces by Rembrandt, Vermeer, and other great masters as well as treasures such as The Night Watch; creates crossover interpretations tied to lifestyle topics such as fashion, pets, holidays, and food; intersperses exhibition previews, member raffles, museum visit guides, and podcast traffic referrals to strengthen interaction and conversion into on-site visits.",
+        "zh-CN": "以提问式文案和流行梗包装艺术史内容，围绕伦勃朗、维米尔等大师名作及《夜巡》等镇馆之宝反复输出；结合时尚、宠物、节日、美食等生活话题做跨界解读；穿插展览预告、会员抽奖、博物馆参观攻略与播客导流，强化互动与到馆转化。"
+      },
+      "industries": [
+        "isic5:S"
+      ]
+    },
+    {
       "key": "instagram-178749004",
       "platform": "instagram",
       "platformAccountId": "178749004",
@@ -12970,6 +14096,24 @@
       ]
     },
     {
+      "key": "tiktok-6955456585905112069",
+      "platform": "tiktok",
+      "platformAccountId": "6955456585905112069",
+      "name": "VisitScotland",
+      "username": "visitscotland",
+      "followers": 183600.0,
+      "postCount": 112,
+      "averageLikes": 6605.026785714285,
+      "strategy": {
+        "en": "Uses highly recognizable Highland cows, castles and film/TV locations, seasonal landscapes and festivals as content hooks, combined with Gaelic vocabulary, historical stories and practical travel tips, employing question-based interaction, save prompts and location tagging to boost reach and conversion.",
+        "zh-CN": "以高辨识度的高地牛、城堡与影视取景地、季节性景观和节庆活动为内容钩子，结合盖尔语词汇、历史故事与实用旅行贴士，采用提问互动、收藏引导和打卡地点标注等方式提升传播与转化。"
+      },
+      "industries": [
+        "isic5:S",
+        "isic5:I"
+      ]
+    },
+    {
       "key": "x-841709695",
       "platform": "x",
       "platformAccountId": "841709695",
@@ -13144,6 +14288,24 @@
       "industries": [
         "isic5:J",
         "isic5:I"
+      ]
+    },
+    {
+      "key": "tiktok-6911435197980345349",
+      "platform": "tiktok",
+      "platformAccountId": "6911435197980345349",
+      "name": "Fishwife",
+      "username": "eatfishwife",
+      "followers": 165800.0,
+      "postCount": 113,
+      "averageLikes": 3600.7433628318586,
+      "strategy": {
+        "en": "Use short videos and image carousels to frequently showcase product unboxings, new product launches, recipes and ways to eat, and gift box scenarios, interspersed with supply chain and sustainability narratives such as sourcing and canning to build quality trust; leverage channel milestones such as Costco and Whole Foods and collaborations with sweetgreen, Dieux Skin, Bag Balm, and others to create buzz, and use holidays (Christmas, Mother's Day, Father's Day, 4/20, Black Friday) and limited-time promotions to drive conversion, while maintaining community interaction and brand personality through meme content such as \"sardines are skincare.\"",
+        "zh-CN": "以短视频和图文轮播高频展示产品开箱、新品发布、食谱吃法与礼盒场景，穿插 sourcing、canning 等供应链与可持续叙事建立品质信任；借助 Costco、Whole Foods 等渠道里程碑和 sweetgreen、Dieux Skin、Bag Balm 等联名制造话题，并用节日（圣诞、母亲节、父亲节、4/20、黑色星期五）与限时促销驱动转化，同时用“sardines are skincare”等玩梗内容维持社区互动与品牌人格。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -13755,6 +14917,23 @@
       ]
     },
     {
+      "key": "tiktok-6807395097769870337",
+      "platform": "tiktok",
+      "platformAccountId": "6807395097769870337",
+      "name": "Acer Official",
+      "username": "acer",
+      "followers": 127900.0,
+      "postCount": 112,
+      "averageLikes": 632.4910714285714,
+      "strategy": {
+        "en": "Primarily short-form video, breaking down selling points and doing scenario-based demonstrations around product lines such as Swift, Aspire, Nitro, and Veriton; generating buzz through trade shows such as Computex, IFA, and DreamHack and through cross-industry collaborations; reinforcing brand history and future vision with #Acer50 #BreakingBarriers series content; and boosting engagement through interactive formats such as questions, POV, and ASMR.",
+        "zh-CN": "以短视频为主，围绕 Swift、Aspire、Nitro、Veriton 等产品线做卖点拆解与场景化演示；借 Computex、IFA、DreamHack 等展会与跨界合作制造话题；用 #Acer50 #BreakingBarriers 系列内容强化品牌历史与未来愿景，并通过提问、POV、ASMR 等互动形式提升参与度。"
+      },
+      "industries": [
+        "isic5:C"
+      ]
+    },
+    {
       "key": "instagram-198222315",
       "platform": "instagram",
       "platformAccountId": "198222315",
@@ -13982,6 +15161,24 @@
       },
       "industries": [
         "isic5:C"
+      ]
+    },
+    {
+      "key": "tiktok-7155995379640157227",
+      "platform": "tiktok",
+      "platformAccountId": "7155995379640157227",
+      "name": "Coursera",
+      "username": "coursera",
+      "followers": 114900.0,
+      "postCount": 112,
+      "averageLikes": 85.17857142857143,
+      "strategy": {
+        "en": "Publish checklist-style, roadmap-style, and cheat-sheet-style content covering key hard skills in data, programming, AI, cybersecurity, and more; combine Coursera Plus discounts, partner certificates, and learner stories to drive traffic to the bio link and complete conversions.",
+        "zh-CN": "以清单式、路线图式和速查表式内容输出数据、编程、AI、网络安全等硬技能要点，结合 Coursera Plus 折扣、合作证书与学员故事引导至简介链接完成转化。"
+      },
+      "industries": [
+        "isic5:Q",
+        "isic5:K"
       ]
     },
     {
@@ -14292,6 +15489,23 @@
       ]
     },
     {
+      "key": "tiktok-7137616537116771333",
+      "platform": "tiktok",
+      "platformAccountId": "7137616537116771333",
+      "name": "Rightmove",
+      "username": "rightmove",
+      "followers": 100900.0,
+      "postCount": 114,
+      "averageLikes": 13822.421052631578,
+      "strategy": {
+        "en": "Using listings and home elements (doors, windows, stairs, gardens, bedrooms, etc.) as material, it creates spread through memes, trivia, interactive questions and 'forward to a friend'-style copy; leverages hot topics such as the Barbie collaboration, football matches and heatwaves for timely content, and uses creator collaboration videos to showcase the platform's home-finding tools, overall downplaying hard advertising and strengthening an entertaining sense of brand companionship.",
+        "zh-CN": "以房源与家居元素（门、窗、楼梯、花园、卧室等）为素材，采用梗图、冷知识、互动提问和“转发给朋友”式文案制造传播；结合Barbie联名、足球赛事、热浪等热点做借势内容，并用创作者合作视频展示平台找房工具，整体弱化硬广、强化娱乐化品牌陪伴感。"
+      },
+      "industries": [
+        "isic5:M"
+      ]
+    },
+    {
       "key": "instagram-196450677",
       "platform": "instagram",
       "platformAccountId": "196450677",
@@ -14560,6 +15774,42 @@
       ]
     },
     {
+      "key": "tiktok-7007873315692119046",
+      "platform": "tiktok",
+      "platformAccountId": "7007873315692119046",
+      "name": "COTOPAXI",
+      "username": "cotopaxiofficial",
+      "followers": 84700.0,
+      "postCount": 112,
+      "averageLikes": 44.61607142857143,
+      "strategy": {
+        "en": "Focusing on product seeding and scenario-based content: unboxing, packing tutorials, outfit styling, and travel scene showcases around the Coraza luggage, Allpa/Tasra backpacks, Del Día series, Losdos apparel, etc.; driving engagement and conversion through back-to-school season, holiday Cotodays limited drops, collaborations (FUJIFILM instax), offline events, and giveaway promotions, interspersed with behind-the-scenes clips, philanthropic projects, and humorous meme content to shape the brand personality.",
+        "zh-CN": "以产品种草与场景化内容为主：围绕 Coraza 行李箱、Allpa/Tasra 背包、Del Día 系列、Losdos 服饰等做开箱、打包教程、穿搭与旅行场景展示；配合返校季、节日 Cotodays 限量发售、联名（FUJIFILM instax）、线下活动与抽奖促销驱动互动与转化，并穿插幕后花絮、公益项目与幽默梗内容塑造品牌人格。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-6951015940164092934",
+      "platform": "tiktok",
+      "platformAccountId": "6951015940164092934",
+      "name": "Joseph Joseph",
+      "username": "josephjosephofficial",
+      "followers": 75500.0,
+      "postCount": 114,
+      "averageLikes": 1498.6666666666667,
+      "strategy": {
+        "en": "Use short videos to demonstrate how products solve specific household pain points, pair with series segments such as \"Anatomy of a Product\" and \"Behind Closed Doors\" for in-depth explanations and real home scenario integration; intersperse recipe, cleaning, and organization content and creator collaborations to reinforce the brand image of practical design and space optimization.",
+        "zh-CN": "以短视频演示产品解决具体居家痛点，配合“Anatomy of a Product”“Behind Closed Doors”等系列栏目做深度讲解与真实家居场景植入；穿插食谱、清洁与整理类内容及达人合作，强化实用设计与空间优化的品牌形象。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-193987071",
       "platform": "instagram",
       "platformAccountId": "193987071",
@@ -14679,6 +15929,23 @@
       ]
     },
     {
+      "key": "tiktok-6702487473698407429",
+      "platform": "tiktok",
+      "platformAccountId": "6702487473698407429",
+      "name": "Tate",
+      "username": "tate",
+      "followers": 72000.0,
+      "postCount": 110,
+      "averageLikes": 985.6454545454545,
+      "strategy": {
+        "en": "The main content formats are exhibition openings and countdowns, artist and curator walkthroughs, behind-the-scenes restoration and installation, creative workers' secondary creations, pop culture topic tie-ins, and youth community activities, continuously guiding followers to learn about exhibition information and join Tate Collective to purchase tickets.",
+        "zh-CN": "以展览开幕与倒计时、艺术家与策展人讲解、幕后修复与布展、创意工作者二次创作、流行文化话题联动和青年社群活动为主要内容形式，持续引导关注者了解展览信息并加入Tate Collective购票。"
+      },
+      "industries": [
+        "isic5:S"
+      ]
+    },
+    {
       "key": "instagram-21566466",
       "platform": "instagram",
       "platformAccountId": "21566466",
@@ -14729,6 +15996,24 @@
       },
       "industries": [
         "isic5:K"
+      ]
+    },
+    {
+      "key": "tiktok-6895676833452246021",
+      "platform": "tiktok",
+      "platformAccountId": "6895676833452246021",
+      "name": "Pick Up Limes",
+      "username": "pick_up_limes",
+      "followers": 66200.0,
+      "postCount": 112,
+      "averageLikes": 2567.2410714285716,
+      "strategy": {
+        "en": "Use high-frequency short videos to showcase easy-to-make vegan recipes, emphasizing few ingredients, quick preparation, and multinational flavors; build trust with nutrition and dietary concept content, guide users to the official website and app to get complete recipes, and carry out concentrated promotion alongside the pre-sale and launch of the recipe book \"Simply Plants.\"",
+        "zh-CN": "以高频短视频展示易操作的纯素食谱，强调少食材、快上手与多国风味；用营养与饮食观念内容建立信任，引导用户前往官网与App获取完整食谱，并配合食谱书《Simply Plants》的预售与上市进行集中推广。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:J"
       ]
     },
     {
@@ -14834,6 +16119,23 @@
       "industries": [
         "isic5:C",
         "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-7197941202396726318",
+      "platform": "tiktok",
+      "platformAccountId": "7197941202396726318",
+      "name": "Alienware",
+      "username": "alienware",
+      "followers": 60400.0,
+      "postCount": 112,
+      "averageLikes": 503.07142857142856,
+      "strategy": {
+        "en": "Through new product launches and spec selling-point explanations, media review endorsements, student and holiday promotions, esports events and creator collaborations (SDCC, Streamer Games, SypherPK Showdown, McLaren F1, etc.), as well as Alienware Arena community reward activities, it continuously reinforces the high-performance gaming gear brand image and directs users to purchase via links or participate.",
+        "zh-CN": "通过新品发布与规格卖点讲解、媒体评测背书、学生与节日促销、电竞赛事及创作者联动（SDCC、Streamer Games、SypherPK Showdown、McLaren F1 等）以及 Alienware Arena 社区奖励活动，持续强化高性能游戏装备品牌形象并引导至链接购买或参与。"
+      },
+      "industries": [
+        "isic5:C"
       ]
     },
     {
@@ -15064,6 +16366,24 @@
       ]
     },
     {
+      "key": "tiktok-6843365428233405445",
+      "platform": "tiktok",
+      "platformAccountId": "6843365428233405445",
+      "name": "the Design Museum",
+      "username": "designmuseum",
+      "followers": 48600.0,
+      "postCount": 114,
+      "averageLikes": 3385.0087719298244,
+      "strategy": {
+        "en": "Mainly short image carousels, continuously publishing educational content around iconic objects from design history, architecture and urban spaces, and designer and brand stories; interspersed with exhibition previews, opening events, curator interviews, and closing reminders, directing content traffic to official website ticket purchases and museum visits.",
+        "zh-CN": "以短图文轮播为主，围绕设计史标志性物件、建筑与城市空间、设计师与品牌故事持续输出科普内容；穿插展览预告、开幕活动、策展人访谈与闭幕提醒，将内容流量导向官网购票与到馆参观。"
+      },
+      "industries": [
+        "isic5:S",
+        "isic5:Q"
+      ]
+    },
+    {
       "key": "instagram-224703421",
       "platform": "instagram",
       "platformAccountId": "224703421",
@@ -15094,6 +16414,42 @@
         "zh-CN": null
       },
       "industries": []
+    },
+    {
+      "key": "tiktok-7171301064246068226",
+      "platform": "tiktok",
+      "platformAccountId": "7171301064246068226",
+      "name": "Bellroy",
+      "username": "bellroy_official",
+      "followers": 43100.0,
+      "postCount": 114,
+      "averageLikes": 1637.719298245614,
+      "strategy": {
+        "en": "Use short videos and image carousels to showcase product details and usage scenarios, creating content around commuting, travel packing, everyday organization, and new product launches; enhance product seeding and community engagement through creator collaborations, behind-the-scenes footage, ASMR, and interactive questions, while continuously using links to drive purchases and subscriptions.",
+        "zh-CN": "以短视频和图文轮播展示产品细节与使用场景，围绕通勤、旅行打包、日常收纳与新品发布做内容；通过达人合作、幕后花絮、ASMR 与互动提问增强种草与社群参与，并持续用链接引导至购买与订阅。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-7016417290539893765",
+      "platform": "tiktok",
+      "platformAccountId": "7016417290539893765",
+      "name": "BabyBjörn",
+      "username": "babybjorn",
+      "followers": 42400.0,
+      "postCount": 109,
+      "averageLikes": 404.54128440366975,
+      "strategy": {
+        "en": "Mainly UGC-style scenario skits, parent-relatable memes, and influencer demonstrations, interspersed with product feature demos (carrier wearing, machine washable, foldable storage, travel crib setup) and expert explanations (hip health), while boosting engagement through hashtags, interactive questions, and giveaway activities.",
+        "zh-CN": "以 UGC 风格情景短剧、父母共鸣梗和达人示范为主，穿插产品功能演示（背带穿戴、可机洗、折叠收纳、旅行床安装）与专家科普（髋关节健康），并通过话题标签、互动提问和抽奖活动提升参与度。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
     },
     {
       "key": "x-86174269",
@@ -15200,6 +16556,24 @@
       },
       "industries": [
         "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-6820197733812192262",
+      "platform": "tiktok",
+      "platformAccountId": "6820197733812192262",
+      "name": "Blank Street",
+      "username": "blankstreet",
+      "followers": 40400.0,
+      "postCount": 112,
+      "averageLikes": 4117.098214285715,
+      "strategy": {
+        "en": "With seasonal menu (matcha, latte, etc.) new product launches as the main thread, it creates buzz in conjunction with store openings, pop-up events, collaborative partnerships, and merchandise releases; through teaser previews, limited-time offers, and city landmark check-ins, it attracts local users to visit stores, and maintains high-frequency updates with the help of TikTok short videos and image carousels.",
+        "zh-CN": "以季节菜单（抹茶、拿铁等）新品发布为主线，配合门店开业、快闪活动、联名合作与周边商品发售制造话题；通过悬念预告、限时福利和城市地标打卡吸引本地用户到店，并借助 TikTok 短视频与图文轮播维持高频更新。"
+      },
+      "industries": [
+        "isic5:I",
         "isic5:G"
       ]
     },
@@ -15428,6 +16802,42 @@
       ]
     },
     {
+      "key": "tiktok-7008986089236464645",
+      "platform": "tiktok",
+      "platformAccountId": "7008986089236464645",
+      "name": "getgraza",
+      "username": "getgraza",
+      "followers": 29300.0,
+      "postCount": 112,
+      "averageLikes": 5852.803571428572,
+      "strategy": {
+        "en": "Product launches and release teasers serve as the main thread, interspersed with recipe inspiration, brand collaborations, offline events, and comedic office skits; hashtags such as #graza #oliveoil #evoo and the personified Sizzle/Drizzle characters are used frequently, leveraging pop culture memes, ASMR, and replies to user interactions to maintain a lighthearted, meme-savvy brand tone.",
+        "zh-CN": "以产品上新与发售预告为主线，穿插食谱灵感、品牌联名、线下活动与办公室搞笑短剧；高频使用 #graza #oliveoil #evoo 等标签和 Sizzle/Drizzle 拟人化角色，借助流行文化梗、ASMR 与用户互动回复维持轻松、有梗的品牌调性。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-6743872824698635269",
+      "platform": "tiktok",
+      "platformAccountId": "6743872824698635269",
+      "name": "Inspired by Iceland",
+      "username": "inspiredbyiceland",
+      "followers": 29100.0,
+      "postCount": 112,
+      "averageLikes": 499.01785714285717,
+      "strategy": {
+        "en": "Organize content by region (Reykjanes, South Coast, East Fjords, Westfjords, North Iceland) and monthly seasonal guides, interspersed with practical packing, road safety, and activity booking information; enrich the national image with festivals and folk customs, local dining, and stories of Icelandic biotech/innovation companies, and use topic campaigns (such as AI Knittaker) to create buzz.",
+        "zh-CN": "按地区（雷克雅内斯、南岸、东峡湾、西峡湾、北冰岛）与按月季节指南组织内容，穿插实用打包、路况安全与活动预订信息；结合节庆民俗、本地餐饮与冰岛生物科技/创新企业故事丰富国家形象，并用话题活动（如AI Knittaker）制造传播话题。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:S"
+      ]
+    },
+    {
       "key": "tiktok-6831616217494062085",
       "platform": "tiktok",
       "platformAccountId": "6831616217494062085",
@@ -15460,6 +16870,24 @@
       },
       "industries": [
         "isic5:K"
+      ]
+    },
+    {
+      "key": "tiktok-7073642076538471470",
+      "platform": "tiktok",
+      "platformAccountId": "7073642076538471470",
+      "name": "Breville",
+      "username": "breville",
+      "followers": 26000.0,
+      "postCount": 108,
+      "averageLikes": 887.175925925926,
+      "strategy": {
+        "en": "Present coffee extraction, milk frothing, and blending processes through ASMR and visual satisfaction; publish coffee tutorials and usage tips (dosing, latte art, cleaning and maintenance); concentrate releases around new products (Luxe Brewer, Oracle Dual Boiler, Eye Q toaster); carry out lightweight marketing tied to holidays, sports events, and internet memes; drive conversions through the Beanz coffee bean subscription and promotional campaigns.",
+        "zh-CN": "以 ASMR 与视觉满足感呈现咖啡萃取、奶泡与搅拌过程；发布咖啡教学与使用技巧（拨粉、拉花、清洁保养）；围绕新品（Luxe Brewer、Oracle Dual Boiler、Eye Q 烤面包机）做集中发布；结合节日、体育赛事与网络热梗进行轻量化营销；通过 Beanz 咖啡豆订阅与促销活动引导转化。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -15636,6 +17064,24 @@
       ]
     },
     {
+      "key": "tiktok-6637216774470516742",
+      "platform": "tiktok",
+      "platformAccountId": "6637216774470516742",
+      "name": "Allbirds",
+      "username": "weareallbirds",
+      "followers": 18700.0,
+      "postCount": 114,
+      "averageLikes": 946.938596491228,
+      "strategy": {
+        "en": "Through product launches and collection stories, styling and scenario-based content, celebrity/influencer collaborations, co-branding and offline events, holiday promotions, and interactive topics, continuously reinforce the brand perception of \"comfort + sustainability\" and drive purchases.",
+        "zh-CN": "通过产品上新与系列故事、穿搭与场景化内容、明星/达人合作、联名与线下活动、节日促销与互动话题，持续强化“舒适+可持续”的品牌认知并引导购买。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "x-1117802033405411329",
       "platform": "x",
       "platformAccountId": "1117802033405411329",
@@ -15793,6 +17239,25 @@
       "industries": [
         "isic5:J",
         "isic5:I"
+      ]
+    },
+    {
+      "key": "instagram-210668445",
+      "platform": "instagram",
+      "platformAccountId": "210668445",
+      "name": "Matt Parker",
+      "username": "standupmaths",
+      "followers": 13466.0,
+      "postCount": 39,
+      "averageLikes": 485.8974358974359,
+      "strategy": {
+        "en": "Uses fun math and geometry in everyday life as an entry point, combining astronomy, nature observations, travel experiences, and pet daily life to maintain approachability; at the same time promotes projects such as the new book \"Love Triangle,\" tours, the podcast \"A Problem Squared,\" and the Moon Pi crowdfunding, forming a combination of content science communication and personal brand commercialization.",
+        "zh-CN": "以日常生活中的数学与几何趣味为切入点，结合天文、自然观察、旅行见闻和宠物日常维持亲和力；同时推广新书《Love Triangle》、巡演、播客《A Problem Squared》及 Moon Pi 众筹等项目，形成内容科普与个人品牌商业化的组合。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:S",
+        "isic5:Q"
       ]
     },
     {
@@ -16402,6 +17867,23 @@
       ]
     },
     {
+      "key": "instagram-12520767279",
+      "platform": "instagram",
+      "platformAccountId": "12520767279",
+      "name": "Attio",
+      "username": "attio",
+      "followers": 903.0,
+      "postCount": 1,
+      "averageLikes": 421.0,
+      "strategy": {
+        "en": "Showcase product positioning and business progress through funding and growth updates, highlight the AI-native CRM and extensible platform narrative, and strengthen mindshare among enterprise revenue teams.",
+        "zh-CN": "通过融资与增长动态展示产品定位和商业进展，突出 AI 原生 CRM 与可扩展平台叙事，强化企业级营收团队心智。"
+      },
+      "industries": [
+        "isic5:K"
+      ]
+    },
+    {
       "key": "instagram-47961058416",
       "platform": "instagram",
       "platformAccountId": "47961058416",
@@ -16450,6 +17932,25 @@
       },
       "industries": [
         "isic5:G"
+      ]
+    },
+    {
+      "key": "instagram-45308900581",
+      "platform": "instagram",
+      "platformAccountId": "45308900581",
+      "name": "Blue Marketing",
+      "username": "blue.marketing.2",
+      "followers": 400.0,
+      "postCount": 46,
+      "averageLikes": 6.260869565217392,
+      "strategy": {
+        "en": "Publishing Arabic-language educational content to share marketing knowledge (branding, SEO, ad placement, consumer psychology, funnel marketing, etc.), combined with holiday greetings, team activities, and recruitment posts to build approachability and employer image, while continuously guiding phone/WhatsApp inquiries and store address visits in posts, achieving content-driven lead generation and brand trust building.",
+        "zh-CN": "以阿拉伯语教育型内容输出营销知识（品牌、SEO、广告投放、消费者心理、漏斗营销等），结合节日问候、团队活动与招聘帖塑造亲和力与雇主形象，并在帖文中持续引导电话/WhatsApp咨询与到店地址，实现内容获客与品牌信任建设。"
+      },
+      "industries": [
+        "isic5:N",
+        "isic5:K",
+        "isic5:J"
       ]
     },
     {
@@ -16587,15 +18088,16 @@
       "platformAccountId": "5b012dd011be102962a729a9",
       "name": "Coco酱的百宝箱",
       "username": "491730510",
-      "followers": 173.0,
-      "postCount": 50,
-      "averageLikes": 168.15384615384616,
+      "followers": 174.0,
+      "postCount": 52,
+      "averageLikes": 156.71428571428572,
       "strategy": {
-        "en": "Uses AI product case breakdowns as the main thread, doing horizontal inventories around user scale, traffic sources, advertising, and monetization methods; in the early period, accumulated engagement through recommendations of highly rated suspense films and TV shows, and recently has frequently produced business analyses of AI products, forming a content structure that combines tool reviews with industry observation.",
-        "zh-CN": "以AI产品案例拆解为主线，围绕用户规模、流量来源、投放与变现方式做横向盘点；早期以高分悬疑影视推荐积累互动，近期高频输出AI产品商业分析，形成工具测评与行业观察结合的内容结构。"
+        "en": null,
+        "zh-CN": "以12页左右的产品拆解笔记为主，围绕AI工具、投放渠道、流量结构、商业模式进行数据化拆解；选题集中在AI产品增长与商业化案例，常引用第三方数据源并标注口径，通过系列化栏目建立专业认知；早期内容含影视推荐，简介中导流穿搭副号，形成个人IP矩阵。"
       },
       "industries": [
-        "isic5:K"
+        "isic5:K",
+        "isic5:J"
       ]
     },
     {
@@ -16898,6 +18400,23 @@
       ]
     },
     {
+      "key": "youtube-UCGXZecwt15mkwMBD8myH4Cw",
+      "platform": "youtube",
+      "platformAccountId": "UCGXZecwt15mkwMBD8myH4Cw",
+      "name": "Equinox",
+      "username": "Equinox",
+      "followers": null,
+      "postCount": 74,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Build emotional connection through human-interest documentaries and coach/member stories, highlighting the professionalism of group fitness classes and personal training; intersperse fashion apparel collections and brand-manifesto-style short films to reinforce the high-end lifestyle positioning, and use diversity and public welfare-themed content to expand the brand's value expression.",
+        "zh-CN": "以人物纪实与教练/会员故事建立情感认同，突出团体健身课程与私教专业度；穿插时尚服饰系列与品牌宣言式短片强化高端生活方式定位，并借多元与公益主题内容扩展品牌价值表达。"
+      },
+      "industries": [
+        "isic5:S"
+      ]
+    },
+    {
       "key": "youtube-UCHYSw4XKO_q1GaChw5pxa-w",
       "platform": "youtube",
       "platformAccountId": "UCHYSw4XKO_q1GaChw5pxa-w",
@@ -16947,6 +18466,24 @@
       },
       "industries": [
         "isic5:Q"
+      ]
+    },
+    {
+      "key": "youtube-UC3DkFux8Iv-aYnTRWzwaiBA",
+      "platform": "youtube",
+      "platformAccountId": "UC3DkFux8Iv-aYnTRWzwaiBA",
+      "name": "Peter McKinnon",
+      "username": "PeterMcKinnon",
+      "followers": null,
+      "postCount": 108,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Publishing a mix of short and long videos such as camera and digital product reviews, shooting techniques and creative philosophy sharing, and journal and stationery daily life, while maintaining creator community interaction through brand collaborations and personal storytelling.",
+        "zh-CN": "通过相机与数码新品评测、拍摄技巧与创作理念分享、手帐与文具日常等短视频和长视频混合发布，结合品牌合作与个人叙事维持创作者社群互动。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:S"
       ]
     },
     {
@@ -17217,6 +18754,24 @@
       ]
     },
     {
+      "key": "youtube-UCCnmvWQSwge57LTw0-kaXgQ",
+      "platform": "youtube",
+      "platformAccountId": "UCCnmvWQSwge57LTw0-kaXgQ",
+      "name": "simplehuman",
+      "username": "simplehuman",
+      "followers": null,
+      "postCount": 101,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Mainly product demonstration and feature explanation videos, continuously publishing individual product introductions by product line, technical selling points (sensing, silent operation, custom trash bags, voice control), and simple labs comparative testing content, supplemented by scenario skits and brand philosophy short films, guiding viewers to learn about and purchase home goods.",
+        "zh-CN": "以产品演示与功能讲解视频为主，按产品线持续发布单品介绍、技术卖点（感应、静音、定制垃圾袋、语音控制）与 simple labs 对比测试内容，辅以情景短剧和品牌理念短片，引导观看者了解并购买家居用品。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "facebook-100064926227114",
       "platform": "facebook",
       "platformAccountId": "100064926227114",
@@ -17373,6 +18928,24 @@
       "strategy": {
         "en": "Use highly visual short videos and image-text posts to continuously educate about the three-step Scent Stacking™ care routine, reinforcing memorability with dessert/drink fragrance types and emotional scenarios; frequently release new products and seasonal limited editions (Brunch, Holiday, Cocktail collections), combine offline pop-ups, community events, UGC creator content, and giveaway interactions to drive participation, and repeatedly surface retailer and official website purchase entry points.",
         "zh-CN": "以高视觉化短视频和图文持续教育“Scent Stacking™”三步护理流程，用甜点/饮品香型与情绪化场景强化记忆点；高频发布新品与季节限定（Brunch、Holiday、Cocktail 系列），结合线下快闪、社群活动、UGC 创作者内容与抽奖互动拉动参与，并反复露出零售商与官网购买入口。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "youtube-UCyaK3zf-zfIzjiGJ6fEJYRw",
+      "platform": "youtube",
+      "platformAccountId": "UCyaK3zf-zfIzjiGJ6fEJYRw",
+      "name": "Tuft & Paw",
+      "username": "tuftandpaw",
+      "followers": null,
+      "postCount": 100,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Continuously publish buying guides, comparison reviews, and usage tips centered on the cat litter category, while interspersing cat furniture product introductions, installation instructions, and cat behavior education; use short videos to reinforce product selling points and resonate with cat owners, and use long videos to meet education and review needs, forming a closed loop from content seeding to product awareness.",
+        "zh-CN": "以猫砂品类为核心持续输出选购指南、对比测评与使用技巧，同时穿插猫家具产品介绍、安装说明与猫咪行为科普；用短视频强化产品卖点与养猫共鸣，用长视频承接教育与测评需求，形成从内容种草到产品认知的闭环。"
       },
       "industries": [
         "isic5:C",
@@ -17544,6 +19117,24 @@
       ]
     },
     {
+      "key": "youtube-UCaSFHpHr7VnjEok_9verRpA",
+      "platform": "youtube",
+      "platformAccountId": "UCaSFHpHr7VnjEok_9verRpA",
+      "name": "Away",
+      "username": "away-travel",
+      "followers": null,
+      "postCount": 68,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Focusing on short videos and brand videos, it strengthens the travel lifestyle brand image and drives purchases through product launch and restock information, packing and travel advice, durability demonstrations, and behind-the-scenes content of celebrity and brand collaborations.",
+        "zh-CN": "以短视频和品牌视频为主，通过产品上新与补货信息、打包与出行建议、耐用性演示、名人及品牌联名幕后内容，强化旅行生活方式品牌形象并引导购买。"
+      },
+      "industries": [
+        "isic5:G",
+        "isic5:C"
+      ]
+    },
+    {
       "key": "youtube-UCS0N5baNlQWJCUrhCEo8WlA",
       "platform": "youtube",
       "platformAccountId": "UCS0N5baNlQWJCUrhCEo8WlA",
@@ -17649,6 +19240,24 @@
       },
       "industries": [
         "isic5:J"
+      ]
+    },
+    {
+      "key": "youtube-UCy6VOdC_Wyzj4RLSlIXgP1Q",
+      "platform": "youtube",
+      "platformAccountId": "UCy6VOdC_Wyzj4RLSlIXgP1Q",
+      "name": "Bellroy",
+      "username": "bellroy_official",
+      "followers": null,
+      "postCount": 108,
+      "averageLikes": null,
+      "strategy": {
+        "en": "The main content consists of product demonstrations, packing tutorials, behind-the-scenes design, materials and cleaning care, limited-edition collaborations, and brand figure interviews, combining short and long videos to present everyday commuting, travel, and outdoor carrying solutions, reinforcing a design-forward, functional, and sustainable brand image.",
+        "zh-CN": "以产品演示、打包教程、设计幕后、材质与清洁保养、联名限量款及品牌人物访谈为主要内容，结合短视频与长视频呈现日常通勤、旅行与户外携带方案，强化设计感、功能性与可持续品牌形象。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -17761,6 +19370,23 @@
         "isic5:I",
         "isic5:H",
         "isic5:N"
+      ]
+    },
+    {
+      "key": "youtube-UCmm608-FuzXG49WEnY7cZzQ",
+      "platform": "youtube",
+      "platformAccountId": "UCmm608-FuzXG49WEnY7cZzQ",
+      "name": "Attio",
+      "username": "attioCRM",
+      "followers": null,
+      "postCount": 67,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Through serialized short-video tutorials (Workflows, PLG, Build with Attio, Behind the Build, etc.), it showcases product capabilities and the integration ecosystem, covering modules such as data models, automation, AI attributes, reporting, and sequences, and uses customer stories and industry scenarios (agencies, VCs, PLG teams) to explain real-world value, guiding trials and developer extensions.",
+        "zh-CN": "通过系列化短视频教程（Workflows、PLG、Build with Attio、Behind the Build 等）展示产品能力与集成生态，覆盖数据模型、自动化、AI 属性、报告与序列等模块，并借助客户案例与行业场景（代理机构、VC、PLG 团队）说明落地价值，引导试用与开发者扩展。"
+      },
+      "industries": [
+        "isic5:K"
       ]
     },
     {
@@ -17886,6 +19512,41 @@
       "industries": [
         "isic5:C",
         "isic5:J",
+        "isic5:S"
+      ]
+    },
+    {
+      "key": "youtube-UC8o1TqsN_BoiPzADYzLXjeg",
+      "platform": "youtube",
+      "platformAccountId": "UC8o1TqsN_BoiPzADYzLXjeg",
+      "name": "Lalo",
+      "username": "meetlalo",
+      "followers": null,
+      "postCount": 86,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Using product usage and assembly tutorials as core content assets, covering product lines such as high chairs, play mats, play gyms, and potty training; at the same time providing parenting support through parenting webinars, parent-child activities, and recipe content, and driving purchase conversion with retail partnership content such as Target listings, promotions, and giveaways.",
+        "zh-CN": "以产品使用与组装教程作为核心内容资产，覆盖餐椅、游戏垫、游戏架、如厕训练等产品线；同时通过育儿网络研讨会、亲子活动与食谱内容提供养育支持，并借助 Target 上架、促销与赠奖等零售合作内容推动购买转化。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "youtube-UCEXuPfYt1M3e8DT1LDeSfVg",
+      "platform": "youtube",
+      "platformAccountId": "UCEXuPfYt1M3e8DT1LDeSfVg",
+      "name": "Rijksmuseum",
+      "username": "RijksmuseumAmsterdam",
+      "followers": null,
+      "postCount": 106,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Through serialized programs (such as Rijksmuseum in 60 seconds, Symbols, Women of the Rijksmuseum, Storage Stars, Podcast, Rijksmuseum Creative drawing courses), it continuously produces art appreciation, art history interpretation, conservation research, and creative teaching, balancing short and long videos to serve public art education and museum brand communication.",
+        "zh-CN": "通过系列化栏目（如Rijksmuseum in 60 seconds、Symbols、Women of the Rijksmuseum、Storage Stars、Podcast、Rijksmuseum Creative绘画课程）持续输出艺术鉴赏、艺术史解读、修复研究与创意教学，兼顾短视频与长视频，服务公众艺术教育与博物馆品牌传播。"
+      },
+      "industries": [
         "isic5:S"
       ]
     },
@@ -18109,6 +19770,24 @@
       ]
     },
     {
+      "key": "youtube-UC0HVR9T6oFS3veefhGCGEsw",
+      "platform": "youtube",
+      "platformAccountId": "UC0HVR9T6oFS3veefhGCGEsw",
+      "name": "Fenty Beauty By Rihanna",
+      "username": "fentybeauty",
+      "followers": null,
+      "postCount": 108,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Use short video teasers and product recommendations to create a launch cadence, and pair them with long-form tutorials, creator reviews and behind-the-scenes content to build product credibility; reinforce brand buzz through collaborations, pop-up stores, gaming platform experiences and global channel expansion content, and use Rihanna and makeup artists on camera to connect multiple categories including makeup, skincare, fragrance and hair care.",
+        "zh-CN": "以短视频预告与产品种草制造上新节奏，配合长视频教程、达人实测与幕后内容建立产品可信度；通过联名、快闪店、游戏平台体验与全球渠道扩张内容强化品牌热度，并借助 Rihanna 及化妆师出镜串联彩妆、护肤、香氛与护发多品类。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "facebook-100063559525001",
       "platform": "facebook",
       "platformAccountId": "100063559525001",
@@ -18159,6 +19838,24 @@
       },
       "industries": [
         "pending"
+      ]
+    },
+    {
+      "key": "youtube-UC0poUqIxO3uTYTw1zVgzeKw",
+      "platform": "youtube",
+      "platformAccountId": "UC0poUqIxO3uTYTw1zVgzeKw",
+      "name": "Lovevery",
+      "username": "Lovevery",
+      "followers": null,
+      "postCount": 108,
+      "averageLikes": null,
+      "strategy": {
+        "en": "It centers on product unboxings, age-specific toy demonstrations, and expert parenting advice, delivering educational value through topics such as sensory development, potty training, early reading, and emotional awareness; at the same time, it uses promotions and holiday gift content to drive conversion, shaping the image of a professional and trustworthy infant and toddler development partner.",
+        "zh-CN": "以产品开箱、分龄玩具演示和专家育儿建议为核心内容，结合感官发展、如厕训练、早期阅读、情绪认知等主题输出教育价值；同时用促销与节日礼品内容承接转化，塑造专业、可信赖的婴幼儿发展伙伴形象。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -18462,6 +20159,24 @@
       ]
     },
     {
+      "key": "youtube-UCvOtsjwO04Seaep0J2clYEw",
+      "platform": "youtube",
+      "platformAccountId": "UCvOtsjwO04Seaep0J2clYEw",
+      "name": "Rare Beauty",
+      "username": "RareBeauty",
+      "followers": null,
+      "postCount": 104,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Drives seeding through product tutorials, GRWM, and celebrity appearances, combined with new product launches, holiday gift sets, and retail channel promotions; at the same time, shapes brand values through Rare Impact mental health events, workshops, and roundtable conversations, and expands reach through celebrity interactions with figures such as Selena Gomez and Demi Lovato and pop culture topics.",
+        "zh-CN": "以产品教程、GRWM 与明星出镜内容驱动种草，结合新品发布、节日礼盒与零售渠道促销；同时通过 Rare Impact 心理健康活动、工作坊与圆桌对谈塑造品牌价值观，并借 Selena Gomez、Demi Lovato 等名人互动与流行文化话题扩大传播。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "youtube-UC-LM91jkqJdWFvm9B5G-w7Q",
       "platform": "youtube",
       "platformAccountId": "UC-LM91jkqJdWFvm9B5G-w7Q",
@@ -18698,15 +20413,14 @@
       "name": "Duolingo",
       "username": "duolingo",
       "followers": null,
-      "postCount": 235,
-      "averageLikes": 24812.957264957266,
+      "postCount": 236,
+      "averageLikes": 25688.855319148937,
       "strategy": {
-        "en": "Use character-driven humor and internet memes to create highly shareable short videos, interspersed with official course feature explanations, learning science popularization, Duocon events, and recruiting content; achieve brand exposure and conversion through animated series, Duo Bopz children's songs, collaborations (Genshin, Squid Game, Taco Bell, Brawl Stars, etc.), and the merchandise store.",
-        "zh-CN": "以角色化幽默和网络梗制造高传播短视频，穿插官方课程功能说明、学习科学科普、Duocon 活动与招聘内容；通过动漫系列、Duo Bopz 儿歌、联名（Genshin、Squid Game、Taco Bell、Brawl Stars 等）和周边商店实现品牌曝光与转化。"
+        "en": "The content strategy is highly entertainment-oriented, meme-driven, and meme-ified: operating with personified characters such as Duo the owl and Lily, combined with TikTok-style short-video memes, cross-community IP collaborations (such as Squid Game, Genshin Impact, Roblox, Tinder), original music/animation series (Duo Bopz, Duolingo Anime, DuoTV), and learning science/study tips explainers, continuously generating social spread and UGC interaction; at the same time interspersing product feature launches, Duocon events, recruiting, and user testimonials, forming a dual-driver model of \"brand entertainment content + product education content.\"",
+        "zh-CN": "内容策略高度娱乐化、梗化与模因化：以Duo猫头鹰、Lily等角色人格化运营，结合TikTok式短视频热梗、跨圈层IP联动（如Squid Game、Genshin Impact、Roblox、Tinder）、原创音乐/动画系列（Duo Bopz、Duolingo Anime、DuoTV）以及学习科学/学习技巧科普，持续制造社交传播与UGC互动；同时穿插产品功能发布、Duocon活动、招聘与用户见证，形成“品牌娱乐内容+产品教育内容”双轮驱动。"
       },
       "industries": [
         "isic5:Q",
-        "isic5:J",
         "isic5:K"
       ]
     },
@@ -18744,6 +20458,24 @@
       "industries": [
         "isic5:Q",
         "isic5:S"
+      ]
+    },
+    {
+      "key": "youtube-UCjPLGXPlp5Z7pxXESmdznWQ",
+      "platform": "youtube",
+      "platformAccountId": "UCjPLGXPlp5Z7pxXESmdznWQ",
+      "name": "Ruggable Washable Rugs",
+      "username": "RuggableWashableRugs",
+      "followers": null,
+      "postCount": 108,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Use product feature demonstrations (assembly, washing, materials, sizing) to build practical awareness of washable rugs, reinforce design appeal and brand tone through designer/celebrity collaboration collections and behind-the-scenes design stories, and use short videos and commercials for seasonal themes and promotional exposure.",
+        "zh-CN": "以产品功能演示（组装、清洗、材质、尺寸）建立可洗地毯的实用认知，以设计师/名人联名系列与幕后设计故事强化设计感与品牌调性，并用短视频与广告片做季节主题和促销式曝光。"
+      },
+      "industries": [
+        "isic5:G",
+        "isic5:C"
       ]
     },
     {
@@ -18812,6 +20544,24 @@
         "zh-CN": "通过第一人称或对话式短故事营造共情场景，以直接引语和行动号召收束，配合励志话题标签与短视频形式传播，鼓励受众在困境中继续前行。"
       },
       "industries": [
+        "isic5:J"
+      ]
+    },
+    {
+      "key": "youtube-UCUAg71CJEvFdOnujmep1Svw",
+      "platform": "youtube",
+      "platformAccountId": "UCUAg71CJEvFdOnujmep1Svw",
+      "name": "Joshua Weissman Recipes ",
+      "username": "JoshuaWeissmanRecipes",
+      "followers": null,
+      "postCount": 106,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Attract food enthusiasts through \"make a better version at home\" recreation and comparison topics, use long videos to systematically explain complete recipes, use short videos to focus on practical skills such as knife work, prep, and cookware use, and build trust and a teaching identity with a tone of publicly revealing all secrets for free.",
+        "zh-CN": "通过“在家做更好版本”的复刻与对比选题吸引美食爱好者，用长视频系统讲解完整菜谱、用短视频集中输出刀工、备料、厨具使用等实用技巧，并以免费公开全部秘诀的口吻建立信任与教学属性。"
+      },
+      "industries": [
+        "isic5:I",
         "isic5:J"
       ]
     },
@@ -19026,6 +20776,25 @@
       ]
     },
     {
+      "key": "youtube-UCSbyncU597LMwb3HhnAI_4w",
+      "platform": "youtube",
+      "platformAccountId": "UCSbyncU597LMwb3HhnAI_4w",
+      "name": "Epic Gardening",
+      "username": "epicgardening",
+      "followers": null,
+      "postCount": 113,
+      "averageLikes": null,
+      "strategy": {
+        "en": "It centers on hands-on tutorials and experimental reviews of 'from seed to table,' building professional credibility through seasonal planting lists, expert gardener reaction-style programs, and live Q&A; it uses short videos to showcase unusual crops and growing results to attract traffic, and leverages new seed releases to convert content into product sales.",
+        "zh-CN": "以“从种子到餐桌”的实操教程和实验测评为核心内容，结合季节种植清单、专业园丁反应类节目与直播问答建立专业可信度；用短视频展示猎奇作物与种植成果吸引流量，并借新品种子发布实现内容到产品的转化。"
+      },
+      "industries": [
+        "isic5:A",
+        "isic5:J",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "youtube-UCMOqf8ab-42UUQIdVoKwjlQ",
       "platform": "youtube",
       "platformAccountId": "UCMOqf8ab-42UUQIdVoKwjlQ",
@@ -19114,6 +20883,24 @@
       ]
     },
     {
+      "key": "youtube-UCAZ5PoEUL2_clEdDBrFF-aQ",
+      "platform": "youtube",
+      "platformAccountId": "UCAZ5PoEUL2_clEdDBrFF-aQ",
+      "name": "YETI",
+      "username": "yeticoolers",
+      "followers": null,
+      "postCount": 108,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Build brand culture through documentary-style short films, brand ambassador and athlete stories, and outdoor fishing, hunting, and extreme sports content, while interspersing new product series, colorway releases, and product feature demonstrations to drive product seeding and purchase intent.",
+        "zh-CN": "通过纪录片式短片、品牌大使与运动员故事、户外垂钓狩猎与极限运动内容建立品牌文化，同时穿插新品系列、配色发布与产品功能演示完成产品种草与销售引导。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "facebook-100083864373019",
       "platform": "facebook",
       "platformAccountId": "100083864373019",
@@ -19127,6 +20914,24 @@
         "zh-CN": "以短视频和图文持续发布具体机型与价格促销，突出“最便宜”“限时”“仅少量”等稀缺卖点，配合电话直接下单、以旧换新和售后维修故事强化信任与复购。"
       },
       "industries": [
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "youtube-UCcfyJ733mDX_8Z9GiQzlQkw",
+      "platform": "youtube",
+      "platformAccountId": "UCcfyJ733mDX_8Z9GiQzlQkw",
+      "name": "OLIPOP",
+      "username": "OLIPOP",
+      "followers": null,
+      "postCount": 130,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Mainly lighthearted and humorous short videos, continuously publishing content around fiber health education, new flavor launches and seasonal limited editions, creative drink recipes and food pairings, retail channels and promotions, celebrity and brand collaborations, and the Soda Stories people series, strengthening the \"modern soda\" brand awareness and directing to the official website and offline purchases.",
+        "zh-CN": "以轻松幽默的短视频为主，围绕纤维健康科普、口味上新与季节限定、创意喝法与食谱、零售渠道与促销、明星与品牌联名及 Soda Stories 人物系列持续输出内容，强化“新式汽水”品牌认知并引导至官网与线下购买。"
+      },
+      "industries": [
+        "isic5:C",
         "isic5:G"
       ]
     },
@@ -19183,6 +20988,26 @@
       ]
     },
     {
+      "key": "youtube-UCCww-R0oM_CQWXerBcNyKKw",
+      "platform": "youtube",
+      "platformAccountId": "UCCww-R0oM_CQWXerBcNyKKw",
+      "name": "Airbnb",
+      "username": "airbnb",
+      "followers": null,
+      "postCount": 126,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Through official product launch and feature update short videos, destination and host stories, celebrity and athlete collaboration experiences, humorous series short videos, and Airbnb.org public welfare narratives, promote accommodation, experiences, and travel-related services across multiple languages and markets, strengthening brand credibility and community connection.",
+        "zh-CN": "通过官方产品发布与功能更新短片、目的地与房东故事、名人及运动员合作体验、幽默系列短片和 Airbnb.org 公益叙事，多语言多市场地推广住宿、体验与出行相关服务，强化品牌可信度与社区连接。"
+      },
+      "industries": [
+        "isic5:I",
+        "isic5:M",
+        "isic5:H",
+        "isic5:S"
+      ]
+    },
+    {
       "key": "x-1249973664264544257",
       "platform": "x",
       "platformAccountId": "1249973664264544257",
@@ -19234,6 +21059,42 @@
       "industries": [
         "isic5:K",
         "isic5:J"
+      ]
+    },
+    {
+      "key": "facebook-100057652320951",
+      "platform": "facebook",
+      "platformAccountId": "100057652320951",
+      "name": "الأستاذ محمد البلتاجي مدرس الجيولوجيا",
+      "username": "elbeltagy.geo",
+      "followers": null,
+      "postCount": 51,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Centered on the teacher's personal brand, publishing course enrollment, review plans, study methods, and interactive quizzes around high school geology and integrated science exam preparation; maintaining community activity through daily Ramadan quizzes, holiday greetings, and motivational content, and guiding followers via comment keywords to direct messages for enrollment or to receive materials.",
+        "zh-CN": "以教师个人品牌为核心，围绕高中地质学与综合科学备考输出课程招生、复习计划、学习方法和互动测验；用每日斋月问答、节日祝福与激励式内容维持社群活跃，并通过评论关键词引导私信报名或领取资料。"
+      },
+      "industries": [
+        "isic5:Q"
+      ]
+    },
+    {
+      "key": "youtube-UCMb0O2CdPBNi-QqPk5T3gsQ",
+      "platform": "youtube",
+      "platformAccountId": "UCMb0O2CdPBNi-QqPk5T3gsQ",
+      "name": "James Hoffmann",
+      "username": "jameshoffmann",
+      "followers": null,
+      "postCount": 108,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Build trust through independent, unpaid reviews; continuously publish through equipment comparison reviews, in-depth educational content, experimental testing, and live tasting sessions; expand influence through books, magazines, and community projects; and maintain critical observation of the coffee industry and consumer brands.",
+        "zh-CN": "以独立、非付费评测建立信任，通过器材横评、深度科普、实验性测试与直播品鉴持续输出；结合书籍、杂志与社群项目扩展影响力，并保持对咖啡行业与消费品牌的批判性观察。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:G",
+        "isic5:I"
       ]
     },
     {
@@ -19379,6 +21240,23 @@
       ]
     },
     {
+      "key": "facebook-100063861440385",
+      "platform": "facebook",
+      "platformAccountId": "100063861440385",
+      "name": "فنان سات",
+      "username": "fannansat.2021",
+      "followers": null,
+      "postCount": 51,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Attract household users with detailed product parameter explanations and package offers, create demand by combining satellite channel migration, sports event broadcasts, and free-to-air viewing solutions, guide inquiries and on-site installation via phone and WhatsApp, and also cover wholesale previews and equipment maintenance services.",
+        "zh-CN": "以产品参数详解和套装优惠吸引家庭用户，结合卫星频道迁移、体育赛事转播与免费收视方案制造需求，通过电话与WhatsApp引导咨询和上门安装，兼顾批发预告与设备维护服务。"
+      },
+      "industries": [
+        "isic5:G"
+      ]
+    },
+    {
       "key": "youtube-UCLaXgfNlVxY149shiA1pykQ",
       "platform": "youtube",
       "platformAccountId": "UCLaXgfNlVxY149shiA1pykQ",
@@ -19468,6 +21346,25 @@
       },
       "industries": [
         "isic5:J"
+      ]
+    },
+    {
+      "key": "facebook-100064089515518",
+      "platform": "facebook",
+      "platformAccountId": "100064089515518",
+      "name": "كاميرات مراقبه المنصوره  - مؤسسة امان للانظمه المتكامله",
+      "username": "moasasa.aman",
+      "followers": null,
+      "postCount": 50,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Show professional capability through real photos of completed projects and installation cases, and attract customers with limited-time discounts, low-price promotions, and wholesale prices; at the same time, publish quotes for peripheral products such as network equipment and audio systems, emphasize warranty and local service, and take installation and wholesale orders through phone contact.",
+        "zh-CN": "以已完工项目实拍与安装案例展示专业能力，配合限时折扣、低价促销和批发价吸引客户；同时发布网络设备、音响系统等周边产品报价，强调质保与本地服务，并通过电话联系方式承接安装与批发订单。"
+      },
+      "industries": [
+        "isic5:G",
+        "isic5:K",
+        "isic5:F"
       ]
     },
     {
@@ -19662,6 +21559,23 @@
       "industries": [
         "isic5:J",
         "isic5:Q"
+      ]
+    },
+    {
+      "key": "youtube-UCsXVk37bltHxD1rDPwtNM8Q",
+      "platform": "youtube",
+      "platformAccountId": "UCsXVk37bltHxD1rDPwtNM8Q",
+      "name": "Kurzgesagt – In a Nutshell",
+      "username": "kurzgesagt",
+      "followers": null,
+      "postCount": 108,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Produce both high-production animated long videos and short videos in parallel, with continuous topic selection around scientific explanations, health and medicine, space and physics, and technology and society; build recognizability through suspense-style titles and an optimistic nihilism narrative style, and distribute content through a cross-platform account matrix.",
+        "zh-CN": "以高制作动画长视频与短视频并行输出，围绕科学解释、健康医学、太空物理与科技社会议题持续选题；用悬念式标题与乐观虚无主义叙事风格建立辨识度，并通过跨平台账号矩阵分发内容。"
+      },
+      "industries": [
+        "isic5:J"
       ]
     },
     {
@@ -20202,6 +22116,24 @@
       ]
     },
     {
+      "key": "youtube-UCs9Bi1j5s25Yinhmd-NJvJw",
+      "platform": "youtube",
+      "platformAccountId": "UCs9Bi1j5s25Yinhmd-NJvJw",
+      "name": "G2 Esports",
+      "username": "G2esports",
+      "followers": null,
+      "postCount": 109,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Build a professional image through tournament and player announcements, behind-the-scenes documentaries, and the Mastercard Gamer Academy series; expand reach with short-form memes, humorous edits, and pop culture crossovers; achieve commercial exposure through jerseys, collaborations, and sponsored content.",
+        "zh-CN": "以赛事与选手官宣、幕后纪实和 Mastercard Gamer Academy 系列建立专业形象；用短视频梗图、幽默剪辑与流行文化联动扩大传播；通过球衣、联名与赞助内容实现商业化曝光。"
+      },
+      "industries": [
+        "isic5:S",
+        "isic5:J"
+      ]
+    },
+    {
       "key": "facebook-4",
       "platform": "facebook",
       "platformAccountId": "4",
@@ -20233,6 +22165,25 @@
       },
       "industries": [
         "isic5:J"
+      ]
+    },
+    {
+      "key": "youtube-UC5WjFrtBdufl6CZojX3D8dQ",
+      "platform": "youtube",
+      "platformAccountId": "UC5WjFrtBdufl6CZojX3D8dQ",
+      "name": "Tesla",
+      "username": "tesla",
+      "followers": null,
+      "postCount": 108,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Use short videos and product demonstrations to highlight vehicle performance and feature highlights, present new products and manufacturing capabilities through launch events, delivery events and documentary-style videos, and conduct investor communication through earnings webcasts and shareholder meeting videos.",
+        "zh-CN": "以短视频和产品演示突出车型性能与功能亮点，用发布会、交付活动和纪录片式视频呈现新品与制造能力，并通过财报网络直播与股东大会视频进行投资者沟通。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:D",
+        "isic5:K"
       ]
     },
     {
@@ -20383,6 +22334,24 @@
       ]
     },
     {
+      "key": "youtube-UCGIY_O-8vW4rfX98KlMkvRg",
+      "platform": "youtube",
+      "platformAccountId": "UCGIY_O-8vW4rfX98KlMkvRg",
+      "name": "Nintendo of America",
+      "username": "NintendoAmerica",
+      "followers": null,
+      "postCount": 108,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Use the official channel to centrally publish Switch/Switch 2 game trailers and release information, creating concentrated exposure through programmatic livestreams such as Nintendo Direct, Indie World, and Treehouse Live; continuously update esports content such as the Splatoon 3 North American league; use short videos for lightweight interaction around characters, scenes, and holiday topics, strengthening joint promotion of first-party IP and third-party partner games.",
+        "zh-CN": "以官方频道集中发布Switch/Switch 2游戏预告与发售信息，通过Nintendo Direct、Indie World、Treehouse Live等栏目化直播制造集中曝光；持续更新Splatoon 3北美联赛等电竞赛事内容；用短视频做角色、场景与节日话题的轻量互动，强化第一方IP与第三方合作游戏的联合推广。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:S"
+      ]
+    },
+    {
       "key": "youtube-UCsTcErHg8oDvUnTzoqsYeNw",
       "platform": "youtube",
       "platformAccountId": "UCsTcErHg8oDvUnTzoqsYeNw",
@@ -20398,6 +22367,25 @@
       "industries": [
         "isic5:J",
         "isic5:G"
+      ]
+    },
+    {
+      "key": "instagram-20094415507",
+      "platform": "instagram",
+      "platformAccountId": "20094415507",
+      "name": "maheshrealtyverse",
+      "username": "maheshrealtyverse",
+      "followers": null,
+      "postCount": 137,
+      "averageLikes": 465.16058394160586,
+      "strategy": {
+        "en": "Using the narrative line of \"building India's largest and most trusted real estate brand,\" connect property visits, regional infrastructure updates, and family life through a continuous daily founder's diary; capture leads via comment-section keywords and WhatsApp, gradually establish channel partnerships with developers, and expand into ecosystem services such as construction, interiors, and loans.",
+        "zh-CN": "以“建印度最大最受信赖房地产品牌”为叙事主线，用连续日更的创始人日记串联楼盘探访、区域基建更新与家庭生活；以评论区关键词和WhatsApp承接线索，逐步与开发商建立渠道合作并扩展至建筑、室内、贷款等生态服务。"
+      },
+      "industries": [
+        "isic5:M",
+        "isic5:F",
+        "isic5:J"
       ]
     },
     {
@@ -20436,6 +22424,24 @@
       ]
     },
     {
+      "key": "youtube-UCDwWe38QlX_tFczjUC9gl6A",
+      "platform": "youtube",
+      "platformAccountId": "UCDwWe38QlX_tFczjUC9gl6A",
+      "name": "Ritual",
+      "username": "ritualvitamins",
+      "followers": null,
+      "postCount": 106,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Using the brand's own podcast \"For the Real Body Builders\" and series such as Ask Moms Anything, it creates educational content and community conversations around preconception, pregnancy, postpartum, women's health, and gut health; interspersed with product clinical evidence, traceability and third-party testing explanations, retail channel (Ulta, Target, Whole Foods) updates, and vegan recipes and lifestyle short videos to expand reach.",
+        "zh-CN": "以品牌自有播客《For the Real Body Builders》和 Ask Moms Anything 等系列内容，围绕备孕、孕期、产后、女性健康与肠道健康做科普与社群对话；穿插产品临床证据、可溯源与第三方检测说明、零售渠道（Ulta、Target、Whole Foods）动态，以及纯素食谱与生活方式短视频来扩大触达。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "youtube-UCUQo7nzH1sXVpzL92VesANw",
       "platform": "youtube",
       "platformAccountId": "UCUQo7nzH1sXVpzL92VesANw",
@@ -20468,6 +22474,24 @@
       "industries": [
         "isic5:J",
         "isic5:Q"
+      ]
+    },
+    {
+      "key": "youtube-UCcsfQMfsPDdtxYvNV2sF0zA",
+      "platform": "youtube",
+      "platformAccountId": "UCcsfQMfsPDdtxYvNV2sF0zA",
+      "name": "SKIMS",
+      "username": "skims",
+      "followers": null,
+      "postCount": 122,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Publishing short videos and ads centered on product lines and seasonal shops (Valentine's Day, weddings, holidays); expanding reach through celebrities, athletes (Team USA, NBA players), and designer collaborations (FENDI, NikeSKIMS, Cactus Plant Flea Market, etc.); supplemented by product explainers and styling demonstrations to drive purchases.",
+        "zh-CN": "以产品系列与季节性商店（情人节、婚礼、假日）为核心发布短视频与广告；借助名人、运动员（Team USA、NBA 球员）及设计师联名（FENDI、NikeSKIMS、Cactus Plant Flea Market 等）扩大曝光；辅以产品讲解与穿搭示范内容引导购买。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -20521,6 +22545,24 @@
       "industries": [
         "isic5:J",
         "isic5:S"
+      ]
+    },
+    {
+      "key": "facebook-100063951703719",
+      "platform": "facebook",
+      "platformAccountId": "100063951703719",
+      "name": "ال وجيه للشبكات وانظمة المراقبه",
+      "username": "al.wagih.co",
+      "followers": null,
+      "postCount": 52,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Continuously publish product promotion posts on Facebook, highlighting brand agencies (UNV, Dahua, TP-Link, IMOU, etc.), bulk pricing, and limited-time stock, guiding users to place orders by phone; supplemented by holiday greetings and scenario-based security solution content to reinforce the channel image of \"one-stop procurement + delivery.\"",
+        "zh-CN": "通过Facebook持续发布产品推广帖，突出品牌代理（UNV、Dahua、TP-Link、IMOU等）、批量价格与限时库存，引导用户电话下单；辅以节日问候与场景化安防方案内容，强化“一站式采购+配送”的渠道形象。"
+      },
+      "industries": [
+        "isic5:G",
+        "isic5:K"
       ]
     },
     {
@@ -20922,6 +22964,24 @@
       "industries": [
         "isic5:J",
         "isic5:S"
+      ]
+    },
+    {
+      "key": "youtube-UCOqz0JfRIHi14br8O0--0GA",
+      "platform": "youtube",
+      "platformAccountId": "UCOqz0JfRIHi14br8O0--0GA",
+      "name": "Tony's Chocolonely",
+      "username": "tonychocolonely",
+      "followers": null,
+      "postCount": 116,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Centered on brand mission storytelling, mixing three types of content: first, public-interest advocacy and policy calls on exploitation and child labor issues in the cocoa industry; second, self-hosted events and thought leadership content such as Tony's FAIR, Chocolloquium, and Tony's Talk; third, commercial promotion of products, custom gifts, and corporate bulk orders. Expands reach through celebrity collaborations, co-branding, and offline events, and reinforces brand differentiation with documentary-style short films.",
+        "zh-CN": "以品牌使命叙事为主线，混合三类内容：一是可可产业剥削与童工议题的公益倡导与政策呼吁；二是 Tony's FAIR、Chocolloquium、Tony's Talk 等自办活动与思想领导力内容；三是产品、定制礼品与企业团购等商业推广。通过名人合作、联名与线下活动扩大传播，并借纪录片式短片强化品牌差异化。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {

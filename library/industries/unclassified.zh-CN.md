@@ -2,13 +2,14 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-124 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+126 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
 | Real Madrid C.F. | 待归类 | 1.8亿 | 38.3万 | — | [查看报告](https://viewbrand.net/reports/instagram/290023231/report) |
 | NBA | 待归类 | 8789.5万 | 6.5万 | — | [查看报告](https://viewbrand.net/reports/instagram/20824486/report) |
 | Red Bull | 食品饮料与餐饮 | 3473.5万 | 32.5万 | — | [查看报告](https://viewbrand.net/reports/instagram/476322/report) |
+| Red Bull | 待归类 | 2430.0万 | 12.2万 | — | [查看报告](https://viewbrand.net/reports/tiktok/160822079959736320/report) |
 | Sephora | 待归类 | 2278.5万 | 1.6万 | — | [查看报告](https://viewbrand.net/reports/instagram/23818608/report) |
 | GoPro | 消费电子 | 1995.5万 | 2.4万 | — | [查看报告](https://viewbrand.net/reports/instagram/28902942/report) |
 | Spotify | 待归类 | 1468.7万 | 4.7万 | — | [查看报告](https://viewbrand.net/reports/instagram/224223453/report) |
@@ -41,6 +42,7 @@
 | GamersNexus | 待归类 | 94.8万 | 1,759 | — | [查看报告](https://viewbrand.net/reports/x/81290806/report) |
 | Wix | 待归类 | 90.6万 | 1,667 | — | [查看报告](https://viewbrand.net/reports/instagram/42082859/report) |
 | The Modern House | 待归类 | 90.0万 | 1,812 | — | [查看报告](https://viewbrand.net/reports/instagram/208386672/report) |
+| On | 待归类 | 83.9万 | 3.8万 | — | [查看报告](https://viewbrand.net/reports/tiktok/6839675144308442118/report) |
 | Adobe Express | 软件与 AI | 69.3万 | 3,182 | — | [查看报告](https://viewbrand.net/reports/instagram/2131004076/report) |
 | VentureBeat | 待归类 | 68.6万 | 8 | — | [查看报告](https://viewbrand.net/reports/x/60642052/report) |
 | HubSpot | 待归类 | 66.5万 | 428 | — | [查看报告](https://viewbrand.net/reports/instagram/12180963/report) |
