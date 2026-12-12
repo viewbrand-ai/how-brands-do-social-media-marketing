@@ -38,8 +38,9 @@ function render(source,locale,file,translate){
   let last=0,out='';
   for(const m of text.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)){
    out+=decorated(text.slice(last,m.index),options);
+   const labelOptions=/^library\/industries\/(?:platforms\/)?[a-z]+\.md$/.test(m[2])?{dynamic:true}:options;
    const count=m[1].match(/^(.*?) (\(\d+\))$/);
-   const label=count?decorated(count[1],options)+' '+count[2]:decorated(m[1],options);
+   const label=count?decorated(count[1],labelOptions)+' '+count[2]:decorated(m[1],labelOptions);
    out+=`[${label}](${rewriteUrl(m[2])})`;last=m.index+m[0].length;
   }
   return out+decorated(text.slice(last),options);
@@ -56,6 +57,7 @@ function render(source,locale,file,translate){
    return '| '+cells.map((cell,i)=>{
     if(header)return decorated(cell);
     if(i===0||i===2||i===3)return cell;
+    if(i===1)return decorated(cell,{dynamic:true});
     if(i===4&&cells.length===6)return cell==='—'?cell:decorated(cell,{dynamic:true});
     return inline(cell);
    }).join(' | ')+' |';

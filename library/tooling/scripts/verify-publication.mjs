@@ -37,4 +37,4 @@ for(const l of languages.filter(l=>!['en','zh-CN'].includes(l.locale))){
  }
 }
 console.log(`${files.size} pages; ${count} local links; 30 featured brands and 10 languages validated.`);
-if(localizationDiagnostics.length)console.warn(`${localizationDiagnostics.length} new strategy translations need editorial review; English content retained.`);
+if(localizationDiagnostics.length)console.warn(`${localizationDiagnostics.length} dynamic content translations need editorial review; English content retained.`);

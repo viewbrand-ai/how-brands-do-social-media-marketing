@@ -11,7 +11,7 @@ const data = JSON.parse(await readFile(resolve(root, 'library/tooling/data/snaps
 const catalog = JSON.parse(await readFile(resolve(root, 'library/tooling/data/catalog.json'), 'utf8'));
 const baseFiles = renderCollection(data, catalog);
 const files = new Map([...baseFiles, ...localizeReadmes(baseFiles)]), changed = [];
-if(localizationDiagnostics.length)console.warn(`${localizationDiagnostics.length} dynamic strategy translations need review; existing English summaries retained.`);
+if(localizationDiagnostics.length)console.warn(`${localizationDiagnostics.length} dynamic content translations need review; existing English summaries retained.`);
 for (const [path, content] of files) {
   const target = resolve(root, path);
   let before;

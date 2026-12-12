@@ -65,3 +65,17 @@ test('every configured industry has translations before its first account arrive
  const nav=industries.map(i=>`[${i.en.replaceAll('&','&amp;')}](library/industries/${i.key}.md) (1)`).join(' · ');
  assert.equal(localizeReadmes(new Map([['README.md',source+'\n'+nav+'\n']])).size,8);
 });
+
+test('an untranslated new industry preserves English and does not stop any language',()=>{
+ const label='Newly emerging brand research services';
+ const newContent=source+'\n['+label+'](library/industries/n.md) (2)\n'+
+  '| Test Brand | '+label+' | 10K | 100 | A newly saved strategy. | [View report](https://viewbrand.net/en/reports/instagram/123/report) |\n';
+ const pages=localizeReadmes(new Map([['README.md',newContent]]));
+ assert.equal(pages.size,8);
+ assert.ok(pages.get('library/languages/README.es.md').includes(label));
+ assert.ok(localizationDiagnostics.some(d=>d.locale==='es'&&d.source===label));
+ for(const page of pages.values()){
+  assert.ok(page.includes(label));
+  assert.ok(page.includes('/reports/instagram/123/report'));
+ }
+});
