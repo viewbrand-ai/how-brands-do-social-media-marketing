@@ -2,7 +2,7 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 651 个公开账号，按粉丝规模排列。
+本页列出 652 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -644,6 +644,7 @@
 | Saad Kamal | 零售与电商 | 167 | 4 | 以Instagram短视频与图文持续发布机型配置、价格与促销信息，围绕开学、斋月、新年、埃及国家队赛事等节点做限时折扣与赠品活动；强调实体门店、验机、保修与本地最低价，引导电话/WhatsApp咨询与到店体验，并穿插个人生活与宗教内容维持账号活跃。 | [查看报告](https://viewbrand.net/reports/instagram/7812021416/report) |
 | Official ANKER 🤟🏼 | 待归类 | 92 | 3 | — | [查看报告](https://viewbrand.net/reports/instagram/27531472031/report) |
 | Best Optics | 零售与电商 | 82 | 2 | 以高频商品图与短视频展示镜架、太阳镜和隐形眼镜款式，配合限时折扣、分期付款、节日与黑色星期五促销吸引本地顾客；反复强调低价、正品与品牌授权，并公布门店地址和 WhatsApp 联系方式促成到店与私信转化。 | [查看报告](https://viewbrand.net/reports/instagram/10493694609/report) |
+| Rola\_jewellery 💍 | 零售与电商 | 60 | 9 | 以品牌开业与限时折扣、赠品抽奖、套装优惠等促销内容驱动转化；用产品特写与多款式展示强调日常优雅与送礼场景；引导用户访问官网、Linktree及WhatsApp/私信下单，并偶尔发布轻松互动内容维持粉丝黏性。 | [查看报告](https://viewbrand.net/reports/instagram/25271883945/report) |
 | Look Optics | 零售与电商 | 38 | 1 | 以简短阿拉伯语图文和短视频展示新品与款式，围绕开学季、期中假期等节点推出学生与电脑防护镜片折扣，反复强调门店地址与电话以引导到店咨询。 | [查看报告](https://viewbrand.net/reports/instagram/56591781447/report) |
 | legotechnic | 待归类 | 19 | 1 | — | [查看报告](https://viewbrand.net/reports/instagram/402924788/report) |
 | philipssonicarepro | 制造业 | — | 238 | 以口腔健康科普与临床证据为核心，结合世界口腔健康日等节点活动、行业展会（CDA、RDH Under One Roof、ADHA等）现场内容、CE课程与网络研讨会推广、专业KOL合作开箱与体验分享，以及面向专业人群的ProShop优惠引导，强化品牌在口腔专业人士中的信任与推荐意愿。 | [查看报告](https://viewbrand.net/reports/instagram/12005148155/report) |

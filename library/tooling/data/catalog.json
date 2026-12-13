@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observedAt": "2026-12-13T06:32:00.676328+08:00",
+  "observedAt": "2026-12-14T06:33:04.622004+08:00",
   "source": "https://viewbrand.net/v2/public/accounts",
   "accounts": [
     {
@@ -18152,6 +18152,23 @@
       ]
     },
     {
+      "key": "tiktok-7685978033954767892",
+      "platform": "tiktok",
+      "platformAccountId": "7685978033954767892",
+      "name": "Rola Jewellery💍✨",
+      "username": "rola.jewellery",
+      "followers": 78.0,
+      "postCount": 18,
+      "averageLikes": 8.88888888888889,
+      "strategy": {
+        "en": "Showcase design details through product close-ups and styling content, use emotional copy to emphasize everyday sparkle and self-expression; centralize traffic through the website, Linktree and QR codes, boost conversions with discounts, set offers and customer review reposts, and guide followers to follow accounts across multiple platforms to build a private-domain audience.",
+        "zh-CN": "以产品特写与造型搭配内容展示设计细节，用情感化文案强调日常闪耀与自我表达；通过网站、Linktree与二维码集中导流，配合折扣、套装优惠和客户好评晒单促进转化，并引导关注多平台账号积累私域。"
+      },
+      "industries": [
+        "isic5:G"
+      ]
+    },
+    {
       "key": "x-1593877228668035074",
       "platform": "x",
       "platformAccountId": "1593877228668035074",
@@ -18167,6 +18184,23 @@
       "industries": [
         "isic5:J",
         "isic5:S"
+      ]
+    },
+    {
+      "key": "instagram-25271883945",
+      "platform": "instagram",
+      "platformAccountId": "25271883945",
+      "name": "Rola_jewellery 💍",
+      "username": "rola_jewellery",
+      "followers": 60.0,
+      "postCount": 18,
+      "averageLikes": 8.777777777777779,
+      "strategy": {
+        "en": "Drives conversions with promotional content such as brand launch and limited-time discounts, giveaway raffles, and bundle offers; uses product close-ups and multi-style displays to emphasize everyday elegance and gifting occasions; directs users to the official website, Linktree, and WhatsApp/DM ordering, and occasionally posts light interactive content to maintain follower engagement.",
+        "zh-CN": "以品牌开业与限时折扣、赠品抽奖、套装优惠等促销内容驱动转化；用产品特写与多款式展示强调日常优雅与送礼场景；引导用户访问官网、Linktree及WhatsApp/私信下单，并偶尔发布轻松互动内容维持粉丝黏性。"
+      },
+      "industries": [
+        "isic5:G"
       ]
     },
     {
@@ -18383,6 +18417,23 @@
       ]
     },
     {
+      "key": "facebook-100064009384727",
+      "platform": "facebook",
+      "platformAccountId": "100064009384727",
+      "name": "Dahua Technology Egypt",
+      "username": "dahuaegypt",
+      "followers": null,
+      "postCount": 51,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Continuously build awareness through product feature selling-point graphics/short videos, covering WizColor, WizSeek, AirShield, WizTalk, DMSS and other series; maintain the installer and partner community through localized activities such as DHCA training, Dahua Pro Challenge, and Xpert League; and use bilingual Arabic and English content to connect with Egyptian audiences.",
+        "zh-CN": "以产品功能卖点图文/短视频持续种草，覆盖WizColor、WizSeek、AirShield、WizTalk、DMSS等系列；通过DHCA培训、Dahua Pro Challenge与Xpert League等本地化活动维系安装商与合作伙伴社群，并用阿拉伯语与英语双语内容贴近埃及受众。"
+      },
+      "industries": [
+        "isic5:C"
+      ]
+    },
+    {
       "key": "x-778764142412984320",
       "platform": "x",
       "platformAccountId": "778764142412984320",
@@ -18576,6 +18627,25 @@
       ]
     },
     {
+      "key": "facebook-100070316689663",
+      "platform": "facebook",
+      "platformAccountId": "100070316689663",
+      "name": "Correct Travel El-Mansoura",
+      "username": "correctmans",
+      "followers": null,
+      "postCount": 51,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Build travel awareness through destination introduction content, drive conversions with hotel lists and price packages, visa and flight promotions, and holiday and group offers, and guide phone, WhatsApp, and in-store inquiries.",
+        "zh-CN": "以目的地介绍内容建立旅游认知，配合酒店清单与价格套餐、签证与机票促销、节日与团体优惠进行转化，并引导电话、WhatsApp与门店咨询。"
+      },
+      "industries": [
+        "isic5:H",
+        "isic5:I",
+        "isic5:N"
+      ]
+    },
+    {
       "key": "youtube-UCCezIgC97PvUuR4_gbFUs5g",
       "platform": "youtube",
       "platformAccountId": "UCCezIgC97PvUuR4_gbFUs5g",
@@ -18751,6 +18821,24 @@
         "isic5:J",
         "isic5:N",
         "isic5:Q"
+      ]
+    },
+    {
+      "key": "facebook-100063861853527",
+      "platform": "facebook",
+      "platformAccountId": "100063861853527",
+      "name": "Smart Eye Technology",
+      "username": "smarteyetech.cctv",
+      "followers": null,
+      "postCount": 51,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Focuses on localized Arabic content, frequently posting package-style promotional quotations (including equipment lists, prices, free installation, and contact information), interspersed with brand new product introductions, construction case demonstrations, holiday greetings, and customer notices, guiding inquiries via phone or WhatsApp and emphasizing local in-store and on-site installation services.",
+        "zh-CN": "以阿拉伯语本地化内容为主，高频发布套餐式促销报价（含设备清单、价格、免费安装与联系方式），穿插品牌新品介绍、施工案例展示、节日问候与客户须知，引导电话或 WhatsApp 咨询并强调本地到店与上门安装服务。"
+      },
+      "industries": [
+        "isic5:G",
+        "isic5:K"
       ]
     },
     {
@@ -18932,6 +19020,23 @@
       "industries": [
         "isic5:C",
         "isic5:G"
+      ]
+    },
+    {
+      "key": "facebook-100054377446435",
+      "platform": "facebook",
+      "platformAccountId": "100054377446435",
+      "name": "المتحده للانظمه الامنيه",
+      "username": "almutahida11",
+      "followers": null,
+      "postCount": 52,
+      "averageLikes": null,
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
+      "industries": [
+        "pending"
       ]
     },
     {
@@ -19770,6 +19875,24 @@
       ]
     },
     {
+      "key": "facebook-100064279832548",
+      "platform": "facebook",
+      "platformAccountId": "100064279832548",
+      "name": "Eagle Eye For Security Systems",
+      "username": "eagle.eye.mans",
+      "followers": null,
+      "postCount": 51,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Mainly high-frequency product model introductions, listing specifications such as resolution, night vision, AI detection, and protection rating item by item, with multiple contact phone numbers and nationwide shipping notices; building brand endorsement around the Dahua ecosystem (dealer trip to China, visit by headquarters R&D team, Best Distributor award, Dahua Pro Challenge event), while horizontally expanding categories such as IMOU consumer cameras, Tenda switches, ZK attendance and access control, and Smile cabinets and cables, supplemented by a small amount of recruitment and company updates.",
+        "zh-CN": "以高频产品型号推介为主，逐条罗列分辨率、夜视、AI 检测、防护等级等参数并附多路联系电话与全国发货提示；围绕大华生态做品牌背书（代理商中国行、总部研发团队来访、最佳经销商获奖、Dahua Pro Challenge 活动），同时横向扩展 IMOU 消费级摄像头、Tenda 交换机、ZK 考勤门禁、Smile 机柜与线材等品类，辅以少量招聘与公司动态内容。"
+      },
+      "industries": [
+        "isic5:G",
+        "isic5:K"
+      ]
+    },
+    {
       "key": "youtube-UC0HVR9T6oFS3veefhGCGEsw",
       "platform": "youtube",
       "platformAccountId": "UC0HVR9T6oFS3veefhGCGEsw",
@@ -20265,6 +20388,23 @@
       ]
     },
     {
+      "key": "facebook-100064120206789",
+      "platform": "facebook",
+      "platformAccountId": "100064120206789",
+      "name": "Aya mohamed",
+      "username": "tootmohamed2020",
+      "followers": null,
+      "postCount": 50,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Build a reusable money-saving framework through serialized content structured as \"budget split into 10-day segments,\" using specific price lists, menu rotations, and real shopping footage to enhance credibility; guide comments and shares through question-based interaction (such as \"come with me\" and \"what's your budget\"); weave in family emotions, women's circumstances, and religious topics to broaden resonance, and occasionally do product experiences and shopping recommendations.",
+        "zh-CN": "以“预算分10天一段”的系列化内容建立可复用的省钱框架，用具体价格清单、菜单轮换和采购实拍增强可信度；通过提问式互动（如“跟我来”“你预算多少”）引导评论与转发；穿插家庭情感、女性处境和宗教话题扩大共鸣面，并偶尔进行产品体验与购物推荐。"
+      },
+      "industries": [
+        "isic5:T"
+      ]
+    },
+    {
       "key": "youtube-UCkWQ0gDrqOCarmUKmppD7GQ",
       "platform": "youtube",
       "platformAccountId": "UCkWQ0gDrqOCarmUKmppD7GQ",
@@ -20369,6 +20509,24 @@
       },
       "industries": [
         "isic5:J",
+        "isic5:C"
+      ]
+    },
+    {
+      "key": "youtube-UC1w2chYlhJBmwmQFWixAIfw",
+      "platform": "youtube",
+      "platformAccountId": "UC1w2chYlhJBmwmQFWixAIfw",
+      "name": "Al-Hafni Kitchens ",
+      "username": "Kitchens_Youssef_Hefny",
+      "followers": null,
+      "postCount": 81,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Use dense short videos to showcase finished kitchens, color combinations, and installation processes, highlight material craftsmanship (HPL, Kladin, aluminum, خشمنيوم) and space utilization techniques, reinforce recognition with brand hashtags, and connect with customers' daily lives through humorous skits.",
+        "zh-CN": "以短视频密集展示厨房成品、颜色搭配与安装过程，突出材质工艺（HPL、克拉丁、铝、خشمنيوم）与空间利用技巧，配合品牌话题标签强化识别，并用幽默段子贴近客户日常。"
+      },
+      "industries": [
+        "isic5:F",
         "isic5:C"
       ]
     },
@@ -20545,6 +20703,23 @@
       },
       "industries": [
         "isic5:J"
+      ]
+    },
+    {
+      "key": "facebook-100064188630457",
+      "platform": "facebook",
+      "platformAccountId": "100064188630457",
+      "name": "PRO TECH",
+      "username": "protech.trading.co",
+      "followers": null,
+      "postCount": 51,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Focuses on product feature education and scenario-based pain point marketing, introducing model selling points one by one around power outage protection, surveillance coverage, access control and time attendance, and smart home; combined with holiday greetings, recruitment information, and brand partnership announcements to maintain customer relationships, and guides users to place orders via store address, phone, or the official website protech-sec.com.",
+        "zh-CN": "以产品功能科普与场景化痛点营销为主，围绕断电保护、监控覆盖、门禁考勤与智能家居逐条介绍型号卖点；配合节日问候、招聘信息和品牌合作公告维护客户关系，并引导用户通过门店地址、电话或官网 protech-sec.com 下单。"
+      },
+      "industries": [
+        "isic5:G"
       ]
     },
     {
@@ -20918,6 +21093,24 @@
       ]
     },
     {
+      "key": "tiktok-7137611010685010950",
+      "platform": "tiktok",
+      "platformAccountId": "7137611010685010950",
+      "name": "ابو شروق للمطابخ",
+      "username": "user5697007192761",
+      "followers": null,
+      "postCount": 22,
+      "averageLikes": 37.72727272727273,
+      "strategy": {
+        "en": "Showcase kitchens and engineering design plans through short videos, maintain updates with brand-name tags and holiday greetings, and expand exposure through hashtags and @ interactions, with content primarily visual and limited text descriptions.",
+        "zh-CN": "通过短视频展示厨房与工程设计方案，配合品牌名称标签和节日问候维持更新，借助话题标签与@互动扩大曝光，内容以视觉展示为主、文字说明较少。"
+      },
+      "industries": [
+        "isic5:F",
+        "isic5:C"
+      ]
+    },
+    {
       "key": "youtube-UCcfyJ733mDX_8Z9GiQzlQkw",
       "platform": "youtube",
       "platformAccountId": "UCcfyJ733mDX_8Z9GiQzlQkw",
@@ -21005,6 +21198,24 @@
         "isic5:M",
         "isic5:H",
         "isic5:S"
+      ]
+    },
+    {
+      "key": "facebook-100063497036943",
+      "platform": "facebook",
+      "platformAccountId": "100063497036943",
+      "name": "E G Tech ايجي تك لانظمه الباركود والكاشير",
+      "username": "egtechco",
+      "followers": null,
+      "postCount": 51,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Introduce the specifications and applicable scenarios of specific models one by one in the form of single-product images/short videos, emphasizing print quality, stability, POS system compatibility and nationwide delivery; directly handle inquiries and orders via phone and WhatsApp, combined with localized promotions (such as label paper and repair discounts for pharmacies in Dakahlia Governorate, holiday discounts) and after-sales commitments (warranty, free training, technical support) to drive conversion, and gradually expand to security and attendance categories to cover more merchant needs.",
+        "zh-CN": "以单品图文/短视频形式逐条介绍具体型号的规格与适用场景，强调打印质量、稳定性、兼容POS系统与全国配送；通过电话与WhatsApp直接承接询价下单，配合本地化促销（如达卡利亚省药店标签纸与维修优惠、节日折扣）和售后承诺（保修、免费培训、技术支持）促成转化，并逐步扩展至安防与考勤品类以覆盖商户更多需求。"
+      },
+      "industries": [
+        "isic5:G",
+        "isic5:K"
       ]
     },
     {
@@ -22134,6 +22345,23 @@
       ]
     },
     {
+      "key": "facebook-100087993891659",
+      "platform": "facebook",
+      "platformAccountId": "100087993891659",
+      "name": "90-Ninety",
+      "username": "90ninetyy",
+      "followers": null,
+      "postCount": 51,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Uses Facebook as its main channel to frequently publish individual product and brand promotion posts, emphasizing \"in-store stock, lower prices,\" covering different needs through brand collaborations (MJK, SKYWORTH, HP, Logitech, Dell, etc.) and model lists, and guiding customers to buy in-store or send private messages for price inquiries.",
+        "zh-CN": "以Facebook为阵地高频发布单品与品牌促销帖，强调“门店有货、价格更低”，通过品牌联名（MJK、SKYWORTH、HP、Logitech、Dell等）与型号清单覆盖不同需求，引导到店购买或私信询价。"
+      },
+      "industries": [
+        "isic5:G"
+      ]
+    },
+    {
       "key": "facebook-4",
       "platform": "facebook",
       "platformAccountId": "4",
@@ -22148,6 +22376,24 @@
       },
       "industries": [
         "isic5:K"
+      ]
+    },
+    {
+      "key": "facebook-61582027876230",
+      "platform": "facebook",
+      "platformAccountId": "61582027876230",
+      "name": "Kitchenco",
+      "username": "kitchen.c0",
+      "followers": null,
+      "postCount": 51,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Mainly showcase real product photos and design renderings, paired with material and craft knowledge (UPVC structure, board differences, countertop choices) to build professional trust; continuously guide direct message inquiries, phone appointments, and in-store visits, and use limited-time discounts and installment budget messaging to drive conversion.",
+        "zh-CN": "以产品实拍与设计效果展示为主，配合材质工艺科普（UPVC结构、板材差异、台面选择）建立专业信任；持续引导私信咨询、电话预约与到店参观，并用限时折扣和分期预算话术促进转化。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:F"
       ]
     },
     {
@@ -22513,6 +22759,24 @@
       ]
     },
     {
+      "key": "facebook-100065296878639",
+      "platform": "facebook",
+      "platformAccountId": "100065296878639",
+      "name": "إبداع فولت لأعمال الكهرباء وكاميرات المراقبة",
+      "username": "ebdavolt",
+      "followers": null,
+      "postCount": 51,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Promote surveillance camera installation, high-definition night vision, remote mobile viewing, and warranty services through repeated brand introductions and product selling-point posts; intersperse short videos on camera usage tips and device tutorials; later expand into selling Wi-Fi access devices dedicated to e-wallets for merchants; at the same time, mix in a large number of short videos unrelated to the business, such as entertainment, social news, and regional topics, to gain traffic.",
+        "zh-CN": "以重复的品牌介绍与产品卖点帖推广监控摄像头安装、夜间高清、远程手机查看与保修服务；穿插摄像头使用技巧与设备教学短视频；后期延伸销售面向商户的电子钱包专用Wi-Fi接入设备；同时混发大量与业务无关的娱乐、社会新闻及地区话题短视频以获取流量。"
+      },
+      "industries": [
+        "isic5:F",
+        "isic5:K"
+      ]
+    },
+    {
       "key": "facebook-61558635387409",
       "platform": "facebook",
       "platformAccountId": "61558635387409",
@@ -22844,6 +23108,24 @@
       },
       "industries": [
         "isic5:J"
+      ]
+    },
+    {
+      "key": "facebook-100064169042455",
+      "platform": "facebook",
+      "platformAccountId": "100064169042455",
+      "name": "UNV Store",
+      "username": "unvstore.link",
+      "followers": null,
+      "postCount": 51,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Uses high-frequency product-list-style posts to showcase brand models and specifications, emphasizes genuine products, warranty, daily nationwide shipping, and wholesale discount prices, and repeatedly includes the addresses of two stores and contact phone numbers to guide customers to visit in person or call for inquiries.",
+        "zh-CN": "以高频产品清单式帖文展示品牌型号与规格，强调正品、质保、每日全国发货与批发优惠价，并反复附上两处门店地址与联系电话引导到店或电话询价。"
+      },
+      "industries": [
+        "isic5:G",
+        "isic5:K"
       ]
     },
     {

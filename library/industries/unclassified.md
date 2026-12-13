@@ -2,7 +2,7 @@
 
 [Back to industries](../../README.md)
 
-126 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
+127 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
@@ -113,6 +113,7 @@
 | السيد شكشك | Not yet classified | — | — | Primarily short religious supplications and mourning expressions, voicing emotions around the pandemic and the loss of loved ones; occasionally reposts or posts local community service and public affairs information, overall a personal, non-commercial daily expression. | [View report](https://viewbrand.net/en/reports/facebook/100001275185257/report) |
 | Tatiana Trohymchuk | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/100002588851386/report) |
 | Janaalaa Janaalaa | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/100010379434409/report) |
+| المتحده للانظمه الامنيه | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/100054377446435/report) |
 | Captain Burger restaurant | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/100057540364919/report) |
 | دكتــــور إم للبصريات Dr M Optics | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/100063914739033/report) |
 | Milano Steak House | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/61565746906086/report) |

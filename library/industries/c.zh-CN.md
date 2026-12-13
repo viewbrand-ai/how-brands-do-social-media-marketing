@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-474 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+478 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -429,10 +429,13 @@
 | ViyarStone \| Натуральний і штучний камінь | 制造业 | 4,132 | 109 | 以成品案例与材料科普建立专业形象，通过材质对比、真假辨析、破坏性测试与保养指南降低选购门槛；持续展示工厂与安装工艺细节强化品质信任；用设计师/家具商合作内容、工作坊与行业展会活动拓展 B 端渠道；配合折扣促销、抽奖与展厅引流促进转化。 | [查看报告](https://viewbrand.net/reports/instagram/59633034423/report) |
 | Штучний Камінь Стільниці Eurolux | 制造业 | 332 | 11 | 以实拍成品案例为核心内容，逐条标注材料品牌与花色（Avant、Vicostone、Caesarstone、Laminar、Tristone、Grandex 等）及厚度、边缘、水槽一体化等工艺细节；穿插新品花色与库存通报、工厂与展厅视频，并持续邀请设计工作室、家具公司、项目机构与施工方合作。 | [查看报告](https://viewbrand.net/reports/instagram/8234750037/report) |
 | Topdon | 制造业 | — | — | 以产品功能演示与维修实操教程建立专业可信度，结合 AI 诊断 Beta 招募、PTEN 奖项与 SEMA/AAPEX 等展会强化行业影响力，穿插黑五促销、赠品活动与节日问候提升互动与转化。 | [查看报告](https://viewbrand.net/reports/facebook/100063549802476/report) |
+| Dahua Technology Egypt | 制造业 | — | — | 以产品功能卖点图文/短视频持续种草，覆盖WizColor、WizSeek、AirShield、WizTalk、DMSS等系列；通过DHCA培训、Dahua Pro Challenge与Xpert League等本地化活动维系安装商与合作伙伴社群，并用阿拉伯语与英语双语内容贴近埃及受众。 | [查看报告](https://viewbrand.net/reports/facebook/100064009384727/report) |
 | فخري السعدنى لإستاندات عرض المجوهرات و العلب المستوردة و التصنيع المحلي | 制造业 | — | — | 以产品实拍与短视频展示材质、工艺与配色，突出“独家、高质感、土耳其2026新款”等卖点；反复标注联系电话、WhatsApp、门店地址与营业时间引导到店与下单；通过展示与Pandora、BRIX、Gold Palace等珠宝品牌的合作案例强化专业背书，并强调批量供货与定制能力。 | [查看报告](https://viewbrand.net/reports/facebook/100070913224317/report) |
+| Kitchenco | 制造业 | — | — | 以产品实拍与设计效果展示为主，配合材质工艺科普（UPVC结构、板材差异、台面选择）建立专业信任；持续引导私信咨询、电话预约与到店参观，并用限时折扣和分期预算话术促进转化。 | [查看报告](https://viewbrand.net/reports/facebook/61582027876230/report) |
 | philipssonicarepro | 制造业 | — | 238 | 以口腔健康科普与临床证据为核心，结合世界口腔健康日等节点活动、行业展会（CDA、RDH Under One Roof、ADHA等）现场内容、CE课程与网络研讨会推广、专业KOL合作开箱与体验分享，以及面向专业人群的ProShop优惠引导，强化品牌在口腔专业人士中的信任与推荐意愿。 | [查看报告](https://viewbrand.net/reports/instagram/12005148155/report) |
 | sundaebody | 制造业 | — | 427 | 以高视觉化短视频和图文持续教育“Scent Stacking™”三步护理流程，用甜点/饮品香型与情绪化场景强化记忆点；高频发布新品与季节限定（Brunch、Holiday、Cocktail 系列），结合线下快闪、社群活动、UGC 创作者内容与抽奖互动拉动参与，并反复露出零售商与官网购买入口。 | [查看报告](https://viewbrand.net/reports/instagram/16903816744/report) |
 | ranvoo\_airjet\_official | 制造业 | — | 92 | 以专业牙科人士测评和品牌技术叙事建立可信度，穿插颜色/刷头/旅行等产品细节内容，配合折扣码、Amazon 促销、UGC 征集与节日活动引导购买与互动。 | [查看报告](https://viewbrand.net/reports/instagram/42243779122/report) |
+| ابو شروق للمطابخ | 制造业 | — | 38 | 通过短视频展示厨房与工程设计方案，配合品牌名称标签和节日问候维持更新，借助话题标签与@互动扩大曝光，内容以视觉展示为主、文字说明较少。 | [查看报告](https://viewbrand.net/reports/tiktok/7137611010685010950/report) |
 | Financial Times | 制造业 | — | 188 | 以高频快讯与报道链接为主，覆盖市场动态、企业事件、宏观经济、AI与芯片产业、欧美及亚洲政治外交等议题；辅以图表、图片、视频和评论/播客内容，突出独家调查与突发新闻。 | [查看报告](https://viewbrand.net/reports/x/18949452/report) |
 | LEGO | 制造业 | — | 3,607 | 以轻松幽默的短文案和提问互动带动粉丝参与，结合节日与热点发布新品和联名内容，穿插拼搭技巧、玩家作品展示与线下活动报道，强化品牌亲和力与社区归属感。 | [查看报告](https://viewbrand.net/reports/x/295325513/report) |
 | Samsung Mobile | 制造业 | — | 3,782 | 以新品发布与Unpacked活动为节奏核心，围绕Galaxy AI、影像、折叠形态和健康穿戴持续输出产品卖点；借助BTS、ENHYPEN、TXT等艺人及奥运、街头滑板、马拉松等体育合作扩大年轻受众触达；穿插睡眠健康、珊瑚礁保护、Generation17等公益与可持续议题塑造品牌形象，并用话题标签、投票提问和转发抽奖引导互动。 | [查看报告](https://viewbrand.net/reports/x/297169759/report) |
@@ -444,6 +447,7 @@
 | Lovevery | 制造业 | — | — | 以产品开箱、分龄玩具演示和专家育儿建议为核心内容，结合感官发展、如厕训练、早期阅读、情绪认知等主题输出教育价值；同时用促销与节日礼品内容承接转化，塑造专业、可信赖的婴幼儿发展伙伴形象。 | [查看报告](https://viewbrand.net/reports/youtube/UC0poUqIxO3uTYTw1zVgzeKw/report) |
 | Asianometry | 制造业 | — | 4,079 | 以单一技术或企业案例切入，结合产业史、工程细节与商业分析，通过长视频与短视频并行输出；内容选题跨地域（亚洲为主但不限于亚洲），强调历史脉络与因果解释，并通过Patreon、Newsletter、播客等渠道进行受众运营。 | [查看报告](https://viewbrand.net/reports/youtube/UC1LpsuAUaKoMzzJSEt5WImw/report) |
 | Foureyes Furniture | 制造业 | — | — | 以中古现代风格家具制作为主线，通过完整建造教程、工具评测、技巧分享和设计点评吸引木工爱好者；结合赞助合作、付费图纸与定制销售实现内容变现。 | [查看报告](https://viewbrand.net/reports/youtube/UC1V-DYqsaj764uBis9-UDug/report) |
+| Al-Hafni Kitchens | 制造业 | — | — | 以短视频密集展示厨房成品、颜色搭配与安装过程，突出材质工艺（HPL、克拉丁、铝、خشمنيوم）与空间利用技巧，配合品牌话题标签强化识别，并用幽默段子贴近客户日常。 | [查看报告](https://viewbrand.net/reports/youtube/UC1w2chYlhJBmwmQFWixAIfw/report) |
 | EEVblog | 制造业 | — | 2,144 | 以长视频评测、拆解与维修为主，配合直播问答、Mailbag、教程系列与 eevBLAB 评论栏目；围绕万用表、示波器、电源等测试仪器做对比与实测，穿插拆机捡漏、电池与太阳能等能源话题，并通过论坛、商店与赞助渠道维持社区与商业闭环。 | [查看报告](https://viewbrand.net/reports/youtube/UC2DjFE7Xf11URZqWBigcVOQ/report) |
 | April Wilkerson | 制造业 | — | — | 以分步骤的项目教程为核心内容，覆盖家居翻新、家具制作、户外厨房与露台、工坊收纳与电气水管等实用技能；通过系列化项目、短视频技巧和品牌合作展示工具与材料，并穿插个人商业项目进展。 | [查看报告](https://viewbrand.net/reports/youtube/UC4v2tQ8GqP0RbmAzhp4IFkQ/report) |
 | This Old Tony | 制造业 | — | — | 通过项目式视频记录从零件制作、机床维修到焊接与CNC改造的完整过程，结合教学讲解与娱乐化叙事，围绕工具、材料与工艺展开内容。 | [查看报告](https://viewbrand.net/reports/youtube/UC5NO8MgTQKHAWXp6z8Xl7yQ/report) |

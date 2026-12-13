@@ -2,7 +2,7 @@
 
 [Back to overview](../../../README.md)
 
-651 public accounts, ordered by audience size.
+652 public accounts, ordered by audience size.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
@@ -644,6 +644,7 @@
 | Saad Kamal | Retail &amp; ecommerce | 167 | 3.6 | Continuously post model specs, prices, and promotions via Instagram short videos and image-text posts, running limited-time discounts and gift campaigns around back-to-school, Ramadan, New Year, and Egyptian national team matches; emphasize physical store, device inspection, warranty, and local lowest price, guide phone/WhatsApp inquiries and in-store visits, and intersperse personal life and religious content to keep the account active. | [View report](https://viewbrand.net/en/reports/instagram/7812021416/report) |
 | Official ANKER 🤟🏼 | Not yet classified | 92 | 3 | — | [View report](https://viewbrand.net/en/reports/instagram/27531472031/report) |
 | Best Optics | Retail &amp; ecommerce | 82 | 1.8 | It uses high-frequency product images and short videos to showcase frames, sunglasses, and contact lens styles, combined with limited-time discounts, installment payments, holiday and Black Friday promotions to attract local customers; it repeatedly emphasizes low prices, authenticity, and brand authorization, and publishes the store address and WhatsApp contact information to drive store visits and private-message conversions. | [View report](https://viewbrand.net/en/reports/instagram/10493694609/report) |
+| Rola\_jewellery 💍 | Retail &amp; ecommerce | 60 | 8.8 | Drives conversions with promotional content such as brand launch and limited-time discounts, giveaway raffles, and bundle offers; uses product close-ups and multi-style displays to emphasize everyday elegance and gifting occasions; directs users to the official website, Linktree, and WhatsApp/DM ordering, and occasionally posts light interactive content to maintain follower engagement. | [View report](https://viewbrand.net/en/reports/instagram/25271883945/report) |
 | Look Optics | Retail &amp; ecommerce | 38 | 0.7 | Using short Arabic image posts and short videos to showcase new arrivals and styles, launching discounts on student and computer-protection lenses around key periods such as the back-to-school season and mid-term holidays, and repeatedly emphasizing the store address and phone number to drive in-store inquiries. | [View report](https://viewbrand.net/en/reports/instagram/56591781447/report) |
 | legotechnic | Not yet classified | 19 | 1 | — | [View report](https://viewbrand.net/en/reports/instagram/402924788/report) |
 | philipssonicarepro | Manufacturing | — | 238.4 | Centered on oral health education and clinical evidence, combined with milestone activities such as World Oral Health Day, on-site content from industry trade shows (CDA, RDH Under One Roof, ADHA, etc.), promotion of CE courses and webinars, unboxing and experience-sharing collaborations with professional KOLs, and ProShop discount guidance for professional audiences, to strengthen the brand's trust and recommendation willingness among oral care professionals. | [View report](https://viewbrand.net/en/reports/instagram/12005148155/report) |

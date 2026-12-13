@@ -2,7 +2,7 @@
 
 [Back to overview](../../../README.md)
 
-192 public accounts, ordered by audience size.
+194 public accounts, ordered by audience size.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
@@ -197,6 +197,8 @@
 | Breville | Manufacturing | 26K | 887.2 | Present coffee extraction, milk frothing, and blending processes through ASMR and visual satisfaction; publish coffee tutorials and usage tips (dosing, latte art, cleaning and maintenance); concentrate releases around new products (Luxe Brewer, Oracle Dual Boiler, Eye Q toaster); carry out lightweight marketing tied to holidays, sports events, and internet memes; drive conversions through the Beanz coffee bean subscription and promotional campaigns. | [View report](https://viewbrand.net/en/reports/tiktok/7073642076538471470/report) |
 | Allbirds | Manufacturing | 18.7K | 946.9 | Through product launches and collection stories, styling and scenario-based content, celebrity/influencer collaborations, co-branding and offline events, holiday promotions, and interactive topics, continuously reinforce the brand perception of "comfort + sustainability" and drive purchases. | [View report](https://viewbrand.net/en/reports/tiktok/6637216774470516742/report) |
 | Engadget | Media &amp; publishing | 16.5K | 1.1K | Around new product launch moments (Apple, Samsung, Google events and CES), produce quick unboxings, hands-ons and feature demos, paired with review conclusions and buying advice; intersperse gaming industry topics, tech history and podcast clips, use question-style copy to drive comment interaction, and funnel traffic to full reviews and buying guides on Engadget.com. | [View report](https://viewbrand.net/en/reports/tiktok/6936212588376409093/report) |
+| Rola Jewellery💍✨ | Retail &amp; ecommerce | 78 | 8.9 | Showcase design details through product close-ups and styling content, use emotional copy to emphasize everyday sparkle and self-expression; centralize traffic through the website, Linktree and QR codes, boost conversions with discounts, set offers and customer review reposts, and guide followers to follow accounts across multiple platforms to build a private-domain audience. | [View report](https://viewbrand.net/en/reports/tiktok/7685978033954767892/report) |
 | Security Systems | Retail &amp; ecommerce | 26 | 14.5 | Emphasize "security first" through an Arabic bio and posts, use product checklist-style introductions (cameras, recording devices, alarm systems) and contact information to drive inquiries, cover three scenarios—residential, shops, and companies—and expand exposure with security-related hashtags. | [View report](https://viewbrand.net/en/reports/tiktok/7692103283519030278/report) |
+| ابو شروق للمطابخ | Manufacturing | — | 37.7 | Showcase kitchens and engineering design plans through short videos, maintain updates with brand-name tags and holiday greetings, and expand exposure through hashtags and @ interactions, with content primarily visual and limited text descriptions. | [View report](https://viewbrand.net/en/reports/tiktok/7137611010685010950/report) |
 
 Average likes use saved posts with known like counts. Collection periods and post counts differ by account. Audience-size ordering is a browsing aid; compare performance within each platform. Strategy summaries come from saved analyses; missing summaries appear as —.

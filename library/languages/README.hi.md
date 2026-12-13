@@ -2,11 +2,11 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · **हिन्दी** · [Bahasa Indonesia](README.id.md)
 
-Duolingo और Ryanair जैसे ब्रांड प्रति पोस्ट औसतन 10,000 से ज़्यादा लाइक कैसे पाते हैं? उनकी कंटेंट रणनीतियों, लोकप्रिय पोस्ट और दर्शकों से जुड़ने के तरीकों से अपनी मार्केटिंग के लिए विचार खोजें। 6 प्लेटफ़ॉर्म पर 1,311 सोशल मीडिया अकाउंट। अपडेट: 2026-12-13।
+Duolingo और Ryanair जैसे ब्रांड प्रति पोस्ट औसतन 10,000 से ज़्यादा लाइक कैसे पाते हैं? उनकी कंटेंट रणनीतियों, लोकप्रिय पोस्ट और दर्शकों से जुड़ने के तरीकों से अपनी मार्केटिंग के लिए विचार खोजें। 6 प्लेटफ़ॉर्म पर 1,327 सोशल मीडिया अकाउंट। अपडेट: 2026-12-14।
 
 **[ब्रांड मार्केटिंग रिपोर्ट देखें](https://viewbrand.net/hi/reports?utm_source=github&utm_medium=readme)** · [लोकप्रिय पोस्ट और कंटेंट के विचार](https://viewbrand.net/hi/posts) · [कंटेंट रणनीति का विश्लेषण](https://viewbrand.net/hi/reports/x/3181020308/report) · [ब्रांड मार्केटिंग रिपोर्ट](https://viewbrand.net/hi/reports)
 
-**उद्योग के अनुसार मार्केटिंग उदाहरण**：[विनिर्माण](../industries/c.md) (474) · [मीडिया एवं प्रकाशन](../industries/j.md) (338) · [खुदरा एवं ईकॉमर्स](../industries/g.md) (100) · [आतिथ्य एवं भोजन](../industries/i.md) (87) · [प्रौद्योगिकी एवं सॉफ्टवेयर](../industries/k.md) (77) · [निर्माण](../industries/f.md) (22) · [परिवहन](../industries/h.md) (22) · [खेल एवं मनोरंजन](../industries/s.md) (22) · [शिक्षा](../industries/q.md) (15) · [अचल संपत्ति](../industries/m.md) (8) · [कृषि](../industries/a.md) (7) · [वित्त एवं बीमा](../industries/l.md) (4) · [स्वास्थ्य एवं देखभाल](../industries/r.md) (3) · [पेशेवर सेवाएँ](../industries/n.md) (2) · [सार्वजनिक संस्थान](../industries/p.md) (2) · [व्यवसाय एवं उपभोक्ता सेवाएँ](../industries/o.md) (1) · [अन्य सेवाएँ](../industries/t.md) (1) · [अभी तक वर्गीकृत नहीं किया गया है](../industries/unclassified.md) (126)
+**उद्योग के अनुसार मार्केटिंग उदाहरण**：[विनिर्माण](../industries/c.md) (478) · [मीडिया एवं प्रकाशन](../industries/j.md) (338) · [खुदरा एवं ईकॉमर्स](../industries/g.md) (108) · [आतिथ्य एवं भोजन](../industries/i.md) (87) · [प्रौद्योगिकी एवं सॉफ्टवेयर](../industries/k.md) (77) · [निर्माण](../industries/f.md) (23) · [परिवहन](../industries/h.md) (23) · [खेल एवं मनोरंजन](../industries/s.md) (22) · [शिक्षा](../industries/q.md) (15) · [अचल संपत्ति](../industries/m.md) (8) · [कृषि](../industries/a.md) (7) · [वित्त एवं बीमा](../industries/l.md) (4) · [स्वास्थ्य एवं देखभाल](../industries/r.md) (3) · [पेशेवर सेवाएँ](../industries/n.md) (2) · [सार्वजनिक संस्थान](../industries/p.md) (2) · [अन्य सेवाएँ](../industries/t.md) (2) · [व्यवसाय एवं उपभोक्ता सेवाएँ](../industries/o.md) (1) · [अभी तक वर्गीकृत नहीं किया गया है](../industries/unclassified.md) (127)
 
 ## अध्ययन करने लायक 30 ब्रांड
 
@@ -126,7 +126,7 @@ Duolingo और Ryanair जैसे ब्रांड प्रति पो�
 <details>
 <summary>प्लेटफ़ॉर्म द्वारा ब्राउज़ करें</summary>
 
-[Facebook (58)](../industries/platforms/facebook.md) · [Instagram (651)](../industries/platforms/instagram.md) · [TikTok (192)](../industries/platforms/tiktok.md) · [X (218)](../industries/platforms/x.md) · [Xiaohongshu (12)](../industries/platforms/xiaohongshu.md) · [YouTube (180)](../industries/platforms/youtube.md)
+[Facebook (70)](../industries/platforms/facebook.md) · [Instagram (652)](../industries/platforms/instagram.md) · [TikTok (194)](../industries/platforms/tiktok.md) · [X (218)](../industries/platforms/x.md) · [Xiaohongshu (12)](../industries/platforms/xiaohongshu.md) · [YouTube (181)](../industries/platforms/youtube.md)
 
 </details>
 

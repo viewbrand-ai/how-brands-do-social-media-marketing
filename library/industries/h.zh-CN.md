@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-22 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+23 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -24,6 +24,7 @@
 | ぼぼラボ | 交通运输 | 1,086 | 12 | 以个人开发作品（出租车计价器、交叉路口名问答、道路大师、すりぬけGO等）的发布与测试招募为主线，穿插AI编程工具（Codex、Claude、Gemini等）的实测与订阅成本讨论，并通过个人开发话题标签与同好互动引流。 | [查看报告](https://viewbrand.net/reports/x/1367398187296649218/report) |
 | Gold Stars Travel | 交通运输 | — | — | 以阿拉伯语为主发布宗教旅游行程与价格明细、朝觐抽签报名提醒、酒店与机票促销及支付分期便利，穿插朝觐团现场纪实与宗教氛围内容建立信任，并通过电话与WhatsApp引导直接预订。 | [查看报告](https://viewbrand.net/reports/facebook/100064106227492/report) |
 | Doray Travel | 交通运输 | — | — | 以酒店设施清单式介绍（星级、海滩、水上乐园、餐饮与儿童政策）配合节日与限时折扣促销，突出低价与名额有限制造紧迫感；通过行程日记式长文展示多日线路，并以客户好评、节日问候和招聘信息维持社群互动，统一引导用户评论或致电/WhatsApp 预订。 | [查看报告](https://viewbrand.net/reports/facebook/100066636702093/report) |
+| Correct Travel El-Mansoura | 交通运输 | — | — | 以目的地介绍内容建立旅游认知，配合酒店清单与价格套餐、签证与机票促销、节日与团体优惠进行转化，并引导电话、WhatsApp与门店咨询。 | [查看报告](https://viewbrand.net/reports/facebook/100070316689663/report) |
 | Wendover Productions | 交通运输 | — | 5.2万 | 以每期一个具体问题切入，结合公开数据与参考文献做结构化拆解；选题围绕航空、铁路、航运、供应链、企业商业模式与地缘政治，通过 Nebula、赞助与周边实现商业化。 | [查看报告](https://viewbrand.net/reports/youtube/UC9RM-iSvTu1uPJb8X5yp3EQ/report) |
 | Airbnb | 交通运输 | — | — | 通过官方产品发布与功能更新短片、目的地与房东故事、名人及运动员合作体验、幽默系列短片和 Airbnb.org 公益叙事，多语言多市场地推广住宿、体验与出行相关服务，强化品牌可信度与社区连接。 | [查看报告](https://viewbrand.net/reports/youtube/UCCww-R0oM_CQWXerBcNyKKw/report) |
 | RMTransit | 交通运输 | — | — | 以城市/系统案例评测、交通工程与规划概念科普、政策与建设议题评论为主线，配合直播问答、创作者幕后与观众互动内容，通过短视频片段引流至长视频深度解析。 | [查看报告](https://viewbrand.net/reports/youtube/UCf4iKXL_SJQ5d0qsKkboRRQ/report) |

@@ -2,7 +2,7 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 180 个公开账号，按粉丝规模排列。
+本页列出 181 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -16,6 +16,7 @@
 | Asianometry | 制造业 | — | 4,079 | 以单一技术或企业案例切入，结合产业史、工程细节与商业分析，通过长视频与短视频并行输出；内容选题跨地域（亚洲为主但不限于亚洲），强调历史脉络与因果解释，并通过Patreon、Newsletter、播客等渠道进行受众运营。 | [查看报告](https://viewbrand.net/reports/youtube/UC1LpsuAUaKoMzzJSEt5WImw/report) |
 | Foureyes Furniture | 制造业 | — | — | 以中古现代风格家具制作为主线，通过完整建造教程、工具评测、技巧分享和设计点评吸引木工爱好者；结合赞助合作、付费图纸与定制销售实现内容变现。 | [查看报告](https://viewbrand.net/reports/youtube/UC1V-DYqsaj764uBis9-UDug/report) |
 | The Action Lab | 媒体与内容 | — | 4.1万 | 以自制实验装置和极端条件（真空、低温、高压、强光）制造视觉冲击，围绕常见误解与悖论展开讲解；视频中引用论文与模拟工具增强可信度，并通过品牌赞助与自有周边商品实现商业化。 | [查看报告](https://viewbrand.net/reports/youtube/UC1VLQPn9cYSqx8plbk9RxxQ/report) |
+| Al-Hafni Kitchens | 制造业 | — | — | 以短视频密集展示厨房成品、颜色搭配与安装过程，突出材质工艺（HPL、克拉丁、铝、خشمنيوم）与空间利用技巧，配合品牌话题标签强化识别，并用幽默段子贴近客户日常。 | [查看报告](https://viewbrand.net/reports/youtube/UC1w2chYlhJBmwmQFWixAIfw/report) |
 | Mustard | 媒体与内容 | — | — | 围绕经典飞行器、军用航空、航天计划与高速交通工具的历史与工程故事制作长视频与短视频，以悬念式标题和视觉化叙事吸引对科技史与军事史感兴趣的观众。 | [查看报告](https://viewbrand.net/reports/youtube/UC1ZBQ-F-yktYD4m5AzM6pww/report) |
 | History Matters | 媒体与内容 | — | — | 以短动画纪录片形式，围绕“为什么没有/为什么发生”的历史反事实与制度选择问题，提供可复习的入门解释；选题覆盖世界史与欧洲史，并延伸至较少被讨论的历史细节。 | [查看报告](https://viewbrand.net/reports/youtube/UC22BdTgxefuvUivrjesETjg/report) |
 | 5-Minute Crafts | 媒体与内容 | — | 5,979 | 以短平快的合集式视频和高频Shorts输出为主，采用彩虹、迷你、省钱、改造等强视觉钩子；围绕校园、节日、亲子等场景做主题化内容；通过品牌合作、产品植入（如WowCube、Walmart手工套装）与多频道矩阵导流实现商业化。 | [查看报告](https://viewbrand.net/reports/youtube/UC295-Dw_tDNtZXFeAPAW6Aw/report) |

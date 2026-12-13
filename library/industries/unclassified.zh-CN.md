@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-126 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+127 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -113,6 +113,7 @@
 | السيد شكشك | 待归类 | — | — | 以简短宗教祈愿和悼念表达为主，围绕疫情与亲人离世抒发情感；偶发转发或发布本地社区服务与公共事务信息，整体为个人化、非商业化的日常表达。 | [查看报告](https://viewbrand.net/reports/facebook/100001275185257/report) |
 | Tatiana Trohymchuk | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/100002588851386/report) |
 | Janaalaa Janaalaa | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/100010379434409/report) |
+| المتحده للانظمه الامنيه | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/100054377446435/report) |
 | Captain Burger restaurant | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/100057540364919/report) |
 | دكتــــور إم للبصريات Dr M Optics | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/100063914739033/report) |
 | Milano Steak House | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/61565746906086/report) |
