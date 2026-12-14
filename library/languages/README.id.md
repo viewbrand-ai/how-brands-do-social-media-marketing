@@ -2,11 +2,11 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · **Bahasa Indonesia**
 
-Bagaimana merek seperti Duolingo dan Ryanair meraih rata-rata lebih dari 10 ribu suka per postingan? Pelajari strategi konten, postingan populer, dan cara mereka melibatkan audiens untuk menemukan ide pemasaran Anda. 1,327 akun di 6 platform, diperbarui 2026-12-14.
+Bagaimana merek seperti Duolingo dan Ryanair meraih rata-rata lebih dari 10 ribu suka per postingan? Pelajari strategi konten, postingan populer, dan cara mereka melibatkan audiens untuk menemukan ide pemasaran Anda. 1,349 akun di 6 platform, diperbarui 2026-12-15.
 
 **[Lihat laporan pemasaran merek](https://viewbrand.net/id/reports?utm_source=github&utm_medium=readme)** · [Postingan populer & ide konten](https://viewbrand.net/id/posts) · [Analisis strategi konten](https://viewbrand.net/id/reports/x/3181020308/report) · [Laporan pemasaran merek](https://viewbrand.net/id/reports)
 
-**Contoh pemasaran menurut industri**：[Manufaktur](../industries/c.md) (478) · [Media & penerbitan](../industries/j.md) (338) · [Ritel & e-niaga](../industries/g.md) (108) · [Perhotelan & makan](../industries/i.md) (87) · [Teknologi & perangkat lunak](../industries/k.md) (77) · [Konstruksi](../industries/f.md) (23) · [Transportasi](../industries/h.md) (23) · [Olahraga & hiburan](../industries/s.md) (22) · [Pendidikan](../industries/q.md) (15) · [Real estat](../industries/m.md) (8) · [Pertanian](../industries/a.md) (7) · [Keuangan & asuransi](../industries/l.md) (4) · [Kesehatan & perawatan](../industries/r.md) (3) · [Jasa profesional](../industries/n.md) (2) · [Institusi publik](../industries/p.md) (2) · [Layanan lainnya](../industries/t.md) (2) · [Layanan bisnis & konsumen](../industries/o.md) (1) · [Belum diklasifikasikan](../industries/unclassified.md) (127)
+**Contoh pemasaran menurut industri**：[Manufaktur](../industries/c.md) (481) · [Media & penerbitan](../industries/j.md) (347) · [Ritel & e-niaga](../industries/g.md) (113) · [Perhotelan & makan](../industries/i.md) (87) · [Teknologi & perangkat lunak](../industries/k.md) (77) · [Konstruksi](../industries/f.md) (25) · [Transportasi](../industries/h.md) (23) · [Olahraga & hiburan](../industries/s.md) (22) · [Pendidikan](../industries/q.md) (15) · [Real estat](../industries/m.md) (8) · [Pertanian](../industries/a.md) (7) · [Keuangan & asuransi](../industries/l.md) (5) · [Institusi publik](../industries/p.md) (3) · [Kesehatan & perawatan](../industries/r.md) (3) · [Jasa profesional](../industries/n.md) (2) · [Layanan lainnya](../industries/t.md) (2) · [Layanan bisnis & konsumen](../industries/o.md) (1) · [Belum diklasifikasikan](../industries/unclassified.md) (128)
 
 ## 30 merek yang layak dipelajari
 
@@ -103,11 +103,11 @@ Bagaimana merek seperti Duolingo dan Ryanair meraih rata-rata lebih dari 10 ribu
 
 | Akun | Industri | Pengikut | Rata-rata suka per postingan | Pendekatan konten | Jelajahi |
 | --- | --- | ---: | ---: | --- | --- |
+| o | Media & penerbitan | 733 | 1.3K | Maintain a cadence of "publishing at least one app every day" to continuously release lightweight browser games, driving interaction with short, simple gameplay and leaderboards; on the illustration side, use fixed tags and consistent copy to maintain a character pixel art series, and use pixiv and DMs to handle commissions and contact. | [Lihat laporan](https://viewbrand.net/id/reports/x/2065354875647791104/report) |
 | Shu | Teknologi & perangkat lunak | 66.9K | 525.4 | Memublikasikan pembaruan teknis dan alat yang dibuat sendiri (Satori, SWR, COBE, gpu-lexer, dll.) sebagai orang pertama, menjelaskan prinsip-prinsip dengan cuplikan kode, video demo, dan tautan blog; juga memposting ulang/mengomentari kemajuan produk tim dan pemikiran desain frontend untuk membangun pengaruh dalam komunitas pengembang. | [Lihat laporan](https://viewbrand.net/id/reports/x/517723461/report) |
+| ごだか | Media & penerbitan | 48.9K | 513.4 | With a core rhythm of introducing one game at a fixed time each day, combined with announcements of new releases, demo playtests, rankings, and archive site updates; the content leans toward fantasy, horror, grotesque, and absurd themes, presented through short copy plus videos/screenshots, and uses polls, questions, and media interviews to expand exposure for its own simulator and archive site. | [Lihat laporan](https://viewbrand.net/id/reports/x/1269944722123943937/report) |
 | KEIAI | Media & penerbitan | 300 | 278.6 | Centering on short-cycle prototyping and rapid public disclosure, the core rhythm is to provide in-development previews, launch announcements, updates, and multilingual notes for own works (such as "Rakugaki Obake" and "B3F Corridor"), iterate features based on player feedback (maps, leaderboards, background replacement), and also experiment with AI-assisted 3D and external platform releases. | [Lihat laporan](https://viewbrand.net/id/reports/x/2107433525595230208/report) |
 | Sasha Rush | Teknologi & perangkat lunak | 87.8K | 262.9 | Terus-menerus memposting dari sudut pandang peneliti orang pertama: menafsirkan makalah dan model terdepan (DeepSeek, Gemini, Composer, dll.), membuat tutorial dan visualisasi interaktif (perhatian, tensor, verifikasi formal Lean), berbagi konferensi, perekrutan, dan pembaruan komunitas akademis, dan menyelingi komentar lucu yang dipersonalisasi dan interaksi pribadi yang santai, membangun citra ahli yang menggabungkan kedalaman teknis dengan kemampuan untuk didekati. | [Lihat laporan](https://viewbrand.net/id/reports/x/4558314927/report) |
-| Anthony Fu 🦋 @antfu.me | Belum diklasifikasikan | 62.9K | 253 | — | [Lihat laporan](https://viewbrand.net/id/reports/x/894590724322213888/report) |
-| Liquid Death | Makanan & minuman | 53.1K | 236.4 | Hal ini menciptakan gebrakan melalui horor yang berlebihan dan humor yang mencela diri sendiri, terus-menerus memposting seputar peluncuran produk baru, merchandise kolaboratif edisi terbatas, kemitraan selebriti/atlet, hadiah, dan promosi saluran ritel; ia menggunakan meme, video pendek, dan salinan provokatif untuk memperkuat persona merek dan mendorong pembelian dan keterlibatan. | [Lihat laporan](https://viewbrand.net/id/reports/x/921836597569503233/report) |
 
 ### TikTok
 
@@ -126,7 +126,7 @@ Bagaimana merek seperti Duolingo dan Ryanair meraih rata-rata lebih dari 10 ribu
 <details>
 <summary>Jelajahi berdasarkan platform</summary>
 
-[Facebook (70)](../industries/platforms/facebook.md) · [Instagram (652)](../industries/platforms/instagram.md) · [TikTok (194)](../industries/platforms/tiktok.md) · [X (218)](../industries/platforms/x.md) · [Xiaohongshu (12)](../industries/platforms/xiaohongshu.md) · [YouTube (181)](../industries/platforms/youtube.md)
+[Facebook (76)](../industries/platforms/facebook.md) · [Instagram (655)](../industries/platforms/instagram.md) · [TikTok (194)](../industries/platforms/tiktok.md) · [X (223)](../industries/platforms/x.md) · [Xiaohongshu (18)](../industries/platforms/xiaohongshu.md) · [YouTube (183)](../industries/platforms/youtube.md)
 
 </details>
 

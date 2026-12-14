@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observedAt": "2026-12-14T06:33:04.622004+08:00",
+  "observedAt": "2026-12-15T06:32:59.632386+08:00",
   "source": "https://viewbrand.net/v2/public/accounts",
   "accounts": [
     {
@@ -545,17 +545,17 @@
       "platformAccountId": "2455740283",
       "name": "MrBeast",
       "username": "MrBeast",
-      "followers": 34999698.0,
-      "postCount": 207,
-      "averageLikes": 37674.76811594203,
+      "followers": 35048293.0,
+      "postCount": 219,
+      "averageLikes": 37512.77168949772,
       "strategy": {
-        "en": "The content strategy is multi-platform traffic driving + strong interaction + mission narrative: ① Use highly suspenseful and controversial questions/challenge teasers (cash prizes, button dilemmas, like-to-enter giveaways) to drive replies and reposts; ② Simultaneously publish cross-platform content such as new YouTube videos, Beast Games (Prime Video), Feastables products, the theme park, and livestreams; ③ Continuously output charity milestones (planting trees, clean water, providing meals, building schools, rescuing animals/sick children) to shape the brand value of \"doing good\"; ④ Intersperse personal life (wedding, birthday, growth retrospectives) and creator industry views to bring fans closer and strengthen the personal IP; ⑤ Use posts such as hiring/call for submissions/brand collaboration calls to achieve content production and business partnership recruitment.",
-        "zh-CN": "内容策略为多平台引流+强互动+使命叙事：①用极具悬念和争议性的提问/挑战预告（奖金、按钮困境、点赞抽奖）驱动回复与转发；②同步发布YouTube新视频、Beast Games（Prime Video）、Feastables产品、主题公园、直播等跨平台内容；③持续输出慈善里程碑（种树、净水、供餐、建学校、救助动物/病童）塑造“做好事”的品牌价值；④穿插个人生活（婚礼、生日、成长回顾）与创作者行业观点，拉近粉丝关系并强化个人IP；⑤通过招聘/征稿/品牌合作征集等帖子实现内容生产和商业合作招募。"
+        "en": "Continuously post video teasers, behind-the-scenes footage, giveaway interactions, and charity updates via X to drive traffic to YouTube and Prime Video content; use high-suspense challenges and direct cash rewards to spark engagement, with frequent questions, poll-style copy, and countdowns; extend the personal IP into commercial ventures such as Feastables, Beast Games, Beast Land theme park, books, and a finance app, and use charitable projects to strengthen the social impact narrative.",
+        "zh-CN": "通过X持续发布视频预告、幕后花絮、抽奖互动和慈善进展，为YouTube与Prime Video内容导流；以高悬念挑战和直接现金奖励激发互动，高频使用提问、投票式文案和倒计时；将个人IP延伸至Feastables、Beast Games、Beast Land主题公园、书籍与金融App等商业版图，并用慈善项目强化社会影响力叙事。"
       },
       "industries": [
         "isic5:J",
         "isic5:G",
-        "isic5:C",
+        "isic5:I",
         "isic5:S",
         "isic5:L"
       ]
@@ -12708,6 +12708,27 @@
       ]
     },
     {
+      "key": "xiaohongshu-5e6759c2000000000100b4b7",
+      "platform": "xiaohongshu",
+      "platformAccountId": "5e6759c2000000000100b4b7",
+      "name": "半佛仙人",
+      "username": "837189222",
+      "followers": 298728.0,
+      "postCount": 151,
+      "averageLikes": 1152.777027027027,
+      "strategy": {
+        "en": "Deconstruct the business logic behind brands and consumer phenomena, interspersing spicy commentary on workplace, relationships, and social topics; attract engagement with clickbait-style rhetorical questions and humorous satire; content spans food service, automotive, technology, retail, and other industries.",
+        "zh-CN": "围绕品牌与消费现象做商业逻辑拆解，穿插职场、情感、社会话题的辛辣评论，以标题党式反问和幽默讽刺吸引互动，内容覆盖餐饮、汽车、科技、零售等多行业。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:G",
+        "isic5:I",
+        "isic5:C",
+        "isic5:K"
+      ]
+    },
+    {
       "key": "instagram-3417607",
       "platform": "instagram",
       "platformAccountId": "3417607",
@@ -15774,6 +15795,24 @@
       ]
     },
     {
+      "key": "xiaohongshu-5f952aa0000000000100618e",
+      "platform": "xiaohongshu",
+      "platformAccountId": "5f952aa0000000000100618e",
+      "name": "SocialBeta",
+      "username": "1069389944",
+      "followers": 84999.0,
+      "postCount": 121,
+      "averageLikes": 111.09917355371901,
+      "strategy": {
+        "en": "Centered on \"brand case commentary + trend bulletins + monthly hot-topic roundups,\" it uses short, quick image-text/video content to break down brand creative highlights, covering food and beverage, beauty, apparel, retail e-commerce, internet platforms, and other industries; through serialized columns (trend bulletins, brand circle hot topics), it establishes a continuous update rhythm and strengthens the value of industry information aggregation and creative inspiration.",
+        "zh-CN": "以「品牌案例点评+趋势小报+月度热点盘点」为主线，用短平快的图文/视频拆解品牌创意亮点，覆盖食饮、美妆、服饰、零售电商、互联网平台等多行业；通过系列化栏目（趋势小报、品牌圈热点）建立持续更新节奏，强化行业信息聚合与创意启发价值。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:M"
+      ]
+    },
+    {
       "key": "tiktok-7007873315692119046",
       "platform": "tiktok",
       "platformAccountId": "7007873315692119046",
@@ -16366,6 +16405,24 @@
       ]
     },
     {
+      "key": "x-1269944722123943937",
+      "platform": "x",
+      "platformAccountId": "1269944722123943937",
+      "name": "ごだか",
+      "username": "G_Godaka",
+      "followers": 48851.0,
+      "postCount": 210,
+      "averageLikes": 513.3952380952381,
+      "strategy": {
+        "en": "With a core rhythm of introducing one game at a fixed time each day, combined with announcements of new releases, demo playtests, rankings, and archive site updates; the content leans toward fantasy, horror, grotesque, and absurd themes, presented through short copy plus videos/screenshots, and uses polls, questions, and media interviews to expand exposure for its own simulator and archive site.",
+        "zh-CN": "以每日固定时段介绍一款游戏为核心节奏，配合新作发售、体验版试玩、排行榜与档案站更新公告；内容偏好奇幻、恐怖、猎奇与荒诞题材，通过短文案加视频/截图呈现，并借助投票、提问与媒体采访扩大自有模拟器与档案站的曝光。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:S"
+      ]
+    },
+    {
       "key": "tiktok-6843365428233405445",
       "platform": "tiktok",
       "platformAccountId": "6843365428233405445",
@@ -16650,6 +16707,23 @@
       ]
     },
     {
+      "key": "instagram-145060207",
+      "platform": "instagram",
+      "platformAccountId": "145060207",
+      "name": "Armandinho Fontoura Info 🇧🇷",
+      "username": "armandinhofontoura",
+      "followers": 36138.0,
+      "postCount": 108,
+      "averageLikes": 723.6666666666666,
+      "strategy": {
+        "en": "Uses high-frequency short videos and image-text posts to output political positions, with content highly centered on election mobilization, party attacks and defenses, and conservative values issues; heavily uses an adversarial \"us vs. them\" framework to attack the left and the judicial system and mobilize Bolsonaro camp voters; intersperses displays of municipal work achievements (transportation, infrastructure, public security) and family life elements to shape a \"street fighter + family-oriented conservative\" persona; guides offline action and voting through hashtags, voting numbers, and material pickup methods.",
+        "zh-CN": "以高频率短视频和图文输出政治立场，内容高度围绕选举动员、党派攻防和保守价值观议题；大量使用“我们vs他们”的对抗框架，攻击左翼与司法系统，动员博索纳罗阵营选民；穿插市政工作成果展示（交通、基建、公共安全）与家庭生活元素，塑造“街头战士+顾家保守派”人设；通过话题标签、投票号码、材料领取等方式引导线下行动和投票。"
+      },
+      "industries": [
+        "isic5:P"
+      ]
+    },
+    {
       "key": "x-95222906",
       "platform": "x",
       "platformAccountId": "95222906",
@@ -16799,6 +16873,28 @@
       },
       "industries": [
         "isic5:I"
+      ]
+    },
+    {
+      "key": "xiaohongshu-61e10b98000000002102a266",
+      "platform": "xiaohongshu",
+      "platformAccountId": "61e10b98000000002102a266",
+      "name": "DT商业观察",
+      "username": "1418771276",
+      "followers": 29360.0,
+      "postCount": 122,
+      "averageLikes": 35.57377049180328,
+      "strategy": {
+        "en": "Provide trend interpretation and roundups around brand and industry hot topics: starting from specific brands, categories, or consumer phenomena, and combining rankings, reports, data charts, and surveys to produce analyses of consumer insights, industry structure, and marketing logic, covering topics such as apparel, food and beverage, retail, technology, sports and health, and urban cultural tourism.",
+        "zh-CN": "围绕品牌与行业热点做趋势解读和盘点：以具体品牌、品类或消费现象切入，结合榜单、报告、数据图与调研，输出消费洞察、行业结构与营销逻辑分析，覆盖服饰、餐饮、零售、科技、运动健康与城市文旅等话题。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:G",
+        "isic5:I",
+        "isic5:K",
+        "isic5:L",
+        "isic5:S"
       ]
     },
     {
@@ -17576,6 +17672,24 @@
       "industries": []
     },
     {
+      "key": "x-1233328703091773440",
+      "platform": "x",
+      "platformAccountId": "1233328703091773440",
+      "name": "ニワ師｜なすびのお庭🍆　毎日ゲーム1本制作中",
+      "username": "niwashi_game",
+      "followers": 4714.0,
+      "postCount": 200,
+      "averageLikes": 178.8,
+      "strategy": {
+        "en": "The main approach is high-frequency release of short, quirky-themed, and easy-to-control browser games, expanding reach through bilingual Japanese-English posts and tags; for key works, it provides launch previews, progress updates, event operation, and completion retrospectives, and drives participation through streamer collaborations and player word-of-mouth.",
+        "zh-CN": "以高频发布短小、题材猎奇且操作简单的浏览器游戏为主线，通过日英双语帖文与标签扩大触达；对重点作品进行上线预告、进度播报、活动运营与完结复盘，并借助配信者联动和玩家扩散带动参与。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:K"
+      ]
+    },
+    {
       "key": "instagram-66088391347",
       "platform": "instagram",
       "platformAccountId": "66088391347",
@@ -17644,6 +17758,41 @@
       },
       "industries": [
         "isic5:K"
+      ]
+    },
+    {
+      "key": "xiaohongshu-557716c9a75c9554fbbdd387",
+      "platform": "xiaohongshu",
+      "platformAccountId": "557716c9a75c9554fbbdd387",
+      "name": "公关界的007",
+      "username": "963265562",
+      "followers": 3725.0,
+      "postCount": 120,
+      "averageLikes": 7.4375,
+      "strategy": {
+        "en": "Conduct professional breakdowns and commentary around brand marketing cases, covering hot scenarios such as sports event marketing, e-commerce major promotions, crossover co-branding, and crisis PR, building industry influence and professional endorsement through 'case + methodology' review-style content.",
+        "zh-CN": "围绕品牌营销案例进行专业拆解与点评，覆盖体育赛事营销、电商大促、联名跨界、危机公关等热点场景，以“案例+方法论”的评鉴式内容建立行业影响力与专业背书。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:M"
+      ]
+    },
+    {
+      "key": "xiaohongshu-66854505000000000b031c72",
+      "platform": "xiaohongshu",
+      "platformAccountId": "66854505000000000b031c72",
+      "name": "顶尖广告",
+      "username": "26559214441",
+      "followers": 2814.0,
+      "postCount": 120,
+      "averageLikes": 124.43478260869566,
+      "strategy": {
+        "en": "Publish/repost creative ads and emotional/philosophical short videos daily in short-video format, using title templates such as \"the most... creative short film in history\" to create a column-like feel; intersperse commentary on brand marketing cases (automotive, FMCG, apparel, etc.), and leverage universal topics such as emotion, family, and marriage to expand reach.",
+        "zh-CN": "以每日短视频形式搬运/分享创意广告与情感哲理短片，用“史上最…的创意短片”等标题模板形成栏目感；穿插品牌营销案例点评（汽车、快消、服饰等），并借情感、家庭、婚恋等普世话题扩大传播。"
+      },
+      "industries": [
+        "isic5:J"
       ]
     },
     {
@@ -17761,6 +17910,23 @@
       },
       "industries": [
         "isic5:K"
+      ]
+    },
+    {
+      "key": "x-59494070",
+      "platform": "x",
+      "platformAccountId": "59494070",
+      "name": "Armandinho Fontoura",
+      "username": "ArmandoFontoura",
+      "followers": 1977.0,
+      "postCount": 118,
+      "averageLikes": 0.4491525423728814,
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
+      "industries": [
+        "pending"
       ]
     },
     {
@@ -17918,6 +18084,41 @@
       ]
     },
     {
+      "key": "x-2065354875647791104",
+      "platform": "x",
+      "platformAccountId": "2065354875647791104",
+      "name": "o",
+      "username": "o_ooo763",
+      "followers": 733.0,
+      "postCount": 37,
+      "averageLikes": 1263.5945945945946,
+      "strategy": {
+        "en": "Maintain a cadence of \"publishing at least one app every day\" to continuously release lightweight browser games, driving interaction with short, simple gameplay and leaderboards; on the illustration side, use fixed tags and consistent copy to maintain a character pixel art series, and use pixiv and DMs to handle commissions and contact.",
+        "zh-CN": "以“每天至少发布一个应用”为节奏持续推出轻量浏览器游戏，用短小玩法与排行榜驱动互动；插画侧以固定标签和统一文案维持角色像素画系列，并通过pixiv与DM承接作品与联络。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:K"
+      ]
+    },
+    {
+      "key": "xiaohongshu-5f2edafd0000000001004ffc",
+      "platform": "xiaohongshu",
+      "platformAccountId": "5f2edafd0000000001004ffc",
+      "name": "网易数读",
+      "username": "738062420",
+      "followers": 553.0,
+      "postCount": 72,
+      "averageLikes": 110.55555555555556,
+      "strategy": {
+        "en": "Approach widely followed social topics with question-style titles, support viewpoints with statistical data, rankings, and regional comparisons, cover themes such as population mobility, health and disease, education and employment, marriage and family, and consumption and travel, and continuously publish lightweight data interpretation content.",
+        "zh-CN": "以提问式标题切入大众关心的社会话题，用统计数据、排行榜和地域对比支撑观点，覆盖人口流动、健康疾病、教育就业、婚恋家庭与消费出行等主题，持续输出轻量化的数据解读内容。"
+      },
+      "industries": [
+        "isic5:J"
+      ]
+    },
+    {
       "key": "instagram-39238259159",
       "platform": "instagram",
       "platformAccountId": "39238259159",
@@ -17969,6 +18170,24 @@
       "industries": [
         "isic5:J",
         "isic5:K"
+      ]
+    },
+    {
+      "key": "instagram-7935973190",
+      "platform": "instagram",
+      "platformAccountId": "7935973190",
+      "name": "مطابخ يوسف الحفني",
+      "username": "youssefelhefnekitchens",
+      "followers": 350.0,
+      "postCount": 63,
+      "averageLikes": 52.80952380952381,
+      "strategy": {
+        "en": "Centered on real photos of finished kitchens and material detail displays, combined with delivery commitments, warranties, and contact info to guide DMs/WhatsApp bookings; early posts include religious quotes and recitation content inconsistent with the current commercial positioning, which is legacy content.",
+        "zh-CN": "以成品厨房实拍与材质细节展示为核心，配合交付承诺、质保与联系方式引导私信/WhatsApp预约；早期帖子夹杂宗教语录与诵经内容，与当前商业定位不一致，属于历史遗留内容。"
+      },
+      "industries": [
+        "isic5:F",
+        "isic5:C"
       ]
     },
     {
@@ -18079,6 +18298,24 @@
         "zh-CN": "围绕Claude Code、Codex、OpenAI、Anthropic等AI产品与人物访谈做深度拆解，结合自身大厂工程与带团队经历输出职场发展、面试与成长方法，并穿插习惯养成、睡眠运动等生活方式内容，塑造长期主义与终身成长的专业个人IP。"
       },
       "industries": [
+        "isic5:K"
+      ]
+    },
+    {
+      "key": "x-1120959129953034240",
+      "platform": "x",
+      "platformAccountId": "1120959129953034240",
+      "name": "個人開発者の",
+      "username": "ordwxjhj_sub",
+      "followers": 212.0,
+      "postCount": 9,
+      "averageLikes": 282.22222222222223,
+      "strategy": {
+        "en": "Using small awkward moments and small actions from everyday life as subject matter, produce short and punchy web/mobile mini-games, publish them through video demonstrations paired with links, and interact with the indie developer community using tags such as #ゲーム制作 #個人開発.",
+        "zh-CN": "以日常生活中的小尴尬、小动作为题材，制作短小精悍的网页/手机小游戏，通过视频演示配合链接发布，并使用#ゲーム制作 #個人開発等标签与个人开发者社群互动。"
+      },
+      "industries": [
+        "isic5:J",
         "isic5:K"
       ]
     },
@@ -20263,6 +20500,25 @@
       ]
     },
     {
+      "key": "facebook-100064163585060",
+      "platform": "facebook",
+      "platformAccountId": "100064163585060",
+      "name": "الماسية للمطابخ الالمونيوم",
+      "username": "massiakitchen",
+      "followers": null,
+      "postCount": 52,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Use real photos of finished kitchens and material education (HPL, Polylac, PVC, aluminum, Cladding) to showcase design and craftsmanship, combined with discount promotions, store address, and phone number to drive in-store consultations, interspersed with holiday greetings and customer praise to maintain trust.",
+        "zh-CN": "以成品厨房实拍与材质科普（HPL、Polylac、PVC、铝、Cladding）展示设计与工艺，配合折扣促销、门店地址与电话引导到店咨询，并穿插节日问候与客户好评维护信任。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:F",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "youtube-UCQDhxkSxZA6lxdeXE19aoRA",
       "platform": "youtube",
       "platformAccountId": "UCQDhxkSxZA6lxdeXE19aoRA",
@@ -20388,6 +20644,24 @@
       ]
     },
     {
+      "key": "facebook-100063816167429",
+      "platform": "facebook",
+      "platformAccountId": "100063816167429",
+      "name": "Kitchen Design M",
+      "username": "kitchendesignm",
+      "followers": null,
+      "postCount": 31,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Build a reputation for quality and design through real completed project cases (Mansoura, North Coast, Sheikh Zayed, etc.), combined with holiday promotions, giveaways, and installment payment information, repeatedly including the address and phone number for local lead generation; in the early stage, maintain account activity by following the new page and posting holiday greetings.",
+        "zh-CN": "以实景完工案例（曼苏拉、北海岸、谢赫扎耶德等）建立品质与设计口碑，配合节日促销、赠品与分期付款信息，反复附上地址与电话进行本地引流；早期以关注新页面和节日问候维持账号活跃。"
+      },
+      "industries": [
+        "isic5:F",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "facebook-100064120206789",
       "platform": "facebook",
       "platformAccountId": "100064120206789",
@@ -20495,6 +20769,24 @@
       ]
     },
     {
+      "key": "facebook-100063976331841",
+      "platform": "facebook",
+      "platformAccountId": "100063976331841",
+      "name": "مطابخ سيتي كيتشن City Kitchen",
+      "username": "city.kitchen20",
+      "followers": null,
+      "postCount": 51,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Publish Arabic Egyptian dialect product-selling image-text posts and short videos, repeatedly educating users around materials (Poly-Lac, HPL, PS), moisture and scratch resistance, space utilization, and custom design, and uniformly attaching the phone number and store address to guide private message inquiries and store visits.",
+        "zh-CN": "以阿拉伯语埃及方言发布产品卖点型图文与短视频，围绕材质（Poly-Lac、HPL、PS）、防潮防刮、空间利用与定制设计反复教育用户，并统一附上电话与门店地址引导私信咨询与到店。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:F"
+      ]
+    },
+    {
       "key": "youtube-UCBB7sYb14uBtk8UqSQYc9-w",
       "platform": "youtube",
       "platformAccountId": "UCBB7sYb14uBtk8UqSQYc9-w",
@@ -20545,6 +20837,25 @@
       },
       "industries": [
         "isic5:J"
+      ]
+    },
+    {
+      "key": "youtube-UC_zQ777U6YTyatP3P1wi3xw",
+      "platform": "youtube",
+      "platformAccountId": "UC_zQ777U6YTyatP3P1wi3xw",
+      "name": "NEVER TOO SMALL",
+      "username": "nevertoosmall",
+      "followers": null,
+      "postCount": 234,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Centered on long-form in-depth visits to small apartments and renovation cases, complemented by short videos distilling space tips, design perspectives, and product/magazine promotion; content covers global urban cases, designer interviews, and lifestyle extensions, forming a media matrix from case showcases to inspiration guides.",
+        "zh-CN": "以长视频深度探访小户型住宅与改造案例为核心，配合短视频提炼空间技巧、设计观点与产品/杂志推广；内容覆盖全球城市案例、设计师访谈与生活方式延伸，形成从案例展示到灵感指南的媒体矩阵。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:M",
+        "isic5:F"
       ]
     },
     {
@@ -21072,6 +21383,23 @@
       },
       "industries": [
         "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
+      "key": "facebook-61555274067040",
+      "platform": "facebook",
+      "platformAccountId": "61555274067040",
+      "name": "المجد لكاميرات المراقبه",
+      "username": "almjd.lkamyrat.almraqbh",
+      "followers": null,
+      "postCount": 51,
+      "averageLikes": null,
+      "strategy": {
+        "en": "It frequently publishes product model lists, arrival and promotion information through Facebook posts and short videos, highlighting price selling points such as \"lowest price, wholesale price, IP at HD price,\" and guides users to place orders via WhatsApp calls and groups. At the same time, it reinforces brand and channel authority with slogans such as \"المجد رقم 1\" and \"Tiandy Egypt exclusive agent,\" and maintains customer relationships with offline event previews and after-sales commitments.",
+        "zh-CN": "通过 Facebook 帖子与短视频高频发布产品型号清单、到货与促销信息，突出“最低价、批发价、IP 当 HD 价”等价格卖点，并引导用户通过 WhatsApp 电话与群组下单；同时以“المجد رقم 1”“Tiandy 埃及独家代理”等口号强化品牌与渠道权威，配合线下活动预告和售后承诺维护客户关系。"
+      },
+      "industries": [
         "isic5:G"
       ]
     },
@@ -22273,6 +22601,24 @@
       ]
     },
     {
+      "key": "facebook-100063971376260",
+      "platform": "facebook",
+      "platformAccountId": "100063971376260",
+      "name": "كونكت لكاميرات المراقبة و الانظمة الامنية - Connect",
+      "username": "connect.samanoud",
+      "followers": null,
+      "postCount": 51,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Maintain community engagement with interactive questions and guessing posts, combine brand models (UNV, Imou, ZKTeco, Xprinter, Tenda) for product recommendations and promotional pricing, highlight installation cases, technical tutorials, and after-sales support, and guide users to contact the offline store by direct message or phone to close sales.",
+        "zh-CN": "以互动提问与竞猜类帖子维持社群活跃，结合品牌型号（UNV、Imou、ZKTeco、Xprinter、Tenda）做产品种草与促销报价，突出安装案例、技术教程与售后保障，并引导私信或电话联系线下门店成交。"
+      },
+      "industries": [
+        "isic5:G",
+        "isic5:K"
+      ]
+    },
+    {
       "key": "instagram-42243779122",
       "platform": "instagram",
       "platformAccountId": "42243779122",
@@ -22902,6 +23248,23 @@
       ]
     },
     {
+      "key": "youtube-UC2E2LwjWo3fsnfRjDutthPA",
+      "platform": "youtube",
+      "platformAccountId": "UC2E2LwjWo3fsnfRjDutthPA",
+      "name": "VMAD",
+      "username": "vmadylius",
+      "followers": null,
+      "postCount": 11,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Combines short and long videos to publish trade reviews, counter-trend trading rules and reasons for challenge failures centered on the single Dealing Range methodology, emphasizes de-indicatorization and emotional management, and builds credibility with personal experience and rule checklists to guide viewers to free courses on Telegram.",
+        "zh-CN": "以短视频与长视频结合，围绕Dealing Range单一方法论输出交易复盘、逆势交易规则与挑战失败原因，强调去指标化与情绪管理，用个人经历与规则清单建立可信度并引导至Telegram免费课程。"
+      },
+      "industries": [
+        "isic5:L"
+      ]
+    },
+    {
       "key": "youtube-UCSju5G2aFaWMqn-_0YBtq5A",
       "platform": "youtube",
       "platformAccountId": "UCSju5G2aFaWMqn-_0YBtq5A",
@@ -23111,6 +23474,24 @@
       ]
     },
     {
+      "key": "facebook-100063571524672",
+      "platform": "facebook",
+      "platformAccountId": "100063571524672",
+      "name": "القاضى لكاميرات المراقبه  security camera",
+      "username": "elkady.group11",
+      "followers": null,
+      "postCount": 51,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Mainly graphic/video introductions of product features and selling points, repeatedly emphasizing 1080P HD, 360-degree pan-tilt, night vision, two-way audio, motion detection, wireless wiring-free installation, remote viewing via mobile phone, and other selling points; focusing on promoting Imou and other brand models, maintaining follower interaction with holiday greetings, and directly leaving contact phone numbers in posts to guide inquiries and purchases.",
+        "zh-CN": "以产品功能卖点图文/视频介绍为主，反复强调1080P高清、360度云台、夜视、双向语音、移动侦测、无线免布线、手机远程查看等卖点；集中推广Imou等品牌机型，配合节日问候维持粉丝互动，并在帖文中直接留下联系电话引导咨询与购买。"
+      },
+      "industries": [
+        "isic5:G",
+        "isic5:K"
+      ]
+    },
+    {
       "key": "facebook-100064169042455",
       "platform": "facebook",
       "platformAccountId": "100064169042455",
@@ -23264,6 +23645,24 @@
       "industries": [
         "isic5:C",
         "isic5:G"
+      ]
+    },
+    {
+      "key": "instagram-1344030699",
+      "platform": "instagram",
+      "platformAccountId": "1344030699",
+      "name": "steven_marque_official",
+      "username": "steven_marque_official",
+      "followers": null,
+      "postCount": 156,
+      "averageLikes": 2.621794871794872,
+      "strategy": {
+        "en": "Centered on high-frequency, templated album/single release announcements and thanks to Amazon Music, interspersed with film and television project announcements, book pre-sales and award information, cultural commentary long-form article links, and personal commemorative content, reinforcing the brand image of an independent creator and multidisciplinary artist.",
+        "zh-CN": "以高频、模板化的专辑/单曲发行预告与致谢 Amazon Music 为主轴，穿插影视项目公告、书籍预售与获奖信息、文化评论长文链接及个人纪念性内容，强化独立创作者与多栖艺术家的品牌形象。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:S"
       ]
     },
     {

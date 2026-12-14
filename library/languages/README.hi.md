@@ -2,11 +2,11 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · **हिन्दी** · [Bahasa Indonesia](README.id.md)
 
-Duolingo और Ryanair जैसे ब्रांड प्रति पोस्ट औसतन 10,000 से ज़्यादा लाइक कैसे पाते हैं? उनकी कंटेंट रणनीतियों, लोकप्रिय पोस्ट और दर्शकों से जुड़ने के तरीकों से अपनी मार्केटिंग के लिए विचार खोजें। 6 प्लेटफ़ॉर्म पर 1,327 सोशल मीडिया अकाउंट। अपडेट: 2026-12-14।
+Duolingo और Ryanair जैसे ब्रांड प्रति पोस्ट औसतन 10,000 से ज़्यादा लाइक कैसे पाते हैं? उनकी कंटेंट रणनीतियों, लोकप्रिय पोस्ट और दर्शकों से जुड़ने के तरीकों से अपनी मार्केटिंग के लिए विचार खोजें। 6 प्लेटफ़ॉर्म पर 1,349 सोशल मीडिया अकाउंट। अपडेट: 2026-12-15।
 
 **[ब्रांड मार्केटिंग रिपोर्ट देखें](https://viewbrand.net/hi/reports?utm_source=github&utm_medium=readme)** · [लोकप्रिय पोस्ट और कंटेंट के विचार](https://viewbrand.net/hi/posts) · [कंटेंट रणनीति का विश्लेषण](https://viewbrand.net/hi/reports/x/3181020308/report) · [ब्रांड मार्केटिंग रिपोर्ट](https://viewbrand.net/hi/reports)
 
-**उद्योग के अनुसार मार्केटिंग उदाहरण**：[विनिर्माण](../industries/c.md) (478) · [मीडिया एवं प्रकाशन](../industries/j.md) (338) · [खुदरा एवं ईकॉमर्स](../industries/g.md) (108) · [आतिथ्य एवं भोजन](../industries/i.md) (87) · [प्रौद्योगिकी एवं सॉफ्टवेयर](../industries/k.md) (77) · [निर्माण](../industries/f.md) (23) · [परिवहन](../industries/h.md) (23) · [खेल एवं मनोरंजन](../industries/s.md) (22) · [शिक्षा](../industries/q.md) (15) · [अचल संपत्ति](../industries/m.md) (8) · [कृषि](../industries/a.md) (7) · [वित्त एवं बीमा](../industries/l.md) (4) · [स्वास्थ्य एवं देखभाल](../industries/r.md) (3) · [पेशेवर सेवाएँ](../industries/n.md) (2) · [सार्वजनिक संस्थान](../industries/p.md) (2) · [अन्य सेवाएँ](../industries/t.md) (2) · [व्यवसाय एवं उपभोक्ता सेवाएँ](../industries/o.md) (1) · [अभी तक वर्गीकृत नहीं किया गया है](../industries/unclassified.md) (127)
+**उद्योग के अनुसार मार्केटिंग उदाहरण**：[विनिर्माण](../industries/c.md) (481) · [मीडिया एवं प्रकाशन](../industries/j.md) (347) · [खुदरा एवं ईकॉमर्स](../industries/g.md) (113) · [आतिथ्य एवं भोजन](../industries/i.md) (87) · [प्रौद्योगिकी एवं सॉफ्टवेयर](../industries/k.md) (77) · [निर्माण](../industries/f.md) (25) · [परिवहन](../industries/h.md) (23) · [खेल एवं मनोरंजन](../industries/s.md) (22) · [शिक्षा](../industries/q.md) (15) · [अचल संपत्ति](../industries/m.md) (8) · [कृषि](../industries/a.md) (7) · [वित्त एवं बीमा](../industries/l.md) (5) · [सार्वजनिक संस्थान](../industries/p.md) (3) · [स्वास्थ्य एवं देखभाल](../industries/r.md) (3) · [पेशेवर सेवाएँ](../industries/n.md) (2) · [अन्य सेवाएँ](../industries/t.md) (2) · [व्यवसाय एवं उपभोक्ता सेवाएँ](../industries/o.md) (1) · [अभी तक वर्गीकृत नहीं किया गया है](../industries/unclassified.md) (128)
 
 ## अध्ययन करने लायक 30 ब्रांड
 
@@ -103,11 +103,11 @@ Duolingo और Ryanair जैसे ब्रांड प्रति पो�
 
 | खाता | उद्योग | फ़ॉलोअर | प्रति पोस्ट औसत लाइक | सामग्री दृष्टिकोण | अन्वेषण करें |
 | --- | --- | ---: | ---: | --- | --- |
+| o | मीडिया एवं प्रकाशन | 733 | 1.3K | Maintain a cadence of "publishing at least one app every day" to continuously release lightweight browser games, driving interaction with short, simple gameplay and leaderboards; on the illustration side, use fixed tags and consistent copy to maintain a character pixel art series, and use pixiv and DMs to handle commissions and contact. | [रिपोर्ट देखें](https://viewbrand.net/hi/reports/x/2065354875647791104/report) |
 | Shu | प्रौद्योगिकी एवं सॉफ्टवेयर | 66.9K | 525.4 | कोड स्निपेट, डेमो वीडियो और ब्लॉग लिंक के साथ सिद्धांतों को समझाते हुए, पहले व्यक्ति में तकनीकी अपडेट और स्व-निर्मित टूल (सैटोरी, एसडब्ल्यूआर, सीओबीई, जीपीयू-लेक्सर, आदि) प्रकाशित करता है; डेवलपर समुदाय में प्रभाव बनाने के लिए टीम उत्पाद प्रगति और फ्रंटएंड डिज़ाइन सोच पर रीपोस्ट/टिप्पणियाँ भी करता है। | [रिपोर्ट देखें](https://viewbrand.net/hi/reports/x/517723461/report) |
+| ごだか | मीडिया एवं प्रकाशन | 48.9K | 513.4 | With a core rhythm of introducing one game at a fixed time each day, combined with announcements of new releases, demo playtests, rankings, and archive site updates; the content leans toward fantasy, horror, grotesque, and absurd themes, presented through short copy plus videos/screenshots, and uses polls, questions, and media interviews to expand exposure for its own simulator and archive site. | [रिपोर्ट देखें](https://viewbrand.net/hi/reports/x/1269944722123943937/report) |
 | KEIAI | मीडिया एवं प्रकाशन | 300 | 278.6 | Centering on short-cycle prototyping and rapid public disclosure, the core rhythm is to provide in-development previews, launch announcements, updates, and multilingual notes for own works (such as "Rakugaki Obake" and "B3F Corridor"), iterate features based on player feedback (maps, leaderboards, background replacement), and also experiment with AI-assisted 3D and external platform releases. | [रिपोर्ट देखें](https://viewbrand.net/hi/reports/x/2107433525595230208/report) |
 | Sasha Rush | प्रौद्योगिकी एवं सॉफ्टवेयर | 87.8K | 262.9 | प्रथम-व्यक्ति शोधकर्ता परिप्रेक्ष्य से लगातार पोस्ट: फ्रंटियर पेपर और मॉडल (डीपसीक, जेमिनी, कंपोजर इत्यादि) की व्याख्या करना, इंटरैक्टिव ट्यूटोरियल और विज़ुअलाइज़ेशन (ध्यान, टेंसर, लीन औपचारिक सत्यापन) बनाना, सम्मेलन साझा करना, भर्ती करना और अकादमिक समुदाय अपडेट, और वैयक्तिकृत विनोदी टिप्पणी और आकस्मिक व्यक्तिगत इंटरैक्शन को जोड़ना, एक विशेषज्ञ छवि बनाना जो तकनीकी गहराई को पहुंच के साथ जोड़ती है। | [रिपोर्ट देखें](https://viewbrand.net/hi/reports/x/4558314927/report) |
-| Anthony Fu 🦋 @antfu.me | अभी तक वर्गीकृत नहीं किया गया है | 62.9K | 253 | — | [रिपोर्ट देखें](https://viewbrand.net/hi/reports/x/894590724322213888/report) |
-| Liquid Death | खाना-पीना | 53.1K | 236.4 | यह अतिरंजित डरावनी और आत्म-हीन हास्य के माध्यम से चर्चा पैदा करता है, लगातार नए उत्पाद लॉन्च, सीमित-संस्करण सहयोगी माल, सेलिब्रिटी/एथलीट साझेदारी, उपहार और खुदरा चैनल प्रचार के आसपास पोस्ट करता है; यह ब्रांड व्यक्तित्व को मजबूत करने और खरीदारी और जुड़ाव बढ़ाने के लिए मीम्स, लघु वीडियो और उत्तेजक कॉपी का उपयोग करता है। | [रिपोर्ट देखें](https://viewbrand.net/hi/reports/x/921836597569503233/report) |
 
 ### TikTok
 
@@ -126,7 +126,7 @@ Duolingo और Ryanair जैसे ब्रांड प्रति पो�
 <details>
 <summary>प्लेटफ़ॉर्म द्वारा ब्राउज़ करें</summary>
 
-[Facebook (70)](../industries/platforms/facebook.md) · [Instagram (652)](../industries/platforms/instagram.md) · [TikTok (194)](../industries/platforms/tiktok.md) · [X (218)](../industries/platforms/x.md) · [Xiaohongshu (12)](../industries/platforms/xiaohongshu.md) · [YouTube (181)](../industries/platforms/youtube.md)
+[Facebook (76)](../industries/platforms/facebook.md) · [Instagram (655)](../industries/platforms/instagram.md) · [TikTok (194)](../industries/platforms/tiktok.md) · [X (223)](../industries/platforms/x.md) · [Xiaohongshu (18)](../industries/platforms/xiaohongshu.md) · [YouTube (183)](../industries/platforms/youtube.md)
 
 </details>
 

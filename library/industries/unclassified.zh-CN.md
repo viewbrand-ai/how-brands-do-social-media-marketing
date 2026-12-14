@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-127 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+128 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -106,6 +106,7 @@
 | SOCIALINSIDER \| SOCIAL ANALYTICS | 待归类 | 5,038 | 32 | — | [查看报告](https://viewbrand.net/reports/instagram/5501767686/report) |
 | SparkToro | 待归类 | 2,257 | 21 | — | [查看报告](https://viewbrand.net/reports/instagram/6187608443/report) |
 | SocialPilot | 待归类 | 2,050 | 9 | — | [查看报告](https://viewbrand.net/reports/instagram/5473966360/report) |
+| Armandinho Fontoura | 待归类 | 1,977 | 0 | — | [查看报告](https://viewbrand.net/reports/x/59494070/report) |
 | Tally | 待归类 | 1,180 | 9 | — | [查看报告](https://viewbrand.net/reports/instagram/66346364688/report) |
 | Official ANKER 🤟🏼 | 待归类 | 92 | 3 | — | [查看报告](https://viewbrand.net/reports/instagram/27531472031/report) |
 | legotechnic | 待归类 | 19 | 1 | — | [查看报告](https://viewbrand.net/reports/instagram/402924788/report) |

@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文** · [Español](library/languages/README.es.md) · [Português (Brasil)](library/languages/README.pt-BR.md) · [Français](library/languages/README.fr.md) · [Deutsch](library/languages/README.de.md) · [日本語](library/languages/README.ja.md) · [Русский](library/languages/README.ru.md) · [हिन्दी](library/languages/README.hi.md) · [Bahasa Indonesia](library/languages/README.id.md)
 
-Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 1,327 个社媒账号，覆盖 6 个平台，更新于 2026-12-14。
+Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 1,349 个社媒账号，覆盖 6 个平台，更新于 2026-12-15。
 
 **[查看品牌营销报告](https://viewbrand.net/reports?utm_source=github&utm_medium=readme)** · [爆款帖子与选题](https://viewbrand.net/posts) · [内容策略拆解](https://viewbrand.net/reports/x/3181020308/report) · [品牌营销报告](https://viewbrand.net/reports)
 
-**按行业看营销案例**：[制造业](library/industries/c.zh-CN.md) (478) · [媒体与内容](library/industries/j.zh-CN.md) (338) · [零售与电商](library/industries/g.zh-CN.md) (108) · [住宿与餐饮](library/industries/i.zh-CN.md) (87) · [科技与软件](library/industries/k.zh-CN.md) (77) · [建筑](library/industries/f.zh-CN.md) (23) · [交通运输](library/industries/h.zh-CN.md) (23) · [体育与娱乐](library/industries/s.zh-CN.md) (22) · [教育](library/industries/q.zh-CN.md) (15) · [房地产](library/industries/m.zh-CN.md) (8) · [农林渔业](library/industries/a.zh-CN.md) (7) · [金融与保险](library/industries/l.zh-CN.md) (4) · [医疗健康](library/industries/r.zh-CN.md) (3) · [专业服务](library/industries/n.zh-CN.md) (2) · [公共机构](library/industries/p.zh-CN.md) (2) · [其他服务](library/industries/t.zh-CN.md) (2) · [企业与生活服务](library/industries/o.zh-CN.md) (1) · [待归类](library/industries/unclassified.zh-CN.md) (127)
+**按行业看营销案例**：[制造业](library/industries/c.zh-CN.md) (481) · [媒体与内容](library/industries/j.zh-CN.md) (347) · [零售与电商](library/industries/g.zh-CN.md) (113) · [住宿与餐饮](library/industries/i.zh-CN.md) (87) · [科技与软件](library/industries/k.zh-CN.md) (77) · [建筑](library/industries/f.zh-CN.md) (25) · [交通运输](library/industries/h.zh-CN.md) (23) · [体育与娱乐](library/industries/s.zh-CN.md) (22) · [教育](library/industries/q.zh-CN.md) (15) · [房地产](library/industries/m.zh-CN.md) (8) · [农林渔业](library/industries/a.zh-CN.md) (7) · [金融与保险](library/industries/l.zh-CN.md) (5) · [公共机构](library/industries/p.zh-CN.md) (3) · [医疗健康](library/industries/r.zh-CN.md) (3) · [专业服务](library/industries/n.zh-CN.md) (2) · [其他服务](library/industries/t.zh-CN.md) (2) · [企业与生活服务](library/industries/o.zh-CN.md) (1) · [待归类](library/industries/unclassified.zh-CN.md) (128)
 
 ## 30 个值得拆解的品牌
 
@@ -103,11 +103,11 @@ Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的�
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
+| o | 媒体与内容 | 733 | 1,264 | 以“每天至少发布一个应用”为节奏持续推出轻量浏览器游戏，用短小玩法与排行榜驱动互动；插画侧以固定标签和统一文案维持角色像素画系列，并通过pixiv与DM承接作品与联络。 | [查看报告](https://viewbrand.net/reports/x/2065354875647791104/report) |
 | Shu | 科技与软件 | 6.7万 | 525 | 以第一人称发布技术更新与自研工具（Satori、SWR、COBE、gpu-lexer 等），结合代码片段、演示视频和博客链接讲解原理；同时转发/点评团队产品进展与前端设计思考，形成开发者社区影响力。 | [查看报告](https://viewbrand.net/reports/x/517723461/report) |
+| ごだか | 媒体与内容 | 4.9万 | 513 | 以每日固定时段介绍一款游戏为核心节奏，配合新作发售、体验版试玩、排行榜与档案站更新公告；内容偏好奇幻、恐怖、猎奇与荒诞题材，通过短文案加视频/截图呈现，并借助投票、提问与媒体采访扩大自有模拟器与档案站的曝光。 | [查看报告](https://viewbrand.net/reports/x/1269944722123943937/report) |
 | KEIAI | 媒体与内容 | 300 | 279 | 以短周期原型开发与快速公开为核心节奏，围绕自有作品（如「らくがきおばけ」「B3F連絡通路」）做开发中预告、上线公告、更新与多语言化说明，并借助玩家反馈迭代功能（地图、排行榜、背景替换），同时尝试AI辅助3D与外部平台发布。 | [查看报告](https://viewbrand.net/reports/x/2107433525595230208/report) |
 | Sasha Rush | 科技与软件 | 8.8万 | 263 | 以第一人称研究者视角持续输出：解读前沿论文与模型（DeepSeek、Gemini、Composer 等），制作交互式教程与可视化（注意力、张量、Lean 形式化验证），分享会议、招聘与学术社区动态，并穿插个人化幽默评论与生活化互动，塑造兼具技术深度与亲和力的专家形象。 | [查看报告](https://viewbrand.net/reports/x/4558314927/report) |
-| Anthony Fu 🦋 @antfu.me | 待归类 | 6.3万 | 253 | — | [查看报告](https://viewbrand.net/reports/x/894590724322213888/report) |
-| Liquid Death | 食品饮料与餐饮 | 5.3万 | 236 | 以夸张恐怖与自嘲式幽默制造话题，围绕新品发布、限量联名周边、名人/运动员合作、抽奖与零售渠道促销持续输出；用梗图、短视频和挑衅式文案强化品牌人设并引导购买与互动。 | [查看报告](https://viewbrand.net/reports/x/921836597569503233/report) |
 
 ### TikTok
 
@@ -126,7 +126,7 @@ Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的�
 <details>
 <summary>按平台浏览</summary>
 
-[Facebook (70)](library/industries/platforms/facebook.zh-CN.md) · [Instagram (652)](library/industries/platforms/instagram.zh-CN.md) · [TikTok (194)](library/industries/platforms/tiktok.zh-CN.md) · [X (218)](library/industries/platforms/x.zh-CN.md) · [小红书 (12)](library/industries/platforms/xiaohongshu.zh-CN.md) · [YouTube (181)](library/industries/platforms/youtube.zh-CN.md)
+[Facebook (76)](library/industries/platforms/facebook.zh-CN.md) · [Instagram (655)](library/industries/platforms/instagram.zh-CN.md) · [TikTok (194)](library/industries/platforms/tiktok.zh-CN.md) · [X (223)](library/industries/platforms/x.zh-CN.md) · [小红书 (18)](library/industries/platforms/xiaohongshu.zh-CN.md) · [YouTube (183)](library/industries/platforms/youtube.zh-CN.md)
 
 </details>
 

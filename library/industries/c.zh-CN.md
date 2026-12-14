@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-478 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+481 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -18,7 +18,6 @@
 | apple | 消费电子 | 3820.7万 | 19.1万 | 以创作者作品和幕后故事为主，突出 iPhone 相机功能与拍摄场景；穿插体育、音乐、影视与品牌周年内容，强化产品体验与生态联动。 | [查看报告](https://viewbrand.net/reports/instagram/5821462185/report) |
 | H&amp;M | 制造业 | 3809.5万 | 8,584 | 围绕春夏/秋冬季节系列与限时设计师联名（Stella McCartney、Livia、WARDROBE.NYC、Elie Saab、Kelly Wearstler HOME 等）做分阶段预热—首发—售罄节奏；借助明星与造型师出镜、秀场与派对现场、穿搭公式与配饰细节内容，将秀场话题转化为 hm.com 与门店的即时购买入口。 | [查看报告](https://viewbrand.net/reports/instagram/23410080/report) |
 | Lamborghini | 制造业 | 3619.7万 | 10.9万 | 通过车型视觉大片、技术参数解读、Ad Personam个性化定制、赛车运动与车主社群活动等内容，持续强化高性能、意大利设计与专属体验的品牌形象，并借助游戏、科技与跨界合作触达更广泛受众。 | [查看报告](https://viewbrand.net/reports/instagram/22686243/report) |
-| MrBeast | 制造业 | 3500.0万 | 3.8万 | 内容策略为多平台引流+强互动+使命叙事：①用极具悬念和争议性的提问/挑战预告（奖金、按钮困境、点赞抽奖）驱动回复与转发；②同步发布YouTube新视频、Beast Games（Prime Video）、Feastables产品、主题公园、直播等跨平台内容；③持续输出慈善里程碑（种树、净水、供餐、建学校、救助动物/病童）塑造“做好事”的品牌价值；④穿插个人生活（婚礼、生日、成长回顾）与创作者行业观点，拉近粉丝关系并强化个人IP；⑤通过招聘/征稿/品牌合作征集等帖子实现内容生产和商业合作招募。 | [查看报告](https://viewbrand.net/reports/x/2455740283/report) |
 | Porsche | 汽车 | 3371.3万 | 18.5万 | 以#PorscheMoment社区投稿和摄影师合作为高频内容支柱，持续展示911、Taycan、Cayenne等车型与Sonderwunsch/Paint to Sample个性化定制；穿插Formula E与赛车运动战报、Sportscar Together Day等社群活动、Porsche Travel Experience旅行路线及La Marzocco等品牌联名，强化性能、设计与社群归属感。 | [查看报告](https://viewbrand.net/reports/instagram/462752227/report) |
 | Prada | 制造业 | 3356.4万 | 8.9万 | 以系列化视觉叙事与名人/大使背书为核心，围绕时装秀与广告 campaign 分阶段密集发布；穿插红毯与编辑大片造型展示、门店开业与 Prada Galleria/Pradasphere 文化项目、Re-Nylon/Re-Cashmere 等材料叙事，以及 Prada Linea Rossa 与 Red Bull 的极限运动联名，统一导流至官网与预约链接。 | [查看报告](https://viewbrand.net/reports/instagram/304662892/report) |
 | Ferrari | 制造业 | 3237.1万 | 9.7万 | 以新车与特别版车型发布为核心，穿插赛道赛事、品牌活动（Cavalcade、Goodwood、Pebble Beach）、博物馆与历史传承、定制化Tailor Made及名人合作内容，强化性能、工艺与意大利优雅的品牌叙事。 | [查看报告](https://viewbrand.net/reports/instagram/1769476128/report) |
@@ -322,6 +321,7 @@
 | LaCroix Sparkling Water | 制造业 | 30.5万 | 361 | 以高辨识度的视觉与文案风格持续输出风味与场景内容；用节日与季节节点驱动配方类内容；借助SI Swimsuit、Outside Lands、美食节等线下活动与联名扩大曝光；通过赠品、投票、表情互动与校园大使计划提升参与和用户生成内容。 | [查看报告](https://viewbrand.net/reports/instagram/597611708/report) |
 | COROS | 制造业 | 30.3万 | 6,662 | 以产品发布与配色/版本更新维持商业节奏，穿插运动员签约、赛事战报与训练数据解读建立专业可信度；通过功能教程、App 更新与第三方平台互联提升使用黏性，并借助越野跑、攀岩、骑行、钓鱼等户外场景拓展人群。 | [查看报告](https://viewbrand.net/reports/instagram/3546816586/report) |
 | Rab | 制造业 | 30.1万 | 1,994 | 以运动员与探险叙事为主轴，穿插新品与系列发布、装备技术讲解、户外安全与技能教学，并展示供应链合规、环保认证与公益合作，强化专业可信与社群认同。 | [查看报告](https://viewbrand.net/reports/instagram/338586894/report) |
+| 半佛仙人 | 制造业 | 29.9万 | 1,153 | 围绕品牌与消费现象做商业逻辑拆解，穿插职场、情感、社会话题的辛辣评论，以标题党式反问和幽默讽刺吸引互动，内容覆盖餐饮、汽车、科技、零售等多行业。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/5e6759c2000000000100b4b7/report) |
 | Little Tikes | 制造业 | 29.4万 | 8,258 | 以官方短视频与图文展示产品玩法，结合 LittleTikeOfTheWeek 用户投稿、亲子节日内容、达人合作（#ad/#LittleTikesPartner）与零售商（Walmart、Amazon、Target、Costco 等）促销及抽奖活动，强化品牌怀旧感与家庭场景渗透。 | [查看报告](https://viewbrand.net/reports/instagram/29783078/report) |
 | Chomps | 制造业 | 29.4万 | 114 | 以场景化短视频（上学接送、健身、通勤、节日）展示便携蛋白零食卖点，配合口味投票、盲测、表情包式玩梗提升互动；通过直播、限时促销、节日礼盒与零售商合作（Target、7-Eleven、Casey's、Starbucks 等）推动购买与复购。 | [查看报告](https://viewbrand.net/reports/tiktok/6807573460060832774/report) |
 | Bowers &amp; Wilkins | 制造业 | 29.3万 | 1,483 | 以产品系列（800/700/600 Series、Nautilus、Zeppelin、Pi8/Px7/Px8）分主题持续发布外观与工艺细节，结合 Abbey Road、McLaren F1、Aston Martin、Polestar、Volvo、BMW 等联名与车载合作，并穿插音乐专辑推荐、音乐人访谈与品牌历史内容，强化高端声学与音乐文化形象。 | [查看报告](https://viewbrand.net/reports/instagram/3908589/report) |
@@ -427,9 +427,12 @@
 | Herman Miller Asia | 制造业 | 1.5万 | 30 | 以产品介绍与设计故事为核心内容，围绕 Asari、Aeron、Cosm、Zeph、Fuld、OE1、Byne、Ratio 等系列持续输出功能卖点与设计理念；穿插品牌百年历史、Eames 等设计大师档案与获奖信息强化设计权威；结合海洋塑料回收等可持续议题与本地项目案例（如印度税务公司、亚洲本地化 CK8）贴近区域市场；通过 link in bio 引导至官网转化。 | [查看报告](https://viewbrand.net/reports/instagram/2091067799/report) |
 | Tony's Coffee | 制造业 | 6,516 | 93 | 通过新品与季节限定豆、订阅与礼赠方案、折扣与抽奖活动驱动线上销售；借助本地商户联名、公益捐赠与环保项目强化社区与可持续叙事；以冲煮教程、产地故事和员工/艺术家介绍做内容种草。 | [查看报告](https://viewbrand.net/reports/instagram/23977477/report) |
 | ViyarStone \| Натуральний і штучний камінь | 制造业 | 4,132 | 109 | 以成品案例与材料科普建立专业形象，通过材质对比、真假辨析、破坏性测试与保养指南降低选购门槛；持续展示工厂与安装工艺细节强化品质信任；用设计师/家具商合作内容、工作坊与行业展会活动拓展 B 端渠道；配合折扣促销、抽奖与展厅引流促进转化。 | [查看报告](https://viewbrand.net/reports/instagram/59633034423/report) |
+| مطابخ يوسف الحفني | 制造业 | 350 | 53 | 以成品厨房实拍与材质细节展示为核心，配合交付承诺、质保与联系方式引导私信/WhatsApp预约；早期帖子夹杂宗教语录与诵经内容，与当前商业定位不一致，属于历史遗留内容。 | [查看报告](https://viewbrand.net/reports/instagram/7935973190/report) |
 | Штучний Камінь Стільниці Eurolux | 制造业 | 332 | 11 | 以实拍成品案例为核心内容，逐条标注材料品牌与花色（Avant、Vicostone、Caesarstone、Laminar、Tristone、Grandex 等）及厚度、边缘、水槽一体化等工艺细节；穿插新品花色与库存通报、工厂与展厅视频，并持续邀请设计工作室、家具公司、项目机构与施工方合作。 | [查看报告](https://viewbrand.net/reports/instagram/8234750037/report) |
 | Topdon | 制造业 | — | — | 以产品功能演示与维修实操教程建立专业可信度，结合 AI 诊断 Beta 招募、PTEN 奖项与 SEMA/AAPEX 等展会强化行业影响力，穿插黑五促销、赠品活动与节日问候提升互动与转化。 | [查看报告](https://viewbrand.net/reports/facebook/100063549802476/report) |
+| مطابخ سيتي كيتشن City Kitchen | 制造业 | — | — | 以阿拉伯语埃及方言发布产品卖点型图文与短视频，围绕材质（Poly-Lac、HPL、PS）、防潮防刮、空间利用与定制设计反复教育用户，并统一附上电话与门店地址引导私信咨询与到店。 | [查看报告](https://viewbrand.net/reports/facebook/100063976331841/report) |
 | Dahua Technology Egypt | 制造业 | — | — | 以产品功能卖点图文/短视频持续种草，覆盖WizColor、WizSeek、AirShield、WizTalk、DMSS等系列；通过DHCA培训、Dahua Pro Challenge与Xpert League等本地化活动维系安装商与合作伙伴社群，并用阿拉伯语与英语双语内容贴近埃及受众。 | [查看报告](https://viewbrand.net/reports/facebook/100064009384727/report) |
+| الماسية للمطابخ الالمونيوم | 制造业 | — | — | 以成品厨房实拍与材质科普（HPL、Polylac、PVC、铝、Cladding）展示设计与工艺，配合折扣促销、门店地址与电话引导到店咨询，并穿插节日问候与客户好评维护信任。 | [查看报告](https://viewbrand.net/reports/facebook/100064163585060/report) |
 | فخري السعدنى لإستاندات عرض المجوهرات و العلب المستوردة و التصنيع المحلي | 制造业 | — | — | 以产品实拍与短视频展示材质、工艺与配色，突出“独家、高质感、土耳其2026新款”等卖点；反复标注联系电话、WhatsApp、门店地址与营业时间引导到店与下单；通过展示与Pandora、BRIX、Gold Palace等珠宝品牌的合作案例强化专业背书，并强调批量供货与定制能力。 | [查看报告](https://viewbrand.net/reports/facebook/100070913224317/report) |
 | Kitchenco | 制造业 | — | — | 以产品实拍与设计效果展示为主，配合材质工艺科普（UPVC结构、板材差异、台面选择）建立专业信任；持续引导私信咨询、电话预约与到店参观，并用限时折扣和分期预算话术促进转化。 | [查看报告](https://viewbrand.net/reports/facebook/61582027876230/report) |
 | philipssonicarepro | 制造业 | — | 238 | 以口腔健康科普与临床证据为核心，结合世界口腔健康日等节点活动、行业展会（CDA、RDH Under One Roof、ADHA等）现场内容、CE课程与网络研讨会推广、专业KOL合作开箱与体验分享，以及面向专业人群的ProShop优惠引导，强化品牌在口腔专业人士中的信任与推荐意愿。 | [查看报告](https://viewbrand.net/reports/instagram/12005148155/report) |

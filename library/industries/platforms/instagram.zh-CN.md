@@ -2,7 +2,7 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 652 个公开账号，按粉丝规模排列。
+本页列出 655 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -600,6 +600,7 @@
 | usmile | 制造业 | 4.1万 | 53 | 以产品种草与功能科普为核心，配合新品预告、开箱教程、节日促销与抽奖互动；通过创作者与牙医背书、儿童刷牙挑战和亲子内容强化家庭场景，并用限时折扣与优惠码驱动转化。 | [查看报告](https://viewbrand.net/reports/instagram/47715409496/report) |
 | Arlo Smart Home | 制造业 | 3.8万 | 1,840 | 以用户投稿的 #CaughtOnArlo 趣味片段（宠物、快递、家人日常）作为高互动内容主线，穿插产品功能介绍、新品发布、节日与节点营销、Amazon Prime Day/黑五等促销导流，并配合达人合作（#ArloPartner）与抽奖活动扩大触达与转化。 | [查看报告](https://viewbrand.net/reports/instagram/1502374513/report) |
 | Metricool ♾️ | 媒体与内容 | 3.8万 | 153 | 以社交媒体经理为核心受众，混合发布四类内容：工具与产品功能更新（排程、分析、Flows、AI 连接器）、行业数据研究与报告（Instagram/TikTok/LinkedIn/YouTube/AI/电商研究）、可复用的内容策略与创作技巧（钩子、轮播、格式选择、日历与月度选题）、以及面向 SMM 群体的共鸣梗图与职业关怀内容；通过评论关键词触发私信资源、免费课程与线上峰会实现获客与社群运营。 | [查看报告](https://viewbrand.net/reports/instagram/49546367846/report) |
+| Armandinho Fontoura Info 🇧🇷 | 公共机构 | 3.6万 | 724 | 以高频率短视频和图文输出政治立场，内容高度围绕选举动员、党派攻防和保守价值观议题；大量使用“我们vs他们”的对抗框架，攻击左翼与司法系统，动员博索纳罗阵营选民；穿插市政工作成果展示（交通、基建、公共安全）与家庭生活元素，塑造“街头战士+顾家保守派”人设；通过话题标签、投票号码、材料领取等方式引导线下行动和投票。 | [查看报告](https://viewbrand.net/reports/instagram/145060207/report) |
 | Visit Japan Singapore | 公共机构 | 3.5万 | 1,238 | 以四季花期与红叶等时令景观为内容主线，按都道府县与地区持续输出景点、交通方式与行程建议；结合节庆活动、美食与温泉等体验型内容；通过SJ60新日建交60周年、GO Japan Lah!等 campaign、抽奖与线下展会活动进行受众互动与转化引导。 | [查看报告](https://viewbrand.net/reports/instagram/47847394027/report) |
 | Airtable | 待归类 | 3.4万 | 51 | — | [查看报告](https://viewbrand.net/reports/instagram/2136551647/report) |
 | ActiveCampaign | 待归类 | 3.2万 | 44 | — | [查看报告](https://viewbrand.net/reports/instagram/2959392746/report) |
@@ -639,6 +640,7 @@
 | TURBO Computer تربو للحاسبات | 零售与电商 | 783 | 2 | 以品牌机型（Lenovo、ASUS、HP、MSI、Dell、Acer、Alienware）的详细规格与折扣价格为核心内容，配合节日与季中促销（开斋节、年中、黑五、返校）持续发布单品与整机组合报价；同时展示客户评价、抽奖与高校活动赞助，强化本地信任与售后支持形象。 | [查看报告](https://viewbrand.net/reports/instagram/8217675170/report) |
 | كنزى “هدايا-فضيات-عطور" | 零售与电商 | 417 | 2 | 以产品实拍图为主，逐条展示银饰、戒指、项链、手链、香水与礼盒；早期侧重银饰定制与刻字，后期转向代理品牌“روائع”的香水系列，用香调描述、场景化文案与礼盒包装突出奢华感，并引导私信、评论或官网下单。 | [查看报告](https://viewbrand.net/reports/instagram/39238259159/report) |
 | Blue Marketing | 媒体与内容 | 400 | 6 | 以阿拉伯语教育型内容输出营销知识（品牌、SEO、广告投放、消费者心理、漏斗营销等），结合节日问候、团队活动与招聘帖塑造亲和力与雇主形象，并在帖文中持续引导电话/WhatsApp咨询与到店地址，实现内容获客与品牌信任建设。 | [查看报告](https://viewbrand.net/reports/instagram/45308900581/report) |
+| مطابخ يوسف الحفني | 制造业 | 350 | 53 | 以成品厨房实拍与材质细节展示为核心，配合交付承诺、质保与联系方式引导私信/WhatsApp预约；早期帖子夹杂宗教语录与诵经内容，与当前商业定位不一致，属于历史遗留内容。 | [查看报告](https://viewbrand.net/reports/instagram/7935973190/report) |
 | Building Tomorrow Together - Amaravati | 建筑 | 345 | 34 | 以“建设中的阿马拉瓦蒂/安得拉邦”为主线，选取机场、道路、铁路、量子科技、学校、医院、产业园区等具体项目作为内容锚点，用数据与项目清单呈现进展；在叙述中强调就业、投资与住房需求等外溢效应，引导受众关注首都区房地产与投资机会，并借助政治人物与知名企业标签扩大传播。 | [查看报告](https://viewbrand.net/reports/instagram/10274830952/report) |
 | Штучний Камінь Стільниці Eurolux | 制造业 | 332 | 11 | 以实拍成品案例为核心内容，逐条标注材料品牌与花色（Avant、Vicostone、Caesarstone、Laminar、Tristone、Grandex 等）及厚度、边缘、水槽一体化等工艺细节；穿插新品花色与库存通报、工厂与展厅视频，并持续邀请设计工作室、家具公司、项目机构与施工方合作。 | [查看报告](https://viewbrand.net/reports/instagram/8234750037/report) |
 | Saad Kamal | 零售与电商 | 167 | 4 | 以Instagram短视频与图文持续发布机型配置、价格与促销信息，围绕开学、斋月、新年、埃及国家队赛事等节点做限时折扣与赠品活动；强调实体门店、验机、保修与本地最低价，引导电话/WhatsApp咨询与到店体验，并穿插个人生活与宗教内容维持账号活跃。 | [查看报告](https://viewbrand.net/reports/instagram/7812021416/report) |
@@ -648,6 +650,7 @@
 | Look Optics | 零售与电商 | 38 | 1 | 以简短阿拉伯语图文和短视频展示新品与款式，围绕开学季、期中假期等节点推出学生与电脑防护镜片折扣，反复强调门店地址与电话以引导到店咨询。 | [查看报告](https://viewbrand.net/reports/instagram/56591781447/report) |
 | legotechnic | 待归类 | 19 | 1 | — | [查看报告](https://viewbrand.net/reports/instagram/402924788/report) |
 | philipssonicarepro | 制造业 | — | 238 | 以口腔健康科普与临床证据为核心，结合世界口腔健康日等节点活动、行业展会（CDA、RDH Under One Roof、ADHA等）现场内容、CE课程与网络研讨会推广、专业KOL合作开箱与体验分享，以及面向专业人群的ProShop优惠引导，强化品牌在口腔专业人士中的信任与推荐意愿。 | [查看报告](https://viewbrand.net/reports/instagram/12005148155/report) |
+| steven\_marque\_official | 媒体与内容 | — | 3 | 以高频、模板化的专辑/单曲发行预告与致谢 Amazon Music 为主轴，穿插影视项目公告、书籍预售与获奖信息、文化评论长文链接及个人纪念性内容，强化独立创作者与多栖艺术家的品牌形象。 | [查看报告](https://viewbrand.net/reports/instagram/1344030699/report) |
 | nike | 待归类 | — | 26.2万 | — | [查看报告](https://viewbrand.net/reports/instagram/13460080/report) |
 | trayatadepalli | 建筑 | — | 15 | 以品牌宣言与设计理念开篇，结合 KMV 集团百年工程背书、Vivaan 已交付社区案例、Bhoomi Puja 仪式与 Krishna 河畔自然景观建立信任；通过社区配套、道路绿化等细节展示产品力，并以多户型产品线介绍与私信咨询引导转化。 | [查看报告](https://viewbrand.net/reports/instagram/15474876524/report) |
 | sundaebody | 制造业 | — | 427 | 以高视觉化短视频和图文持续教育“Scent Stacking™”三步护理流程，用甜点/饮品香型与情绪化场景强化记忆点；高频发布新品与季节限定（Brunch、Holiday、Cocktail 系列），结合线下快闪、社群活动、UGC 创作者内容与抽奖互动拉动参与，并反复露出零售商与官网购买入口。 | [查看报告](https://viewbrand.net/reports/instagram/16903816744/report) |

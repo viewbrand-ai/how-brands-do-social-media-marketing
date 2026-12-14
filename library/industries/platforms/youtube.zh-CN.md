@@ -2,11 +2,12 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 181 个公开账号，按粉丝规模排列。
+本页列出 183 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
 | Saregama Music | 待归类 | — | 1,635 | — | [查看报告](https://viewbrand.net/reports/youtube/UC_A7K2dXFsTMAciGmnNxy-Q/report) |
+| NEVER TOO SMALL | 建筑 | — | — | 以长视频深度探访小户型住宅与改造案例为核心，配合短视频提炼空间技巧、设计观点与产品/杂志推广；内容覆盖全球城市案例、设计师访谈与生活方式延伸，形成从案例展示到灵感指南的媒体矩阵。 | [查看报告](https://viewbrand.net/reports/youtube/UC_zQ777U6YTyatP3P1wi3xw/report) |
 | PewDiePie | 媒体与内容 | — | 22.6万 | 以游戏内容维持核心受众，通过反应类、挑战类和 vlog 内容扩展娱乐与生活话题；频繁与品牌合作进行广告植入，并推广自有周边与游戏产品；利用家庭、宠物、旅行等个人生活叙事增强粉丝黏性。 | [查看报告](https://viewbrand.net/reports/youtube/UC-lHJZR3Gqxm24_Vd_AJ5Yw/report) |
 | Alan Fisher | 建筑 | — | — | 以长视频深度解说为主，辅以短视频与音乐混剪；围绕具体城市、线路、项目与政策议题做案例式分析，常以批评与辩护并存的立场讨论交通投资、土地利用与铁路发展，并通过赞助与商务联系实现商业化。 | [查看报告](https://viewbrand.net/reports/youtube/UC-LM91jkqJdWFvm9B5G-w7Q/report) |
 | Code Bullet | 媒体与内容 | — | — | 以“AI学习玩游戏”为核心系列，结合强化学习、遗传算法与神经网络等主题，通过挑战、复刻、限时开发与短视频花絮制造娱乐性与话题性，并穿插算法科普与频道互动内容。 | [查看报告](https://viewbrand.net/reports/youtube/UC0e3QhIYukixgh5VVpKHH9Q/report) |
@@ -21,6 +22,7 @@
 | History Matters | 媒体与内容 | — | — | 以短动画纪录片形式，围绕“为什么没有/为什么发生”的历史反事实与制度选择问题，提供可复习的入门解释；选题覆盖世界史与欧洲史，并延伸至较少被讨论的历史细节。 | [查看报告](https://viewbrand.net/reports/youtube/UC22BdTgxefuvUivrjesETjg/report) |
 | 5-Minute Crafts | 媒体与内容 | — | 5,979 | 以短平快的合集式视频和高频Shorts输出为主，采用彩虹、迷你、省钱、改造等强视觉钩子；围绕校园、节日、亲子等场景做主题化内容；通过品牌合作、产品植入（如WowCube、Walmart手工套装）与多频道矩阵导流实现商业化。 | [查看报告](https://viewbrand.net/reports/youtube/UC295-Dw_tDNtZXFeAPAW6Aw/report) |
 | EEVblog | 制造业 | — | 2,144 | 以长视频评测、拆解与维修为主，配合直播问答、Mailbag、教程系列与 eevBLAB 评论栏目；围绕万用表、示波器、电源等测试仪器做对比与实测，穿插拆机捡漏、电池与太阳能等能源话题，并通过论坛、商店与赞助渠道维持社区与商业闭环。 | [查看报告](https://viewbrand.net/reports/youtube/UC2DjFE7Xf11URZqWBigcVOQ/report) |
+| VMAD | 金融与保险 | — | — | 以短视频与长视频结合，围绕Dealing Range单一方法论输出交易复盘、逆势交易规则与挑战失败原因，强调去指标化与情绪管理，用个人经历与规则清单建立可信度并引导至Telegram免费课程。 | [查看报告](https://viewbrand.net/reports/youtube/UC2E2LwjWo3fsnfRjDutthPA/report) |
 | Amaravati Capital Updates - Ai City | 建筑 | — | — | 以短视频和航拍/实地视频为主，按项目类型（道路、地标塔楼、医院、学校、酒店等）持续跟踪施工进度，用“图纸变现实”的对比视角展示变化；辅以少量直播和月度综述，回应关于城市是否下沉等争议话题，服务关注阿马拉瓦蒂发展的本地及海外泰卢固语受众。 | [查看报告](https://viewbrand.net/reports/youtube/UC2FbBod6fKYp8ZhrO3z_Xlg/report) |
 | A4 | 零售与电商 | — | 89.1万 | 以夸张挑战与剧情化整蛊制造强娱乐性，用固定团队角色（Марк、Риви等）和流行IP（鱿鱼游戏、Ronaldo、Ballerina Cappuccino）维持话题度；长视频与Shorts双线更新，通过订阅号召与多平台导流沉淀粉丝；内容中高频植入A4自有品牌及Burger King、Magnit等赞助合作实现变现。 | [查看报告](https://viewbrand.net/reports/youtube/UC2tsySbe9TNrI-xh2lximHA/report) |
 | Peter McKinnon | 媒体与内容 | — | — | 通过相机与数码新品评测、拍摄技巧与创作理念分享、手帐与文具日常等短视频和长视频混合发布，结合品牌合作与个人叙事维持创作者社群互动。 | [查看报告](https://viewbrand.net/reports/youtube/UC3DkFux8Iv-aYnTRWzwaiBA/report) |

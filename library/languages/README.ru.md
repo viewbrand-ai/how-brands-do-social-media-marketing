@@ -2,11 +2,11 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · **Русский** · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md)
 
-Как Duolingo, Ryanair и другие бренды получают в среднем более 10 000 лайков на пост? Изучите их контент-стратегии, популярные публикации и приёмы вовлечения, чтобы найти идеи для своего маркетинга. 1,327 аккаунтов на 6 платформах, обновлено 2026-12-14.
+Как Duolingo, Ryanair и другие бренды получают в среднем более 10 000 лайков на пост? Изучите их контент-стратегии, популярные публикации и приёмы вовлечения, чтобы найти идеи для своего маркетинга. 1,349 аккаунтов на 6 платформах, обновлено 2026-12-15.
 
 **[Смотреть маркетинговые отчёты брендов](https://viewbrand.net/ru/reports?utm_source=github&utm_medium=readme)** · [Популярные публикации и идеи для контента](https://viewbrand.net/ru/posts) · [Разбор контент-стратегии](https://viewbrand.net/ru/reports/x/3181020308/report) · [Отчеты по бренд-маркетингу](https://viewbrand.net/ru/reports)
 
-**Примеры маркетинга по отраслям**：[Производство](../industries/c.md) (478) · [СМИ и издательское дело](../industries/j.md) (338) · [Розничная торговля и электронная коммерция](../industries/g.md) (108) · [Гостеприимство и питание](../industries/i.md) (87) · [Технологии и программное обеспечение](../industries/k.md) (77) · [Строительство](../industries/f.md) (23) · [Транспорт](../industries/h.md) (23) · [Спорт и развлечения](../industries/s.md) (22) · [Образование](../industries/q.md) (15) · [Недвижимость](../industries/m.md) (8) · [Сельское хозяйство](../industries/a.md) (7) · [Финансы и страхование](../industries/l.md) (4) · [Здоровье и уход](../industries/r.md) (3) · [Профессиональные услуги](../industries/n.md) (2) · [Государственные учреждения](../industries/p.md) (2) · [Другие услуги](../industries/t.md) (2) · [Бизнес и потребительские услуги](../industries/o.md) (1) · [Еще не классифицировано](../industries/unclassified.md) (127)
+**Примеры маркетинга по отраслям**：[Производство](../industries/c.md) (481) · [СМИ и издательское дело](../industries/j.md) (347) · [Розничная торговля и электронная коммерция](../industries/g.md) (113) · [Гостеприимство и питание](../industries/i.md) (87) · [Технологии и программное обеспечение](../industries/k.md) (77) · [Строительство](../industries/f.md) (25) · [Транспорт](../industries/h.md) (23) · [Спорт и развлечения](../industries/s.md) (22) · [Образование](../industries/q.md) (15) · [Недвижимость](../industries/m.md) (8) · [Сельское хозяйство](../industries/a.md) (7) · [Финансы и страхование](../industries/l.md) (5) · [Государственные учреждения](../industries/p.md) (3) · [Здоровье и уход](../industries/r.md) (3) · [Профессиональные услуги](../industries/n.md) (2) · [Другие услуги](../industries/t.md) (2) · [Бизнес и потребительские услуги](../industries/o.md) (1) · [Еще не классифицировано](../industries/unclassified.md) (128)
 
 ## 30 брендов, которые стоит изучить
 
@@ -103,11 +103,11 @@
 
 | Аккаунт | Отрасль | Подписчики | Среднее число лайков на пост | Контентный подход | Подробнее |
 | --- | --- | ---: | ---: | --- | --- |
+| o | СМИ и издательское дело | 733 | 1.3K | Maintain a cadence of "publishing at least one app every day" to continuously release lightweight browser games, driving interaction with short, simple gameplay and leaderboards; on the illustration side, use fixed tags and consistent copy to maintain a character pixel art series, and use pixiv and DMs to handle commissions and contact. | [Смотреть отчёт](https://viewbrand.net/ru/reports/x/2065354875647791104/report) |
 | Shu | Технологии и программное обеспечение | 66.9K | 525.4 | Публикует технические обновления и собственные инструменты (Satori, SWR, COBE, gpu-lexer и т. д.) от первого лица, объясняя принципы с помощью фрагментов кода, демонстрационных видеороликов и ссылок на блоги; также репостит/комментирует прогресс команды в разработке продукта и дизайнерское мышление, чтобы усилить влияние в сообществе разработчиков. | [Смотреть отчёт](https://viewbrand.net/ru/reports/x/517723461/report) |
+| ごだか | СМИ и издательское дело | 48.9K | 513.4 | With a core rhythm of introducing one game at a fixed time each day, combined with announcements of new releases, demo playtests, rankings, and archive site updates; the content leans toward fantasy, horror, grotesque, and absurd themes, presented through short copy plus videos/screenshots, and uses polls, questions, and media interviews to expand exposure for its own simulator and archive site. | [Смотреть отчёт](https://viewbrand.net/ru/reports/x/1269944722123943937/report) |
 | KEIAI | СМИ и издательское дело | 300 | 278.6 | Centering on short-cycle prototyping and rapid public disclosure, the core rhythm is to provide in-development previews, launch announcements, updates, and multilingual notes for own works (such as "Rakugaki Obake" and "B3F Corridor"), iterate features based on player feedback (maps, leaderboards, background replacement), and also experiment with AI-assisted 3D and external platform releases. | [Смотреть отчёт](https://viewbrand.net/ru/reports/x/2107433525595230208/report) |
 | Sasha Rush | Технологии и программное обеспечение | 87.8K | 262.9 | Постоянно публикует сообщения с точки зрения исследователя от первого лица: интерпретирует передовые статьи и модели (DeepSeek, Gemini, Composer и т. д.), создает интерактивные учебные пособия и визуализации (внимание, тензоры, формальная проверка Lean), делится новостями конференций, найма и академического сообщества, а также чередует персонализированные юмористические комментарии и случайное личное общение, создает имидж эксперта, который сочетает в себе техническую глубину с доступностью. | [Смотреть отчёт](https://viewbrand.net/ru/reports/x/4558314927/report) |
-| Anthony Fu 🦋 @antfu.me | Еще не классифицировано | 62.9K | 253 | — | [Смотреть отчёт](https://viewbrand.net/ru/reports/x/894590724322213888/report) |
-| Liquid Death | Еда и напитки | 53.1K | 236.4 | Он создает ажиотаж благодаря преувеличенному ужасу и самоуничижительному юмору, постоянно публикуя сообщения о запуске новых продуктов, совместных товарах ограниченного выпуска, партнерстве знаменитостей и спортсменов, подарках и рекламных акциях розничных каналов; он использует мемы, короткие видеоролики и провокационные тексты, чтобы усилить имидж бренда и стимулировать покупки и вовлеченность. | [Смотреть отчёт](https://viewbrand.net/ru/reports/x/921836597569503233/report) |
 
 ### TikTok
 
@@ -126,7 +126,7 @@
 <details>
 <summary>Просмотр по платформе</summary>
 
-[Facebook (70)](../industries/platforms/facebook.md) · [Instagram (652)](../industries/platforms/instagram.md) · [TikTok (194)](../industries/platforms/tiktok.md) · [X (218)](../industries/platforms/x.md) · [Xiaohongshu (12)](../industries/platforms/xiaohongshu.md) · [YouTube (181)](../industries/platforms/youtube.md)
+[Facebook (76)](../industries/platforms/facebook.md) · [Instagram (655)](../industries/platforms/instagram.md) · [TikTok (194)](../industries/platforms/tiktok.md) · [X (223)](../industries/platforms/x.md) · [Xiaohongshu (18)](../industries/platforms/xiaohongshu.md) · [YouTube (183)](../industries/platforms/youtube.md)
 
 </details>
 

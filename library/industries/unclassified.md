@@ -2,7 +2,7 @@
 
 [Back to industries](../../README.md)
 
-127 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
+128 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
@@ -106,6 +106,7 @@
 | SOCIALINSIDER \| SOCIAL ANALYTICS | Not yet classified | 5K | 32.1 | — | [View report](https://viewbrand.net/en/reports/instagram/5501767686/report) |
 | SparkToro | Not yet classified | 2.3K | 21.5 | — | [View report](https://viewbrand.net/en/reports/instagram/6187608443/report) |
 | SocialPilot | Not yet classified | 2.1K | 8.7 | — | [View report](https://viewbrand.net/en/reports/instagram/5473966360/report) |
+| Armandinho Fontoura | Not yet classified | 2K | 0.4 | — | [View report](https://viewbrand.net/en/reports/x/59494070/report) |
 | Tally | Not yet classified | 1.2K | 8.7 | — | [View report](https://viewbrand.net/en/reports/instagram/66346364688/report) |
 | Official ANKER 🤟🏼 | Not yet classified | 92 | 3 | — | [View report](https://viewbrand.net/en/reports/instagram/27531472031/report) |
 | legotechnic | Not yet classified | 19 | 1 | — | [View report](https://viewbrand.net/en/reports/instagram/402924788/report) |
