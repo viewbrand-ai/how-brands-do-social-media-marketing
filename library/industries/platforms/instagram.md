@@ -2,12 +2,13 @@
 
 [Back to overview](../../../README.md)
 
-655 public accounts, ordered by audience size.
+656 public accounts, ordered by audience size.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Real Madrid C.F. | Not yet classified | 182.4M | 382.7K | — | [View report](https://viewbrand.net/en/reports/instagram/290023231/report) |
 | FC Barcelona | Sports &amp; entertainment | 149.4M | 612.5K | Centered on the matchday rhythm: pre-match lineup and atmosphere build-up, in-match goal and score flash updates, post-match highlights and player recognition; interspersed with player birthdays, contract renewals, youth academy debuts, legends tributes, and charity content to reinforce club identity; expands brand and younger audiences through collaborations with Spotify, Amiri, Google Gemini, and cross-over content with musicians. | [View report](https://viewbrand.net/en/reports/instagram/260375673/report) |
+| NASA | Professional services | 104.3M | 340.1K | Core content centers on highly recognizable imagery of the universe and Earth, mission milestones, and astronaut stories, paired with popular-science explanations, recruitment and public participation activities, and reinforced through political and agency-activity content that advances the national space narrative. | [View report](https://viewbrand.net/en/reports/instagram/528817151/report) |
 | NBA | Not yet classified | 87.9M | 64.6K | — | [View report](https://viewbrand.net/en/reports/instagram/20824486/report) |
 | Manchester United | Retail &amp; ecommerce | 66M | 92.7K | High-frequency posting around the matchday rhythm: pre-match buildup, starting lineups and live match reports, post-match reactions, and player and coach interviews; interspersed with training clips, historic classics and legends' commemorations to strengthen emotional identification; shaping the club's social responsibility image through foundation charity, community and multicultural holiday content; and converting content into commerce through official store promotions such as jerseys, training gear and membership discounts. | [View report](https://viewbrand.net/en/reports/instagram/491527077/report) |
 | ZARA | Manufacturing | 61.6M | 21.3K | Continuously publish new collections and seasonal themes (The New, THE ITEM, ZW, TRF, SRPLS, STUDIO, etc.) through high-frequency visual content, reinforcing a fashion-editorial feel via model and photographer credits; intersperse collaborations, brand initiatives (Pre-Owned sustainability, Into the Process craftsmanship storytelling), and holiday/occasion features, guiding followers to sub-accounts and website conversion. | [View report](https://viewbrand.net/en/reports/instagram/602725764/report) |

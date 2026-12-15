@@ -2,7 +2,7 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 194 个公开账号，按粉丝规模排列。
+本页列出 195 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -17,7 +17,7 @@
 | Zachery Dereniowski | 媒体与内容 | 2840.0万 | 131.2万 | 以“先被陌生人善意帮助—再反向回馈”的叙事结构制造情感冲击；高频发布短视频，结合GoFundMe/Crowdfund众筹链接与品牌赞助（Angi、Expedia、PRIME、Dell、Chime等）实现公益与商业合作；借助NBA、NFL、音乐人等名人扩大传播；用统一口号与标签强化“善意”品牌记忆。 | [查看报告](https://viewbrand.net/reports/tiktok/6740960667346404357/report) |
 | NBA | 媒体与内容 | 2750.0万 | 3.2万 | 以球员个人高光与趣味瞬间为核心素材，配合比赛全场集锦、数据里程碑、历史经典回顾和节日/联盟活动话题，持续高频更新并借助球星标签与话题标签扩大传播。 | [查看报告](https://viewbrand.net/reports/tiktok/134941634731003904/report) |
 | CapCut | 媒体与内容 | 2710.0万 | 6,226 | 以产品功能发布与教程为主轴，结合节日/热点模板、创作者挑战赛与线下活动（CapCut World、CRE\[AI\]TE AI Festival、Cannes Lions、TIFF）构建社区生态；通过创作者故事与获奖案例强化品牌信任，并持续推广 Seedance、Video Studio、Design Studio 等 AI 工具。 | [查看报告](https://viewbrand.net/reports/tiktok/6836661148735177729/report) |
-| Red Bull | 待归类 | 2430.0万 | 12.2万 | — | [查看报告](https://viewbrand.net/reports/tiktok/160822079959736320/report) |
+| Red Bull | 制造业 | 2430.0万 | 12.8万 | 以极限运动、冬季运动、赛车、舞蹈等垂直领域的高光时刻为核心内容，通过第一视角、慢动作回放、ASMR 音效和悬念式标题提升完播与互动；高频发布（近 2.5 个月百余条），并用系列化主题（Bridge Bars、Human Catapult、Red Bull Dance Your Style）形成连续叙事；大量 @ 运动员、合作品牌和地区账号，借 KOL 与品牌联名扩大触达；同时投放品牌活动、周边（Advent Calendar、Rush Delivery）和公益（Wings for Life World Run）内容，兼顾娱乐性、社群讨论与商业转化。 | [查看报告](https://viewbrand.net/reports/tiktok/160822079959736320/report) |
 | Dylan Page | 媒体与内容 | 2010.0万 | 75.5万 | 以“新闻爸爸”人设做高频日更，选取灾难、名人去世、政治选举、体育明星、消费电子与游戏等易引发讨论的题材，用短问句和情绪化表达驱动评论与分享；穿插品牌合作内容（三星、Nespresso等）及线下巡游、直播等自有活动，强化个人IP与商业变现。 | [查看报告](https://viewbrand.net/reports/tiktok/6760368158794155013/report) |
 | Dude Perfect | 媒体与内容 | 1920.0万 | 21.1万 | 以花式投篮和体育挑战为内容主轴，结合篮球、橄榄球、棒球等运动明星与流行文化梗制造话题；穿插团队喜剧短剧、校园/职场刻板印象段子和怀旧梗维持日常更新；通过巡演、联名品牌合作与赞助内容实现商业变现。 | [查看报告](https://viewbrand.net/reports/tiktok/6716495811822224389/report) |
 | Duolingo | 媒体与内容 | 1870.0万 | 18.1万 | 以 Duo 第一人称玩梗、催更式提醒用户完成课程与保持连胜（streak），穿插产品功能与活动官宣（Chess 课程、Avatar Suits、Duo Cup、Duolingo Music、SS27 时装系列、品牌联名）；通过与 LE SSERAFIM、NCT、SEVENTEEN、Brawl Stars、Tinder、Taco Bell、WEBTOON、MrBeast 等 IP 互动合作扩大触达，并用动画短剧、meme 与用户互动话题维持高互动率。 | [查看报告](https://viewbrand.net/reports/tiktok/6917704832925746181/report) |
@@ -86,6 +86,7 @@
 | Ryanair | 旅行与住宿 | 290.0万 | 3.7万 | 以短句配文和Stitch合拍形式制造话题与反差幽默，反复玩梗（如额外收费、无商务舱、腿部空间、Wi-Fi、厕所费等）强化品牌记忆点；穿插新航线、目的地与订票引导内容，用互动式提问和悬念文案提升评论与分享。 | [查看报告](https://viewbrand.net/reports/tiktok/6749056172269421573/report) |
 | Baked by Melissa | 制造业 | 280.0万 | 7.9万 | 以大量易操作的家庭食谱短视频维持内容供给与互动，穿插品牌迷你蛋糕、节日限定与联名产品发布，并通过 TikTok Shop、链接与品牌合作实现转化；同时借助节日与送礼场景强化品牌记忆。 | [查看报告](https://viewbrand.net/reports/tiktok/6772219642304807941/report) |
 | Arun Maini | 媒体与内容 | 270.0万 | 17.0万 | 围绕消费电子新品与猎奇数码小物做短平快展示，常用夸张反应、对比测试和“最后一个最离谱”式结构；穿插品牌合作推广（如耳机、手机、浏览器、床垫），并以提问和“Tag someone”引导评论互动，强化科技社群氛围。 | [查看报告](https://viewbrand.net/reports/tiktok/6784099427227845634/report) |
+| NASA | 专业服务 | 270.0万 | 18.0万 | 围绕阿尔忒弥斯计划与月球基地建设持续更新任务进展，穿插宇航员与空间站日常、望远镜与深空探测成果、每周“NASA Minute”新闻汇总，并通过提问互动、抽奖式参与活动与体育文化联动扩大传播。 | [查看报告](https://viewbrand.net/reports/tiktok/7664638705177150477/report) |
 | Sephora | 零售与电商 | 260.0万 | 1.6万 | 以轻松幽默的短视频和达人/创始人出镜内容展示产品与品牌合作，穿插新品发布、门店与快闪活动、会员福利与促销信息，并通过直播与 TikTok Shop 引导购买。 | [查看报告](https://viewbrand.net/reports/tiktok/279484737629323264/report) |
 | Prada | 待归类 | 260.0万 | 2.3万 | — | [查看报告](https://viewbrand.net/reports/tiktok/6665959995970469893/report) |
 | Cleo Abram | 媒体与内容 | 260.0万 | 9.0万 | 以提问式钩子开场，用动画与可视化拆解复杂科学概念，引用论文DOI与NASA等机构来源增强可信度；持续引导关注与订阅，并穿插品牌合作内容（Nike、LEGO、Mastercard、Tide、adidas等）实现商业化。 | [查看报告](https://viewbrand.net/reports/tiktok/6798878598527812613/report) |

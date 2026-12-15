@@ -2,14 +2,13 @@
 
 [Back to industries](../../README.md)
 
-128 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
+130 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
 | Real Madrid C.F. | Not yet classified | 182.4M | 382.7K | — | [View report](https://viewbrand.net/en/reports/instagram/290023231/report) |
 | NBA | Not yet classified | 87.9M | 64.6K | — | [View report](https://viewbrand.net/en/reports/instagram/20824486/report) |
 | Red Bull | Food &amp; drink | 34.7M | 325.4K | — | [View report](https://viewbrand.net/en/reports/instagram/476322/report) |
-| Red Bull | Not yet classified | 24.3M | 121.5K | — | [View report](https://viewbrand.net/en/reports/tiktok/160822079959736320/report) |
 | Sephora | Not yet classified | 22.8M | 16.1K | — | [View report](https://viewbrand.net/en/reports/instagram/23818608/report) |
 | GoPro | Consumer electronics | 20M | 23.6K | — | [View report](https://viewbrand.net/en/reports/instagram/28902942/report) |
 | Spotify | Not yet classified | 14.7M | 47.5K | — | [View report](https://viewbrand.net/en/reports/instagram/224223453/report) |
@@ -90,6 +89,7 @@
 | Rest of World | Not yet classified | 72.7K | 2.1 | — | [View report](https://viewbrand.net/en/reports/x/32519755/report) |
 | Scott Tolinski | Not yet classified | 65.2K | 76.6 | — | [View report](https://viewbrand.net/en/reports/x/18727585/report) |
 | Anthony Fu 🦋 @antfu.me | Not yet classified | 62.9K | 253 | — | [View report](https://viewbrand.net/en/reports/x/894590724322213888/report) |
+| 黎贝卡的异想世界 | Not yet classified | 61.7K | 2.3K | — | [View report](https://viewbrand.net/en/reports/xiaohongshu/5ec693880000000001003c34/report) |
 | Jason Lengstorf | Not yet classified | 59.7K | 37.4 | — | [View report](https://viewbrand.net/en/reports/x/15668072/report) |
 | Zendesk | Not yet classified | 54.6K | 914.3 | — | [View report](https://viewbrand.net/en/reports/instagram/47390850/report) |
 | The Pragmatic Engineer | Not yet classified | 53.6K | 63 | — | [View report](https://viewbrand.net/en/reports/x/1544357434650775552/report) |
@@ -104,6 +104,8 @@
 | Josh Goldberg | Not yet classified | 10.9K | 26.8 | — | [View report](https://viewbrand.net/en/reports/x/2551208653/report) |
 | Kapwing | Not yet classified | 7.7K | 473.5 | — | [View report](https://viewbrand.net/en/reports/instagram/6680309717/report) |
 | SOCIALINSIDER \| SOCIAL ANALYTICS | Not yet classified | 5K | 32.1 | — | [View report](https://viewbrand.net/en/reports/instagram/5501767686/report) |
+| 品牌议题 | Not yet classified | 3.4K | 6.8 | — | [View report](https://viewbrand.net/en/reports/xiaohongshu/64a2726e000000001f006b5a/report) |
+| 运营人阿雅 | Not yet classified | 2.5K | 282.4 | — | [View report](https://viewbrand.net/en/reports/xiaohongshu/6510025a00000000020103e9/report) |
 | SparkToro | Not yet classified | 2.3K | 21.5 | — | [View report](https://viewbrand.net/en/reports/instagram/6187608443/report) |
 | SocialPilot | Not yet classified | 2.1K | 8.7 | — | [View report](https://viewbrand.net/en/reports/instagram/5473966360/report) |
 | Armandinho Fontoura | Not yet classified | 2K | 0.4 | — | [View report](https://viewbrand.net/en/reports/x/59494070/report) |

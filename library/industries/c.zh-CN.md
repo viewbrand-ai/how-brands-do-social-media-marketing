@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-481 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+484 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -18,12 +18,14 @@
 | apple | 消费电子 | 3820.7万 | 19.1万 | 以创作者作品和幕后故事为主，突出 iPhone 相机功能与拍摄场景；穿插体育、音乐、影视与品牌周年内容，强化产品体验与生态联动。 | [查看报告](https://viewbrand.net/reports/instagram/5821462185/report) |
 | H&amp;M | 制造业 | 3809.5万 | 8,584 | 围绕春夏/秋冬季节系列与限时设计师联名（Stella McCartney、Livia、WARDROBE.NYC、Elie Saab、Kelly Wearstler HOME 等）做分阶段预热—首发—售罄节奏；借助明星与造型师出镜、秀场与派对现场、穿搭公式与配饰细节内容，将秀场话题转化为 hm.com 与门店的即时购买入口。 | [查看报告](https://viewbrand.net/reports/instagram/23410080/report) |
 | Lamborghini | 制造业 | 3619.7万 | 10.9万 | 通过车型视觉大片、技术参数解读、Ad Personam个性化定制、赛车运动与车主社群活动等内容，持续强化高性能、意大利设计与专属体验的品牌形象，并借助游戏、科技与跨界合作触达更广泛受众。 | [查看报告](https://viewbrand.net/reports/instagram/22686243/report) |
+| MrBeast | 制造业 | 3506.3万 | 3.7万 | 以巨额奖金和极限挑战制造话题与高互动，围绕视频/节目上线进行高频预热与倒计时，穿插慈善行动和TeamWater等公益叙事塑造正面形象，通过Feastables、Beast Land、Step收购等自有业务与品牌联名实现商业化变现，并借提问式、抽奖式互动帖（如“给谁1万美元”、点赞抽奖）持续拉动曝光与讨论。 | [查看报告](https://viewbrand.net/reports/x/2455740283/report) |
 | Porsche | 汽车 | 3371.3万 | 18.5万 | 以#PorscheMoment社区投稿和摄影师合作为高频内容支柱，持续展示911、Taycan、Cayenne等车型与Sonderwunsch/Paint to Sample个性化定制；穿插Formula E与赛车运动战报、Sportscar Together Day等社群活动、Porsche Travel Experience旅行路线及La Marzocco等品牌联名，强化性能、设计与社群归属感。 | [查看报告](https://viewbrand.net/reports/instagram/462752227/report) |
 | Prada | 制造业 | 3356.4万 | 8.9万 | 以系列化视觉叙事与名人/大使背书为核心，围绕时装秀与广告 campaign 分阶段密集发布；穿插红毯与编辑大片造型展示、门店开业与 Prada Galleria/Pradasphere 文化项目、Re-Nylon/Re-Cashmere 等材料叙事，以及 Prada Linea Rossa 与 Red Bull 的极限运动联名，统一导流至官网与预约链接。 | [查看报告](https://viewbrand.net/reports/instagram/304662892/report) |
 | Ferrari | 制造业 | 3237.1万 | 9.7万 | 以新车与特别版车型发布为核心，穿插赛道赛事、品牌活动（Cavalcade、Goodwood、Pebble Beach）、博物馆与历史传承、定制化Tailor Made及名人合作内容，强化性能、工艺与意大利优雅的品牌叙事。 | [查看报告](https://viewbrand.net/reports/instagram/1769476128/report) |
 | XBOX | 制造业 | 2612.2万 | 8,438 | 内容策略以新品与预购推广为主轴，高频发布 3A 大作、独立游戏与硬件周边信息，结合 gamescom、TGS、BlizzCon 等展会与「This Week on XBOX」「Indie Selects」等固定栏目维持节奏；通过投票互动、抽奖、二次创作与怀旧内容强化社群参与，并利用周年庆、节日促销与跨界联名实现品牌曝光与商业变现。 | [查看报告](https://viewbrand.net/reports/x/24742040/report) |
 | Calvin Klein | 服饰与运动 | 2610.8万 | 23.0万 | 通过明星与 K-pop 代言人（如 Jung Kook、Jude Bellingham）的造型与幕后内容放大传播，结合秀场、红毯、节日与季节性编辑（Fall Utility、90s Edit、Holiday Edit）分主题连载，文案统一引导至 CalvinKlein.com 完成种草到购买转化。 | [查看报告](https://viewbrand.net/reports/instagram/193154362/report) |
 | Tesla | 制造业 | 2491.7万 | 1.7万 | 以FSD Supervised为高频主线，通过安全数据、真实用户故事、极端场景演示与跨国审批进展持续强化自动驾驶可信度；辅以车型卖点、功能彩蛋、交付与产能里程碑、财报与股东大会等公司信息，并用Roadster、Cybercab、Optimus等新品发布制造传播峰值，整体以短文案配视频/图片的轻量高频节奏运营。 | [查看报告](https://viewbrand.net/reports/x/13298072/report) |
+| Red Bull | 制造业 | 2430.0万 | 12.8万 | 以极限运动、冬季运动、赛车、舞蹈等垂直领域的高光时刻为核心内容，通过第一视角、慢动作回放、ASMR 音效和悬念式标题提升完播与互动；高频发布（近 2.5 个月百余条），并用系列化主题（Bridge Bars、Human Catapult、Red Bull Dance Your Style）形成连续叙事；大量 @ 运动员、合作品牌和地区账号，借 KOL 与品牌联名扩大触达；同时投放品牌活动、周边（Advent Calendar、Rush Delivery）和公益（Wings for Life World Run）内容，兼顾娱乐性、社群讨论与商业转化。 | [查看报告](https://viewbrand.net/reports/tiktok/160822079959736320/report) |
 | Fendi | 制造业 | 2062.0万 | 2.2万 | 以系列发布为节奏，分阶段输出秀场预告、造型细节、幕后花絮、工艺与档案溯源内容；通过全球代言人、品牌挚友与影视明星的穿搭露出强化单品认知；结合展览、电影节与杂志封面等文化场景，将品牌历史与当代创意持续连接。 | [查看报告](https://viewbrand.net/reports/instagram/20158039/report) |
 | Burberry | 制造业 | 1983.6万 | 1.5万 | 以季节系列（Autumn/Winter 2026、Summer 2027）为主线，配合产品特写与造型合集持续种草；通过品牌大使、明星与全球社群造型内容放大传播；以 170 周年展览、V&amp;A 圣诞树、The Mark Hotel 节日装置及慈善联名等线下事件与跨界合作塑造文化叙事与节日氛围。 | [查看报告](https://viewbrand.net/reports/instagram/1889387/report) |
 | Michael Kors | 制造业 | 1898.9万 | 3,022 | 围绕纽约时装周与季节性系列发布构建品牌叙事，通过设计师语录、秀场幕后与产品特写强化设计理念；借助品牌大使与明星街拍展示手袋鞋履等核心单品；以节日购物、旅行生活方式与公益合作（Watch Hunger Stop、God's Love We Deliver）延展品牌温度并引导关注 @MichaelKorsCollection。 | [查看报告](https://viewbrand.net/reports/instagram/1906837/report) |
@@ -424,6 +426,7 @@
 | Soocas | 制造业 | 2.3万 | 28 | 以产品卖点（二合一、深层清洁、牙龈温和）与专业背书（ADA、ELLE/Allure 奖项、RDH 推荐）为核心，配合达人/用户真实routine短视频、节日与促销节点（母亲节、父亲节、Prime Day、黑五、Costco/Amazon 等渠道上新）以及抽奖互动拉动关注与转化，并通过广播频道与折扣码沉淀私域。 | [查看报告](https://viewbrand.net/reports/instagram/50186953816/report) |
 | Hyundai Motor Group Innovation Center Singapore | 制造业 | 2.2万 | 138 | 以IONIQ 5/6等本地生产车型的卖点与试驾转化为主线，穿插智能工厂与机器人技术背书、智慧农场与餐饮内容、儿童STEM工作坊与Discovery Tour引流，并借助名人到访、艺术联名、节日与体育赞助提升品牌好感与本地社区连接。 | [查看报告](https://viewbrand.net/reports/instagram/57256117416/report) |
 | Allbirds | 制造业 | 1.9万 | 947 | 通过产品上新与系列故事、穿搭与场景化内容、明星/达人合作、联名与线下活动、节日促销与互动话题，持续强化“舒适+可持续”的品牌认知并引导购买。 | [查看报告](https://viewbrand.net/reports/tiktok/6637216774470516742/report) |
+| 金错刀 | 制造业 | 1.6万 | 88 | 以强观点标题和悬念式叙事拆解企业、产品与人物案例，覆盖科技制造、汽车、消费品牌、商业人物及文旅社会话题，借“中国制造/国货崛起/大佬故事”形成持续选题。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/5e1442a300000000010068fe/report) |
 | Herman Miller Asia | 制造业 | 1.5万 | 30 | 以产品介绍与设计故事为核心内容，围绕 Asari、Aeron、Cosm、Zeph、Fuld、OE1、Byne、Ratio 等系列持续输出功能卖点与设计理念；穿插品牌百年历史、Eames 等设计大师档案与获奖信息强化设计权威；结合海洋塑料回收等可持续议题与本地项目案例（如印度税务公司、亚洲本地化 CK8）贴近区域市场；通过 link in bio 引导至官网转化。 | [查看报告](https://viewbrand.net/reports/instagram/2091067799/report) |
 | Tony's Coffee | 制造业 | 6,516 | 93 | 通过新品与季节限定豆、订阅与礼赠方案、折扣与抽奖活动驱动线上销售；借助本地商户联名、公益捐赠与环保项目强化社区与可持续叙事；以冲煮教程、产地故事和员工/艺术家介绍做内容种草。 | [查看报告](https://viewbrand.net/reports/instagram/23977477/report) |
 | ViyarStone \| Натуральний і штучний камінь | 制造业 | 4,132 | 109 | 以成品案例与材料科普建立专业形象，通过材质对比、真假辨析、破坏性测试与保养指南降低选购门槛；持续展示工厂与安装工艺细节强化品质信任；用设计师/家具商合作内容、工作坊与行业展会活动拓展 B 端渠道；配合折扣促销、抽奖与展厅引流促进转化。 | [查看报告](https://viewbrand.net/reports/instagram/59633034423/report) |

@@ -2,12 +2,13 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 655 个公开账号，按粉丝规模排列。
+本页列出 656 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
 | Real Madrid C.F. | 待归类 | 1.8亿 | 38.3万 | — | [查看报告](https://viewbrand.net/reports/instagram/290023231/report) |
 | FC Barcelona | 体育与娱乐 | 1.5亿 | 61.3万 | 以比赛日节奏为核心：赛前阵容与氛围预热、赛中进球与战报快讯、赛后集锦与球员表彰；穿插球员生日、续约、青训首秀、传奇致敬与公益内容强化俱乐部身份；通过Spotify、Amiri、Google Gemini等联名合作及音乐人跨界内容拓展品牌与年轻受众。 | [查看报告](https://viewbrand.net/reports/instagram/260375673/report) |
+| NASA | 专业服务 | 1.0亿 | 34.0万 | 以高辨识度宇宙与地球影像、任务里程碑和宇航员故事为核心内容，配合科普解释、招聘与公众参与活动，并通过政治与机构活动内容强化国家航天叙事。 | [查看报告](https://viewbrand.net/reports/instagram/528817151/report) |
 | NBA | 待归类 | 8789.5万 | 6.5万 | — | [查看报告](https://viewbrand.net/reports/instagram/20824486/report) |
 | Manchester United | 零售与电商 | 6602.8万 | 9.3万 | 围绕比赛日节奏高频发布赛前预热、首发与实时战报、赛后反应及球员教练采访；穿插训练花絮、历史经典与名宿纪念强化情感认同；通过基金会公益、社区与多元节日内容塑造俱乐部社会责任形象；并以球衣、训练装备与会员折扣等官方商店促销实现内容到商业的转化。 | [查看报告](https://viewbrand.net/reports/instagram/491527077/report) |
 | ZARA | 制造业 | 6162.5万 | 2.1万 | 以高频视觉化内容持续发布新系列与季节性主题（The New、THE ITEM、ZW、TRF、SRPLS、STUDIO 等），通过模特与摄影师署名强化时尚编辑感；穿插联名合作、品牌企划（Pre-Owned 可持续、Into the Process 工艺叙事）与节日/场合专题，引导关注子账号与官网转化。 | [查看报告](https://viewbrand.net/reports/instagram/602725764/report) |

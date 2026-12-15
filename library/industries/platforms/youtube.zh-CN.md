@@ -2,7 +2,7 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 183 个公开账号，按粉丝规模排列。
+本页列出 185 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -53,6 +53,7 @@
 | T-Series Bhakti Sagar | 媒体与内容 | — | 1,058 | 以官方音乐厂牌身份持续发布和汇编灵修音乐视频与短视频，围绕排灯节、九夜节、太阳节、湿婆节等印度教节庆推出专题歌单与合集，并邀请知名歌手演绎，通过YouTube订阅引导与社交平台联动扩大传播。 | [查看报告](https://viewbrand.net/reports/youtube/UCaayLD9i5x4MmIoVZxXSv_g/report) |
 | TheUnlockr | 媒体与内容 | — | — | 以“Real-World Test”和“Day in the Life”等生活化场景测评手机、耳机、笔记本等消费电子；结合CES等展会报道和科普视频解释技术原理；穿插智能家居、电动车、咖啡店经营等生活方式内容，并利用短视频快速展示新品亮点。 | [查看报告](https://viewbrand.net/reports/youtube/UCaDBRJTQhIg_QhCkW7SxWGQ/report) |
 | Away | 制造业 | — | — | 以短视频和品牌视频为主，通过产品上新与补货信息、打包与出行建议、耐用性演示、名人及品牌联名幕后内容，强化旅行生活方式品牌形象并引导购买。 | [查看报告](https://viewbrand.net/reports/youtube/UCaSFHpHr7VnjEok_9verRpA/report) |
+| NASA Goddard | 专业服务 | — | 1,283 | 围绕戈达德中心参与的任务与设施，持续发布科学可视化、任务解读、术语科普、幕后探访和里程碑式影像，以短视频与长视频结合的方式向公众传播NASA的科研与工程成果。 | [查看报告](https://viewbrand.net/reports/youtube/UCAY-SMFNfynqz1bdoaV8BeQ/report) |
 | YETI | 制造业 | — | — | 通过纪录片式短片、品牌大使与运动员故事、户外垂钓狩猎与极限运动内容建立品牌文化，同时穿插新品系列、配色发布与产品功能演示完成产品种草与销售引导。 | [查看报告](https://viewbrand.net/reports/youtube/UCAZ5PoEUL2_clEdDBrFF-aQ/report) |
 | Tom Scott | 媒体与内容 | — | 13.3万 | 以第一人称出镜和实地拍摄为主，每期聚焦一个具体地点、设施或现象，通过采访现场人员、引用资料与演示来拆解原理；内容横跨英国本土系列与全球探访，兼顾科普、历史与语言话题，并在描述中标注赞助、更正与来源。 | [查看报告](https://viewbrand.net/reports/youtube/UCBa659QWEk1AI4Tg--mrJ2A/report) |
 | Steve Ramsey - Woodworking for Mere Mortals | 制造业 | — | — | 以短视频与长视频结合的方式输出项目教程、工具与技巧讲解、安全提示和问答直播；围绕低成本木材与基础电动工具降低入门门槛，并通过节日特辑、观众来信与直播增强社群互动。 | [查看报告](https://viewbrand.net/reports/youtube/UCBB7sYb14uBtk8UqSQYc9-w/report) |
@@ -110,6 +111,7 @@
 | JayzTwoCents | 媒体与内容 | — | — | 以显卡、CPU、内存、散热与电源等硬件评测和装机教程为核心，配合RTFM Show直播/播客讨论行业新闻与厂商动态，并用短视频形式输出选购建议、避坑提示与趣味实验，强调独立、批判性的购买决策视角。 | [查看报告](https://viewbrand.net/reports/youtube/UCkWQ0gDrqOCarmUKmppD7GQ/report) |
 | Louis Rossmann | 媒体与内容 | — | — | 以具体企业/产品案例切入（订阅陷阱、DRM、保修与强制仲裁、监控摄像头等），结合法律条文与政策进展进行解读；通过短剧、短视频与直播扩大传播；组织/参与市政听证、巡回活动与社区项目（FULU、consumerrights.wiki）推动行动；穿插维修教学、宠物与日常内容维持人格化连接。 | [查看报告](https://viewbrand.net/reports/youtube/UCl2mFZoRqjw_ELax4Yisf6w/report) |
 | KL BRO Biju Rithvik | 媒体与内容 | — | 5.9万 | 以家庭真实生活为素材，通过短视频反转搞笑片段与家庭Vlog双线更新；用育儿、乔迁、婚礼、节庆等人生事件串联内容，并以直播与观众互动，商务合作通过邮箱与WhatsApp承接。 | [查看报告](https://viewbrand.net/reports/youtube/UCL5nlHWXVLeOsSjKH2fhmsg/report) |
+| NASA | 专业服务 | — | 1.5万 | 以任务直播、预告与回顾、新闻发布会、任务更新和短视频科普为主，围绕阿尔忒弥斯计划、国际空间站、罗马空间望远镜、月面基地等主题持续发布，并穿插航天员故事、公众活动与教育互动。 | [查看报告](https://viewbrand.net/reports/youtube/UCLA_DiR1FfKNvjuUpBHmylQ/report) |
 | NorthridgeFix | 制造业 | — | — | 以高难度、高价值设备的维修实录作为主要内容抓手，通过故障诊断、微焊接操作与结果复盘展示技术实力并建立专业信任；穿插自有工具耗材的开箱、对比与订单发货内容实现产品种草与电商转化；围绕保修拒赔、厂商设计缺陷、维修权与消费者维权等议题输出观点以引发讨论；辅以少量个人生活与幕后内容塑造人格化形象。 | [查看报告](https://viewbrand.net/reports/youtube/UCLaXgfNlVxY149shiA1pykQ/report) |
 | BANGTANTV | 媒体与内容 | — | 40.6万 | 以官方音乐视频、舞台CAM、舞蹈练习、幕后花絮和综艺片段为核心内容，配合巡演、专辑发行与品牌合作进行多平台联动宣传；通过短视频、直播和成员个人内容维持高频互动，强化粉丝社群归属感。 | [查看报告](https://viewbrand.net/reports/youtube/UCLkAepWjdylmXSltofFvsYQ/report) |
 | Engineering Explained | 媒体与内容 | — | 8.1万 | 以每周固定更新的长视频与短视频结合，围绕发动机、变速箱、驱动系统、空气动力学与新能源技术做原理级解读；常引用厂商资料、专利与学术文献，并通过试驾、拆解与实测对比增强可信度，同时以赞助内容与联盟链接变现。 | [查看报告](https://viewbrand.net/reports/youtube/UClqhvGmHcvWL9w3R48t9QXQ/report) |

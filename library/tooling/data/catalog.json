@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observedAt": "2026-12-15T06:32:59.632386+08:00",
+  "observedAt": "2026-12-16T06:33:01.556633+08:00",
   "source": "https://viewbrand.net/v2/public/accounts",
   "accounts": [
     {
@@ -94,6 +94,24 @@
       ]
     },
     {
+      "key": "instagram-528817151",
+      "platform": "instagram",
+      "platformAccountId": "528817151",
+      "name": "NASA",
+      "username": "nasa",
+      "followers": 104321412.0,
+      "postCount": 85,
+      "averageLikes": 340128.0588235294,
+      "strategy": {
+        "en": "Core content centers on highly recognizable imagery of the universe and Earth, mission milestones, and astronaut stories, paired with popular-science explanations, recruitment and public participation activities, and reinforced through political and agency-activity content that advances the national space narrative.",
+        "zh-CN": "以高辨识度宇宙与地球影像、任务里程碑和宇航员故事为核心内容，配合科普解释、招聘与公众参与活动，并通过政治与机构活动内容强化国家航天叙事。"
+      },
+      "industries": [
+        "isic5:P",
+        "isic5:N"
+      ]
+    },
+    {
       "key": "tiktok-107955",
       "platform": "tiktok",
       "platformAccountId": "107955",
@@ -109,6 +127,24 @@
       "industries": [
         "isic5:J",
         "isic5:K"
+      ]
+    },
+    {
+      "key": "x-11348282",
+      "platform": "x",
+      "platformAccountId": "11348282",
+      "name": "NASA",
+      "username": "NASA",
+      "followers": 92015147.0,
+      "postCount": 244,
+      "averageLikes": 5643.934426229508,
+      "strategy": {
+        "en": "Drives frequent live broadcasts and previews through mission milestones (launches, dockings, spacewalks, landings), paired with high-definition astronomical imagery and short videos for science visual communication; extends in-depth content through podcasts and documentary series; reinforces public participation and international cooperation narratives through recruitment (astronauts, flight directors), student competitions, Artemis Accords signings, and related topics; leverages offline events such as the MAX POWER airshow to drive traffic and maintain institutional voice.",
+        "zh-CN": "以任务节点驱动高频直播与预告（发射、对接、舱外活动、着陆），配合高清天文图像与短视频做科学视觉传播；用播客与纪录片系列延展深度内容；以招聘（宇航员、飞行主任）、学生竞赛、阿耳忒弥斯协定签署等议题强化公众参与与国际合作叙事；借MAX POWER航展等线下活动引流并保持机构声量。"
+      },
+      "industries": [
+        "isic5:P",
+        "isic5:N"
       ]
     },
     {
@@ -545,19 +581,21 @@
       "platformAccountId": "2455740283",
       "name": "MrBeast",
       "username": "MrBeast",
-      "followers": 35048293.0,
-      "postCount": 219,
-      "averageLikes": 37512.77168949772,
+      "followers": 35063022.0,
+      "postCount": 221,
+      "averageLikes": 37343.80995475113,
       "strategy": {
-        "en": "Continuously post video teasers, behind-the-scenes footage, giveaway interactions, and charity updates via X to drive traffic to YouTube and Prime Video content; use high-suspense challenges and direct cash rewards to spark engagement, with frequent questions, poll-style copy, and countdowns; extend the personal IP into commercial ventures such as Feastables, Beast Games, Beast Land theme park, books, and a finance app, and use charitable projects to strengthen the social impact narrative.",
-        "zh-CN": "通过X持续发布视频预告、幕后花絮、抽奖互动和慈善进展，为YouTube与Prime Video内容导流；以高悬念挑战和直接现金奖励激发互动，高频使用提问、投票式文案和倒计时；将个人IP延伸至Feastables、Beast Games、Beast Land主题公园、书籍与金融App等商业版图，并用慈善项目强化社会影响力叙事。"
+        "en": "Create buzz and high engagement through huge prize money and extreme challenges, run high-frequency teasers and countdowns around video/show launches, weave in charitable actions and public-welfare narratives such as TeamWater to build a positive image, monetize through his own businesses such as Feastables, Beast Land, and the Step acquisition as well as brand collaborations, and keep driving exposure and discussion with question-based and giveaway-style interactive posts (such as \"Who should get $10,000\" and like-to-win giveaways).",
+        "zh-CN": "以巨额奖金和极限挑战制造话题与高互动，围绕视频/节目上线进行高频预热与倒计时，穿插慈善行动和TeamWater等公益叙事塑造正面形象，通过Feastables、Beast Land、Step收购等自有业务与品牌联名实现商业化变现，并借提问式、抽奖式互动帖（如“给谁1万美元”、点赞抽奖）持续拉动曝光与讨论。"
       },
       "industries": [
         "isic5:J",
-        "isic5:G",
-        "isic5:I",
         "isic5:S",
-        "isic5:L"
+        "isic5:G",
+        "isic5:C",
+        "isic5:L",
+        "isic5:R",
+        "isic5:E"
       ]
     },
     {
@@ -852,14 +890,15 @@
       "name": "Red Bull",
       "username": "redbull",
       "followers": 24300000.0,
-      "postCount": 113,
-      "averageLikes": 121544.5575221239,
+      "postCount": 161,
+      "averageLikes": 128077.77639751552,
       "strategy": {
-        "en": null,
-        "zh-CN": null
+        "en": "Centering content on highlight moments in verticals such as extreme sports, winter sports, motorsports, and dance, and boosting completion and interaction through first-person perspectives, slow-motion replays, ASMR sound effects, and suspenseful headlines; high-frequency posting (over a hundred posts in the past ~2.5 months), and using serialized themes (Bridge Bars, Human Catapult, Red Bull Dance Your Style) to create continuous storytelling; extensively @-mentioning athletes, partner brands, and regional accounts to expand reach via KOLs and brand collaborations; meanwhile publishing brand campaigns, merchandise (Advent Calendar, Rush Delivery), and charity (Wings for Life World Run) content, balancing entertainment, community discussion, and commercial conversion.",
+        "zh-CN": "以极限运动、冬季运动、赛车、舞蹈等垂直领域的高光时刻为核心内容，通过第一视角、慢动作回放、ASMR 音效和悬念式标题提升完播与互动；高频发布（近 2.5 个月百余条），并用系列化主题（Bridge Bars、Human Catapult、Red Bull Dance Your Style）形成连续叙事；大量 @ 运动员、合作品牌和地区账号，借 KOL 与品牌联名扩大触达；同时投放品牌活动、周边（Advent Calendar、Rush Delivery）和公益（Wings for Life World Run）内容，兼顾娱乐性、社群讨论与商业转化。"
       },
       "industries": [
-        "pending"
+        "isic5:C",
+        "isic5:G"
       ]
     },
     {
@@ -4800,6 +4839,24 @@
       "industries": [
         "isic5:C",
         "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-7664638705177150477",
+      "platform": "tiktok",
+      "platformAccountId": "7664638705177150477",
+      "name": "NASA",
+      "username": "nasa",
+      "followers": 2700000.0,
+      "postCount": 74,
+      "averageLikes": 179570.3918918919,
+      "strategy": {
+        "en": "Continuously updates mission progress around the Artemis program and lunar base construction, intersperses astronauts' and space station daily life, telescope and deep-space exploration results, and weekly \"NASA Minute\" news roundups, and expands reach through question-based interaction, sweepstakes-style participation activities, and sports and culture tie-ins.",
+        "zh-CN": "围绕阿尔忒弥斯计划与月球基地建设持续更新任务进展，穿插宇航员与空间站日常、望远镜与深空探测成果、每周“NASA Minute”新闻汇总，并通过提问互动、抽奖式参与活动与体育文化联动扩大传播。"
+      },
+      "industries": [
+        "isic5:P",
+        "isic5:N"
       ]
     },
     {
@@ -10272,6 +10329,24 @@
       ]
     },
     {
+      "key": "xiaohongshu-58eef1c95e87e75800e8a552",
+      "platform": "xiaohongshu",
+      "platformAccountId": "58eef1c95e87e75800e8a552",
+      "name": "差评君",
+      "username": "chapingjun",
+      "followers": 583017.0,
+      "postCount": 120,
+      "averageLikes": 1589.5689655172414,
+      "strategy": {
+        "en": "Topics revolve around tech and digital products, internet companies and industry developments, AI and frontier technologies, cars and mobility, etc. It uses question-style titles as entry points, combining historical background, industry chains, and business logic for accessible breakdowns, and intersperses first-hand experience content such as expo sites and competition events, forming a content rhythm of \"trending topics + in-depth explanation.\"",
+        "zh-CN": "选题围绕科技数码产品、互联网公司与产业动态、AI与前沿技术、汽车与出行等展开，以提问式标题切入，结合历史背景、产业链与商业逻辑进行科普化拆解，并穿插展会现场、赛事活动等一手体验内容，形成“热点+深度解释”的内容节奏。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:K"
+      ]
+    },
+    {
       "key": "instagram-1133248173",
       "platform": "instagram",
       "platformAccountId": "1133248173",
@@ -12356,6 +12431,23 @@
       ]
     },
     {
+      "key": "xiaohongshu-5f6c37e7000000000101de14",
+      "platform": "xiaohongshu",
+      "platformAccountId": "5f6c37e7000000000101de14",
+      "name": "KnowYourself",
+      "username": "246605219",
+      "followers": 334870.0,
+      "postCount": 120,
+      "averageLikes": 660.1083333333333,
+      "strategy": {
+        "en": "Continuously publish list-style and opinion-style image-text content centered on love and relationships, emotions and self-growth, and physical-mental energy management, interspersed with holidays, women's issues, and psychology popular science.",
+        "zh-CN": "围绕恋爱与关系、情绪与自我成长、身心能量管理持续输出清单式、观点式图文内容，并穿插节日、女性议题与心理学科普。"
+      },
+      "industries": [
+        "isic5:J"
+      ]
+    },
+    {
       "key": "instagram-36559710556",
       "platform": "instagram",
       "platformAccountId": "36559710556",
@@ -12713,9 +12805,9 @@
       "platformAccountId": "5e6759c2000000000100b4b7",
       "name": "半佛仙人",
       "username": "837189222",
-      "followers": 298728.0,
+      "followers": 298721.0,
       "postCount": 151,
-      "averageLikes": 1152.777027027027,
+      "averageLikes": 1152.7635135135135,
       "strategy": {
         "en": "Deconstruct the business logic behind brands and consumer phenomena, interspersing spicy commentary on workplace, relationships, and social topics; attract engagement with clickbait-style rhetorical questions and humorous satire; content spans food service, automotive, technology, retail, and other industries.",
         "zh-CN": "围绕品牌与消费现象做商业逻辑拆解，穿插职场、情感、社会话题的辛辣评论，以标题党式反问和幽默讽刺吸引互动，内容覆盖餐饮、汽车、科技、零售等多行业。"
@@ -14432,6 +14524,23 @@
       ]
     },
     {
+      "key": "xiaohongshu-65fd9376000000000600f8d6",
+      "platform": "xiaohongshu",
+      "platformAccountId": "65fd9376000000000600f8d6",
+      "name": "休克文案",
+      "username": "94180683551",
+      "followers": 159105.0,
+      "postCount": 120,
+      "averageLikes": 2234.0733944954127,
+      "strategy": {
+        "en": "With \"advertising/promotional film cases + emotional commentary\" as the core content format, titles highlight selling points such as silly humor, creative imagination, healing, and irony, covering brand advertisements, public service campaigns, and marketing events, and attracting users interested in advertising creativity and brand communication through high-frequency updates and strong emotional hooks.",
+        "zh-CN": "以“广告/宣传片案例+情绪化点评”为核心内容形态，标题突出沙雕、脑洞、治愈、反讽等看点，覆盖品牌广告、公益宣传与营销事件，通过高频更新和强情绪钩子吸引对广告创意与品牌传播感兴趣的用户。"
+      },
+      "industries": [
+        "isic5:J"
+      ]
+    },
+    {
       "key": "x-1473686120",
       "platform": "x",
       "platformAccountId": "1473686120",
@@ -15326,6 +15435,23 @@
       ]
     },
     {
+      "key": "xiaohongshu-61ce93570000000010004862",
+      "platform": "xiaohongshu",
+      "platformAccountId": "61ce93570000000010004862",
+      "name": "视觉志",
+      "username": "1654407966",
+      "followers": 110211.0,
+      "postCount": 121,
+      "averageLikes": 2727.742268041237,
+      "strategy": {
+        "en": "Organizes content around strongly emotional, strongly contrasting human-interest stories and suspense-style titles, continuously updating around topics such as people's fates, public welfare and kindness, women's growth, sports competition, technology and infrastructure, and nature and animals, while interspersing branded collaboration content.",
+        "zh-CN": "以强情绪、强反差的人物故事和悬念式标题组织内容，围绕人物命运、公益善意、女性成长、体育竞技、科技基建与自然动物等议题持续更新，并穿插品牌合作内容。"
+      },
+      "industries": [
+        "isic5:J"
+      ]
+    },
+    {
       "key": "instagram-2301842532",
       "platform": "instagram",
       "platformAccountId": "2301842532",
@@ -15652,6 +15778,23 @@
         "zh-CN": null
       },
       "industries": []
+    },
+    {
+      "key": "xiaohongshu-60ecfa6000000000010065b9",
+      "platform": "xiaohongshu",
+      "platformAccountId": "60ecfa6000000000010065b9",
+      "name": "InsDaily",
+      "username": "6382563666",
+      "followers": 92821.0,
+      "postCount": 4,
+      "averageLikes": 2101.5,
+      "strategy": {
+        "en": "Present life-oriented, entertaining topics through short, quick video content, attract attention through lighthearted topics and everyday scenes, maintain a daily posting rhythm and keep business cooperation open.",
+        "zh-CN": "以短平快的视频内容呈现生活化、趣味化选题，通过轻松话题与日常场景吸引关注，维持日更节奏并开放商务合作。"
+      },
+      "industries": [
+        "isic5:J"
+      ]
     },
     {
       "key": "instagram-186418128",
@@ -16098,6 +16241,23 @@
       "followers": 62875.0,
       "postCount": 210,
       "averageLikes": 252.96666666666667,
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
+      "industries": [
+        "pending"
+      ]
+    },
+    {
+      "key": "xiaohongshu-5ec693880000000001003c34",
+      "platform": "xiaohongshu",
+      "platformAccountId": "5ec693880000000001003c34",
+      "name": "黎贝卡的异想世界",
+      "username": "199041709",
+      "followers": 61745.0,
+      "postCount": 122,
+      "averageLikes": 2251.846846846847,
       "strategy": {
         "en": null,
         "zh-CN": null
@@ -16969,6 +17129,24 @@
       ]
     },
     {
+      "key": "xiaohongshu-63f5d65d000000001001d8d4",
+      "platform": "xiaohongshu",
+      "platformAccountId": "63f5d65d000000001001d8d4",
+      "name": "少数派sspai",
+      "username": "49314426286",
+      "followers": 26875.0,
+      "postCount": 120,
+      "averageLikes": 35.46666666666667,
+      "strategy": {
+        "en": "Build professionalism through practical tutorials and product experiences, continuously publishing App lists, system tips, and hardware reviews; at the same time, strengthen community operations and brand commercialization through co-creation conferences, beta testing recruitment, member merchandise, and offline events.",
+        "zh-CN": "以实用教程与产品体验建立专业感，通过 App 清单、系统技巧和硬件评测持续输出；同时借助共创大会、众测招募、会员周边与线下活动强化社区运营和品牌商业化。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:K"
+      ]
+    },
+    {
       "key": "tiktok-7073642076538471470",
       "platform": "tiktok",
       "platformAccountId": "7073642076538471470",
@@ -17286,6 +17464,27 @@
       ]
     },
     {
+      "key": "xiaohongshu-5e1442a300000000010068fe",
+      "platform": "xiaohongshu",
+      "platformAccountId": "5e1442a300000000010068fe",
+      "name": "金错刀",
+      "username": "668589387",
+      "followers": 16359.0,
+      "postCount": 121,
+      "averageLikes": 87.54867256637168,
+      "strategy": {
+        "en": "Use strong-opinion headlines and suspense-style storytelling to break down cases involving companies, products, and people, covering tech manufacturing, automobiles, consumer brands, business figures, and culture-tourism and social topics; build a continuous topic pipeline around 'Made in China / rise of domestic brands / stories of big names.'",
+        "zh-CN": "以强观点标题和悬念式叙事拆解企业、产品与人物案例，覆盖科技制造、汽车、消费品牌、商业人物及文旅社会话题，借“中国制造/国货崛起/大佬故事”形成持续选题。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G",
+        "isic5:J",
+        "isic5:K",
+        "isic5:S"
+      ]
+    },
+    {
       "key": "instagram-2091067799",
       "platform": "instagram",
       "platformAccountId": "2091067799",
@@ -17316,6 +17515,24 @@
         "zh-CN": "以产品功能更新与使用技巧为核心，穿插用户案例、模板推荐、社区故事、线下见面会与团队动态；语气轻松幽默、贴近创作者社区，持续强化“表单也可以美观好用”的品牌认知，并通过集成生态与 AI 能力展示产品延展性。"
       },
       "industries": [
+        "isic5:K"
+      ]
+    },
+    {
+      "key": "x-1994485839402057728",
+      "platform": "x",
+      "platformAccountId": "1994485839402057728",
+      "name": "兴雨",
+      "username": "YxzRainy",
+      "followers": 14129.0,
+      "postCount": 210,
+      "averageLikes": 91.13809523809523,
+      "strategy": {
+        "en": "Provide instant interpretation of new products, closed beta tests, pricing, and quota mechanisms from OpenAI, Anthropic, Gemini, and domestic models, paired with hands-on tests and side-by-side comparisons using prompts such as the pelican prompt; intersperse observations on X algorithms, creator monetization policies, and self-deprecating jokes, maintaining discussion through high-frequency interaction and hot-topic follow-up.",
+        "zh-CN": "围绕OpenAI、Anthropic、Gemini及国产模型的新品、灰测、定价和额度机制做即时解读，配合鹈鹕等提示词实测与横向对比；穿插X算法、创作者收益政策观察和自嘲式段子，以高频互动和热点跟进维持讨论。"
+      },
+      "industries": [
+        "isic5:J",
         "isic5:K"
       ]
     },
@@ -17354,6 +17571,23 @@
         "isic5:J",
         "isic5:S",
         "isic5:Q"
+      ]
+    },
+    {
+      "key": "x-18035122",
+      "platform": "x",
+      "platformAccountId": "18035122",
+      "name": "ActiveCampaign",
+      "username": "ActiveCampaign",
+      "followers": 13208.0,
+      "postCount": 119,
+      "averageLikes": 1.9327731092436975,
+      "strategy": {
+        "en": "Mainly focuses on product feature demonstrations and customer case studies, continuously promoting Active Intelligence's automated campaign building, predictive sending, smart segmentation, and proactive optimization; intersperses third-party recognition such as G2 and IDC and customer performance data, supports conversion with webinars, AI Lab resources, and free trials, and promotes a partner program for agencies.",
+        "zh-CN": "以产品功能演示和客户案例为主，持续推广 Active Intelligence 的自动化建站、预测发送、智能细分与主动式优化；穿插 G2、IDC 等第三方认可与客户成效数据，配合网络研讨会、AI Lab 资源与免费试用引导转化，并面向代理机构推广合作伙伴计划。"
+      },
+      "industries": [
+        "isic5:K"
       ]
     },
     {
@@ -17459,6 +17693,23 @@
       },
       "industries": [
         "isic5:J",
+        "isic5:K"
+      ]
+    },
+    {
+      "key": "x-1745194549654228992",
+      "platform": "x",
+      "platformAccountId": "1745194549654228992",
+      "name": "genevieveh@",
+      "username": "genevieve__h",
+      "followers": 9911.0,
+      "postCount": 76,
+      "averageLikes": 319.0921052631579,
+      "strategy": {
+        "en": "Core content format is “building it myself”: publishing small apps and visual works made with Gemini, AI Studio, Antigravity, and other tools, along with prompts, workflow breakdowns, and developer guides; pairing new model launches with feature demos and getting-started advice, and interacting with developer communities through hackathons, podcasts, offline events, and community engagement.",
+        "zh-CN": "以“亲手构建”为核心内容形式：发布自己用 Gemini、AI Studio、Antigravity 等工具做的小应用与视觉作品，附提示词、工作流拆解和开发者指南；配合新模型发布做功能演示与上手建议，并通过黑客松、播客、线下活动与开发者社群互动。"
+      },
+      "industries": [
         "isic5:K"
       ]
     },
@@ -17582,6 +17833,23 @@
       "industries": [
         "isic5:L",
         "isic5:N"
+      ]
+    },
+    {
+      "key": "x-2083977068271034368",
+      "platform": "x",
+      "platformAccountId": "2083977068271034368",
+      "name": "Bee",
+      "username": "thtbee_",
+      "followers": 6799.0,
+      "postCount": 200,
+      "averageLikes": 245.8,
+      "strategy": {
+        "en": "Attracts attention through frequent, first-to-report coverage of model releases and rumors; combines personal hands-on tests (3D, code, creative generation) with subjective assessments of quotas, subscriptions, and toolchain experience; intersperses NectarLink version updates, GitHub stars, and user feedback; and sustains interaction through questions, polls, and community invitations.",
+        "zh-CN": "以高频、第一时间的模型发布与传闻追踪吸引关注，结合个人实测（3D、代码、创意生成）和配额、订阅、工具链体验给出主观评价；穿插NectarLink版本更新、GitHub星标与用户反馈，并通过提问、投票和社群邀请维持互动。"
+      },
+      "industries": [
+        "isic5:K"
       ]
     },
     {
@@ -17779,6 +18047,41 @@
       ]
     },
     {
+      "key": "xiaohongshu-64a2726e000000001f006b5a",
+      "platform": "xiaohongshu",
+      "platformAccountId": "64a2726e000000001f006b5a",
+      "name": "品牌议题",
+      "username": "brandtopic",
+      "followers": 3441.0,
+      "postCount": 120,
+      "averageLikes": 6.775,
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
+      "industries": [
+        "pending"
+      ]
+    },
+    {
+      "key": "xiaohongshu-5bcedd9338ba63000104ad62",
+      "platform": "xiaohongshu",
+      "platformAccountId": "5bcedd9338ba63000104ad62",
+      "name": "APPSO",
+      "username": "APPSO_",
+      "followers": 2919.0,
+      "postCount": 120,
+      "averageLikes": 18.982758620689655,
+      "strategy": {
+        "en": "Follow AI product launches and industry developments through news flashes and hot-topic analysis, combine on-site experiences, comparative hands-on tests, and tutorial content, and strengthen the practical value of the \"inspiration guide\" through offline events and community interaction such as AIDONE and OpenClaw Lobster Meetup.",
+        "zh-CN": "以快讯和热点解读跟进 AI 新品与行业动态，结合现场体验、对比实测和教程内容，并通过 AIDONE、OpenClaw 龙虾会等线下活动与社群互动，强化“灵感指南”的实用属性。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:K"
+      ]
+    },
+    {
       "key": "xiaohongshu-66854505000000000b031c72",
       "platform": "xiaohongshu",
       "platformAccountId": "66854505000000000b031c72",
@@ -17811,6 +18114,23 @@
       "industries": [
         "isic5:J",
         "isic5:N"
+      ]
+    },
+    {
+      "key": "xiaohongshu-6510025a00000000020103e9",
+      "platform": "xiaohongshu",
+      "platformAccountId": "6510025a00000000020103e9",
+      "name": "运营人阿雅",
+      "username": "6408593902",
+      "followers": 2521.0,
+      "postCount": 24,
+      "averageLikes": 282.4166666666667,
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
+      "industries": [
+        "pending"
       ]
     },
     {
@@ -20751,6 +21071,24 @@
       ]
     },
     {
+      "key": "youtube-UCAY-SMFNfynqz1bdoaV8BeQ",
+      "platform": "youtube",
+      "platformAccountId": "UCAY-SMFNfynqz1bdoaV8BeQ",
+      "name": "NASA Goddard",
+      "username": "NASAGoddard",
+      "followers": null,
+      "postCount": 78,
+      "averageLikes": 1283.064935064935,
+      "strategy": {
+        "en": "Centering on the missions and facilities Goddard participates in, continuously publishes scientific visualizations, mission explanations, terminology explainers, behind-the-scenes visits, and milestone footage, using a mix of short and long videos to communicate NASA's research and engineering achievements to the public.",
+        "zh-CN": "围绕戈达德中心参与的任务与设施，持续发布科学可视化、任务解读、术语科普、幕后探访和里程碑式影像，以短视频与长视频结合的方式向公众传播NASA的科研与工程成果。"
+      },
+      "industries": [
+        "isic5:P",
+        "isic5:N"
+      ]
+    },
+    {
       "key": "youtube-UCLx053rWZxCiYWsBETgdKrQ",
       "platform": "youtube",
       "platformAccountId": "UCLx053rWZxCiYWsBETgdKrQ",
@@ -21741,23 +22079,6 @@
       "industries": [
         "isic5:Q",
         "isic5:K"
-      ]
-    },
-    {
-      "key": "x-11348282",
-      "platform": "x",
-      "platformAccountId": "11348282",
-      "name": "NASA",
-      "username": "NASA",
-      "followers": null,
-      "postCount": 200,
-      "averageLikes": 5002.035,
-      "strategy": {
-        "en": "Centered on mission milestones and live broadcasts as the core rhythm, it continuously publishes around human spaceflight (space station crews, spacewalks), deep space exploration and astronomical observation (Webb, Hubble, Chandra, and Roman telescopes), lunar and Mars exploration (Artemis, lunar base, CHAPEA), and public participation (podcasts, Q&As, stargazing guides, the MAX POWER event, recruitment), using images, videos, and live-stream links to drive viewing and participation.",
-        "zh-CN": "以任务节点和直播为核心节奏，围绕载人航天（空间站乘组、太空行走）、深空探测与天文观测（韦布、哈勃、钱德拉、罗曼望远镜）、月球与火星探索（Artemis、月球基地、CHAPEA）以及公众参与（播客、问答、观星指南、MAX POWER 活动、招聘）持续输出，配合图片视频与直播链接引导观看和参与。"
-      },
-      "industries": [
-        "isic5:O"
       ]
     },
     {
@@ -23031,6 +23352,24 @@
       "industries": [
         "isic5:C",
         "isic5:G"
+      ]
+    },
+    {
+      "key": "youtube-UCLA_DiR1FfKNvjuUpBHmylQ",
+      "platform": "youtube",
+      "platformAccountId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "name": "NASA",
+      "username": "NASA",
+      "followers": null,
+      "postCount": 130,
+      "averageLikes": 15340.223076923077,
+      "strategy": {
+        "en": "Mainly mission livestreams, previews and recaps, press conferences, mission updates, and short science videos, with continuous publishing focused on the Artemis program, the International Space Station, the Roman Space Telescope, lunar surface bases, and related themes, interspersed with astronaut stories, public events, and educational interaction.",
+        "zh-CN": "以任务直播、预告与回顾、新闻发布会、任务更新和短视频科普为主，围绕阿尔忒弥斯计划、国际空间站、罗马空间望远镜、月面基地等主题持续发布，并穿插航天员故事、公众活动与教育互动。"
+      },
+      "industries": [
+        "isic5:P",
+        "isic5:N"
       ]
     },
     {

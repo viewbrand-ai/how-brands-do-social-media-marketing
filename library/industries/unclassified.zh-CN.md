@@ -2,14 +2,13 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-128 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+130 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
 | Real Madrid C.F. | 待归类 | 1.8亿 | 38.3万 | — | [查看报告](https://viewbrand.net/reports/instagram/290023231/report) |
 | NBA | 待归类 | 8789.5万 | 6.5万 | — | [查看报告](https://viewbrand.net/reports/instagram/20824486/report) |
 | Red Bull | 食品饮料与餐饮 | 3473.5万 | 32.5万 | — | [查看报告](https://viewbrand.net/reports/instagram/476322/report) |
-| Red Bull | 待归类 | 2430.0万 | 12.2万 | — | [查看报告](https://viewbrand.net/reports/tiktok/160822079959736320/report) |
 | Sephora | 待归类 | 2278.5万 | 1.6万 | — | [查看报告](https://viewbrand.net/reports/instagram/23818608/report) |
 | GoPro | 消费电子 | 1995.5万 | 2.4万 | — | [查看报告](https://viewbrand.net/reports/instagram/28902942/report) |
 | Spotify | 待归类 | 1468.7万 | 4.7万 | — | [查看报告](https://viewbrand.net/reports/instagram/224223453/report) |
@@ -90,6 +89,7 @@
 | Rest of World | 待归类 | 7.3万 | 2 | — | [查看报告](https://viewbrand.net/reports/x/32519755/report) |
 | Scott Tolinski | 待归类 | 6.5万 | 77 | — | [查看报告](https://viewbrand.net/reports/x/18727585/report) |
 | Anthony Fu 🦋 @antfu.me | 待归类 | 6.3万 | 253 | — | [查看报告](https://viewbrand.net/reports/x/894590724322213888/report) |
+| 黎贝卡的异想世界 | 待归类 | 6.2万 | 2,252 | — | [查看报告](https://viewbrand.net/reports/xiaohongshu/5ec693880000000001003c34/report) |
 | Jason Lengstorf | 待归类 | 6.0万 | 37 | — | [查看报告](https://viewbrand.net/reports/x/15668072/report) |
 | Zendesk | 待归类 | 5.5万 | 914 | — | [查看报告](https://viewbrand.net/reports/instagram/47390850/report) |
 | The Pragmatic Engineer | 待归类 | 5.4万 | 63 | — | [查看报告](https://viewbrand.net/reports/x/1544357434650775552/report) |
@@ -104,6 +104,8 @@
 | Josh Goldberg | 待归类 | 1.1万 | 27 | — | [查看报告](https://viewbrand.net/reports/x/2551208653/report) |
 | Kapwing | 待归类 | 7,694 | 474 | — | [查看报告](https://viewbrand.net/reports/instagram/6680309717/report) |
 | SOCIALINSIDER \| SOCIAL ANALYTICS | 待归类 | 5,038 | 32 | — | [查看报告](https://viewbrand.net/reports/instagram/5501767686/report) |
+| 品牌议题 | 待归类 | 3,441 | 7 | — | [查看报告](https://viewbrand.net/reports/xiaohongshu/64a2726e000000001f006b5a/report) |
+| 运营人阿雅 | 待归类 | 2,521 | 282 | — | [查看报告](https://viewbrand.net/reports/xiaohongshu/6510025a00000000020103e9/report) |
 | SparkToro | 待归类 | 2,257 | 21 | — | [查看报告](https://viewbrand.net/reports/instagram/6187608443/report) |
 | SocialPilot | 待归类 | 2,050 | 9 | — | [查看报告](https://viewbrand.net/reports/instagram/5473966360/report) |
 | Armandinho Fontoura | 待归类 | 1,977 | 0 | — | [查看报告](https://viewbrand.net/reports/x/59494070/report) |
