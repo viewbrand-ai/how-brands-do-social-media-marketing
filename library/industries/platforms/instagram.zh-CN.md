@@ -2,7 +2,7 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 656 个公开账号，按粉丝规模排列。
+本页列出 660 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -570,6 +570,7 @@
 | Wyze | 制造业 | 10.8万 | 1,444 | 以产品发布与促销（新品、补货、黑五/网一/Wyze Week）驱动转化，穿插用户投稿的 Wyze Cam 实拍趣味短片维持高互动，并通过每月 Wyzies Awards 视频征集与投票激励 UGC 与社区参与；文案多用幽默口语、提问和标签互动引导评论与点击链接。 | [查看报告](https://viewbrand.net/reports/instagram/5788125037/report) |
 | Zapier | 待归类 | 10.5万 | 251 | — | [查看报告](https://viewbrand.net/reports/instagram/36259695/report) |
 | Dropbox | 待归类 | 10.5万 | 2,294 | — | [查看报告](https://viewbrand.net/reports/instagram/433204002/report) |
+| Allianz France | 金融与保险 | 10.5万 | 1,775 | 以短视频和轮播图为主，用轻松口语化、表情符号和互动提问传播骑行、夏季出行、居家装修、自然灾害、心理健康、网络安全等预防知识；通过合作达人、音乐节现场展位、抽奖活动、文化遗产修复项目及体育赛事赞助扩大触达，并适度展示保险保障与品牌价值观。 | [查看报告](https://viewbrand.net/reports/instagram/5594349482/report) |
 | Panasonic North America | 制造业 | 9.8万 | 112 | 以产品与行业展会（CES、NAB、NRA、AIX等）内容驱动技术形象；用食谱、家居HVAC与季节生活内容贴近日常消费场景；通过实习生、员工关怀、多元节日与Month of Service等栏目塑造雇主品牌与社区责任；借助创作者合作与抽奖活动扩大触达；以创始人理念与百年历史叙事强化品牌信任与可持续价值。 | [查看报告](https://viewbrand.net/reports/instagram/196450677/report) |
 | ORIJEN™ Pet Food | 制造业 | 9.6万 | 158 | 以户外探险、国家公园与徒步场景为内容主线，将产品营养卖点（WholePrey、高动物蛋白、冻干颗粒）嵌入生活方式叙事；通过用户宠物故事、UGC 征集、抽奖活动与达人合作提升互动；结合国家公园基金会合作与 ORIJEN Trails 应用强化品牌与自然探索的关联。 | [查看报告](https://viewbrand.net/reports/instagram/349041882/report) |
 | Hydrow | 制造业 | 9.6万 | 264 | 以产品功能与课程上新为主线，结合教练运动员人物故事、赛事与挑战活动、节日与社群互动、幕后拍摄花絮和目的地风光内容，持续引导用户进入 Hydrow 应用与设备体验。 | [查看报告](https://viewbrand.net/reports/instagram/7367690616/report) |
@@ -612,6 +613,7 @@
 | Soocas | 制造业 | 2.3万 | 28 | 以产品卖点（二合一、深层清洁、牙龈温和）与专业背书（ADA、ELLE/Allure 奖项、RDH 推荐）为核心，配合达人/用户真实routine短视频、节日与促销节点（母亲节、父亲节、Prime Day、黑五、Costco/Amazon 等渠道上新）以及抽奖互动拉动关注与转化，并通过广播频道与折扣码沉淀私域。 | [查看报告](https://viewbrand.net/reports/instagram/50186953816/report) |
 | Calendly | 待归类 | 2.3万 | 51 | — | [查看报告](https://viewbrand.net/reports/instagram/7194945682/report) |
 | Hyundai Motor Group Innovation Center Singapore | 制造业 | 2.2万 | 138 | 以IONIQ 5/6等本地生产车型的卖点与试驾转化为主线，穿插智能工厂与机器人技术背书、智慧农场与餐饮内容、儿童STEM工作坊与Discovery Tour引流，并借助名人到访、艺术联名、节日与体育赞助提升品牌好感与本地社区连接。 | [查看报告](https://viewbrand.net/reports/instagram/57256117416/report) |
+| Macif | 金融与保险 | 1.8万 | 1,116 | 通过会员故事、专家建议、社会议题倡导、合作活动与抽奖互动，传递互助与预防理念，并引导用户访问官网、报名活动或关注相关账号；内容兼顾品牌宣传、产品服务介绍与公益议题。 | [查看报告](https://viewbrand.net/reports/instagram/4896363351/report) |
 | Renee Ricci \| The 40+ Edit | 媒体与内容 | 1.7万 | 29 | 以个人真实经历（40岁后重启、围绝经期、GLP-1减重、职场妈妈）建立信任，围绕护肤美妆、家居软装、健康养生三条内容线持续输出，穿插品牌合作与优惠码，并逐步增加创作者变现经验分享以强化专业形象。 | [查看报告](https://viewbrand.net/reports/instagram/34441432/report) |
 | Herman Miller Asia | 制造业 | 1.5万 | 30 | 以产品介绍与设计故事为核心内容，围绕 Asari、Aeron、Cosm、Zeph、Fuld、OE1、Byne、Ratio 等系列持续输出功能卖点与设计理念；穿插品牌百年历史、Eames 等设计大师档案与获奖信息强化设计权威；结合海洋塑料回收等可持续议题与本地项目案例（如印度税务公司、亚洲本地化 CK8）贴近区域市场；通过 link in bio 引导至官网转化。 | [查看报告](https://viewbrand.net/reports/instagram/2091067799/report) |
 | Matt Parker | 媒体与内容 | 1.3万 | 486 | 以日常生活中的数学与几何趣味为切入点，结合天文、自然观察、旅行见闻和宠物日常维持亲和力；同时推广新书《Love Triangle》、巡演、播客《A Problem Squared》及 Moon Pi 众筹等项目，形成内容科普与个人品牌商业化的组合。 | [查看报告](https://viewbrand.net/reports/instagram/210668445/report) |
@@ -634,6 +636,7 @@
 | SocialPilot | 待归类 | 2,050 | 9 | — | [查看报告](https://viewbrand.net/reports/instagram/5473966360/report) |
 | Intercom | 科技与软件 | 1,997 | 32 | 以产品发布与功能更新为核心内容，通过强调“AI 时代帮助台”的行业趋势叙事引出 Intercom 2，并集中展示劳动力管理、实时问题检测、质量与绩效工具等一体化能力，引导用户点击了解详情。 | [查看报告](https://viewbrand.net/reports/instagram/74687238056/report) |
 | OPTIK MURAH BANDUNG | 零售与电商 | 1,582 | 1 | 以高频单品帖持续上新，统一模板列出镜架型号、尺寸、价格与批发价，并强调可更换镜片（渐进、变色、防蓝光等）、接受处方与当日发货；引导用户通过主页联系方式下单。 | [查看报告](https://viewbrand.net/reports/instagram/9428824899/report) |
+| KMV Projects Ltd | 建筑 | 1,461 | 61 | 以图文和短视频发布具体项目概况、规模、造价、技术工艺与竣工/启用节点，突出设计施工一体化与大型公共工程经验；通过获奖、安全认证、公益捐赠和节日祝福强化企业形象与本地社群联系。 | [查看报告](https://viewbrand.net/reports/instagram/48850327411/report) |
 | Tally | 待归类 | 1,180 | 9 | — | [查看报告](https://viewbrand.net/reports/instagram/66346364688/report) |
 | Viktoriia | 媒体与内容 | 1,015 | 30 | 以暗黑极简、Y2K与高街时尚为视觉基调，围绕护肤仪器、K-beauty面膜、彩妆与设计师单品输出真实体验与美学场景内容，通过品牌合作与联盟推广实现内容变现。 | [查看报告](https://viewbrand.net/reports/instagram/80648287166/report) |
 | Attio | 科技与软件 | 903 | 421 | 通过融资与增长动态展示产品定位和商业进展，突出 AI 原生 CRM 与可扩展平台叙事，强化企业级营收团队心智。 | [查看报告](https://viewbrand.net/reports/instagram/12520767279/report) |
@@ -656,6 +659,7 @@
 | trayatadepalli | 建筑 | — | 15 | 以品牌宣言与设计理念开篇，结合 KMV 集团百年工程背书、Vivaan 已交付社区案例、Bhoomi Puja 仪式与 Krishna 河畔自然景观建立信任；通过社区配套、道路绿化等细节展示产品力，并以多户型产品线介绍与私信咨询引导转化。 | [查看报告](https://viewbrand.net/reports/instagram/15474876524/report) |
 | sundaebody | 制造业 | — | 427 | 以高视觉化短视频和图文持续教育“Scent Stacking™”三步护理流程，用甜点/饮品香型与情绪化场景强化记忆点；高频发布新品与季节限定（Brunch、Holiday、Cocktail 系列），结合线下快闪、社群活动、UGC 创作者内容与抽奖互动拉动参与，并反复露出零售商与官网购买入口。 | [查看报告](https://viewbrand.net/reports/instagram/16903816744/report) |
 | maheshrealtyverse | 建筑 | — | 465 | 以“建印度最大最受信赖房地产品牌”为叙事主线，用连续日更的创始人日记串联楼盘探访、区域基建更新与家庭生活；以评论区关键词和WhatsApp承接线索，逐步与开发商建立渠道合作并扩展至建筑、室内、贷款等生态服务。 | [查看报告](https://viewbrand.net/reports/instagram/20094415507/report) |
+| trayatadepalli\_mrv | 房地产 | — | 24 | 以项目微社区（Grove、Origin、Crest、Legacy）与户型、面积、价格、区位配套为核心内容，结合EOI登记、早鸟优惠、开盘与配售时间表等节点，通过评论关键词、私信和电话引导预约看房与咨询；同时穿插房地产投资保值与区域发展话题。 | [查看报告](https://viewbrand.net/reports/instagram/28543064761/report) |
 | vistastoreorg | 零售与电商 | — | 5 | 以Instagram短视频和图文持续发布具体机型配置与卖点，配合限时折扣、以旧换新、现金返还等促销驱动到店与线上下单；用维修知识科普、选购指南和客户评价建立专业可信形象；围绕学生、设计师、程序员、游戏玩家等细分人群做场景化推荐，并借节日问候与培训合作方联动扩大本地触达。 | [查看报告](https://viewbrand.net/reports/instagram/31453250475/report) |
 | trayaliving | 建筑 | — | 7 | 通过品牌宣言、母公司百年建造经验背书、家庭居住理念阐述、区位交通优势介绍及既有项目 KMV Vivaan 的社区成果展示，逐步建立新住宅项目的可信度与情感认同，为项目发布预热。 | [查看报告](https://viewbrand.net/reports/instagram/35131666310/report) |
 | ranvoo\_airjet\_official | 制造业 | — | 92 | 以专业牙科人士测评和品牌技术叙事建立可信度，穿插颜色/刷头/旅行等产品细节内容，配合折扣码、Amazon 促销、UGC 征集与节日活动引导购买与互动。 | [查看报告](https://viewbrand.net/reports/instagram/42243779122/report) |

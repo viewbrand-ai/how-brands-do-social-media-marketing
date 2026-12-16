@@ -2,11 +2,11 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · **Português (Brasil)** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md)
 
-Como marcas como Duolingo e Ryanair alcançam uma média de mais de 10 mil curtidas por post? Explore suas estratégias de conteúdo, posts de destaque e formas de engajar o público para inspirar seu marketing. 1,368 contas em 6 plataformas, atualizado em 2026-12-16.
+Como marcas como Duolingo e Ryanair alcançam uma média de mais de 10 mil curtidas por post? Explore suas estratégias de conteúdo, posts de destaque e formas de engajar o público para inspirar seu marketing. 1,380 contas em 6 plataformas, atualizado em 2026-12-17.
 
 **[Ver relatórios de marketing de marcas](https://viewbrand.net/pt-br/reports?utm_source=github&utm_medium=readme)** · [Posts de destaque e ideias de conteúdo](https://viewbrand.net/pt-br/posts) · [Análise de estratégias de conteúdo](https://viewbrand.net/pt-br/reports/x/3181020308/report) · [Relatórios de marketing de marca](https://viewbrand.net/pt-br/reports)
 
-**Exemplos de marketing por setor**：[Fabricação](../industries/c.md) (484) · [Mídia e publicação](../industries/j.md) (355) · [Varejo e comércio eletrônico](../industries/g.md) (112) · [Hospitalidade e jantar](../industries/i.md) (87) · [Tecnologia e software](../industries/k.md) (80) · [Construção](../industries/f.md) (25) · [Transporte](../industries/h.md) (23) · [Esportes e entretenimento](../industries/s.md) (22) · [Educação](../industries/q.md) (15) · [Imobiliário](../industries/m.md) (8) · [Agricultura](../industries/a.md) (7) · [Serviços profissionais](../industries/n.md) (7) · [Finanças e seguros](../industries/l.md) (5) · [Instituições públicas](../industries/p.md) (3) · [Saúde e cuidados](../industries/r.md) (3) · [Outros serviços](../industries/t.md) (2) · [Ainda não classificado](../industries/unclassified.md) (130)
+**Exemplos de marketing por setor**：[Fabricação](../industries/c.md) (484) · [Mídia e publicação](../industries/j.md) (360) · [Varejo e comércio eletrônico](../industries/g.md) (113) · [Hospitalidade e jantar](../industries/i.md) (88) · [Tecnologia e software](../industries/k.md) (80) · [Construção](../industries/f.md) (26) · [Transporte](../industries/h.md) (23) · [Esportes e entretenimento](../industries/s.md) (22) · [Educação](../industries/q.md) (15) · [Imobiliário](../industries/m.md) (9) · [Agricultura](../industries/a.md) (7) · [Finanças e seguros](../industries/l.md) (7) · [Serviços profissionais](../industries/n.md) (7) · [Instituições públicas](../industries/p.md) (3) · [Saúde e cuidados](../industries/r.md) (3) · [Outros serviços](../industries/t.md) (2) · [Ainda não classificado](../industries/unclassified.md) (131)
 
 ## 30 marcas que vale a pena estudar
 
@@ -117,7 +117,7 @@ Como marcas como Duolingo e Ryanair alcançam uma média de mais de 10 mil curti
 | Blank Street | Varejo e comércio eletrônico | 40.4K | 4.1K | With seasonal menu (matcha, latte, etc.) new product launches as the main thread, it creates buzz in conjunction with store openings, pop-up events, collaborative partnerships, and merchandise releases; through teaser previews, limited-time offers, and city landmark check-ins, it attracts local users to visit stores, and maintains high-frequency updates with the help of TikTok short videos and image carousels. | [Ver relatório](https://viewbrand.net/pt-br/reports/tiktok/6820197733812192262/report) |
 | the Design Museum | Educação | 48.6K | 3.4K | Mainly short image carousels, continuously publishing educational content around iconic objects from design history, architecture and urban spaces, and designer and brand stories; interspersed with exhibition previews, opening events, curator interviews, and closing reminders, directing content traffic to official website ticket purchases and museum visits. | [Ver relatório](https://viewbrand.net/pt-br/reports/tiktok/6843365428233405445/report) |
 | Pick Up Limes | Hospitalidade e jantar | 66.2K | 2.6K | Use high-frequency short videos to showcase easy-to-make vegan recipes, emphasizing few ingredients, quick preparation, and multinational flavors; build trust with nutrition and dietary concept content, guide users to the official website and app to get complete recipes, and carry out concentrated promotion alongside the pre-sale and launch of the recipe book "Simply Plants." | [Ver relatório](https://viewbrand.net/pt-br/reports/tiktok/6895676833452246021/report) |
-| Bellroy | Fabricação | 43.1K | 1.6K | Use short videos and image carousels to showcase product details and usage scenarios, creating content around commuting, travel packing, everyday organization, and new product launches; enhance product seeding and community engagement through creator collaborations, behind-the-scenes footage, ASMR, and interactive questions, while continuously using links to drive purchases and subscriptions. | [Ver relatório](https://viewbrand.net/pt-br/reports/tiktok/7171301064246068226/report) |
+| Allianz France | Ainda não classificado | 38.1K | 2.1K | — | [Ver relatório](https://viewbrand.net/pt-br/reports/tiktok/7584079078358893590/report) |
 
 ## Casos com posts originais
 
@@ -126,7 +126,7 @@ Como marcas como Duolingo e Ryanair alcançam uma média de mais de 10 mil curti
 <details>
 <summary>Navegue por plataforma</summary>
 
-[Facebook (76)](../industries/platforms/facebook.md) · [Instagram (656)](../industries/platforms/instagram.md) · [TikTok (195)](../industries/platforms/tiktok.md) · [X (227)](../industries/platforms/x.md) · [Xiaohongshu (29)](../industries/platforms/xiaohongshu.md) · [YouTube (185)](../industries/platforms/youtube.md)
+[Facebook (76)](../industries/platforms/facebook.md) · [Instagram (660)](../industries/platforms/instagram.md) · [TikTok (196)](../industries/platforms/tiktok.md) · [X (227)](../industries/platforms/x.md) · [Xiaohongshu (34)](../industries/platforms/xiaohongshu.md) · [YouTube (187)](../industries/platforms/youtube.md)
 
 </details>
 

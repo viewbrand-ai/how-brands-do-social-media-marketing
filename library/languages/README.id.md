@@ -2,11 +2,11 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · **Bahasa Indonesia**
 
-Bagaimana merek seperti Duolingo dan Ryanair meraih rata-rata lebih dari 10 ribu suka per postingan? Pelajari strategi konten, postingan populer, dan cara mereka melibatkan audiens untuk menemukan ide pemasaran Anda. 1,368 akun di 6 platform, diperbarui 2026-12-16.
+Bagaimana merek seperti Duolingo dan Ryanair meraih rata-rata lebih dari 10 ribu suka per postingan? Pelajari strategi konten, postingan populer, dan cara mereka melibatkan audiens untuk menemukan ide pemasaran Anda. 1,380 akun di 6 platform, diperbarui 2026-12-17.
 
 **[Lihat laporan pemasaran merek](https://viewbrand.net/id/reports?utm_source=github&utm_medium=readme)** · [Postingan populer & ide konten](https://viewbrand.net/id/posts) · [Analisis strategi konten](https://viewbrand.net/id/reports/x/3181020308/report) · [Laporan pemasaran merek](https://viewbrand.net/id/reports)
 
-**Contoh pemasaran menurut industri**：[Manufaktur](../industries/c.md) (484) · [Media & penerbitan](../industries/j.md) (355) · [Ritel & e-niaga](../industries/g.md) (112) · [Perhotelan & makan](../industries/i.md) (87) · [Teknologi & perangkat lunak](../industries/k.md) (80) · [Konstruksi](../industries/f.md) (25) · [Transportasi](../industries/h.md) (23) · [Olahraga & hiburan](../industries/s.md) (22) · [Pendidikan](../industries/q.md) (15) · [Real estat](../industries/m.md) (8) · [Pertanian](../industries/a.md) (7) · [Jasa profesional](../industries/n.md) (7) · [Keuangan & asuransi](../industries/l.md) (5) · [Institusi publik](../industries/p.md) (3) · [Kesehatan & perawatan](../industries/r.md) (3) · [Layanan lainnya](../industries/t.md) (2) · [Belum diklasifikasikan](../industries/unclassified.md) (130)
+**Contoh pemasaran menurut industri**：[Manufaktur](../industries/c.md) (484) · [Media & penerbitan](../industries/j.md) (360) · [Ritel & e-niaga](../industries/g.md) (113) · [Perhotelan & makan](../industries/i.md) (88) · [Teknologi & perangkat lunak](../industries/k.md) (80) · [Konstruksi](../industries/f.md) (26) · [Transportasi](../industries/h.md) (23) · [Olahraga & hiburan](../industries/s.md) (22) · [Pendidikan](../industries/q.md) (15) · [Real estat](../industries/m.md) (9) · [Pertanian](../industries/a.md) (7) · [Keuangan & asuransi](../industries/l.md) (7) · [Jasa profesional](../industries/n.md) (7) · [Institusi publik](../industries/p.md) (3) · [Kesehatan & perawatan](../industries/r.md) (3) · [Layanan lainnya](../industries/t.md) (2) · [Belum diklasifikasikan](../industries/unclassified.md) (131)
 
 ## 30 merek yang layak dipelajari
 
@@ -117,7 +117,7 @@ Bagaimana merek seperti Duolingo dan Ryanair meraih rata-rata lebih dari 10 ribu
 | Blank Street | Ritel & e-niaga | 40.4K | 4.1K | With seasonal menu (matcha, latte, etc.) new product launches as the main thread, it creates buzz in conjunction with store openings, pop-up events, collaborative partnerships, and merchandise releases; through teaser previews, limited-time offers, and city landmark check-ins, it attracts local users to visit stores, and maintains high-frequency updates with the help of TikTok short videos and image carousels. | [Lihat laporan](https://viewbrand.net/id/reports/tiktok/6820197733812192262/report) |
 | the Design Museum | Pendidikan | 48.6K | 3.4K | Mainly short image carousels, continuously publishing educational content around iconic objects from design history, architecture and urban spaces, and designer and brand stories; interspersed with exhibition previews, opening events, curator interviews, and closing reminders, directing content traffic to official website ticket purchases and museum visits. | [Lihat laporan](https://viewbrand.net/id/reports/tiktok/6843365428233405445/report) |
 | Pick Up Limes | Perhotelan & makan | 66.2K | 2.6K | Use high-frequency short videos to showcase easy-to-make vegan recipes, emphasizing few ingredients, quick preparation, and multinational flavors; build trust with nutrition and dietary concept content, guide users to the official website and app to get complete recipes, and carry out concentrated promotion alongside the pre-sale and launch of the recipe book "Simply Plants." | [Lihat laporan](https://viewbrand.net/id/reports/tiktok/6895676833452246021/report) |
-| Bellroy | Manufaktur | 43.1K | 1.6K | Use short videos and image carousels to showcase product details and usage scenarios, creating content around commuting, travel packing, everyday organization, and new product launches; enhance product seeding and community engagement through creator collaborations, behind-the-scenes footage, ASMR, and interactive questions, while continuously using links to drive purchases and subscriptions. | [Lihat laporan](https://viewbrand.net/id/reports/tiktok/7171301064246068226/report) |
+| Allianz France | Belum diklasifikasikan | 38.1K | 2.1K | — | [Lihat laporan](https://viewbrand.net/id/reports/tiktok/7584079078358893590/report) |
 
 ## Studi kasus dengan postingan asli
 
@@ -126,7 +126,7 @@ Bagaimana merek seperti Duolingo dan Ryanair meraih rata-rata lebih dari 10 ribu
 <details>
 <summary>Jelajahi berdasarkan platform</summary>
 
-[Facebook (76)](../industries/platforms/facebook.md) · [Instagram (656)](../industries/platforms/instagram.md) · [TikTok (195)](../industries/platforms/tiktok.md) · [X (227)](../industries/platforms/x.md) · [Xiaohongshu (29)](../industries/platforms/xiaohongshu.md) · [YouTube (185)](../industries/platforms/youtube.md)
+[Facebook (76)](../industries/platforms/facebook.md) · [Instagram (660)](../industries/platforms/instagram.md) · [TikTok (196)](../industries/platforms/tiktok.md) · [X (227)](../industries/platforms/x.md) · [Xiaohongshu (34)](../industries/platforms/xiaohongshu.md) · [YouTube (187)](../industries/platforms/youtube.md)
 
 </details>
 

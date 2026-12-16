@@ -2,11 +2,11 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語** · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md)
 
-DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平均1万件以上のいいねを獲得できるのでしょうか。コンテンツ戦略、ヒット投稿、ユーザーとの交流施策を読み解き、自社のマーケティングに役立つヒントを探しましょう。6プラットフォームの1,368アカウントを掲載。更新日：2026-12-16。
+DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平均1万件以上のいいねを獲得できるのでしょうか。コンテンツ戦略、ヒット投稿、ユーザーとの交流施策を読み解き、自社のマーケティングに役立つヒントを探しましょう。6プラットフォームの1,380アカウントを掲載。更新日：2026-12-17。
 
 **[ブランドのマーケティングレポートを見る](https://viewbrand.net/ja/reports?utm_source=github&utm_medium=readme)** · [ヒット投稿と企画のヒント](https://viewbrand.net/ja/posts) · [コンテンツ戦略を分析](https://viewbrand.net/ja/reports/x/3181020308/report) · [ブランドマーケティングレポート](https://viewbrand.net/ja/reports)
 
-**業界別のマーケティング事例**：[製造業](../industries/c.md) (484) · [メディアと出版](../industries/j.md) (355) · [小売と e コマース](../industries/g.md) (112) · [宿泊・飲食](../industries/i.md) (87) · [テクノロジーとソフトウェア](../industries/k.md) (80) · [建設](../industries/f.md) (25) · [交通機関](../industries/h.md) (23) · [スポーツ＆エンターテイメント](../industries/s.md) (22) · [教育](../industries/q.md) (15) · [不動産](../industries/m.md) (8) · [農業](../industries/a.md) (7) · [専門サービス](../industries/n.md) (7) · [金融と保険](../industries/l.md) (5) · [公的機関](../industries/p.md) (3) · [医療・ヘルスケア](../industries/r.md) (3) · [その他のサービス](../industries/t.md) (2) · [未分類](../industries/unclassified.md) (130)
+**業界別のマーケティング事例**：[製造業](../industries/c.md) (484) · [メディアと出版](../industries/j.md) (360) · [小売と e コマース](../industries/g.md) (113) · [宿泊・飲食](../industries/i.md) (88) · [テクノロジーとソフトウェア](../industries/k.md) (80) · [建設](../industries/f.md) (26) · [交通機関](../industries/h.md) (23) · [スポーツ＆エンターテイメント](../industries/s.md) (22) · [教育](../industries/q.md) (15) · [不動産](../industries/m.md) (9) · [農業](../industries/a.md) (7) · [金融と保険](../industries/l.md) (7) · [専門サービス](../industries/n.md) (7) · [公的機関](../industries/p.md) (3) · [医療・ヘルスケア](../industries/r.md) (3) · [その他のサービス](../industries/t.md) (2) · [未分類](../industries/unclassified.md) (131)
 
 ## 詳しく研究したい30のブランド
 
@@ -117,7 +117,7 @@ DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平�
 | Blank Street | 小売と e コマース | 40.4K | 4.1K | With seasonal menu (matcha, latte, etc.) new product launches as the main thread, it creates buzz in conjunction with store openings, pop-up events, collaborative partnerships, and merchandise releases; through teaser previews, limited-time offers, and city landmark check-ins, it attracts local users to visit stores, and maintains high-frequency updates with the help of TikTok short videos and image carousels. | [レポートを見る](https://viewbrand.net/ja/reports/tiktok/6820197733812192262/report) |
 | the Design Museum | 教育 | 48.6K | 3.4K | Mainly short image carousels, continuously publishing educational content around iconic objects from design history, architecture and urban spaces, and designer and brand stories; interspersed with exhibition previews, opening events, curator interviews, and closing reminders, directing content traffic to official website ticket purchases and museum visits. | [レポートを見る](https://viewbrand.net/ja/reports/tiktok/6843365428233405445/report) |
 | Pick Up Limes | 宿泊・飲食 | 66.2K | 2.6K | Use high-frequency short videos to showcase easy-to-make vegan recipes, emphasizing few ingredients, quick preparation, and multinational flavors; build trust with nutrition and dietary concept content, guide users to the official website and app to get complete recipes, and carry out concentrated promotion alongside the pre-sale and launch of the recipe book "Simply Plants." | [レポートを見る](https://viewbrand.net/ja/reports/tiktok/6895676833452246021/report) |
-| Bellroy | 製造業 | 43.1K | 1.6K | Use short videos and image carousels to showcase product details and usage scenarios, creating content around commuting, travel packing, everyday organization, and new product launches; enhance product seeding and community engagement through creator collaborations, behind-the-scenes footage, ASMR, and interactive questions, while continuously using links to drive purchases and subscriptions. | [レポートを見る](https://viewbrand.net/ja/reports/tiktok/7171301064246068226/report) |
+| Allianz France | 未分類 | 38.1K | 2.1K | — | [レポートを見る](https://viewbrand.net/ja/reports/tiktok/7584079078358893590/report) |
 
 ## 元の投稿から読み解く事例
 
@@ -126,7 +126,7 @@ DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平�
 <details>
 <summary>プラットフォーム別に閲覧する</summary>
 
-[Facebook (76)](../industries/platforms/facebook.md) · [Instagram (656)](../industries/platforms/instagram.md) · [TikTok (195)](../industries/platforms/tiktok.md) · [X (227)](../industries/platforms/x.md) · [小紅書（RED） (29)](../industries/platforms/xiaohongshu.md) · [YouTube (185)](../industries/platforms/youtube.md)
+[Facebook (76)](../industries/platforms/facebook.md) · [Instagram (660)](../industries/platforms/instagram.md) · [TikTok (196)](../industries/platforms/tiktok.md) · [X (227)](../industries/platforms/x.md) · [小紅書（RED） (34)](../industries/platforms/xiaohongshu.md) · [YouTube (187)](../industries/platforms/youtube.md)
 
 </details>
 

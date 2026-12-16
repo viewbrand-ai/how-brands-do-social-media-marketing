@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文** · [Español](library/languages/README.es.md) · [Português (Brasil)](library/languages/README.pt-BR.md) · [Français](library/languages/README.fr.md) · [Deutsch](library/languages/README.de.md) · [日本語](library/languages/README.ja.md) · [Русский](library/languages/README.ru.md) · [हिन्दी](library/languages/README.hi.md) · [Bahasa Indonesia](library/languages/README.id.md)
 
-Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 1,368 个社媒账号，覆盖 6 个平台，更新于 2026-12-16。
+Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 1,380 个社媒账号，覆盖 6 个平台，更新于 2026-12-17。
 
 **[查看品牌营销报告](https://viewbrand.net/reports?utm_source=github&utm_medium=readme)** · [爆款帖子与选题](https://viewbrand.net/posts) · [内容策略拆解](https://viewbrand.net/reports/x/3181020308/report) · [品牌营销报告](https://viewbrand.net/reports)
 
-**按行业看营销案例**：[制造业](library/industries/c.zh-CN.md) (484) · [媒体与内容](library/industries/j.zh-CN.md) (355) · [零售与电商](library/industries/g.zh-CN.md) (112) · [住宿与餐饮](library/industries/i.zh-CN.md) (87) · [科技与软件](library/industries/k.zh-CN.md) (80) · [建筑](library/industries/f.zh-CN.md) (25) · [交通运输](library/industries/h.zh-CN.md) (23) · [体育与娱乐](library/industries/s.zh-CN.md) (22) · [教育](library/industries/q.zh-CN.md) (15) · [房地产](library/industries/m.zh-CN.md) (8) · [农林渔业](library/industries/a.zh-CN.md) (7) · [专业服务](library/industries/n.zh-CN.md) (7) · [金融与保险](library/industries/l.zh-CN.md) (5) · [公共机构](library/industries/p.zh-CN.md) (3) · [医疗健康](library/industries/r.zh-CN.md) (3) · [其他服务](library/industries/t.zh-CN.md) (2) · [待归类](library/industries/unclassified.zh-CN.md) (130)
+**按行业看营销案例**：[制造业](library/industries/c.zh-CN.md) (484) · [媒体与内容](library/industries/j.zh-CN.md) (360) · [零售与电商](library/industries/g.zh-CN.md) (113) · [住宿与餐饮](library/industries/i.zh-CN.md) (88) · [科技与软件](library/industries/k.zh-CN.md) (80) · [建筑](library/industries/f.zh-CN.md) (26) · [交通运输](library/industries/h.zh-CN.md) (23) · [体育与娱乐](library/industries/s.zh-CN.md) (22) · [教育](library/industries/q.zh-CN.md) (15) · [房地产](library/industries/m.zh-CN.md) (9) · [农林渔业](library/industries/a.zh-CN.md) (7) · [金融与保险](library/industries/l.zh-CN.md) (7) · [专业服务](library/industries/n.zh-CN.md) (7) · [公共机构](library/industries/p.zh-CN.md) (3) · [医疗健康](library/industries/r.zh-CN.md) (3) · [其他服务](library/industries/t.zh-CN.md) (2) · [待归类](library/industries/unclassified.zh-CN.md) (131)
 
 ## 30 个值得拆解的品牌
 
@@ -117,7 +117,7 @@ Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的�
 | Blank Street | 零售与电商 | 4.0万 | 4,117 | 以季节菜单（抹茶、拿铁等）新品发布为主线，配合门店开业、快闪活动、联名合作与周边商品发售制造话题；通过悬念预告、限时福利和城市地标打卡吸引本地用户到店，并借助 TikTok 短视频与图文轮播维持高频更新。 | [查看报告](https://viewbrand.net/reports/tiktok/6820197733812192262/report) |
 | the Design Museum | 教育 | 4.9万 | 3,385 | 以短图文轮播为主，围绕设计史标志性物件、建筑与城市空间、设计师与品牌故事持续输出科普内容；穿插展览预告、开幕活动、策展人访谈与闭幕提醒，将内容流量导向官网购票与到馆参观。 | [查看报告](https://viewbrand.net/reports/tiktok/6843365428233405445/report) |
 | Pick Up Limes | 住宿与餐饮 | 6.6万 | 2,567 | 以高频短视频展示易操作的纯素食谱，强调少食材、快上手与多国风味；用营养与饮食观念内容建立信任，引导用户前往官网与App获取完整食谱，并配合食谱书《Simply Plants》的预售与上市进行集中推广。 | [查看报告](https://viewbrand.net/reports/tiktok/6895676833452246021/report) |
-| Bellroy | 制造业 | 4.3万 | 1,638 | 以短视频和图文轮播展示产品细节与使用场景，围绕通勤、旅行打包、日常收纳与新品发布做内容；通过达人合作、幕后花絮、ASMR 与互动提问增强种草与社群参与，并持续用链接引导至购买与订阅。 | [查看报告](https://viewbrand.net/reports/tiktok/7171301064246068226/report) |
+| Allianz France | 待归类 | 3.8万 | 2,146 | — | [查看报告](https://viewbrand.net/reports/tiktok/7584079078358893590/report) |
 
 ## 逐帖拆解的案例
 
@@ -126,7 +126,7 @@ Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的�
 <details>
 <summary>按平台浏览</summary>
 
-[Facebook (76)](library/industries/platforms/facebook.zh-CN.md) · [Instagram (656)](library/industries/platforms/instagram.zh-CN.md) · [TikTok (195)](library/industries/platforms/tiktok.zh-CN.md) · [X (227)](library/industries/platforms/x.zh-CN.md) · [小红书 (29)](library/industries/platforms/xiaohongshu.zh-CN.md) · [YouTube (185)](library/industries/platforms/youtube.zh-CN.md)
+[Facebook (76)](library/industries/platforms/facebook.zh-CN.md) · [Instagram (660)](library/industries/platforms/instagram.zh-CN.md) · [TikTok (196)](library/industries/platforms/tiktok.zh-CN.md) · [X (227)](library/industries/platforms/x.zh-CN.md) · [小红书 (34)](library/industries/platforms/xiaohongshu.zh-CN.md) · [YouTube (187)](library/industries/platforms/youtube.zh-CN.md)
 
 </details>
 

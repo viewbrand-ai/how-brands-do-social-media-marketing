@@ -2,7 +2,7 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 185 个公开账号，按粉丝规模排列。
+本页列出 187 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -24,6 +24,7 @@
 | EEVblog | 制造业 | — | 2,144 | 以长视频评测、拆解与维修为主，配合直播问答、Mailbag、教程系列与 eevBLAB 评论栏目；围绕万用表、示波器、电源等测试仪器做对比与实测，穿插拆机捡漏、电池与太阳能等能源话题，并通过论坛、商店与赞助渠道维持社区与商业闭环。 | [查看报告](https://viewbrand.net/reports/youtube/UC2DjFE7Xf11URZqWBigcVOQ/report) |
 | VMAD | 金融与保险 | — | — | 以短视频与长视频结合，围绕Dealing Range单一方法论输出交易复盘、逆势交易规则与挑战失败原因，强调去指标化与情绪管理，用个人经历与规则清单建立可信度并引导至Telegram免费课程。 | [查看报告](https://viewbrand.net/reports/youtube/UC2E2LwjWo3fsnfRjDutthPA/report) |
 | Amaravati Capital Updates - Ai City | 建筑 | — | — | 以短视频和航拍/实地视频为主，按项目类型（道路、地标塔楼、医院、学校、酒店等）持续跟踪施工进度，用“图纸变现实”的对比视角展示变化；辅以少量直播和月度综述，回应关于城市是否下沉等争议话题，服务关注阿马拉瓦蒂发展的本地及海外泰卢固语受众。 | [查看报告](https://viewbrand.net/reports/youtube/UC2FbBod6fKYp8ZhrO3z_Xlg/report) |
+| GamerBlox | 媒体与内容 | — | — | 围绕 Roblox 热门玩法制作高刺激标题的挑战与成长类视频，覆盖多个游戏地图和模式；以“从新手到高手”、极限收集、巨额 Robux 消费、逃脱与对战等叙事组织内容，同时用 Shorts 片段和每日更新、订阅引导维持频道曝光。 | [查看报告](https://viewbrand.net/reports/youtube/UC2QbAX5osa0F52s8dQIvqvQ/report) |
 | A4 | 零售与电商 | — | 89.1万 | 以夸张挑战与剧情化整蛊制造强娱乐性，用固定团队角色（Марк、Риви等）和流行IP（鱿鱼游戏、Ronaldo、Ballerina Cappuccino）维持话题度；长视频与Shorts双线更新，通过订阅号召与多平台导流沉淀粉丝；内容中高频植入A4自有品牌及Burger King、Magnit等赞助合作实现变现。 | [查看报告](https://viewbrand.net/reports/youtube/UC2tsySbe9TNrI-xh2lximHA/report) |
 | Peter McKinnon | 媒体与内容 | — | — | 通过相机与数码新品评测、拍摄技巧与创作理念分享、手帐与文具日常等短视频和长视频混合发布，结合品牌合作与个人叙事维持创作者社群互动。 | [查看报告](https://viewbrand.net/reports/youtube/UC3DkFux8Iv-aYnTRWzwaiBA/report) |
 | HYBE LABELS | 媒体与内容 | — | 3.9万 | 以官方 MV、预告、概念片、Highlight Medley 与回归/出道 Showcase 直播为核心内容，配合巡演预告、影院活动与全球选秀招募，多厂牌、多艺人、多语言（韩/英/西/日）同步分发，强化粉丝追更与跨市场曝光。 | [查看报告](https://viewbrand.net/reports/youtube/UC3IZKseVpdzPSBaWxBxundA/report) |
@@ -111,6 +112,7 @@
 | JayzTwoCents | 媒体与内容 | — | — | 以显卡、CPU、内存、散热与电源等硬件评测和装机教程为核心，配合RTFM Show直播/播客讨论行业新闻与厂商动态，并用短视频形式输出选购建议、避坑提示与趣味实验，强调独立、批判性的购买决策视角。 | [查看报告](https://viewbrand.net/reports/youtube/UCkWQ0gDrqOCarmUKmppD7GQ/report) |
 | Louis Rossmann | 媒体与内容 | — | — | 以具体企业/产品案例切入（订阅陷阱、DRM、保修与强制仲裁、监控摄像头等），结合法律条文与政策进展进行解读；通过短剧、短视频与直播扩大传播；组织/参与市政听证、巡回活动与社区项目（FULU、consumerrights.wiki）推动行动；穿插维修教学、宠物与日常内容维持人格化连接。 | [查看报告](https://viewbrand.net/reports/youtube/UCl2mFZoRqjw_ELax4Yisf6w/report) |
 | KL BRO Biju Rithvik | 媒体与内容 | — | 5.9万 | 以家庭真实生活为素材，通过短视频反转搞笑片段与家庭Vlog双线更新；用育儿、乔迁、婚礼、节庆等人生事件串联内容，并以直播与观众互动，商务合作通过邮箱与WhatsApp承接。 | [查看报告](https://viewbrand.net/reports/youtube/UCL5nlHWXVLeOsSjKH2fhmsg/report) |
+| sanatan Gyan katha | 媒体与内容 | — | — | 围绕《加鲁达往世书》《罗摩衍那》等经典、神祇与宗教符号、日常仪式禁忌、护身符与咒语、星座运势及民间灵异话题，以清单式、问答式和“秘密/规则”式标题持续输出，面向印地语印度教信众与对宗教民俗感兴趣的受众。 | [查看报告](https://viewbrand.net/reports/youtube/UCl95O6iUNf1uw4_Z1iB0amA/report) |
 | NASA | 专业服务 | — | 1.5万 | 以任务直播、预告与回顾、新闻发布会、任务更新和短视频科普为主，围绕阿尔忒弥斯计划、国际空间站、罗马空间望远镜、月面基地等主题持续发布，并穿插航天员故事、公众活动与教育互动。 | [查看报告](https://viewbrand.net/reports/youtube/UCLA_DiR1FfKNvjuUpBHmylQ/report) |
 | NorthridgeFix | 制造业 | — | — | 以高难度、高价值设备的维修实录作为主要内容抓手，通过故障诊断、微焊接操作与结果复盘展示技术实力并建立专业信任；穿插自有工具耗材的开箱、对比与订单发货内容实现产品种草与电商转化；围绕保修拒赔、厂商设计缺陷、维修权与消费者维权等议题输出观点以引发讨论；辅以少量个人生活与幕后内容塑造人格化形象。 | [查看报告](https://viewbrand.net/reports/youtube/UCLaXgfNlVxY149shiA1pykQ/report) |
 | BANGTANTV | 媒体与内容 | — | 40.6万 | 以官方音乐视频、舞台CAM、舞蹈练习、幕后花絮和综艺片段为核心内容，配合巡演、专辑发行与品牌合作进行多平台联动宣传；通过短视频、直播和成员个人内容维持高频互动，强化粉丝社群归属感。 | [查看报告](https://viewbrand.net/reports/youtube/UCLkAepWjdylmXSltofFvsYQ/report) |

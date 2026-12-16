@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-355 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+360 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -31,7 +31,7 @@
 | Fortnite | 媒体与内容 | 1962.6万 | 1.9万 | 以高频短帖配合预告图/视频制造悬念，围绕赛季更新、限时活动、商店上新与流行文化/IP联动持续造势；通过倒计时、时间窗口提示与社区共创内容引导玩家回流与消费。 | [查看报告](https://viewbrand.net/reports/x/425871040/report) |
 | Dude Perfect | 媒体与内容 | 1920.0万 | 21.1万 | 以花式投篮和体育挑战为内容主轴，结合篮球、橄榄球、棒球等运动明星与流行文化梗制造话题；穿插团队喜剧短剧、校园/职场刻板印象段子和怀旧梗维持日常更新；通过巡演、联名品牌合作与赞助内容实现商业变现。 | [查看报告](https://viewbrand.net/reports/tiktok/6716495811822224389/report) |
 | Jay Shetty | 媒体与内容 | 1891.4万 | 9.7万 | 以每日高频短句金句与情绪共鸣图文维持互动，配合每周播客嘉宾预告与长文导语为《On Purpose》引流至 Netflix、Spotify 等平台；通过嘉宾故事（名人、运动员、情感专家）强化疗愈与成长叙事，同时穿插个人巡演、公司新节目孵化与品牌合作内容实现商业转化。 | [查看报告](https://viewbrand.net/reports/instagram/1536880036/report) |
-| Duolingo | 媒体与内容 | 1870.0万 | 18.1万 | 以 Duo 第一人称玩梗、催更式提醒用户完成课程与保持连胜（streak），穿插产品功能与活动官宣（Chess 课程、Avatar Suits、Duo Cup、Duolingo Music、SS27 时装系列、品牌联名）；通过与 LE SSERAFIM、NCT、SEVENTEEN、Brawl Stars、Tinder、Taco Bell、WEBTOON、MrBeast 等 IP 互动合作扩大触达，并用动画短剧、meme 与用户互动话题维持高互动率。 | [查看报告](https://viewbrand.net/reports/tiktok/6917704832925746181/report) |
+| Duolingo | 媒体与内容 | 1870.0万 | 18.4万 | 以 Duo 第一人称玩梗、催更式提醒用户完成课程与保持连胜（streak），穿插产品功能与活动官宣（Chess 课程、Avatar Suits、Duo Cup、Duolingo Music、SS27 时装系列、品牌联名）；通过与 LE SSERAFIM、NCT、SEVENTEEN、Brawl Stars、Tinder、Taco Bell、WEBTOON、MrBeast 等 IP 互动合作扩大触达，并用动画短剧、meme 与用户互动话题维持高互动率。 | [查看报告](https://viewbrand.net/reports/tiktok/6917704832925746181/report) |
 | Nickelodeon | 媒体与内容 | 1600.0万 | 2.9万 | 以短句配文和强互动提问驱动评论与转发；高频围绕 KCA 提名、投票、主持人与表演嘉宾做倒计时式预热和直播后二次传播；穿插经典节目怀旧、节日主题（万圣节、感恩节）与 NFL/影视联动内容，并引导至 Paramount+、CBS 等播出平台。 | [查看报告](https://viewbrand.net/reports/tiktok/224687357474627584/report) |
 | Disney | 媒体与内容 | 1580.0万 | 9.5万 | 以经典动画与皮克斯影片片段、歌曲和角色梗为内容主体，配合母亲节、万圣节、公主周、D23粉丝大会等节点做主题化运营；通过Disney+观看引导、乐园活动预告、新片定档与周边联名（F1、NFL、Kingdom Hearts等）实现内容与商业转化，同时用幕后花絮、粉丝互动和趋势梗维持年轻化传播。 | [查看报告](https://viewbrand.net/reports/tiktok/6843911691744379909/report) |
 | Minecraft | 媒体与内容 | 1440.0万 | 18.8万 | 以官方公告与游戏内容更新为主线，穿插低门槛的梗图式短视频制造传播；通过Minecraft LIVE、TwitchCon等直播活动与观看奖励机制引导站外转化；借助电影、LEGO、Crumbl、Shrek等品牌联动扩展受众，并用社区挑战与建造比赛激励UGC参与。 | [查看报告](https://viewbrand.net/reports/tiktok/7202427239023526954/report) |
@@ -198,6 +198,7 @@
 | Juan &amp; Ale | 媒体与内容 | 6.8万 | 265 | 以工作室作品发布为主线，穿插 Brosmind TV 周更节目与 Brosmind Friends 访谈引流至 YouTube；用幕后草图、创作过程与手工回归叙事强化作者身份；通过绘本签售、展览、工作坊与品牌联名（Balvi、Bandai Namco、Cadillac F1、Supercell 等）持续曝光并转化商业合作。 | [查看报告](https://viewbrand.net/reports/instagram/21566466/report) |
 | TechCrunch | 媒体与内容 | 6.2万 | 384 | 以展会现场（CES、GTC、Google I/O、WWDC、Disrupt）实拍与产品上手演示为核心内容，配合播客片段剪辑（Equity、Build Mode）输出创投与创业方法论，用短平快的科技新闻快讯维持高频更新并引导至官网与播客订阅。 | [查看报告](https://viewbrand.net/reports/tiktok/7114731194958840878/report) |
 | James Victore | 媒体与内容 | 5.8万 | 406 | 以挑衅式金句与个人故事建立创意权威，围绕新书《Hey, Weirdo!》、限量版画与线上商店做产品化变现；用播客、Substack、直播与线下静修营沉淀社群；同时以反AI、政治与社会议题发声强化立场与话题度。 | [查看报告](https://viewbrand.net/reports/instagram/384497661/report) |
+| Earf聊运营 | 媒体与内容 | 5.8万 | 1,043 | 围绕运营岗位的实战方法与职业发展持续输出，内容覆盖内容选题与爆款拆解、账号冷启动与流量转化、SOP与复盘、作品集与面试求职、新人成长与职场沟通，常以反常识观点和具体方法切入。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/67e9fa4a000000000e01d23c/report) |
 | InfoQ | 媒体与内容 | 5.8万 | 2 | 以高频技术新闻与深度文章覆盖 AI/智能体、云原生与架构、编程语言与框架、DevOps/SRE 及工程团队文化等主题，并穿插 QCon 会议与 InfoQ 认证课程的推广内容，形成内容传播与培训业务联动的运营方式。 | [查看报告](https://viewbrand.net/reports/x/14073560/report) |
 | Noma Bar | 媒体与内容 | 5.4万 | 1,784 | 以单幅概念插画配合来源媒体与创作说明发布，围绕新闻时事、社会议题、书籍封面与品牌合作持续输出；通过致谢编辑与团队、标注奖项与展览、分享个人项目来强化专业形象与行业影响力。 | [查看报告](https://viewbrand.net/reports/instagram/2311094679/report) |
 | Nick Carver | 媒体与内容 | 4.9万 | 2,446 | 以胶片摄影作品与拍摄过程为核心内容，围绕个人项目（如Dead Inside、Previously Taco Bell、Chapman Avenue、American Desert）持续输出系列；通过YouTube视频导流，配合课程、限量版画、摄影志与线下展览实现商业转化，并穿插器材与打印技术分享。 | [查看报告](https://viewbrand.net/reports/instagram/44463314/report) |
@@ -218,12 +219,14 @@
 | 兴雨 | 媒体与内容 | 1.4万 | 91 | 围绕OpenAI、Anthropic、Gemini及国产模型的新品、灰测、定价和额度机制做即时解读，配合鹈鹕等提示词实测与横向对比；穿插X算法、创作者收益政策观察和自嘲式段子，以高频互动和热点跟进维持讨论。 | [查看报告](https://viewbrand.net/reports/x/1994485839402057728/report) |
 | Matt Parker | 媒体与内容 | 1.3万 | 486 | 以日常生活中的数学与几何趣味为切入点，结合天文、自然观察、旅行见闻和宠物日常维持亲和力；同时推广新书《Love Triangle》、巡演、播客《A Problem Squared》及 Moon Pi 众筹等项目，形成内容科普与个人品牌商业化的组合。 | [查看报告](https://viewbrand.net/reports/instagram/210668445/report) |
 | Kapwing | 媒体与内容 | 1.3万 | 6 | 以产品功能发布与教程演示为主线，穿插创作者案例、行业观察、活动直播与社区互动；持续围绕 AI 视频生成模型、字幕/配音/剪辑效率与跨平台内容再利用输出内容，并通过提问、模板和话题标签引导用户参与和试用。 | [查看报告](https://viewbrand.net/reports/x/3129095718/report) |
-| 新智元 | 媒体与内容 | 1.0万 | 13 | 以短标题加图片/视频的快讯形式高频更新，围绕头部模型（GPT、Claude、Gemini、DeepSeek等）与头部公司（OpenAI、Anthropic、谷歌、英伟达、马斯克系）制造话题点；兼顾国产开源模型与算力、机器人落地案例，穿插AI改变科研与职业的讨论性内容，用悬念式、对比式标题吸引点击。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/66b9ce3a000000001d03021e/report) |
+| 一口奶茶冻 | 媒体与内容 | 1.2万 | 1,600 | 通过拆解不同赛道博主的账号定位、内容形式与商单表现吸引关注，强调普通人可复制、低粉高变现和不露脸等切入点，同时结合好物博主推荐与保姆级教程，形成案例观察加实操教学的账号内容结构。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/6a430857000000000f039401/report) |
+| 新智元 | 媒体与内容 | 1.0万 | 18 | 以高频快讯+爆款标题覆盖 AI 全赛道：型号追踪与榜单一手信息、头部公司资本与人物动态、AI 攻克科学难题的叙事、安全/封号/失控等争议事件；辅以 PPT/图片卡与竖屏视频轻量成稿，靠“突发/首破/碾压/官宣”式表述拉动曝光与互动（帖内既有 5–500+ 不等的点赞波动），并借国内团队与国产模型/算力话题贴近中文受众。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/66b9ce3a000000001d03021e/report) |
 | 熬夜冠军 \| 赛博吃瓜 | 媒体与内容 | 8,340 | 155 | 以短帖、视频截图和清单体制造话题钩子，围绕AI与科技动态、社会职场吐槽、游戏与网络奇闻进行二次解读，结尾常以提问引导评论互动，并穿插工具与副业信息分享。 | [查看报告](https://viewbrand.net/reports/x/1825274289811304448/report) |
 | Amanda \| Mom Life &amp; Home | 媒体与内容 | 7,651 | 198 | 以第一人称生活叙事建立信任，围绕 motherhood、家居布置、低负担食谱与好物测评持续输出；高频使用品牌合作与折扣码实现UGC变现，同时通过创作教程、成长故事和社群互动扩大影响力并导流至副账号。 | [查看报告](https://viewbrand.net/reports/instagram/56606263491/report) |
 | Metricool | 媒体与内容 | 5,639 | 2 | 以社交媒体经理的共鸣式吐槽、节日与行业节点玩梗、职业情绪支持类短帖维持高频互动，穿插产品功能更新（TikTok 热门音乐排期、Instagram Reels 热门音频排期、Grok 连接器）与行业研究/大师课/峰会等内容引流，整体语气轻松、共情、以“我们懂你”的社群口吻强化品牌亲和力。 | [查看报告](https://viewbrand.net/reports/x/838688884062097408/report) |
 | ニワ師｜なすびのお庭🍆 毎日ゲーム1本制作中 | 媒体与内容 | 4,714 | 179 | 以高频发布短小、题材猎奇且操作简单的浏览器游戏为主线，通过日英双语帖文与标签扩大触达；对重点作品进行上线预告、进度播报、活动运营与完结复盘，并借助配信者联动和玩家扩散带动参与。 | [查看报告](https://viewbrand.net/reports/x/1233328703091773440/report) |
 | 公关界的007 | 媒体与内容 | 3,725 | 7 | 围绕品牌营销案例进行专业拆解与点评，覆盖体育赛事营销、电商大促、联名跨界、危机公关等热点场景，以“案例+方法论”的评鉴式内容建立行业影响力与专业背书。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/557716c9a75c9554fbbdd387/report) |
+| 孜孜运营日记 | 媒体与内容 | 3,580 | 683 | 以单篇图文拆解一位博主，围绕起号、涨粉、内容形式、vlog与plog表达、构图教程、好物分享等具体案例，提炼可模仿的运营经验；标题多用结果数字与反差提问吸引点击，内容强调普通人可学习的方法。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/68c64e16000000001a00f3c1/report) |
 | APPSO | 媒体与内容 | 2,919 | 19 | 以快讯和热点解读跟进 AI 新品与行业动态，结合现场体验、对比实测和教程内容，并通过 AIDONE、OpenClaw 龙虾会等线下活动与社群互动，强化“灵感指南”的实用属性。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/5bcedd9338ba63000104ad62/report) |
 | 顶尖广告 | 媒体与内容 | 2,814 | 124 | 以每日短视频形式搬运/分享创意广告与情感哲理短片，用“史上最…的创意短片”等标题模板形成栏目感；穿插品牌营销案例点评（汽车、快消、服饰等），并借情感、家庭、婚恋等普世话题扩大传播。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/66854505000000000b031c72/report) |
 | Daesy \| Content Creator | 媒体与内容 | 2,597 | 248 | 以第一人称真实叙事建立信任：用个人成长故事（移民、成为母亲、从零起步）引发共鸣，穿插品牌合作与产品测评（护肤、美妆、家居、健康补剂）实现商业变现；通过「评论关键词领取免费指南/资源」和免费挑战、社群活动（Next Flight、LUNOVA）沉淀私域并推广自有课程与数字产品；高频发布 Reel 与轮播，配合提问式结尾提升互动。 | [查看报告](https://viewbrand.net/reports/instagram/71823090436/report) |
@@ -274,6 +277,7 @@
 | Mustard | 媒体与内容 | — | — | 围绕经典飞行器、军用航空、航天计划与高速交通工具的历史与工程故事制作长视频与短视频，以悬念式标题和视觉化叙事吸引对科技史与军事史感兴趣的观众。 | [查看报告](https://viewbrand.net/reports/youtube/UC1ZBQ-F-yktYD4m5AzM6pww/report) |
 | History Matters | 媒体与内容 | — | — | 以短动画纪录片形式，围绕“为什么没有/为什么发生”的历史反事实与制度选择问题，提供可复习的入门解释；选题覆盖世界史与欧洲史，并延伸至较少被讨论的历史细节。 | [查看报告](https://viewbrand.net/reports/youtube/UC22BdTgxefuvUivrjesETjg/report) |
 | 5-Minute Crafts | 媒体与内容 | — | 5,979 | 以短平快的合集式视频和高频Shorts输出为主，采用彩虹、迷你、省钱、改造等强视觉钩子；围绕校园、节日、亲子等场景做主题化内容；通过品牌合作、产品植入（如WowCube、Walmart手工套装）与多频道矩阵导流实现商业化。 | [查看报告](https://viewbrand.net/reports/youtube/UC295-Dw_tDNtZXFeAPAW6Aw/report) |
+| GamerBlox | 媒体与内容 | — | — | 围绕 Roblox 热门玩法制作高刺激标题的挑战与成长类视频，覆盖多个游戏地图和模式；以“从新手到高手”、极限收集、巨额 Robux 消费、逃脱与对战等叙事组织内容，同时用 Shorts 片段和每日更新、订阅引导维持频道曝光。 | [查看报告](https://viewbrand.net/reports/youtube/UC2QbAX5osa0F52s8dQIvqvQ/report) |
 | Peter McKinnon | 媒体与内容 | — | — | 通过相机与数码新品评测、拍摄技巧与创作理念分享、手帐与文具日常等短视频和长视频混合发布，结合品牌合作与个人叙事维持创作者社群互动。 | [查看报告](https://viewbrand.net/reports/youtube/UC3DkFux8Iv-aYnTRWzwaiBA/report) |
 | HYBE LABELS | 媒体与内容 | — | 3.9万 | 以官方 MV、预告、概念片、Highlight Medley 与回归/出道 Showcase 直播为核心内容，配合巡演预告、影院活动与全球选秀招募，多厂牌、多艺人、多语言（韩/英/西/日）同步分发，强化粉丝追更与跨市场曝光。 | [查看报告](https://viewbrand.net/reports/youtube/UC3IZKseVpdzPSBaWxBxundA/report) |
 | Girls Magic Village | 媒体与内容 | — | — | 用夸张尺寸与奇观化改造制造视觉冲击，以姐妹/朋友团队协作和帮助村民为情感主线，穿插AI视频制作教程类内容，通过多语言标题覆盖印地语与英语受众。 | [查看报告](https://viewbrand.net/reports/youtube/UC4o0TAQMIiEr8hjsihl8pZA/report) |
@@ -318,6 +322,7 @@
 | JayzTwoCents | 媒体与内容 | — | — | 以显卡、CPU、内存、散热与电源等硬件评测和装机教程为核心，配合RTFM Show直播/播客讨论行业新闻与厂商动态，并用短视频形式输出选购建议、避坑提示与趣味实验，强调独立、批判性的购买决策视角。 | [查看报告](https://viewbrand.net/reports/youtube/UCkWQ0gDrqOCarmUKmppD7GQ/report) |
 | Louis Rossmann | 媒体与内容 | — | — | 以具体企业/产品案例切入（订阅陷阱、DRM、保修与强制仲裁、监控摄像头等），结合法律条文与政策进展进行解读；通过短剧、短视频与直播扩大传播；组织/参与市政听证、巡回活动与社区项目（FULU、consumerrights.wiki）推动行动；穿插维修教学、宠物与日常内容维持人格化连接。 | [查看报告](https://viewbrand.net/reports/youtube/UCl2mFZoRqjw_ELax4Yisf6w/report) |
 | KL BRO Biju Rithvik | 媒体与内容 | — | 5.9万 | 以家庭真实生活为素材，通过短视频反转搞笑片段与家庭Vlog双线更新；用育儿、乔迁、婚礼、节庆等人生事件串联内容，并以直播与观众互动，商务合作通过邮箱与WhatsApp承接。 | [查看报告](https://viewbrand.net/reports/youtube/UCL5nlHWXVLeOsSjKH2fhmsg/report) |
+| sanatan Gyan katha | 媒体与内容 | — | — | 围绕《加鲁达往世书》《罗摩衍那》等经典、神祇与宗教符号、日常仪式禁忌、护身符与咒语、星座运势及民间灵异话题，以清单式、问答式和“秘密/规则”式标题持续输出，面向印地语印度教信众与对宗教民俗感兴趣的受众。 | [查看报告](https://viewbrand.net/reports/youtube/UCl95O6iUNf1uw4_Z1iB0amA/report) |
 | BANGTANTV | 媒体与内容 | — | 40.6万 | 以官方音乐视频、舞台CAM、舞蹈练习、幕后花絮和综艺片段为核心内容，配合巡演、专辑发行与品牌合作进行多平台联动宣传；通过短视频、直播和成员个人内容维持高频互动，强化粉丝社群归属感。 | [查看报告](https://viewbrand.net/reports/youtube/UCLkAepWjdylmXSltofFvsYQ/report) |
 | Engineering Explained | 媒体与内容 | — | 8.1万 | 以每周固定更新的长视频与短视频结合，围绕发动机、变速箱、驱动系统、空气动力学与新能源技术做原理级解读；常引用厂商资料、专利与学术文献，并通过试驾、拆解与实测对比增强可信度，同时以赞助内容与联盟链接变现。 | [查看报告](https://viewbrand.net/reports/youtube/UClqhvGmHcvWL9w3R48t9QXQ/report) |
 | LGR | 媒体与内容 | — | — | 以个人出镜的深度长视频为核心，围绕复古硬件（Oddware系列）、经典PC与主机回顾、老游戏评测、二手淘货和观众寄送来组织内容；通过系列化栏目与展会现场报道维持社区互动，并穿插频道动态说明。 | [查看报告](https://viewbrand.net/reports/youtube/UCLx053rWZxCiYWsBETgdKrQ/report) |

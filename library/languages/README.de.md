@@ -2,11 +2,11 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md)
 
-Wie erreichen Marken wie Duolingo und Ryanair im Schnitt mehr als 10.000 Likes pro Beitrag? Entdecke ihre Content-Strategien, erfolgreichen Posts und Interaktionsideen als Inspiration für dein Marketing. 1,368 Accounts auf 6 Plattformen, aktualisiert am 2026-12-16.
+Wie erreichen Marken wie Duolingo und Ryanair im Schnitt mehr als 10.000 Likes pro Beitrag? Entdecke ihre Content-Strategien, erfolgreichen Posts und Interaktionsideen als Inspiration für dein Marketing. 1,380 Accounts auf 6 Plattformen, aktualisiert am 2026-12-17.
 
 **[Marketingberichte der Marken ansehen](https://viewbrand.net/de/reports?utm_source=github&utm_medium=readme)** · [Erfolgreiche Beiträge & Content-Ideen](https://viewbrand.net/de/posts) · [Content-Strategien im Detail](https://viewbrand.net/de/reports/x/3181020308/report) · [Markenmarketingberichte](https://viewbrand.net/de/reports)
 
-**Marketingbeispiele nach Branche**：[Produktion](../industries/c.md) (484) · [Medien & Verlagswesen](../industries/j.md) (355) · [Einzelhandel und E-Commerce](../industries/g.md) (112) · [Gastgewerbe & Gastronomie](../industries/i.md) (87) · [Technologie & Software](../industries/k.md) (80) · [Bau](../industries/f.md) (25) · [Transport](../industries/h.md) (23) · [Sport und Unterhaltung](../industries/s.md) (22) · [Bildung](../industries/q.md) (15) · [Immobilien](../industries/m.md) (8) · [Landwirtschaft](../industries/a.md) (7) · [Freiberufliche Dienstleistungen](../industries/n.md) (7) · [Finanzen und Versicherungen](../industries/l.md) (5) · [Öffentliche Einrichtungen](../industries/p.md) (3) · [Gesundheit & Pflege](../industries/r.md) (3) · [Sonstige Dienstleistungen](../industries/t.md) (2) · [Noch nicht klassifiziert](../industries/unclassified.md) (130)
+**Marketingbeispiele nach Branche**：[Produktion](../industries/c.md) (484) · [Medien & Verlagswesen](../industries/j.md) (360) · [Einzelhandel und E-Commerce](../industries/g.md) (113) · [Gastgewerbe & Gastronomie](../industries/i.md) (88) · [Technologie & Software](../industries/k.md) (80) · [Bau](../industries/f.md) (26) · [Transport](../industries/h.md) (23) · [Sport und Unterhaltung](../industries/s.md) (22) · [Bildung](../industries/q.md) (15) · [Immobilien](../industries/m.md) (9) · [Landwirtschaft](../industries/a.md) (7) · [Finanzen und Versicherungen](../industries/l.md) (7) · [Freiberufliche Dienstleistungen](../industries/n.md) (7) · [Öffentliche Einrichtungen](../industries/p.md) (3) · [Gesundheit & Pflege](../industries/r.md) (3) · [Sonstige Dienstleistungen](../industries/t.md) (2) · [Noch nicht klassifiziert](../industries/unclassified.md) (131)
 
 ## 30 Marken, die einen genaueren Blick wert sind
 
@@ -117,7 +117,7 @@ Wie erreichen Marken wie Duolingo und Ryanair im Schnitt mehr als 10.000 Likes p
 | Blank Street | Einzelhandel und E-Commerce | 40.4K | 4.1K | With seasonal menu (matcha, latte, etc.) new product launches as the main thread, it creates buzz in conjunction with store openings, pop-up events, collaborative partnerships, and merchandise releases; through teaser previews, limited-time offers, and city landmark check-ins, it attracts local users to visit stores, and maintains high-frequency updates with the help of TikTok short videos and image carousels. | [Bericht ansehen](https://viewbrand.net/de/reports/tiktok/6820197733812192262/report) |
 | the Design Museum | Bildung | 48.6K | 3.4K | Mainly short image carousels, continuously publishing educational content around iconic objects from design history, architecture and urban spaces, and designer and brand stories; interspersed with exhibition previews, opening events, curator interviews, and closing reminders, directing content traffic to official website ticket purchases and museum visits. | [Bericht ansehen](https://viewbrand.net/de/reports/tiktok/6843365428233405445/report) |
 | Pick Up Limes | Gastgewerbe & Gastronomie | 66.2K | 2.6K | Use high-frequency short videos to showcase easy-to-make vegan recipes, emphasizing few ingredients, quick preparation, and multinational flavors; build trust with nutrition and dietary concept content, guide users to the official website and app to get complete recipes, and carry out concentrated promotion alongside the pre-sale and launch of the recipe book "Simply Plants." | [Bericht ansehen](https://viewbrand.net/de/reports/tiktok/6895676833452246021/report) |
-| Bellroy | Produktion | 43.1K | 1.6K | Use short videos and image carousels to showcase product details and usage scenarios, creating content around commuting, travel packing, everyday organization, and new product launches; enhance product seeding and community engagement through creator collaborations, behind-the-scenes footage, ASMR, and interactive questions, while continuously using links to drive purchases and subscriptions. | [Bericht ansehen](https://viewbrand.net/de/reports/tiktok/7171301064246068226/report) |
+| Allianz France | Noch nicht klassifiziert | 38.1K | 2.1K | — | [Bericht ansehen](https://viewbrand.net/de/reports/tiktok/7584079078358893590/report) |
 
 ## Fallstudien mit Originalbeiträgen
 
@@ -126,7 +126,7 @@ Wie erreichen Marken wie Duolingo und Ryanair im Schnitt mehr als 10.000 Likes p
 <details>
 <summary>Durchsuchen Sie nach Plattform</summary>
 
-[Facebook (76)](../industries/platforms/facebook.md) · [Instagram (656)](../industries/platforms/instagram.md) · [TikTok (195)](../industries/platforms/tiktok.md) · [X (227)](../industries/platforms/x.md) · [Xiaohongshu (29)](../industries/platforms/xiaohongshu.md) · [YouTube (185)](../industries/platforms/youtube.md)
+[Facebook (76)](../industries/platforms/facebook.md) · [Instagram (660)](../industries/platforms/instagram.md) · [TikTok (196)](../industries/platforms/tiktok.md) · [X (227)](../industries/platforms/x.md) · [Xiaohongshu (34)](../industries/platforms/xiaohongshu.md) · [YouTube (187)](../industries/platforms/youtube.md)
 
 </details>
 

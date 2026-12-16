@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-130 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+131 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -95,6 +95,7 @@
 | The Pragmatic Engineer | 待归类 | 5.4万 | 63 | — | [查看报告](https://viewbrand.net/reports/x/1544357434650775552/report) |
 | VEED \| AI Video Creation | 待归类 | 5.1万 | 134 | — | [查看报告](https://viewbrand.net/reports/instagram/6342885829/report) |
 | Ahrefs | 待归类 | 4.6万 | 107 | — | [查看报告](https://viewbrand.net/reports/instagram/4142749971/report) |
+| Allianz France | 待归类 | 3.8万 | 2,146 | — | [查看报告](https://viewbrand.net/reports/tiktok/7584079078358893590/report) |
 | Airtable | 待归类 | 3.4万 | 51 | — | [查看报告](https://viewbrand.net/reports/instagram/2136551647/report) |
 | ActiveCampaign | 待归类 | 3.2万 | 44 | — | [查看报告](https://viewbrand.net/reports/instagram/2959392746/report) |
 | HeyOrca \| Social media management tool | 待归类 | 3.0万 | 53 | — | [查看报告](https://viewbrand.net/reports/instagram/1918138722/report) |

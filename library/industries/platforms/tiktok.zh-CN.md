@@ -2,7 +2,7 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 195 个公开账号，按粉丝规模排列。
+本页列出 196 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -20,7 +20,7 @@
 | Red Bull | 制造业 | 2430.0万 | 12.8万 | 以极限运动、冬季运动、赛车、舞蹈等垂直领域的高光时刻为核心内容，通过第一视角、慢动作回放、ASMR 音效和悬念式标题提升完播与互动；高频发布（近 2.5 个月百余条），并用系列化主题（Bridge Bars、Human Catapult、Red Bull Dance Your Style）形成连续叙事；大量 @ 运动员、合作品牌和地区账号，借 KOL 与品牌联名扩大触达；同时投放品牌活动、周边（Advent Calendar、Rush Delivery）和公益（Wings for Life World Run）内容，兼顾娱乐性、社群讨论与商业转化。 | [查看报告](https://viewbrand.net/reports/tiktok/160822079959736320/report) |
 | Dylan Page | 媒体与内容 | 2010.0万 | 75.5万 | 以“新闻爸爸”人设做高频日更，选取灾难、名人去世、政治选举、体育明星、消费电子与游戏等易引发讨论的题材，用短问句和情绪化表达驱动评论与分享；穿插品牌合作内容（三星、Nespresso等）及线下巡游、直播等自有活动，强化个人IP与商业变现。 | [查看报告](https://viewbrand.net/reports/tiktok/6760368158794155013/report) |
 | Dude Perfect | 媒体与内容 | 1920.0万 | 21.1万 | 以花式投篮和体育挑战为内容主轴，结合篮球、橄榄球、棒球等运动明星与流行文化梗制造话题；穿插团队喜剧短剧、校园/职场刻板印象段子和怀旧梗维持日常更新；通过巡演、联名品牌合作与赞助内容实现商业变现。 | [查看报告](https://viewbrand.net/reports/tiktok/6716495811822224389/report) |
-| Duolingo | 媒体与内容 | 1870.0万 | 18.1万 | 以 Duo 第一人称玩梗、催更式提醒用户完成课程与保持连胜（streak），穿插产品功能与活动官宣（Chess 课程、Avatar Suits、Duo Cup、Duolingo Music、SS27 时装系列、品牌联名）；通过与 LE SSERAFIM、NCT、SEVENTEEN、Brawl Stars、Tinder、Taco Bell、WEBTOON、MrBeast 等 IP 互动合作扩大触达，并用动画短剧、meme 与用户互动话题维持高互动率。 | [查看报告](https://viewbrand.net/reports/tiktok/6917704832925746181/report) |
+| Duolingo | 媒体与内容 | 1870.0万 | 18.4万 | 以 Duo 第一人称玩梗、催更式提醒用户完成课程与保持连胜（streak），穿插产品功能与活动官宣（Chess 课程、Avatar Suits、Duo Cup、Duolingo Music、SS27 时装系列、品牌联名）；通过与 LE SSERAFIM、NCT、SEVENTEEN、Brawl Stars、Tinder、Taco Bell、WEBTOON、MrBeast 等 IP 互动合作扩大触达，并用动画短剧、meme 与用户互动话题维持高互动率。 | [查看报告](https://viewbrand.net/reports/tiktok/6917704832925746181/report) |
 | Nickelodeon | 媒体与内容 | 1600.0万 | 2.9万 | 以短句配文和强互动提问驱动评论与转发；高频围绕 KCA 提名、投票、主持人与表演嘉宾做倒计时式预热和直播后二次传播；穿插经典节目怀旧、节日主题（万圣节、感恩节）与 NFL/影视联动内容，并引导至 Paramount+、CBS 等播出平台。 | [查看报告](https://viewbrand.net/reports/tiktok/224687357474627584/report) |
 | Disney | 媒体与内容 | 1580.0万 | 9.5万 | 以经典动画与皮克斯影片片段、歌曲和角色梗为内容主体，配合母亲节、万圣节、公主周、D23粉丝大会等节点做主题化运营；通过Disney+观看引导、乐园活动预告、新片定档与周边联名（F1、NFL、Kingdom Hearts等）实现内容与商业转化，同时用幕后花絮、粉丝互动和趋势梗维持年轻化传播。 | [查看报告](https://viewbrand.net/reports/tiktok/6843911691744379909/report) |
 | ZARA | 制造业 | 1510.0万 | 2.7万 | 以系列化短视频持续输出新品与季节性主题（夏季、秋冬、节日、滑雪等），通过模特/达人出镜、幕后工艺纪录（Into the Process）、设计师与品牌联名（John Galliano、Caramel London、Fruit of the Loom、0fr. Paris 等）、音乐企划（ZARA Sessions）与门店/城市活动塑造品牌形象，并配合礼物卡与节日购物引导转化。 | [查看报告](https://viewbrand.net/reports/tiktok/6846745734751765509/report) |
@@ -192,6 +192,7 @@
 | Bellroy | 制造业 | 4.3万 | 1,638 | 以短视频和图文轮播展示产品细节与使用场景，围绕通勤、旅行打包、日常收纳与新品发布做内容；通过达人合作、幕后花絮、ASMR 与互动提问增强种草与社群参与，并持续用链接引导至购买与订阅。 | [查看报告](https://viewbrand.net/reports/tiktok/7171301064246068226/report) |
 | BabyBjörn | 制造业 | 4.2万 | 405 | 以 UGC 风格情景短剧、父母共鸣梗和达人示范为主，穿插产品功能演示（背带穿戴、可机洗、折叠收纳、旅行床安装）与专家科普（髋关节健康），并通过话题标签、互动提问和抽奖活动提升参与度。 | [查看报告](https://viewbrand.net/reports/tiktok/7016417290539893765/report) |
 | Blank Street | 零售与电商 | 4.0万 | 4,117 | 以季节菜单（抹茶、拿铁等）新品发布为主线，配合门店开业、快闪活动、联名合作与周边商品发售制造话题；通过悬念预告、限时福利和城市地标打卡吸引本地用户到店，并借助 TikTok 短视频与图文轮播维持高频更新。 | [查看报告](https://viewbrand.net/reports/tiktok/6820197733812192262/report) |
+| Allianz France | 待归类 | 3.8万 | 2,146 | — | [查看报告](https://viewbrand.net/reports/tiktok/7584079078358893590/report) |
 | getgraza | 制造业 | 2.9万 | 5,853 | 以产品上新与发售预告为主线，穿插食谱灵感、品牌联名、线下活动与办公室搞笑短剧；高频使用 #graza #oliveoil #evoo 等标签和 Sizzle/Drizzle 拟人化角色，借助流行文化梗、ASMR 与用户互动回复维持轻松、有梗的品牌调性。 | [查看报告](https://viewbrand.net/reports/tiktok/7008986089236464645/report) |
 | Inspired by Iceland | 住宿与餐饮 | 2.9万 | 499 | 按地区（雷克雅内斯、南岸、东峡湾、西峡湾、北冰岛）与按月季节指南组织内容，穿插实用打包、路况安全与活动预订信息；结合节庆民俗、本地餐饮与冰岛生物科技/创新企业故事丰富国家形象，并用话题活动（如AI Knittaker）制造传播话题。 | [查看报告](https://viewbrand.net/reports/tiktok/6743872824698635269/report) |
 | FLY BY JING | 制造业 | 2.9万 | 137 | 以轻松幽默的短视频和图文食谱展示辣椒脆与即食面条的多种吃法，结合 Costco、Target、Walmart 等零售渠道上新与路演、快闪店、联名与节日礼盒进行销售转化，同时穿插四川饮食文化与亚裔社群叙事强化品牌认同。 | [查看报告](https://viewbrand.net/reports/tiktok/6831616217494062085/report) |

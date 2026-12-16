@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observedAt": "2026-12-16T06:33:01.556633+08:00",
+  "observedAt": "2026-12-17T06:33:00.514997+08:00",
   "source": "https://viewbrand.net/v2/public/accounts",
   "accounts": [
     {
@@ -1117,8 +1117,8 @@
       "name": "Duolingo",
       "username": "duolingo",
       "followers": 18700000.0,
-      "postCount": 207,
-      "averageLikes": 181441.884057971,
+      "postCount": 219,
+      "averageLikes": 184029.81735159818,
       "strategy": {
         "en": "Using Duo's first-person voice to make memes and send nagging-style reminders urging users to complete lessons and maintain their streak, interspersed with product features and event announcements (Chess course, Avatar Suits, Duo Cup, Duolingo Music, SS27 fashion collection, brand collaborations); expanding reach through interactive collaborations with IPs such as LE SSERAFIM, NCT, SEVENTEEN, Brawl Stars, Tinder, Taco Bell, WEBTOON, and MrBeast, and maintaining a high engagement rate with animated skits, memes, and user-interaction topics.",
         "zh-CN": "以 Duo 第一人称玩梗、催更式提醒用户完成课程与保持连胜（streak），穿插产品功能与活动官宣（Chess 课程、Avatar Suits、Duo Cup、Duolingo Music、SS27 时装系列、品牌联名）；通过与 LE SSERAFIM、NCT、SEVENTEEN、Brawl Stars、Tinder、Taco Bell、WEBTOON、MrBeast 等 IP 互动合作扩大触达，并用动画短剧、meme 与用户互动话题维持高互动率。"
@@ -9005,6 +9005,23 @@
       ]
     },
     {
+      "key": "xiaohongshu-5b2b42474eacab7d870eff8f",
+      "platform": "xiaohongshu",
+      "platformAccountId": "5b2b42474eacab7d870eff8f",
+      "name": "喜茶",
+      "username": "49328615499",
+      "followers": 838537.0,
+      "postCount": 120,
+      "averageLikes": 3073.0169491525426,
+      "strategy": {
+        "en": "Centering on fruit ingredients and seasonal launches, it continuously generates conversation through ingredient sourcing stories, craft documentation, product concept storytelling, and promotions such as buy-one-get-one and Wednesday small rewards; it expands scenarios with city debut stores, lab store formats, and cross-industry collaborations (such as SKULLPANDA and Cup Noodles); content formats cover image-text posts, short videos, and interactive headlines, emphasizing an “inspiration” narrative and user participation, while supplementing brand warmth with public-interest/cultural content such as tea gardens, pastures, and children's drawings.",
+        "zh-CN": "以水果原料与季节上新为主线，通过原料溯源、工艺记录、产品概念演绎和买一送一/周三小奖励等促销动作持续制造话题；配合城市首店、lab店型与跨界联名（如SKULLPANDA、合味道）拓展场景；内容形态覆盖图文、短视频与互动式标题，强调「灵感」叙事与用户参与，同时以茶园、牧场、童画等公益/文化内容补充品牌温度。"
+      },
+      "industries": [
+        "isic5:I"
+      ]
+    },
+    {
       "key": "instagram-12279985",
       "platform": "instagram",
       "platformAccountId": "12279985",
@@ -15618,6 +15635,23 @@
       ]
     },
     {
+      "key": "instagram-5594349482",
+      "platform": "instagram",
+      "platformAccountId": "5594349482",
+      "name": "Allianz France",
+      "username": "allianz_france",
+      "followers": 104516.0,
+      "postCount": 84,
+      "averageLikes": 1775.1666666666667,
+      "strategy": {
+        "en": "Mainly uses short videos and carousels, with relaxed, conversational language, emojis, and interactive questions to spread prevention knowledge on cycling, summer travel, home renovation, natural disasters, mental health, cybersecurity, and more; expands reach through partnered creators, music festival booths, giveaways, cultural heritage restoration projects, and sports event sponsorships, while moderately showcasing insurance coverage and brand values.",
+        "zh-CN": "以短视频和轮播图为主，用轻松口语化、表情符号和互动提问传播骑行、夏季出行、居家装修、自然灾害、心理健康、网络安全等预防知识；通过合作达人、音乐节现场展位、抽奖活动、文化遗产修复项目及体育赛事赞助扩大触达，并适度展示保险保障与品牌价值观。"
+      },
+      "industries": [
+        "isic5:L"
+      ]
+    },
+    {
       "key": "x-78012548",
       "platform": "x",
       "platformAccountId": "78012548",
@@ -16374,6 +16408,24 @@
       ]
     },
     {
+      "key": "xiaohongshu-67e9fa4a000000000e01d23c",
+      "platform": "xiaohongshu",
+      "platformAccountId": "67e9fa4a000000000e01d23c",
+      "name": "Earf聊运营",
+      "username": "VEarfquake1010",
+      "followers": 57813.0,
+      "postCount": 202,
+      "averageLikes": 1042.815,
+      "strategy": {
+        "en": "Continuously publishes around practical methods and career development for operations roles, covering content topic selection and viral content breakdowns, account cold start and traffic conversion, SOPs and retrospectives, portfolios and interview job hunting, newcomer growth, and workplace communication, often approaching through counterintuitive viewpoints and specific methods.",
+        "zh-CN": "围绕运营岗位的实战方法与职业发展持续输出，内容覆盖内容选题与爆款拆解、账号冷启动与流量转化、SOP与复盘、作品集与面试求职、新人成长与职场沟通，常以反常识观点和具体方法切入。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:N"
+      ]
+    },
+    {
       "key": "x-14073560",
       "platform": "x",
       "platformAccountId": "14073560",
@@ -16792,6 +16844,23 @@
       "industries": [
         "isic5:I",
         "isic5:G"
+      ]
+    },
+    {
+      "key": "tiktok-7584079078358893590",
+      "platform": "tiktok",
+      "platformAccountId": "7584079078358893590",
+      "name": "Allianz France",
+      "username": "allianz_france",
+      "followers": 38100.0,
+      "postCount": 65,
+      "averageLikes": 2146.0307692307692,
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
+      "industries": [
+        "pending"
       ]
     },
     {
@@ -17356,6 +17425,23 @@
       ]
     },
     {
+      "key": "instagram-4896363351",
+      "platform": "instagram",
+      "platformAccountId": "4896363351",
+      "name": "Macif",
+      "username": "macifassurances",
+      "followers": 18489.0,
+      "postCount": 84,
+      "averageLikes": 1116.392857142857,
+      "strategy": {
+        "en": "Through member stories, expert advice, advocacy on social issues, partnership activities, and giveaway interactions, it conveys the ideas of mutuality and prevention and guides users to visit the official website, register for events, or follow related accounts; the content balances brand promotion, product and service introductions, and public-interest issues.",
+        "zh-CN": "通过会员故事、专家建议、社会议题倡导、合作活动与抽奖互动，传递互助与预防理念，并引导用户访问官网、报名活动或关注相关账号；内容兼顾品牌宣传、产品服务介绍与公益议题。"
+      },
+      "industries": [
+        "isic5:L"
+      ]
+    },
+    {
       "key": "x-1117802033405411329",
       "platform": "x",
       "platformAccountId": "1117802033405411329",
@@ -17628,6 +17714,23 @@
       ]
     },
     {
+      "key": "xiaohongshu-6a430857000000000f039401",
+      "platform": "xiaohongshu",
+      "platformAccountId": "6a430857000000000f039401",
+      "name": "一口奶茶冻",
+      "username": "18108354810",
+      "followers": 12030.0,
+      "postCount": 20,
+      "averageLikes": 1600.0,
+      "strategy": {
+        "en": "Attracts attention by breaking down bloggers in different niches, including account positioning, content formats, and sponsored post performance, emphasizing entry points such as replicability for ordinary people, high monetization with few followers, and faceless accounts, while combining good-product blogger recommendations with step-by-step tutorials to form an account content structure of case observation plus practical teaching.",
+        "zh-CN": "通过拆解不同赛道博主的账号定位、内容形式与商单表现吸引关注，强调普通人可复制、低粉高变现和不露脸等切入点，同时结合好物博主推荐与保姆级教程，形成案例观察加实操教学的账号内容结构。"
+      },
+      "industries": [
+        "isic5:J"
+      ]
+    },
+    {
       "key": "x-28679508",
       "platform": "x",
       "platformAccountId": "28679508",
@@ -17684,12 +17787,12 @@
       "platformAccountId": "66b9ce3a000000001d03021e",
       "name": "新智元",
       "username": "AI_Era",
-      "followers": 10046.0,
-      "postCount": 210,
-      "averageLikes": 12.721649484536082,
+      "followers": 10180.0,
+      "postCount": 261,
+      "averageLikes": 18.320987654320987,
       "strategy": {
-        "en": "High-frequency updates in a fast-news format with short headlines plus images/videos, creating talking points around leading models (GPT, Claude, Gemini, DeepSeek, etc.) and leading companies (OpenAI, Anthropic, Google, Nvidia, Musk-affiliated companies); also covering domestic open-source models, compute power, and robot deployment cases, interspersed with discussion content on how AI is changing scientific research and careers, using suspenseful and comparative headlines to attract clicks.",
-        "zh-CN": "以短标题加图片/视频的快讯形式高频更新，围绕头部模型（GPT、Claude、Gemini、DeepSeek等）与头部公司（OpenAI、Anthropic、谷歌、英伟达、马斯克系）制造话题点；兼顾国产开源模型与算力、机器人落地案例，穿插AI改变科研与职业的讨论性内容，用悬念式、对比式标题吸引点击。"
+        "en": "Use high-frequency breaking news plus viral headlines to cover the entire AI landscape: first-hand model tracking and leaderboard information, capital and personnel moves at leading companies, narratives about AI solving scientific problems, and controversial events such as safety, account bans and loss of control. Supplement with PPT/image cards and vertical videos produced lightly, relying on “breaking/first-ever/crushing/official announcement”-style wording to drive exposure and engagement (existing posts show like counts varying from 5 to 500+), and use domestic teams and domestic models/computing topics to get closer to Chinese audiences.",
+        "zh-CN": "以高频快讯+爆款标题覆盖 AI 全赛道：型号追踪与榜单一手信息、头部公司资本与人物动态、AI 攻克科学难题的叙事、安全/封号/失控等争议事件；辅以 PPT/图片卡与竖屏视频轻量成稿，靠“突发/首破/碾压/官宣”式表述拉动曝光与互动（帖内既有 5–500+ 不等的点赞波动），并借国内团队与国产模型/算力话题贴近中文受众。"
       },
       "industries": [
         "isic5:J",
@@ -18012,6 +18115,23 @@
       ]
     },
     {
+      "key": "xiaohongshu-62bb1a850000000019028063",
+      "platform": "xiaohongshu",
+      "platformAccountId": "62bb1a850000000019028063",
+      "name": "轻松大王",
+      "username": "4157852905",
+      "followers": 4058.0,
+      "postCount": 88,
+      "averageLikes": 348.95454545454544,
+      "strategy": {
+        "en": "Organize content through serialized lists, hands-on comparisons, and scenario-based recommendations (commute, sleep, travel, seasonal changes), interspersed with good-finds blogger breakdown challenges and personal experience summaries, using phrases such as 'no ads,' 'personally used,' and 'long-termism' to reinforce credibility.",
+        "zh-CN": "通过系列化清单、实测对比与场景化推荐（通勤、睡眠、旅行、换季）组织内容，穿插好物博主拆解挑战与个人经验总结，以“无广”“自用”“长期主义”等表述强化可信度。"
+      },
+      "industries": [
+        "isic5:G"
+      ]
+    },
+    {
       "key": "x-1350528275496329217",
       "platform": "x",
       "platformAccountId": "1350528275496329217",
@@ -18044,6 +18164,23 @@
       "industries": [
         "isic5:J",
         "isic5:M"
+      ]
+    },
+    {
+      "key": "xiaohongshu-68c64e16000000001a00f3c1",
+      "platform": "xiaohongshu",
+      "platformAccountId": "68c64e16000000001a00f3c1",
+      "name": "孜孜运营日记",
+      "username": "42237828177",
+      "followers": 3580.0,
+      "postCount": 17,
+      "averageLikes": 683.2352941176471,
+      "strategy": {
+        "en": "Break down one blogger per image-and-text post, using specific cases such as account launch, follower growth, content formats, vlog and plog expression, composition tutorials, and good-item sharing to extract imitable operational experience. Titles often use result numbers and contrasting questions to attract clicks, and the content emphasizes methods that ordinary people can learn.",
+        "zh-CN": "以单篇图文拆解一位博主，围绕起号、涨粉、内容形式、vlog与plog表达、构图教程、好物分享等具体案例，提炼可模仿的运营经验；标题多用结果数字与反差提问吸引点击，内容强调普通人可学习的方法。"
+      },
+      "industries": [
+        "isic5:J"
       ]
     },
     {
@@ -18281,6 +18418,23 @@
       },
       "industries": [
         "isic5:G"
+      ]
+    },
+    {
+      "key": "instagram-48850327411",
+      "platform": "instagram",
+      "platformAccountId": "48850327411",
+      "name": "KMV Projects Ltd",
+      "username": "kmvprojects",
+      "followers": 1461.0,
+      "postCount": 108,
+      "averageLikes": 61.48148148148148,
+      "strategy": {
+        "en": "Publish specific project overviews, scale, cost, technical processes, and completion/commissioning milestones through image-text posts and short videos, highlighting integrated design-build capabilities and experience in large public works; strengthen corporate image and local community ties through awards, safety certifications, charitable donations, and holiday greetings.",
+        "zh-CN": "以图文和短视频发布具体项目概况、规模、造价、技术工艺与竣工/启用节点，突出设计施工一体化与大型公共工程经验；通过获奖、安全认证、公益捐赠和节日祝福强化企业形象与本地社群联系。"
+      },
+      "industries": [
+        "isic5:F"
       ]
     },
     {
@@ -18988,6 +19142,23 @@
       },
       "industries": [
         "isic5:C"
+      ]
+    },
+    {
+      "key": "youtube-UC2QbAX5osa0F52s8dQIvqvQ",
+      "platform": "youtube",
+      "platformAccountId": "UC2QbAX5osa0F52s8dQIvqvQ",
+      "name": "GamerBlox",
+      "username": "OPGamerBlox",
+      "followers": null,
+      "postCount": 122,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Produce challenge and progression videos with high-stimulation titles around popular Roblox gameplay, covering multiple game maps and modes; organize content around narratives such as \"from newbie to pro,\" extreme collection, massive Robux spending, escape and battles, while maintaining channel exposure through Shorts clips, daily uploads and subscription calls to action.",
+        "zh-CN": "围绕 Roblox 热门玩法制作高刺激标题的挑战与成长类视频，覆盖多个游戏地图和模式；以“从新手到高手”、极限收集、巨额 Robux 消费、逃脱与对战等叙事组织内容，同时用 Shorts 片段和每日更新、订阅引导维持频道曝光。"
+      },
+      "industries": [
+        "isic5:J"
       ]
     },
     {
@@ -22619,6 +22790,23 @@
       ]
     },
     {
+      "key": "youtube-UCl95O6iUNf1uw4_Z1iB0amA",
+      "platform": "youtube",
+      "platformAccountId": "UCl95O6iUNf1uw4_Z1iB0amA",
+      "name": "sanatan Gyan katha",
+      "username": "sanatangyankatha288",
+      "followers": null,
+      "postCount": 122,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Continuously publishes content in list-style, Q&A-style, and “secrets/rules”-style titles around classics such as the Garuda Purana and Ramayana, deities and religious symbols, daily ritual taboos, amulets and mantras, horoscopes, and folk supernatural topics, targeting Hindi-speaking Hindu believers and audiences interested in religious folklore.",
+        "zh-CN": "围绕《加鲁达往世书》《罗摩衍那》等经典、神祇与宗教符号、日常仪式禁忌、护身符与咒语、星座运势及民间灵异话题，以清单式、问答式和“秘密/规则”式标题持续输出，面向印地语印度教信众与对宗教民俗感兴趣的受众。"
+      },
+      "industries": [
+        "isic5:J"
+      ]
+    },
+    {
       "key": "facebook-100064053848217",
       "platform": "facebook",
       "platformAccountId": "100064053848217",
@@ -23299,6 +23487,23 @@
         "isic5:M",
         "isic5:F",
         "isic5:J"
+      ]
+    },
+    {
+      "key": "instagram-28543064761",
+      "platform": "instagram",
+      "platformAccountId": "28543064761",
+      "name": "trayatadepalli_mrv",
+      "username": "trayatadepalli_mrv",
+      "followers": null,
+      "postCount": 73,
+      "averageLikes": 24.013698630136986,
+      "strategy": {
+        "en": "Core content centers on project micro-communities (Grove, Origin, Crest, Legacy), unit types, sizes, prices, and location amenities, combined with milestones such as EOI registration, early-bird offers, and launch and allotment schedules; it drives viewing appointments and inquiries through comment keywords, direct messages, and phone calls, while also weaving in real estate investment value preservation and regional development topics.",
+        "zh-CN": "以项目微社区（Grove、Origin、Crest、Legacy）与户型、面积、价格、区位配套为核心内容，结合EOI登记、早鸟优惠、开盘与配售时间表等节点，通过评论关键词、私信和电话引导预约看房与咨询；同时穿插房地产投资保值与区域发展话题。"
+      },
+      "industries": [
+        "isic5:M"
       ]
     },
     {

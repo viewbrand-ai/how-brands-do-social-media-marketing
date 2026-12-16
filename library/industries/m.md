@@ -2,7 +2,7 @@
 
 [Back to industries](../../README.md)
 
-8 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
+9 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
@@ -14,5 +14,6 @@
 | PORTO ROCHA | Real estate | 112.6K | 2.8K | Publishes new projects in the form of case studies, showcasing the complete design process from strategy, visual identity, and typography to digital and physical experiences; intersperses recruitment, industry initiatives, awards, and team updates to strengthen professional authority and Latin American design representation. | [View report](https://viewbrand.net/en/reports/instagram/7280315790/report) |
 | Rightmove | Real estate | 100.9K | 13.8K | Using listings and home elements (doors, windows, stairs, gardens, bedrooms, etc.) as material, it creates spread through memes, trivia, interactive questions and 'forward to a friend'-style copy; leverages hot topics such as the Barbie collaboration, football matches and heatwaves for timely content, and uses creator collaboration videos to showcase the platform's home-finding tools, overall downplaying hard advertising and strengthening an entertaining sense of brand companionship. | [View report](https://viewbrand.net/en/reports/tiktok/7137616537116771333/report) |
 | Further | Real estate | 91.4K | 1.1K | Publishes client rebranding projects in the form of case retrospectives, with narratives built around strategic insight, visual systems, typography, and motion design; intersperses team culture, industry events, and talent recruitment content to reinforce creative authority and employer brand. | [View report](https://viewbrand.net/en/reports/instagram/687905999/report) |
+| trayatadepalli\_mrv | Real estate | — | 24 | Core content centers on project micro-communities (Grove, Origin, Crest, Legacy), unit types, sizes, prices, and location amenities, combined with milestones such as EOI registration, early-bird offers, and launch and allotment schedules; it drives viewing appointments and inquiries through comment keywords, direct messages, and phone calls, while also weaving in real estate investment value preservation and regional development topics. | [View report](https://viewbrand.net/en/reports/instagram/28543064761/report) |
 
 Average likes use saved posts with known like counts. Collection periods and post counts differ by account. Audience-size ordering is a browsing aid; compare performance within each platform. Strategy summaries come from saved analyses; missing summaries appear as —.

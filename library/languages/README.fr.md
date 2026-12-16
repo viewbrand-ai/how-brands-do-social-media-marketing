@@ -2,11 +2,11 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md)
 
-Comment des marques comme Duolingo et Ryanair dépassent-elles les 10 000 J’aime par publication en moyenne ? Découvrez leurs stratégies de contenu, leurs publications à succès et leurs tactiques d’engagement pour inspirer votre marketing. 1,368 comptes sur 6 plateformes, mis à jour le 2026-12-16.
+Comment des marques comme Duolingo et Ryanair dépassent-elles les 10 000 J’aime par publication en moyenne ? Découvrez leurs stratégies de contenu, leurs publications à succès et leurs tactiques d’engagement pour inspirer votre marketing. 1,380 comptes sur 6 plateformes, mis à jour le 2026-12-17.
 
 **[Voir les rapports marketing des marques](https://viewbrand.net/fr/reports?utm_source=github&utm_medium=readme)** · [Publications à succès et idées de contenu](https://viewbrand.net/fr/posts) · [Analyse des stratégies de contenu](https://viewbrand.net/fr/reports/x/3181020308/report) · [Rapports marketing de marque](https://viewbrand.net/fr/reports)
 
-**Exemples marketing par secteur**：[Fabrication](../industries/c.md) (484) · [Médias et édition](../industries/j.md) (355) · [Vente au détail et commerce électronique](../industries/g.md) (112) · [Hôtellerie et restauration](../industries/i.md) (87) · [Technologie et logiciels](../industries/k.md) (80) · [Construction](../industries/f.md) (25) · [Transport](../industries/h.md) (23) · [Sports et divertissement](../industries/s.md) (22) · [Éducation](../industries/q.md) (15) · [Immobilier](../industries/m.md) (8) · [Agriculture](../industries/a.md) (7) · [Services professionnels](../industries/n.md) (7) · [Finances et assurances](../industries/l.md) (5) · [Établissements publics](../industries/p.md) (3) · [Santé et soins](../industries/r.md) (3) · [Autres prestations](../industries/t.md) (2) · [Pas encore classé](../industries/unclassified.md) (130)
+**Exemples marketing par secteur**：[Fabrication](../industries/c.md) (484) · [Médias et édition](../industries/j.md) (360) · [Vente au détail et commerce électronique](../industries/g.md) (113) · [Hôtellerie et restauration](../industries/i.md) (88) · [Technologie et logiciels](../industries/k.md) (80) · [Construction](../industries/f.md) (26) · [Transport](../industries/h.md) (23) · [Sports et divertissement](../industries/s.md) (22) · [Éducation](../industries/q.md) (15) · [Immobilier](../industries/m.md) (9) · [Agriculture](../industries/a.md) (7) · [Finances et assurances](../industries/l.md) (7) · [Services professionnels](../industries/n.md) (7) · [Établissements publics](../industries/p.md) (3) · [Santé et soins](../industries/r.md) (3) · [Autres prestations](../industries/t.md) (2) · [Pas encore classé](../industries/unclassified.md) (131)
 
 ## 30 marques à étudier de plus près
 
@@ -117,7 +117,7 @@ Comment des marques comme Duolingo et Ryanair dépassent-elles les 10 000 J’ai
 | Blank Street | Vente au détail et commerce électronique | 40.4K | 4.1K | With seasonal menu (matcha, latte, etc.) new product launches as the main thread, it creates buzz in conjunction with store openings, pop-up events, collaborative partnerships, and merchandise releases; through teaser previews, limited-time offers, and city landmark check-ins, it attracts local users to visit stores, and maintains high-frequency updates with the help of TikTok short videos and image carousels. | [Voir le rapport](https://viewbrand.net/fr/reports/tiktok/6820197733812192262/report) |
 | the Design Museum | Éducation | 48.6K | 3.4K | Mainly short image carousels, continuously publishing educational content around iconic objects from design history, architecture and urban spaces, and designer and brand stories; interspersed with exhibition previews, opening events, curator interviews, and closing reminders, directing content traffic to official website ticket purchases and museum visits. | [Voir le rapport](https://viewbrand.net/fr/reports/tiktok/6843365428233405445/report) |
 | Pick Up Limes | Hôtellerie et restauration | 66.2K | 2.6K | Use high-frequency short videos to showcase easy-to-make vegan recipes, emphasizing few ingredients, quick preparation, and multinational flavors; build trust with nutrition and dietary concept content, guide users to the official website and app to get complete recipes, and carry out concentrated promotion alongside the pre-sale and launch of the recipe book "Simply Plants." | [Voir le rapport](https://viewbrand.net/fr/reports/tiktok/6895676833452246021/report) |
-| Bellroy | Fabrication | 43.1K | 1.6K | Use short videos and image carousels to showcase product details and usage scenarios, creating content around commuting, travel packing, everyday organization, and new product launches; enhance product seeding and community engagement through creator collaborations, behind-the-scenes footage, ASMR, and interactive questions, while continuously using links to drive purchases and subscriptions. | [Voir le rapport](https://viewbrand.net/fr/reports/tiktok/7171301064246068226/report) |
+| Allianz France | Pas encore classé | 38.1K | 2.1K | — | [Voir le rapport](https://viewbrand.net/fr/reports/tiktok/7584079078358893590/report) |
 
 ## Études de cas avec publications sources
 
@@ -126,7 +126,7 @@ Comment des marques comme Duolingo et Ryanair dépassent-elles les 10 000 J’ai
 <details>
 <summary>Naviguer par plateforme</summary>
 
-[Facebook (76)](../industries/platforms/facebook.md) · [Instagram (656)](../industries/platforms/instagram.md) · [TikTok (195)](../industries/platforms/tiktok.md) · [X (227)](../industries/platforms/x.md) · [Xiaohongshu (29)](../industries/platforms/xiaohongshu.md) · [YouTube (185)](../industries/platforms/youtube.md)
+[Facebook (76)](../industries/platforms/facebook.md) · [Instagram (660)](../industries/platforms/instagram.md) · [TikTok (196)](../industries/platforms/tiktok.md) · [X (227)](../industries/platforms/x.md) · [Xiaohongshu (34)](../industries/platforms/xiaohongshu.md) · [YouTube (187)](../industries/platforms/youtube.md)
 
 </details>
 

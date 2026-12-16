@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-87 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+88 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -51,6 +51,7 @@
 | molly yeh | 住宿与餐饮 | 89.6万 | 7,997 | 以原创食谱与烘焙教程为主要内容，穿插农场与家庭生活记录、节日与犹太饮食传统、品牌联名与电视节目宣传，通过食谱分享与生活化叙事维持互动。 | [查看报告](https://viewbrand.net/reports/instagram/12217636/report) |
 | Visit California \| Travel + Fun Things to Do | 住宿与餐饮 | 86.5万 | 1,462 | 以地点攻略与清单式内容为主，覆盖国家公园、公路自驾、酒庄、餐厅、酒店与季节性节庆；结合#VisitCalifornia话题与用户投稿照片进行UGC聚合；通过链接引流至官网、播客与免费游客指南；围绕万圣节、秋季赏叶、假日灯光等时令节点做主题策划，并穿插体育赛事与流行文化IP联动内容。 | [查看报告](https://viewbrand.net/reports/instagram/7752585/report) |
 | Airbnb | 住宿与餐饮 | 84.0万 | 845 | 以“独特房源/奇趣住宿”为核心视觉与话题钩子，结合季节与节日、影视与明星联名、目的地榜单和产品功能发布，穿插社区公益与灾害应急住宿信息，并用投票、接龙、POV 等互动文案驱动参与。 | [查看报告](https://viewbrand.net/reports/x/17416571/report) |
+| 喜茶 | 住宿与餐饮 | 83.9万 | 3,073 | 以水果原料与季节上新为主线，通过原料溯源、工艺记录、产品概念演绎和买一送一/周三小奖励等促销动作持续制造话题；配合城市首店、lab店型与跨界联名（如SKULLPANDA、合味道）拓展场景；内容形态覆盖图文、短视频与互动式标题，强调「灵感」叙事与用户参与，同时以茶园、牧场、童画等公益/文化内容补充品牌温度。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/5b2b42474eacab7d870eff8f/report) |
 | Chef Thomas Keller | 住宿与餐饮 | 82.1万 | 4,459 | 以第一人称与团队视角发布餐厅菜品、花园食材、开业与周年动态及米其林/榜单荣誉；借Netflix《Chef's Table: Legends》等媒体曝光扩大个人品牌；持续突出导师制、青年厨师培养与慈善活动；穿插品牌联名（IQBAR、Cup4Cup、Regiis Ova、Modicum等）与节日问候维系社群情感。 | [查看报告](https://viewbrand.net/reports/instagram/1674629854/report) |
 | Wingstop | 住宿与餐饮 | 81.0万 | 2,501 | 以游戏日/观赛派对为内容主轴，结合 Lemon Pepper 系列、Sour Patch Kids 联名与 Sizzlin' Sichuan 等限时口味制造话题；通过 30 for \$30、Watch Party Bundle、Club Wingstop 会员权益等促销驱动到店与下单；大量使用达人合作（#ad/#WingstopPartner）与 UGC 式互动（tag、comment、投票）提升参与度。 | [查看报告](https://viewbrand.net/reports/instagram/201645204/report) |
 | Eric Ripert | 住宿与餐饮 | 80.7万 | 567 | 以精致菜品特写与后厨幕后内容建立专业权威形象；通过餐厅获奖、媒体采访与电视节目露出强化行业地位；借助 Cayman Cookout 等活动、新书《Mindful Cooking》宣传及 City Harvest 公益合作拓展影响力；穿插旅行探店与日常随笔塑造亲切的个人品牌。 | [查看报告](https://viewbrand.net/reports/instagram/217927995/report) |

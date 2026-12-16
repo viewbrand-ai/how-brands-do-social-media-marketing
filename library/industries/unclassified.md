@@ -2,7 +2,7 @@
 
 [Back to industries](../../README.md)
 
-130 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
+131 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
@@ -95,6 +95,7 @@
 | The Pragmatic Engineer | Not yet classified | 53.6K | 63 | — | [View report](https://viewbrand.net/en/reports/x/1544357434650775552/report) |
 | VEED \| AI Video Creation | Not yet classified | 50.8K | 134.2 | — | [View report](https://viewbrand.net/en/reports/instagram/6342885829/report) |
 | Ahrefs | Not yet classified | 45.5K | 106.7 | — | [View report](https://viewbrand.net/en/reports/instagram/4142749971/report) |
+| Allianz France | Not yet classified | 38.1K | 2.1K | — | [View report](https://viewbrand.net/en/reports/tiktok/7584079078358893590/report) |
 | Airtable | Not yet classified | 33.7K | 50.7 | — | [View report](https://viewbrand.net/en/reports/instagram/2136551647/report) |
 | ActiveCampaign | Not yet classified | 31.8K | 44.2 | — | [View report](https://viewbrand.net/en/reports/instagram/2959392746/report) |
 | HeyOrca \| Social media management tool | Not yet classified | 30.2K | 53.4 | — | [View report](https://viewbrand.net/en/reports/instagram/1918138722/report) |
