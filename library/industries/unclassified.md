@@ -2,7 +2,7 @@
 
 [Back to industries](../../README.md)
 
-131 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
+133 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
@@ -110,21 +110,23 @@
 | SparkToro | Not yet classified | 2.3K | 21.5 | — | [View report](https://viewbrand.net/en/reports/instagram/6187608443/report) |
 | SocialPilot | Not yet classified | 2.1K | 8.7 | — | [View report](https://viewbrand.net/en/reports/instagram/5473966360/report) |
 | Armandinho Fontoura | Not yet classified | 2K | 0.4 | — | [View report](https://viewbrand.net/en/reports/x/59494070/report) |
+| AFFLE（アフレ） | Not yet classified | 1.7K | 66.6 | — | [View report](https://viewbrand.net/en/reports/instagram/74532024452/report) |
 | Tally | Not yet classified | 1.2K | 8.7 | — | [View report](https://viewbrand.net/en/reports/instagram/66346364688/report) |
 | Official ANKER 🤟🏼 | Not yet classified | 92 | 3 | — | [View report](https://viewbrand.net/en/reports/instagram/27531472031/report) |
 | legotechnic | Not yet classified | 19 | 1 | — | [View report](https://viewbrand.net/en/reports/instagram/402924788/report) |
+| Yoe | Not yet classified | 6 | 0 | The existing posts are minimalist numeric text, lacking any identifiable content direction, section format, or interaction cues. There is also no verifiable operating strategy. It is recommended to add an account bio and publish consistent content before evaluating it again. | [View report](https://viewbrand.net/en/reports/x/1722686619533099008/report) |
 | عبدالحميد مشعل | Not yet classified | — | — | Maintain daily updates with brief religious remembrances and prayers, interspersed with long mourning texts expressing longing for a brother, using religious discourse and family emotion to resonate with and engage followers. | [View report](https://viewbrand.net/en/reports/facebook/100001145231146/report) |
 | السيد شكشك | Not yet classified | — | — | Primarily short religious supplications and mourning expressions, voicing emotions around the pandemic and the loss of loved ones; occasionally reposts or posts local community service and public affairs information, overall a personal, non-commercial daily expression. | [View report](https://viewbrand.net/en/reports/facebook/100001275185257/report) |
 | Tatiana Trohymchuk | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/100002588851386/report) |
 | Janaalaa Janaalaa | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/100010379434409/report) |
 | المتحده للانظمه الامنيه | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/100054377446435/report) |
 | Captain Burger restaurant | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/100057540364919/report) |
+| El Nasim Company النسيم التجارية | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/100063465173904/report) |
 | دكتــــور إم للبصريات Dr M Optics | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/100063914739033/report) |
 | Milano Steak House | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/61565746906086/report) |
 | Abo ALEZZ Optical | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/61590378369294/report) |
 | Lureya Beauty | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/61592307135526/report) |
 | nike | Not yet classified | — | 261.9K | — | [View report](https://viewbrand.net/en/reports/instagram/13460080/report) |
-| 怡仔 | Not yet classified | — | 0 | The available information is insufficient to summarize a posting strategy; the posts are all extremely short numeric text with no theme and no interaction, so a stable content direction cannot currently be identified. | [View report](https://viewbrand.net/en/reports/x/1722686619533099008/report) |
 | Saregama Music | Not yet classified | — | 1.6K | — | [View report](https://viewbrand.net/en/reports/youtube/UC_A7K2dXFsTMAciGmnNxy-Q/report) |
 | SmarterEveryDay | Not yet classified | — | 115.3K | — | [View report](https://viewbrand.net/en/reports/youtube/UC6107grRI4m0o2-emgoDnAA/report) |
 | Baby Shark - Pinkfong Kids’ Songs &amp; Stories | Not yet classified | — | 9.7K | — | [View report](https://viewbrand.net/en/reports/youtube/UCcdwLMPsaU2ezNSJU1nFoBQ/report) |

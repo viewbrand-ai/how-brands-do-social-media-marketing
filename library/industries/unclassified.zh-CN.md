@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-131 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+133 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -110,21 +110,23 @@
 | SparkToro | 待归类 | 2,257 | 21 | — | [查看报告](https://viewbrand.net/reports/instagram/6187608443/report) |
 | SocialPilot | 待归类 | 2,050 | 9 | — | [查看报告](https://viewbrand.net/reports/instagram/5473966360/report) |
 | Armandinho Fontoura | 待归类 | 1,977 | 0 | — | [查看报告](https://viewbrand.net/reports/x/59494070/report) |
+| AFFLE（アフレ） | 待归类 | 1,660 | 67 | — | [查看报告](https://viewbrand.net/reports/instagram/74532024452/report) |
 | Tally | 待归类 | 1,180 | 9 | — | [查看报告](https://viewbrand.net/reports/instagram/66346364688/report) |
 | Official ANKER 🤟🏼 | 待归类 | 92 | 3 | — | [查看报告](https://viewbrand.net/reports/instagram/27531472031/report) |
 | legotechnic | 待归类 | 19 | 1 | — | [查看报告](https://viewbrand.net/reports/instagram/402924788/report) |
+| Yoe | 待归类 | 6 | 0 | 现有帖子为极简数字文本，缺少可辨识的内容方向、栏目或互动线索，也没有可验证的运营策略；建议补充账号简介与持续性内容后再评估。 | [查看报告](https://viewbrand.net/reports/x/1722686619533099008/report) |
 | عبدالحميد مشعل | 待归类 | — | — | 以简短宗教赞念与祈祷文维持日常更新，穿插长篇悼念文字表达对兄弟的思念，借助宗教话语与家庭情感引发关注者共鸣与互动。 | [查看报告](https://viewbrand.net/reports/facebook/100001145231146/report) |
 | السيد شكشك | 待归类 | — | — | 以简短宗教祈愿和悼念表达为主，围绕疫情与亲人离世抒发情感；偶发转发或发布本地社区服务与公共事务信息，整体为个人化、非商业化的日常表达。 | [查看报告](https://viewbrand.net/reports/facebook/100001275185257/report) |
 | Tatiana Trohymchuk | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/100002588851386/report) |
 | Janaalaa Janaalaa | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/100010379434409/report) |
 | المتحده للانظمه الامنيه | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/100054377446435/report) |
 | Captain Burger restaurant | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/100057540364919/report) |
+| El Nasim Company النسيم التجارية | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/100063465173904/report) |
 | دكتــــور إم للبصريات Dr M Optics | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/100063914739033/report) |
 | Milano Steak House | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/61565746906086/report) |
 | Abo ALEZZ Optical | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/61590378369294/report) |
 | Lureya Beauty | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/61592307135526/report) |
 | nike | 待归类 | — | 26.2万 | — | [查看报告](https://viewbrand.net/reports/instagram/13460080/report) |
-| 怡仔 | 待归类 | — | 0 | 现有信息不足以归纳发布策略；帖子均为极短数字文本，无主题、无互动，暂无法识别稳定内容方向。 | [查看报告](https://viewbrand.net/reports/x/1722686619533099008/report) |
 | Saregama Music | 待归类 | — | 1,635 | — | [查看报告](https://viewbrand.net/reports/youtube/UC_A7K2dXFsTMAciGmnNxy-Q/report) |
 | SmarterEveryDay | 待归类 | — | 11.5万 | — | [查看报告](https://viewbrand.net/reports/youtube/UC6107grRI4m0o2-emgoDnAA/report) |
 | Baby Shark - Pinkfong Kids’ Songs &amp; Stories | 待归类 | — | 9,716 | — | [查看报告](https://viewbrand.net/reports/youtube/UCcdwLMPsaU2ezNSJU1nFoBQ/report) |

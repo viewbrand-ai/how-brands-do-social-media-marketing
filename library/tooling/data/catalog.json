@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observedAt": "2026-12-17T06:33:00.514997+08:00",
+  "observedAt": "2026-12-18T06:32:44.065504+08:00",
   "source": "https://viewbrand.net/v2/public/accounts",
   "accounts": [
     {
@@ -18387,6 +18387,23 @@
       ]
     },
     {
+      "key": "instagram-74532024452",
+      "platform": "instagram",
+      "platformAccountId": "74532024452",
+      "name": "AFFLE（アフレ）",
+      "username": "affle_official",
+      "followers": 1660.0,
+      "postCount": 50,
+      "averageLikes": 66.58,
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
+      "industries": [
+        "pending"
+      ]
+    },
+    {
       "key": "x-782557032704532480",
       "platform": "x",
       "platformAccountId": "782557032704532480",
@@ -18998,6 +19015,23 @@
       "industries": [
         "isic5:J",
         "isic5:K"
+      ]
+    },
+    {
+      "key": "x-1722686619533099008",
+      "platform": "x",
+      "platformAccountId": "1722686619533099008",
+      "name": "Yoe",
+      "username": "Yeeooc3",
+      "followers": 6.0,
+      "postCount": 2,
+      "averageLikes": 0.0,
+      "strategy": {
+        "en": "The existing posts are minimalist numeric text, lacking any identifiable content direction, section format, or interaction cues. There is also no verifiable operating strategy. It is recommended to add an account bio and publish consistent content before evaluating it again.",
+        "zh-CN": "现有帖子为极简数字文本，缺少可辨识的内容方向、栏目或互动线索，也没有可验证的运营策略；建议补充账号简介与持续性内容后再评估。"
+      },
+      "industries": [
+        "pending"
       ]
     },
     {
@@ -20094,6 +20128,23 @@
       ]
     },
     {
+      "key": "facebook-100064337730481",
+      "platform": "facebook",
+      "platformAccountId": "100064337730481",
+      "name": "شرقي - Sharqy",
+      "username": "sharqyeg",
+      "followers": null,
+      "postCount": 27,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Continuously posts close-ups of food products, preparation and eating scenes, new menu items, and whole-wheat bread series content; uses colloquial Arabic copy, emojis, and brand and city hashtags to strengthen local recognition; intersperses interactive content around everyday situations such as holidays and exams; and drives conversions through the phone number 17113, official website links, first-order discounts, and delivery-area information.",
+        "zh-CN": "持续发布餐品特写、制作与食用场景、菜单新品和全麦面包系列内容，使用阿拉伯语口语化文案、表情符号及品牌与城市标签增强本地识别；穿插节日、考试等生活情境互动，并通过电话17113、官网链接、首单折扣和配送范围信息推动转化。"
+      },
+      "industries": [
+        "isic5:I"
+      ]
+    },
+    {
       "key": "facebook-100064731309114",
       "platform": "facebook",
       "platformAccountId": "100064731309114",
@@ -20419,23 +20470,6 @@
       "industries": [
         "isic5:J",
         "isic5:S"
-      ]
-    },
-    {
-      "key": "x-1722686619533099008",
-      "platform": "x",
-      "platformAccountId": "1722686619533099008",
-      "name": "怡仔",
-      "username": "yz5112896941654",
-      "followers": null,
-      "postCount": 2,
-      "averageLikes": 0.0,
-      "strategy": {
-        "en": "The available information is insufficient to summarize a posting strategy; the posts are all extremely short numeric text with no theme and no interaction, so a stable content direction cannot currently be identified.",
-        "zh-CN": "现有信息不足以归纳发布策略；帖子均为极短数字文本，无主题、无互动，暂无法识别稳定内容方向。"
-      },
-      "industries": [
-        "pending"
       ]
     },
     {
@@ -23892,6 +23926,23 @@
       },
       "industries": [
         "isic5:G"
+      ]
+    },
+    {
+      "key": "facebook-100063465173904",
+      "platform": "facebook",
+      "platformAccountId": "100063465173904",
+      "name": "El Nasim Company النسيم التجارية",
+      "username": "elnasim.eltogariacompany",
+      "followers": null,
+      "postCount": 27,
+      "averageLikes": null,
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
+      "industries": [
+        "pending"
       ]
     },
     {

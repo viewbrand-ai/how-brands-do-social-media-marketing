@@ -2,7 +2,7 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 660 个公开账号，按粉丝规模排列。
+本页列出 661 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -635,6 +635,7 @@
 | Maddy \| UGC | 媒体与内容 | 2,165 | 148 | 以自拍口播、产品测评、日常vlog与家庭活动为载体，将品牌产品融入健身、育儿、家居改造和穿搭场景；同时持续输出UGC行业技巧、接单复盘与收入目标，吸引品牌合作并建立创作者社群互动。 | [查看报告](https://viewbrand.net/reports/instagram/39658978101/report) |
 | SocialPilot | 待归类 | 2,050 | 9 | — | [查看报告](https://viewbrand.net/reports/instagram/5473966360/report) |
 | Intercom | 科技与软件 | 1,997 | 32 | 以产品发布与功能更新为核心内容，通过强调“AI 时代帮助台”的行业趋势叙事引出 Intercom 2，并集中展示劳动力管理、实时问题检测、质量与绩效工具等一体化能力，引导用户点击了解详情。 | [查看报告](https://viewbrand.net/reports/instagram/74687238056/report) |
+| AFFLE（アフレ） | 待归类 | 1,660 | 67 | — | [查看报告](https://viewbrand.net/reports/instagram/74532024452/report) |
 | OPTIK MURAH BANDUNG | 零售与电商 | 1,582 | 1 | 以高频单品帖持续上新，统一模板列出镜架型号、尺寸、价格与批发价，并强调可更换镜片（渐进、变色、防蓝光等）、接受处方与当日发货；引导用户通过主页联系方式下单。 | [查看报告](https://viewbrand.net/reports/instagram/9428824899/report) |
 | KMV Projects Ltd | 建筑 | 1,461 | 61 | 以图文和短视频发布具体项目概况、规模、造价、技术工艺与竣工/启用节点，突出设计施工一体化与大型公共工程经验；通过获奖、安全认证、公益捐赠和节日祝福强化企业形象与本地社群联系。 | [查看报告](https://viewbrand.net/reports/instagram/48850327411/report) |
 | Tally | 待归类 | 1,180 | 9 | — | [查看报告](https://viewbrand.net/reports/instagram/66346364688/report) |

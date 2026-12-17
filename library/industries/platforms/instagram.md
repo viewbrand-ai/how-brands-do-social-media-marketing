@@ -2,7 +2,7 @@
 
 [Back to overview](../../../README.md)
 
-660 public accounts, ordered by audience size.
+661 public accounts, ordered by audience size.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
@@ -635,6 +635,7 @@
 | Maddy \| UGC | Media &amp; publishing | 2.2K | 148 | Using selfie talking-head videos, product reviews, daily vlogs, and family activities as formats, integrating brand products into fitness, parenting, home makeover, and outfit scenarios; meanwhile continuously outputting UGC industry tips, order review retrospectives, and income goals to attract brand collaborations and build creator community interaction. | [View report](https://viewbrand.net/en/reports/instagram/39658978101/report) |
 | SocialPilot | Not yet classified | 2.1K | 8.7 | — | [View report](https://viewbrand.net/en/reports/instagram/5473966360/report) |
 | Intercom | Technology &amp; software | 2K | 32 | Centering on product launches and feature updates, it frames Intercom 2 through the industry trend narrative of the "AI-era helpdesk" and highlights integrated capabilities such as workforce management, real-time issue detection, and quality and performance tools, guiding users to click for details. | [View report](https://viewbrand.net/en/reports/instagram/74687238056/report) |
+| AFFLE（アフレ） | Not yet classified | 1.7K | 66.6 | — | [View report](https://viewbrand.net/en/reports/instagram/74532024452/report) |
 | OPTIK MURAH BANDUNG | Retail &amp; ecommerce | 1.6K | 0.6 | Continuously launch new products with high-frequency single-item posts, use a unified template to list frame models, sizes, prices, and wholesale prices, and emphasize replaceable lenses (progressive, photochromic, blue-light blocking, etc.), accepting prescriptions, and same-day shipping; guide users to place orders via the contact information on the profile page. | [View report](https://viewbrand.net/en/reports/instagram/9428824899/report) |
 | KMV Projects Ltd | Construction | 1.5K | 61.5 | Publish specific project overviews, scale, cost, technical processes, and completion/commissioning milestones through image-text posts and short videos, highlighting integrated design-build capabilities and experience in large public works; strengthen corporate image and local community ties through awards, safety certifications, charitable donations, and holiday greetings. | [View report](https://viewbrand.net/en/reports/instagram/48850327411/report) |
 | Tally | Not yet classified | 1.2K | 8.7 | — | [View report](https://viewbrand.net/en/reports/instagram/66346364688/report) |
