@@ -2,7 +2,7 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · **Русский** · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md)
 
-Как Duolingo, Ryanair и другие бренды получают в среднем более 10 000 лайков на пост? Изучите их контент-стратегии, популярные публикации и приёмы вовлечения, чтобы найти идеи для своего маркетинга. 1,383 аккаунтов на 6 платформах, обновлено 2026-12-19.
+Как Duolingo, Ryanair и другие бренды получают в среднем более 10 000 лайков на пост? Изучите их контент-стратегии, популярные публикации и приёмы вовлечения, чтобы найти идеи для своего маркетинга. 1,383 аккаунтов на 6 платформах, обновлено 2026-12-20.
 
 **[Смотреть маркетинговые отчёты брендов](https://viewbrand.net/ru/reports?utm_source=github&utm_medium=readme)** · [Популярные публикации и идеи для контента](https://viewbrand.net/ru/posts) · [Разбор контент-стратегии](https://viewbrand.net/ru/reports/x/3181020308/report) · [Отчеты по бренд-маркетингу](https://viewbrand.net/ru/reports)
 

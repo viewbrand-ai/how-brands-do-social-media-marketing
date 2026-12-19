@@ -2,7 +2,7 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · **Português (Brasil)** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md)
 
-Como marcas como Duolingo e Ryanair alcançam uma média de mais de 10 mil curtidas por post? Explore suas estratégias de conteúdo, posts de destaque e formas de engajar o público para inspirar seu marketing. 1,383 contas em 6 plataformas, atualizado em 2026-12-19.
+Como marcas como Duolingo e Ryanair alcançam uma média de mais de 10 mil curtidas por post? Explore suas estratégias de conteúdo, posts de destaque e formas de engajar o público para inspirar seu marketing. 1,383 contas em 6 plataformas, atualizado em 2026-12-20.
 
 **[Ver relatórios de marketing de marcas](https://viewbrand.net/pt-br/reports?utm_source=github&utm_medium=readme)** · [Posts de destaque e ideias de conteúdo](https://viewbrand.net/pt-br/posts) · [Análise de estratégias de conteúdo](https://viewbrand.net/pt-br/reports/x/3181020308/report) · [Relatórios de marketing de marca](https://viewbrand.net/pt-br/reports)
 
