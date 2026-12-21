@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observedAt": "2026-12-21T06:32:43.930504+08:00",
+  "observedAt": "2026-12-22T06:31:59.208966+08:00",
   "source": "https://viewbrand.net/v2/public/accounts",
   "accounts": [
     {
@@ -18455,6 +18455,23 @@
       ]
     },
     {
+      "key": "instagram-6779085479",
+      "platform": "instagram",
+      "platformAccountId": "6779085479",
+      "name": "Healthy Weight Association",
+      "username": "healthyweighteg",
+      "followers": 1279.0,
+      "postCount": 21,
+      "averageLikes": 13.047619047619047,
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
+      "industries": [
+        "pending"
+      ]
+    },
+    {
       "key": "instagram-66346364688",
       "platform": "instagram",
       "platformAccountId": "66346364688",
@@ -19817,6 +19834,23 @@
       "industries": [
         "isic5:C",
         "isic5:G"
+      ]
+    },
+    {
+      "key": "instagram-69707075585",
+      "platform": "instagram",
+      "platformAccountId": "69707075585",
+      "name": "dr.ahmedshalabyeg",
+      "username": "dr.ahmedshalabyeg",
+      "followers": null,
+      "postCount": 38,
+      "averageLikes": 33.10526315789474,
+      "strategy": {
+        "en": null,
+        "zh-CN": null
+      },
+      "industries": [
+        "pending"
       ]
     },
     {
@@ -23600,7 +23634,7 @@
       "name": "NASA",
       "username": "NASA",
       "followers": null,
-      "postCount": 130,
+      "postCount": 161,
       "averageLikes": 15340.223076923077,
       "strategy": {
         "en": "Mainly mission livestreams, previews and recaps, press conferences, mission updates, and short science videos, with continuous publishing focused on the Artemis program, the International Space Station, the Roman Space Telescope, lunar surface bases, and related themes, interspersed with astronaut stories, public events, and educational interaction.",

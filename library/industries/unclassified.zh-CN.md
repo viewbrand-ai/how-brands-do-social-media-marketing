@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-133 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+135 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -111,6 +111,7 @@
 | SocialPilot | 待归类 | 2,050 | 9 | — | [查看报告](https://viewbrand.net/reports/instagram/5473966360/report) |
 | Armandinho Fontoura | 待归类 | 1,977 | 0 | — | [查看报告](https://viewbrand.net/reports/x/59494070/report) |
 | AFFLE（アフレ） | 待归类 | 1,660 | 67 | — | [查看报告](https://viewbrand.net/reports/instagram/74532024452/report) |
+| Healthy Weight Association | 待归类 | 1,279 | 13 | — | [查看报告](https://viewbrand.net/reports/instagram/6779085479/report) |
 | Tally | 待归类 | 1,180 | 9 | — | [查看报告](https://viewbrand.net/reports/instagram/66346364688/report) |
 | Official ANKER 🤟🏼 | 待归类 | 92 | 3 | — | [查看报告](https://viewbrand.net/reports/instagram/27531472031/report) |
 | legotechnic | 待归类 | 19 | 1 | — | [查看报告](https://viewbrand.net/reports/instagram/402924788/report) |
@@ -127,6 +128,7 @@
 | Abo ALEZZ Optical | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/61590378369294/report) |
 | Lureya Beauty | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/61592307135526/report) |
 | nike | 待归类 | — | 26.2万 | — | [查看报告](https://viewbrand.net/reports/instagram/13460080/report) |
+| dr.ahmedshalabyeg | 待归类 | — | 33 | — | [查看报告](https://viewbrand.net/reports/instagram/69707075585/report) |
 | Saregama Music | 待归类 | — | 1,635 | — | [查看报告](https://viewbrand.net/reports/youtube/UC_A7K2dXFsTMAciGmnNxy-Q/report) |
 | SmarterEveryDay | 待归类 | — | 11.5万 | — | [查看报告](https://viewbrand.net/reports/youtube/UC6107grRI4m0o2-emgoDnAA/report) |
 | Baby Shark - Pinkfong Kids’ Songs &amp; Stories | 待归类 | — | 9,716 | — | [查看报告](https://viewbrand.net/reports/youtube/UCcdwLMPsaU2ezNSJU1nFoBQ/report) |

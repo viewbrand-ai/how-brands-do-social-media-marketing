@@ -2,7 +2,7 @@
 
 [Back to overview](../../../README.md)
 
-661 public accounts, ordered by audience size.
+663 public accounts, ordered by audience size.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
@@ -638,6 +638,7 @@
 | AFFLE（アフレ） | Not yet classified | 1.7K | 66.6 | — | [View report](https://viewbrand.net/en/reports/instagram/74532024452/report) |
 | OPTIK MURAH BANDUNG | Retail &amp; ecommerce | 1.6K | 0.6 | Continuously launch new products with high-frequency single-item posts, use a unified template to list frame models, sizes, prices, and wholesale prices, and emphasize replaceable lenses (progressive, photochromic, blue-light blocking, etc.), accepting prescriptions, and same-day shipping; guide users to place orders via the contact information on the profile page. | [View report](https://viewbrand.net/en/reports/instagram/9428824899/report) |
 | KMV Projects Ltd | Construction | 1.5K | 61.5 | Publish specific project overviews, scale, cost, technical processes, and completion/commissioning milestones through image-text posts and short videos, highlighting integrated design-build capabilities and experience in large public works; strengthen corporate image and local community ties through awards, safety certifications, charitable donations, and holiday greetings. | [View report](https://viewbrand.net/en/reports/instagram/48850327411/report) |
+| Healthy Weight Association | Not yet classified | 1.3K | 13 | — | [View report](https://viewbrand.net/en/reports/instagram/6779085479/report) |
 | Tally | Not yet classified | 1.2K | 8.7 | — | [View report](https://viewbrand.net/en/reports/instagram/66346364688/report) |
 | Viktoriia | Media &amp; publishing | 1K | 29.8 | Using dark minimalist, Y2K, and high-street fashion as the visual tone, creating authentic experience and aesthetic scene content around skincare devices, K-beauty masks, makeup, and designer items, and monetizing content through brand partnerships and affiliate promotions. | [View report](https://viewbrand.net/en/reports/instagram/80648287166/report) |
 | Attio | Technology &amp; software | 903 | 421 | Showcase product positioning and business progress through funding and growth updates, highlight the AI-native CRM and extensible platform narrative, and strengthen mindshare among enterprise revenue teams. | [View report](https://viewbrand.net/en/reports/instagram/12520767279/report) |
@@ -666,6 +667,7 @@
 | ranvoo\_airjet\_official | Manufacturing | — | 92.1 | Build credibility through evaluations by dental professionals and brand technology narratives, intersperse product detail content such as colors/brush heads/travel, and use discount codes, Amazon promotions, UGC calls for submissions, and holiday campaigns to drive purchases and engagement. | [View report](https://viewbrand.net/en/reports/instagram/42243779122/report) |
 | nataleshkevych | Media &amp; publishing | — | 108.3 | Using faith reflections and Bible verses as the spiritual throughline, interspersed with family life events (dating, marriage, pregnancy, birth of twins) and daily parenting, supplemented by travel, cafés, minimalist aesthetics, and UGC brand promotion content, forming a warm, grateful, God-centered personal narrative. | [View report](https://viewbrand.net/en/reports/instagram/6277320379/report) |
 | mactechlaptop | Retail &amp; ecommerce | — | 42.6 | Mainly promotional posts and short videos, highlighting specific model configurations and prices, limited-time discounts, gift bundles (bags, mice, smartwatches, printers), installments, and nationwide delivery, with direct conversion via WhatsApp and phone; interspersed with holiday greetings and localized humorous content to enhance approachability. | [View report](https://viewbrand.net/en/reports/instagram/68537104059/report) |
+| dr.ahmedshalabyeg | Not yet classified | — | 33.1 | — | [View report](https://viewbrand.net/en/reports/instagram/69707075585/report) |
 | abdelhamedmashaal | Education | — | 119 | Centered on physics concept explanation and problem-solving training, interspersed with review schedules, course and platform registration information, student grades and quiz leaderboards, learning mindset, and home-school communication content, shaping a teaching image of “understanding before solving problems” and guiding registration inquiries. | [View report](https://viewbrand.net/en/reports/instagram/738943390/report) |
 
 Average likes use saved posts with known like counts. Collection periods and post counts differ by account. Audience-size ordering is a browsing aid; compare performance within each platform. Strategy summaries come from saved analyses; missing summaries appear as —.

@@ -2,7 +2,7 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 661 个公开账号，按粉丝规模排列。
+本页列出 663 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -638,6 +638,7 @@
 | AFFLE（アフレ） | 待归类 | 1,660 | 67 | — | [查看报告](https://viewbrand.net/reports/instagram/74532024452/report) |
 | OPTIK MURAH BANDUNG | 零售与电商 | 1,582 | 1 | 以高频单品帖持续上新，统一模板列出镜架型号、尺寸、价格与批发价，并强调可更换镜片（渐进、变色、防蓝光等）、接受处方与当日发货；引导用户通过主页联系方式下单。 | [查看报告](https://viewbrand.net/reports/instagram/9428824899/report) |
 | KMV Projects Ltd | 建筑 | 1,461 | 61 | 以图文和短视频发布具体项目概况、规模、造价、技术工艺与竣工/启用节点，突出设计施工一体化与大型公共工程经验；通过获奖、安全认证、公益捐赠和节日祝福强化企业形象与本地社群联系。 | [查看报告](https://viewbrand.net/reports/instagram/48850327411/report) |
+| Healthy Weight Association | 待归类 | 1,279 | 13 | — | [查看报告](https://viewbrand.net/reports/instagram/6779085479/report) |
 | Tally | 待归类 | 1,180 | 9 | — | [查看报告](https://viewbrand.net/reports/instagram/66346364688/report) |
 | Viktoriia | 媒体与内容 | 1,015 | 30 | 以暗黑极简、Y2K与高街时尚为视觉基调，围绕护肤仪器、K-beauty面膜、彩妆与设计师单品输出真实体验与美学场景内容，通过品牌合作与联盟推广实现内容变现。 | [查看报告](https://viewbrand.net/reports/instagram/80648287166/report) |
 | Attio | 科技与软件 | 903 | 421 | 通过融资与增长动态展示产品定位和商业进展，突出 AI 原生 CRM 与可扩展平台叙事，强化企业级营收团队心智。 | [查看报告](https://viewbrand.net/reports/instagram/12520767279/report) |
@@ -666,6 +667,7 @@
 | ranvoo\_airjet\_official | 制造业 | — | 92 | 以专业牙科人士测评和品牌技术叙事建立可信度，穿插颜色/刷头/旅行等产品细节内容，配合折扣码、Amazon 促销、UGC 征集与节日活动引导购买与互动。 | [查看报告](https://viewbrand.net/reports/instagram/42243779122/report) |
 | nataleshkevych | 媒体与内容 | — | 108 | 以信仰感悟与圣经经文为精神主线，穿插家庭人生事件（恋爱、结婚、怀孕、双胞胎出生）与育儿日常，辅以旅行、咖啡馆、极简美学与UGC品牌推广内容，形成温暖、感恩、以神为中心的个人叙事。 | [查看报告](https://viewbrand.net/reports/instagram/6277320379/report) |
 | mactechlaptop | 零售与电商 | — | 43 | 以促销贴文和短视频为主，突出具体机型配置与价格、限时折扣、赠品包（包、鼠标、智能手表、打印机）、分期与全国配送，并通过WhatsApp和电话直接转化；穿插节日问候与本地化幽默内容增强亲和力。 | [查看报告](https://viewbrand.net/reports/instagram/68537104059/report) |
+| dr.ahmedshalabyeg | 待归类 | — | 33 | — | [查看报告](https://viewbrand.net/reports/instagram/69707075585/report) |
 | abdelhamedmashaal | 教育 | — | 119 | 以物理概念讲解与解题训练为核心，穿插复习安排、课程与平台报名信息、学生成绩与测验榜单、学习心态与家校沟通内容，塑造“先理解后解题”的教学形象并引导报名咨询。 | [查看报告](https://viewbrand.net/reports/instagram/738943390/report) |
 
 均赞按各账号已收录且有点赞数据的帖子计算，采集时期与帖子数量因账号而异。粉丝规模排序用于浏览；不同平台的表现请分别查看。报告策略摘要来自已保存分析，缺少摘要时显示 —。

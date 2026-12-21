@@ -2,7 +2,7 @@
 
 [Back to industries](../../README.md)
 
-133 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
+135 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
@@ -111,6 +111,7 @@
 | SocialPilot | Not yet classified | 2.1K | 8.7 | — | [View report](https://viewbrand.net/en/reports/instagram/5473966360/report) |
 | Armandinho Fontoura | Not yet classified | 2K | 0.4 | — | [View report](https://viewbrand.net/en/reports/x/59494070/report) |
 | AFFLE（アフレ） | Not yet classified | 1.7K | 66.6 | — | [View report](https://viewbrand.net/en/reports/instagram/74532024452/report) |
+| Healthy Weight Association | Not yet classified | 1.3K | 13 | — | [View report](https://viewbrand.net/en/reports/instagram/6779085479/report) |
 | Tally | Not yet classified | 1.2K | 8.7 | — | [View report](https://viewbrand.net/en/reports/instagram/66346364688/report) |
 | Official ANKER 🤟🏼 | Not yet classified | 92 | 3 | — | [View report](https://viewbrand.net/en/reports/instagram/27531472031/report) |
 | legotechnic | Not yet classified | 19 | 1 | — | [View report](https://viewbrand.net/en/reports/instagram/402924788/report) |
@@ -127,6 +128,7 @@
 | Abo ALEZZ Optical | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/61590378369294/report) |
 | Lureya Beauty | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/61592307135526/report) |
 | nike | Not yet classified | — | 261.9K | — | [View report](https://viewbrand.net/en/reports/instagram/13460080/report) |
+| dr.ahmedshalabyeg | Not yet classified | — | 33.1 | — | [View report](https://viewbrand.net/en/reports/instagram/69707075585/report) |
 | Saregama Music | Not yet classified | — | 1.6K | — | [View report](https://viewbrand.net/en/reports/youtube/UC_A7K2dXFsTMAciGmnNxy-Q/report) |
 | SmarterEveryDay | Not yet classified | — | 115.3K | — | [View report](https://viewbrand.net/en/reports/youtube/UC6107grRI4m0o2-emgoDnAA/report) |
 | Baby Shark - Pinkfong Kids’ Songs &amp; Stories | Not yet classified | — | 9.7K | — | [View report](https://viewbrand.net/en/reports/youtube/UCcdwLMPsaU2ezNSJU1nFoBQ/report) |
