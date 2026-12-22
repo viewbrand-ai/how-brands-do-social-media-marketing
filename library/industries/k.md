@@ -2,7 +2,7 @@
 
 [Back to industries](../../README.md)
 
-80 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
+81 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
@@ -86,5 +86,6 @@
 | Duolingo | Technology &amp; software | — | 25.7K | The content strategy is highly entertainment-oriented, meme-driven, and meme-ified: operating with personified characters such as Duo the owl and Lily, combined with TikTok-style short-video memes, cross-community IP collaborations (such as Squid Game, Genshin Impact, Roblox, Tinder), original music/animation series (Duo Bopz, Duolingo Anime, DuoTV), and learning science/study tips explainers, continuously generating social spread and UGC interaction; at the same time interspersing product feature launches, Duocon events, recruiting, and user testimonials, forming a dual-driver model of "brand entertainment content + product education content." | [View report](https://viewbrand.net/en/reports/youtube/UCG98ruDeyp55THxbpBCIv3g/report) |
 | bitLabs | Technology &amp; software | — | — | Publish enterprise recruitment information through high-frequency short videos and direct users to the bitLabs Jobs platform; build trust with student and parent testimonials, CEO interviews, and office activities; attract technical job seekers with programming micro-lessons, soft skills, and career advice content; intersperse workplace memes and holiday greetings to boost interaction and approachability. | [View report](https://viewbrand.net/en/reports/youtube/UCita18MXyz3diKgEmb-O9Cg/report) |
 | Attio | Technology &amp; software | — | — | Through serialized short-video tutorials (Workflows, PLG, Build with Attio, Behind the Build, etc.), it showcases product capabilities and the integration ecosystem, covering modules such as data models, automation, AI attributes, reporting, and sequences, and uses customer stories and industry scenarios (agencies, VCs, PLG teams) to explain real-world value, guiding trials and developer extensions. | [View report](https://viewbrand.net/en/reports/youtube/UCmm608-FuzXG49WEnY7cZzQ/report) |
+| Crédit Agricole | Technology &amp; software | — | — | Provides practical advice on everyday financial topics such as savings, budgeting, credit, insurance, real estate, fraud prevention, and retirement planning through diverse formats including short videos, tutorials, expert explanations, and scenario-based skits, lowering the barrier to understanding finance. | [View report](https://viewbrand.net/en/reports/youtube/UCU1lrV5I3nNwk_tanflQ-RA/report) |
 
 Average likes use saved posts with known like counts. Collection periods and post counts differ by account. Audience-size ordering is a browsing aid; compare performance within each platform. Strategy summaries come from saved analyses; missing summaries appear as —.

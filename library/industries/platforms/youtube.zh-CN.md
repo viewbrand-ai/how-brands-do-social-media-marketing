@@ -2,7 +2,7 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 187 个公开账号，按粉丝规模排列。
+本页列出 188 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -159,6 +159,7 @@
 | Periodic Videos | 媒体与内容 | — | — | 以“每个元素一支视频”的周期表系列为骨架，配合实验演示、化学物质与分子专题、诺贝尔奖与科学新闻解读，并穿插教授个人故事与问答互动，形成长期连载与科普娱乐并重的内容体系。 | [查看报告](https://viewbrand.net/reports/youtube/UCtESv1e7ntJaLJYKIO1FoYw/report) |
 | Objectivity | 媒体与内容 | — | — | 以编号系列视频持续挖掘档案藏品，围绕单件物品展开历史与科学解读；邀请科学传播者与专家对谈，穿插幕后与特辑内容，强化科学史叙事与知识普及。 | [查看报告](https://viewbrand.net/reports/youtube/UCtwKon9qMt5YLVgQt1tvJKg/report) |
 | Hardware Canucks | 零售与电商 | — | — | 以第一人称实测与基准测试为内容基础，围绕新品发布做及时评测与横向对比，强调优缺点与购买建议；通过机箱、散热、笔记本、外设等细分主题形成系列化选题，并用短视频做轻量话题引流。 | [查看报告](https://viewbrand.net/reports/youtube/UCTzLRZUgelatKZ4nyIKcAbg/report) |
+| Crédit Agricole | 科技与软件 | — | — | 通过短视频、教程、专家讲解和情景短剧等多元形式，围绕储蓄、预算、信贷、保险、房产、防诈骗及退休规划等日常财务议题提供实用建议，降低金融理解门槛。 | [查看报告](https://viewbrand.net/reports/youtube/UCU1lrV5I3nNwk_tanflQ-RA/report) |
 | Cody'sLab | 农林渔业 | — | — | 以系列化栏目（如Will it Charcoal?、Chicken Hole Base、Reforesting the Ranch、Metal Refining &amp; Recovery）持续更新，围绕金属提炼、化学合成、极端条件实验与自建基地展开，用长视频与短视频结合，强调自制设备与可复现实验过程。 | [查看报告](https://viewbrand.net/reports/youtube/UCu6mSoMNzHQiBIOCkHUa2Aw/report) |
 | Joshua Weissman Recipes | 住宿与餐饮 | — | — | 通过“在家做更好版本”的复刻与对比选题吸引美食爱好者，用长视频系统讲解完整菜谱、用短视频集中输出刀工、备料、厨具使用等实用技巧，并以免费公开全部秘诀的口吻建立信任与教学属性。 | [查看报告](https://viewbrand.net/reports/youtube/UCUAg71CJEvFdOnujmep1Svw/report) |
 | James Bruton | 制造业 | — | — | 以第一人称项目式视频记录从设计、3D打印、电子搭建到测试迭代的完整过程，强调试错与开源分享；通过系列化栏目（如openDog、Really Useful Robot）持续更新，穿插物理原理讲解、Arduino/ROS教程、跨界合作与少量品牌赞助内容。 | [查看报告](https://viewbrand.net/reports/youtube/UCUbDcUPed50Y_7KmfCXKohA/report) |

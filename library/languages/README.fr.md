@@ -2,11 +2,11 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md)
 
-Comment des marques comme Duolingo et Ryanair dépassent-elles les 10 000 J’aime par publication en moyenne ? Découvrez leurs stratégies de contenu, leurs publications à succès et leurs tactiques d’engagement pour inspirer votre marketing. 1,385 comptes sur 6 plateformes, mis à jour le 2026-12-22.
+Comment des marques comme Duolingo et Ryanair dépassent-elles les 10 000 J’aime par publication en moyenne ? Découvrez leurs stratégies de contenu, leurs publications à succès et leurs tactiques d’engagement pour inspirer votre marketing. 1,389 comptes sur 6 plateformes, mis à jour le 2026-12-23.
 
 **[Voir les rapports marketing des marques](https://viewbrand.net/fr/reports?utm_source=github&utm_medium=readme)** · [Publications à succès et idées de contenu](https://viewbrand.net/fr/posts) · [Analyse des stratégies de contenu](https://viewbrand.net/fr/reports/x/3181020308/report) · [Rapports marketing de marque](https://viewbrand.net/fr/reports)
 
-**Exemples marketing par secteur**：[Fabrication](../industries/c.md) (484) · [Médias et édition](../industries/j.md) (360) · [Vente au détail et commerce électronique](../industries/g.md) (113) · [Hôtellerie et restauration](../industries/i.md) (89) · [Technologie et logiciels](../industries/k.md) (80) · [Construction](../industries/f.md) (26) · [Transport](../industries/h.md) (23) · [Sports et divertissement](../industries/s.md) (22) · [Éducation](../industries/q.md) (15) · [Immobilier](../industries/m.md) (9) · [Agriculture](../industries/a.md) (7) · [Finances et assurances](../industries/l.md) (7) · [Services professionnels](../industries/n.md) (7) · [Établissements publics](../industries/p.md) (3) · [Santé et soins](../industries/r.md) (3) · [Autres prestations](../industries/t.md) (2) · [Pas encore classé](../industries/unclassified.md) (135)
+**Exemples marketing par secteur**：[Fabrication](../industries/c.md) (486) · [Médias et édition](../industries/j.md) (360) · [Vente au détail et commerce électronique](../industries/g.md) (113) · [Hôtellerie et restauration](../industries/i.md) (89) · [Technologie et logiciels](../industries/k.md) (81) · [Construction](../industries/f.md) (26) · [Transport](../industries/h.md) (23) · [Sports et divertissement](../industries/s.md) (22) · [Éducation](../industries/q.md) (15) · [Immobilier](../industries/m.md) (9) · [Agriculture](../industries/a.md) (7) · [Finances et assurances](../industries/l.md) (7) · [Services professionnels](../industries/n.md) (7) · [Établissements publics](../industries/p.md) (4) · [Santé et soins](../industries/r.md) (3) · [Autres prestations](../industries/t.md) (2) · [Pas encore classé](../industries/unclassified.md) (135)
 
 ## 30 marques à étudier de plus près
 
@@ -126,7 +126,7 @@ Comment des marques comme Duolingo et Ryanair dépassent-elles les 10 000 J’ai
 <details>
 <summary>Naviguer par plateforme</summary>
 
-[Facebook (78)](../industries/platforms/facebook.md) · [Instagram (663)](../industries/platforms/instagram.md) · [TikTok (196)](../industries/platforms/tiktok.md) · [X (227)](../industries/platforms/x.md) · [Xiaohongshu (34)](../industries/platforms/xiaohongshu.md) · [YouTube (187)](../industries/platforms/youtube.md)
+[Facebook (78)](../industries/platforms/facebook.md) · [Instagram (666)](../industries/platforms/instagram.md) · [TikTok (196)](../industries/platforms/tiktok.md) · [X (227)](../industries/platforms/x.md) · [Xiaohongshu (34)](../industries/platforms/xiaohongshu.md) · [YouTube (188)](../industries/platforms/youtube.md)
 
 </details>
 

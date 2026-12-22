@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observedAt": "2026-12-22T06:31:59.208966+08:00",
+  "observedAt": "2026-12-23T06:32:37.683726+08:00",
   "source": "https://viewbrand.net/v2/public/accounts",
   "accounts": [
     {
@@ -20652,6 +20652,23 @@
       ]
     },
     {
+      "key": "instagram-5352982590",
+      "platform": "instagram",
+      "platformAccountId": "5352982590",
+      "name": "ncbn.official",
+      "username": "ncbn.official",
+      "followers": null,
+      "postCount": 84,
+      "averageLikes": 16816.70238095238,
+      "strategy": {
+        "en": "High-frequency posting through short videos and text-image posts, directly conveying policy achievements, development vision, and political stances to voters and the public in a first-person voice; heavy use of hashtags to reinforce issues such as elections, women's reservation, and farmers' rights; interspersing festival greetings, religious activities, celebrity interactions, and sports and education content to shape an approachable image; criticizing opposition parties and mobilizing supporters.",
+        "zh-CN": "通过短视频和图文高频发布，以第一人称口吻直接向选民和公众传递政策成果、发展愿景与政治立场；大量使用话题标签强化选举、妇女保留、农民权益等议题；穿插节日祝福、宗教活动、名人互动和体育教育内容以塑造亲民形象；对反对党进行批评并动员支持者。"
+      },
+      "industries": [
+        "isic5:P"
+      ]
+    },
+    {
       "key": "youtube-UCgFXm4TI8htWmCyJ6cVPG_A",
       "platform": "youtube",
       "platformAccountId": "UCgFXm4TI8htWmCyJ6cVPG_A",
@@ -20739,6 +20756,24 @@
       "industries": [
         "isic5:C",
         "isic5:J",
+        "isic5:K"
+      ]
+    },
+    {
+      "key": "youtube-UCU1lrV5I3nNwk_tanflQ-RA",
+      "platform": "youtube",
+      "platformAccountId": "UCU1lrV5I3nNwk_tanflQ-RA",
+      "name": "Crédit Agricole",
+      "username": "CreditAgricoleOfficiel",
+      "followers": null,
+      "postCount": 108,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Provides practical advice on everyday financial topics such as savings, budgeting, credit, insurance, real estate, fraud prevention, and retirement planning through diverse formats including short videos, tutorials, expert explanations, and scenario-based skits, lowering the barrier to understanding finance.",
+        "zh-CN": "通过短视频、教程、专家讲解和情景短剧等多元形式，围绕储蓄、预算、信贷、保险、房产、防诈骗及退休规划等日常财务议题提供实用建议，降低金融理解门槛。"
+      },
+      "industries": [
+        "isic5:L",
         "isic5:K"
       ]
     },
@@ -22980,6 +23015,24 @@
       ]
     },
     {
+      "key": "instagram-9529542053",
+      "platform": "instagram",
+      "platformAccountId": "9529542053",
+      "name": "torras_global",
+      "username": "torras_global",
+      "followers": null,
+      "postCount": 108,
+      "averageLikes": 381.73148148148147,
+      "strategy": {
+        "en": "Mainly uses product feature demonstrations, collaborations and sports event partnerships, creator testing, and giveaway interactions, combined with continuous output around the World Cup, running communities, outdoor travel, and new product launches, and drives engagement and conversion through discount codes, giveaways, and community activities.",
+        "zh-CN": "以产品功能演示、联名与赛事合作、达人实测和赠品互动为主，结合世界杯、跑步社群、户外旅行及新品发布持续输出，并通过折扣码、抽奖和社群活动引导互动与转化。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "youtube-UC0intLFzLaudFG-xAvUEO-A",
       "platform": "youtube",
       "platformAccountId": "UC0intLFzLaudFG-xAvUEO-A",
@@ -23372,6 +23425,23 @@
         "isic5:F",
         "isic5:C",
         "isic5:J"
+      ]
+    },
+    {
+      "key": "instagram-60306700451",
+      "platform": "instagram",
+      "platformAccountId": "60306700451",
+      "name": "tune58.gz",
+      "username": "tune58.gz",
+      "followers": null,
+      "postCount": 5,
+      "averageLikes": 18.0,
+      "strategy": {
+        "en": "Through light, story-driven short videos—such as before-and-after brushing comparisons, personified dental plaque, holiday chocolate challenges, and children smiling after sports—it integrates electric toothbrushes into daily and family scenarios, maintaining product association through tags and brand hashtags.",
+        "zh-CN": "通过刷牙前后对比、牙菌斑拟人化、节日巧克力挑战及儿童运动后微笑等轻松剧情化短片，将电动牙刷融入日常与家庭场景，以标签和品牌话题维持产品关联。"
+      },
+      "industries": [
+        "isic5:C"
       ]
     },
     {

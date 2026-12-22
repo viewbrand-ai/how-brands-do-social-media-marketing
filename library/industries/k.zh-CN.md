@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-80 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+81 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -86,5 +86,6 @@
 | Duolingo | 科技与软件 | — | 2.6万 | 内容策略高度娱乐化、梗化与模因化：以Duo猫头鹰、Lily等角色人格化运营，结合TikTok式短视频热梗、跨圈层IP联动（如Squid Game、Genshin Impact、Roblox、Tinder）、原创音乐/动画系列（Duo Bopz、Duolingo Anime、DuoTV）以及学习科学/学习技巧科普，持续制造社交传播与UGC互动；同时穿插产品功能发布、Duocon活动、招聘与用户见证，形成“品牌娱乐内容+产品教育内容”双轮驱动。 | [查看报告](https://viewbrand.net/reports/youtube/UCG98ruDeyp55THxbpBCIv3g/report) |
 | bitLabs | 科技与软件 | — | — | 以高频短视频发布企业招聘信息并引导至 bitLabs Jobs 平台；用学员与家长评价、CEO 访谈和办公室活动建立信任；以编程微课、软技能与职业建议内容吸引技术求职者；穿插职场梗与节日祝福提升互动与亲和力。 | [查看报告](https://viewbrand.net/reports/youtube/UCita18MXyz3diKgEmb-O9Cg/report) |
 | Attio | 科技与软件 | — | — | 通过系列化短视频教程（Workflows、PLG、Build with Attio、Behind the Build 等）展示产品能力与集成生态，覆盖数据模型、自动化、AI 属性、报告与序列等模块，并借助客户案例与行业场景（代理机构、VC、PLG 团队）说明落地价值，引导试用与开发者扩展。 | [查看报告](https://viewbrand.net/reports/youtube/UCmm608-FuzXG49WEnY7cZzQ/report) |
+| Crédit Agricole | 科技与软件 | — | — | 通过短视频、教程、专家讲解和情景短剧等多元形式，围绕储蓄、预算、信贷、保险、房产、防诈骗及退休规划等日常财务议题提供实用建议，降低金融理解门槛。 | [查看报告](https://viewbrand.net/reports/youtube/UCU1lrV5I3nNwk_tanflQ-RA/report) |
 
 均赞按各账号已收录且有点赞数据的帖子计算，采集时期与帖子数量因账号而异。粉丝规模排序用于浏览；不同平台的表现请分别查看。报告策略摘要来自已保存分析，缺少摘要时显示 —。
