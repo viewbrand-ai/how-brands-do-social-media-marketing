@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh-CN.md) · [Español](library/languages/README.es.md) · [Português (Brasil)](library/languages/README.pt-BR.md) · [Français](library/languages/README.fr.md) · [Deutsch](library/languages/README.de.md) · [日本語](library/languages/README.ja.md) · [Русский](library/languages/README.ru.md) · [हिन्दी](library/languages/README.hi.md) · [Bahasa Indonesia](library/languages/README.id.md)
 
-How do brands like Duolingo and Ryanair average over 10,000 likes per post? Explore their content strategies, breakout posts, and engagement tactics to find ideas for your own marketing. 1,389 social accounts across 6 platforms, updated 2026-12-23.
+How do brands like Duolingo and Ryanair average over 10,000 likes per post? Explore their content strategies, breakout posts, and engagement tactics to find ideas for your own marketing. 1,389 social accounts across 6 platforms, updated 2026-12-24.
 
 **[Explore brand marketing reports](https://viewbrand.net/en/reports?utm_source=github&utm_medium=readme)** · [Breakout posts & content ideas](https://viewbrand.net/en/posts) · [Content strategy breakdown](https://viewbrand.net/en/reports/x/3181020308/report) · [Brand marketing reports](https://viewbrand.net/en/reports)
 

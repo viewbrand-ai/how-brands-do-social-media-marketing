@@ -2,7 +2,7 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md)
 
-Comment des marques comme Duolingo et Ryanair dépassent-elles les 10 000 J’aime par publication en moyenne ? Découvrez leurs stratégies de contenu, leurs publications à succès et leurs tactiques d’engagement pour inspirer votre marketing. 1,389 comptes sur 6 plateformes, mis à jour le 2026-12-23.
+Comment des marques comme Duolingo et Ryanair dépassent-elles les 10 000 J’aime par publication en moyenne ? Découvrez leurs stratégies de contenu, leurs publications à succès et leurs tactiques d’engagement pour inspirer votre marketing. 1,389 comptes sur 6 plateformes, mis à jour le 2026-12-24.
 
 **[Voir les rapports marketing des marques](https://viewbrand.net/fr/reports?utm_source=github&utm_medium=readme)** · [Publications à succès et idées de contenu](https://viewbrand.net/fr/posts) · [Analyse des stratégies de contenu](https://viewbrand.net/fr/reports/x/3181020308/report) · [Rapports marketing de marque](https://viewbrand.net/fr/reports)
 
