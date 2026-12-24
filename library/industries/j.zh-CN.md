@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-360 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+361 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -245,6 +245,7 @@
 | Bozz | 媒体与内容 | 62 | 20 | 以开发日志和截图/视频形式展示角色、场景、玩法与美术调整，围绕Roguelike卡牌棋盘、心理生存、休闲模拟等作品发布试玩、愿望单与上线信息，借助Steam Next Fest、ScreenshotSaturday等标签和话题扩大曝光。 | [查看报告](https://viewbrand.net/reports/x/1593877228668035074/report) |
 | Romy的增长笔记 | 媒体与内容 | 49 | 20 | 通过拆解高播放量App营销案例、音频与Hook等爆款元素，以及UGC创作者矩阵的选品与内容策略，输出可复用的增长方法论，建立App出海增长领域的实操型个人品牌。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/6a58830c000000000c000801/report) |
 | Tidal Tales Game | 媒体与内容 | 16 | 3 | 以短视频和截图展示游戏玩法、关卡场景与新机制，围绕3D平台跳跃与PS2复古风格与玩家沟通；借助#indiegame、#screenshotsaturday、#wishlistwednesday等标签和Steam页面链接进行曝光与愿望单转化，同时以独立开发者视角表达对平台算法与AI内容泛滥的处境。 | [查看报告](https://viewbrand.net/reports/x/2092265507172839425/report) |
+| Good Financial Cents | 媒体与内容 | — | — | 以个人故事和家庭财务案例切入，用具体数字拆解成本与收益，针对热点财经、政策与消费现象发表观点，并通过提问引导评论互动；内容兼顾实用理财建议与生活化、幽默化表达。 | [查看报告](https://viewbrand.net/reports/facebook/100039471860412/report) |
 | NBA | 媒体与内容 | — | — | 以高频、碎片化的比赛高光片段和球员数据战报维持赛事热度，配合积分榜更新、晋级形势解读与转播平台（ESPN、Prime、NBA League Pass）观看链接进行导流；穿插节日与球员趣味内容提升互动，整体服务于联盟赛事的传播与观赛转化。 | [查看报告](https://viewbrand.net/reports/facebook/100044399530411/report) |
 | NASA - National Aeronautics and Space Administration | 媒体与内容 | — | — | 以任务节点（Artemis、国际空间站、火星车、空间望远镜）为主线持续更新进展；用高质量天文影像与趣味化文案做科普；通过直播、播客、活动报名、公民参与（署名、摄影指南、观月夜）等方式引导公众互动；同时发布国际合作（Artemis Accords）与机构招聘、教育项目信息。 | [查看报告](https://viewbrand.net/reports/facebook/100044561550831/report) |
 | Colors Motion | 媒体与内容 | — | — | 以客户案例短视频（标注客户名）持续展示SaaS解说视频作品，配合招聘帖扩充远程团队，并用节日祝福与轻量互动内容维持主页活跃度；近期还推广自研After Effects插件Colors Animate。 | [查看报告](https://viewbrand.net/reports/facebook/100064926227114/report) |

@@ -2,7 +2,7 @@
 
 [Back to overview](../../../README.md)
 
-78 public accounts, ordered by audience size.
+79 public accounts, ordered by audience size.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
@@ -10,6 +10,7 @@
 | السيد شكشك | Not yet classified | — | — | Primarily short religious supplications and mourning expressions, voicing emotions around the pandemic and the loss of loved ones; occasionally reposts or posts local community service and public affairs information, overall a personal, non-commercial daily expression. | [View report](https://viewbrand.net/en/reports/facebook/100001275185257/report) |
 | Tatiana Trohymchuk | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/100002588851386/report) |
 | Janaalaa Janaalaa | Not yet classified | — | — | — | [View report](https://viewbrand.net/en/reports/facebook/100010379434409/report) |
+| Good Financial Cents | Media &amp; publishing | — | — | Lead with personal stories and family finance cases, break down costs and returns using specific numbers, share views on trending financial news, policy, and consumer phenomena, and prompt comment interaction through questions; balance practical financial advice with approachable, humorous expression. | [View report](https://viewbrand.net/en/reports/facebook/100039471860412/report) |
 | Mechanical Jobs Done - vehicle servicing and repairs | Retail &amp; ecommerce | — | — | Use short videos and image-text posts to showcase real repair cases, diagnostic processes and winter driving reminders, building a professional and trustworthy image; achieve commercialization through sponsorships, product collaborations, TikTok Shop and advertising partnerships; intersperse local football and family life content to strengthen personal approachability and local community connections. | [View report](https://viewbrand.net/en/reports/facebook/100039796581350/report) |
 | NBA | Media &amp; publishing | — | — | Use high-frequency, fragmented game highlight clips and player stat reports to sustain event buzz, combined with standings updates, qualification-scenario explanations, and broadcast platform (ESPN, Prime, NBA League Pass) viewing links for traffic direction; intersperse holiday and player fun content to boost interaction, all serving the league events' communication and viewing conversion. | [View report](https://viewbrand.net/en/reports/facebook/100044399530411/report) |
 | NASA - National Aeronautics and Space Administration | Media &amp; publishing | — | — | Continuously update progress along mission milestones (Artemis, the International Space Station, Mars rovers, space telescopes) as the main thread; use high-quality astronomical imagery and playful copy for science communication; guide public interaction through live streams, podcasts, event registration, and civic participation (name submissions, photography guides, observe-the-Moon nights); also publish information on international cooperation (Artemis Accords), agency recruitment, and educational programs. | [View report](https://viewbrand.net/en/reports/facebook/100044561550831/report) |

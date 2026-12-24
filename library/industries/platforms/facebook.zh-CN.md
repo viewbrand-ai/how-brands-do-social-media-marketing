@@ -2,7 +2,7 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 78 个公开账号，按粉丝规模排列。
+本页列出 79 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -10,6 +10,7 @@
 | السيد شكشك | 待归类 | — | — | 以简短宗教祈愿和悼念表达为主，围绕疫情与亲人离世抒发情感；偶发转发或发布本地社区服务与公共事务信息，整体为个人化、非商业化的日常表达。 | [查看报告](https://viewbrand.net/reports/facebook/100001275185257/report) |
 | Tatiana Trohymchuk | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/100002588851386/report) |
 | Janaalaa Janaalaa | 待归类 | — | — | — | [查看报告](https://viewbrand.net/reports/facebook/100010379434409/report) |
+| Good Financial Cents | 媒体与内容 | — | — | 以个人故事和家庭财务案例切入，用具体数字拆解成本与收益，针对热点财经、政策与消费现象发表观点，并通过提问引导评论互动；内容兼顾实用理财建议与生活化、幽默化表达。 | [查看报告](https://viewbrand.net/reports/facebook/100039471860412/report) |
 | Mechanical Jobs Done - vehicle servicing and repairs | 零售与电商 | — | — | 以短视频和图文展示真实维修案例、诊断过程与冬季用车提醒，建立专业可信形象；通过赞助、产品合作、TikTok商店与广告合作实现商业化；穿插本地足球与家庭生活内容强化个人亲和力与本地社群连接。 | [查看报告](https://viewbrand.net/reports/facebook/100039796581350/report) |
 | NBA | 媒体与内容 | — | — | 以高频、碎片化的比赛高光片段和球员数据战报维持赛事热度，配合积分榜更新、晋级形势解读与转播平台（ESPN、Prime、NBA League Pass）观看链接进行导流；穿插节日与球员趣味内容提升互动，整体服务于联盟赛事的传播与观赛转化。 | [查看报告](https://viewbrand.net/reports/facebook/100044399530411/report) |
 | NASA - National Aeronautics and Space Administration | 媒体与内容 | — | — | 以任务节点（Artemis、国际空间站、火星车、空间望远镜）为主线持续更新进展；用高质量天文影像与趣味化文案做科普；通过直播、播客、活动报名、公民参与（署名、摄影指南、观月夜）等方式引导公众互动；同时发布国际合作（Artemis Accords）与机构招聘、教育项目信息。 | [查看报告](https://viewbrand.net/reports/facebook/100044561550831/report) |

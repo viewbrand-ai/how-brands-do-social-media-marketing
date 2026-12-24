@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observedAt": "2026-12-24T06:32:05.794516+08:00",
+  "observedAt": "2026-12-25T06:31:39.202692+08:00",
   "source": "https://viewbrand.net/v2/public/accounts",
   "accounts": [
     {
@@ -19176,6 +19176,24 @@
       "industries": [
         "isic5:J",
         "isic5:S"
+      ]
+    },
+    {
+      "key": "facebook-100039471860412",
+      "platform": "facebook",
+      "platformAccountId": "100039471860412",
+      "name": "Good Financial Cents",
+      "username": "goodfinancialcents",
+      "followers": null,
+      "postCount": 57,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Lead with personal stories and family finance cases, break down costs and returns using specific numbers, share views on trending financial news, policy, and consumer phenomena, and prompt comment interaction through questions; balance practical financial advice with approachable, humorous expression.",
+        "zh-CN": "以个人故事和家庭财务案例切入，用具体数字拆解成本与收益，针对热点财经、政策与消费现象发表观点，并通过提问引导评论互动；内容兼顾实用理财建议与生活化、幽默化表达。"
+      },
+      "industries": [
+        "isic5:L",
+        "isic5:J"
       ]
     },
     {
