@@ -2,7 +2,7 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 188 个公开账号，按粉丝规模排列。
+本页列出 190 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -15,6 +15,7 @@
 | Not Just Bikes | 媒体与内容 | — | — | 通过实地拍摄与案例对比，围绕骑行基础设施、公共交通、道路安全、汽车依赖与郊区财政等议题输出解释性长视频与短片段，并借助系列化内容与跨城市比较强化城市主义观点。 | [查看报告](https://viewbrand.net/reports/youtube/UC0intLFzLaudFG-xAvUEO-A/report) |
 | Lovevery | 制造业 | — | — | 以产品开箱、分龄玩具演示和专家育儿建议为核心内容，结合感官发展、如厕训练、早期阅读、情绪认知等主题输出教育价值；同时用促销与节日礼品内容承接转化，塑造专业、可信赖的婴幼儿发展伙伴形象。 | [查看报告](https://viewbrand.net/reports/youtube/UC0poUqIxO3uTYTw1zVgzeKw/report) |
 | Asianometry | 制造业 | — | 4,079 | 以单一技术或企业案例切入，结合产业史、工程细节与商业分析，通过长视频与短视频并行输出；内容选题跨地域（亚洲为主但不限于亚洲），强调历史脉络与因果解释，并通过Patreon、Newsletter、播客等渠道进行受众运营。 | [查看报告](https://viewbrand.net/reports/youtube/UC1LpsuAUaKoMzzJSEt5WImw/report) |
+| Urban Dhaara | 媒体与内容 | — | — | 通过短视频形式介绍账号品牌与文化主题，后续内容可能围绕文化、手工艺或设计展开，但现有证据不足以确定具体方向。 | [查看报告](https://viewbrand.net/reports/youtube/UC1smPNayaymQlDLnfkpGUZw/report) |
 | Foureyes Furniture | 制造业 | — | — | 以中古现代风格家具制作为主线，通过完整建造教程、工具评测、技巧分享和设计点评吸引木工爱好者；结合赞助合作、付费图纸与定制销售实现内容变现。 | [查看报告](https://viewbrand.net/reports/youtube/UC1V-DYqsaj764uBis9-UDug/report) |
 | The Action Lab | 媒体与内容 | — | 4.1万 | 以自制实验装置和极端条件（真空、低温、高压、强光）制造视觉冲击，围绕常见误解与悖论展开讲解；视频中引用论文与模拟工具增强可信度，并通过品牌赞助与自有周边商品实现商业化。 | [查看报告](https://viewbrand.net/reports/youtube/UC1VLQPn9cYSqx8plbk9RxxQ/report) |
 | Al-Hafni Kitchens | 制造业 | — | — | 以短视频密集展示厨房成品、颜色搭配与安装过程，突出材质工艺（HPL、克拉丁、铝、خشمنيوم）与空间利用技巧，配合品牌话题标签强化识别，并用幽默段子贴近客户日常。 | [查看报告](https://viewbrand.net/reports/youtube/UC1w2chYlhJBmwmQFWixAIfw/report) |
@@ -26,6 +27,7 @@
 | Amaravati Capital Updates - Ai City | 建筑 | — | — | 以短视频和航拍/实地视频为主，按项目类型（道路、地标塔楼、医院、学校、酒店等）持续跟踪施工进度，用“图纸变现实”的对比视角展示变化；辅以少量直播和月度综述，回应关于城市是否下沉等争议话题，服务关注阿马拉瓦蒂发展的本地及海外泰卢固语受众。 | [查看报告](https://viewbrand.net/reports/youtube/UC2FbBod6fKYp8ZhrO3z_Xlg/report) |
 | GamerBlox | 媒体与内容 | — | — | 围绕 Roblox 热门玩法制作高刺激标题的挑战与成长类视频，覆盖多个游戏地图和模式；以“从新手到高手”、极限收集、巨额 Robux 消费、逃脱与对战等叙事组织内容，同时用 Shorts 片段和每日更新、订阅引导维持频道曝光。 | [查看报告](https://viewbrand.net/reports/youtube/UC2QbAX5osa0F52s8dQIvqvQ/report) |
 | A4 | 零售与电商 | — | 89.1万 | 以夸张挑战与剧情化整蛊制造强娱乐性，用固定团队角色（Марк、Риви等）和流行IP（鱿鱼游戏、Ronaldo、Ballerina Cappuccino）维持话题度；长视频与Shorts双线更新，通过订阅号召与多平台导流沉淀粉丝；内容中高频植入A4自有品牌及Burger King、Magnit等赞助合作实现变现。 | [查看报告](https://viewbrand.net/reports/youtube/UC2tsySbe9TNrI-xh2lximHA/report) |
+| TLS Computer Classes | 科技与软件 | — | — | 以印地语长视频系统课程和短视频技巧相结合，围绕 Excel 函数、数据透视表、Word 排版、办公自动化与 Windows 实用技巧持续输出，并通过直播、频道里程碑与节日互动维护学员社群。 | [查看报告](https://viewbrand.net/reports/youtube/UC38hqpIRVeK7d00iNM8bJwQ/report) |
 | Peter McKinnon | 媒体与内容 | — | — | 通过相机与数码新品评测、拍摄技巧与创作理念分享、手帐与文具日常等短视频和长视频混合发布，结合品牌合作与个人叙事维持创作者社群互动。 | [查看报告](https://viewbrand.net/reports/youtube/UC3DkFux8Iv-aYnTRWzwaiBA/report) |
 | HYBE LABELS | 媒体与内容 | — | 3.9万 | 以官方 MV、预告、概念片、Highlight Medley 与回归/出道 Showcase 直播为核心内容，配合巡演预告、影院活动与全球选秀招募，多厂牌、多艺人、多语言（韩/英/西/日）同步分发，强化粉丝追更与跨市场曝光。 | [查看报告](https://viewbrand.net/reports/youtube/UC3IZKseVpdzPSBaWxBxundA/report) |
 | Girls Magic Village | 媒体与内容 | — | — | 用夸张尺寸与奇观化改造制造视觉冲击，以姐妹/朋友团队协作和帮助村民为情感主线，穿插AI视频制作教程类内容，通过多语言标题覆盖印地语与英语受众。 | [查看报告](https://viewbrand.net/reports/youtube/UC4o0TAQMIiEr8hjsihl8pZA/report) |

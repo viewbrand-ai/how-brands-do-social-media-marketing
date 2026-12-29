@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observedAt": "2026-12-25T06:31:39.202692+08:00",
+  "observedAt": "2026-12-30T06:35:27.154293+08:00",
   "source": "https://viewbrand.net/v2/public/accounts",
   "accounts": [
     {
@@ -18132,6 +18132,25 @@
       ]
     },
     {
+      "key": "instagram-5500968483",
+      "platform": "instagram",
+      "platformAccountId": "5500968483",
+      "name": "Hello! Creatividad",
+      "username": "hellocreatividad",
+      "followers": 3796.0,
+      "postCount": 14,
+      "averageLikes": 3.2142857142857144,
+      "strategy": {
+        "en": "By showcasing corporate training, creative production, and public-interest communication projects, it presents service capabilities spanning from creative concepts and content production to event execution, and emphasizes learning, creativity, and social responsibility.",
+        "zh-CN": "通过展示企业培训、创意制作和公益传播项目，呈现从创意概念、内容生产到活动落地的服务能力，并强调学习、创造力与社会责任。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:N",
+        "isic5:Q"
+      ]
+    },
+    {
       "key": "x-1350528275496329217",
       "platform": "x",
       "platformAccountId": "1350528275496329217",
@@ -20990,6 +21009,23 @@
       ]
     },
     {
+      "key": "youtube-UC1smPNayaymQlDLnfkpGUZw",
+      "platform": "youtube",
+      "platformAccountId": "UC1smPNayaymQlDLnfkpGUZw",
+      "name": "Urban Dhaara",
+      "username": "UrbanDhaara",
+      "followers": null,
+      "postCount": 1,
+      "averageLikes": null,
+      "strategy": {
+        "en": "It introduces the account's brand and cultural themes through short videos; future content may revolve around culture, handicrafts, or design, but the existing evidence is insufficient to determine a specific direction.",
+        "zh-CN": "通过短视频形式介绍账号品牌与文化主题，后续内容可能围绕文化、手工艺或设计展开，但现有证据不足以确定具体方向。"
+      },
+      "industries": [
+        "isic5:J"
+      ]
+    },
+    {
       "key": "facebook-100063549802476",
       "platform": "facebook",
       "platformAccountId": "100063549802476",
@@ -22603,6 +22639,24 @@
       },
       "industries": [
         "isic5:C"
+      ]
+    },
+    {
+      "key": "youtube-UC38hqpIRVeK7d00iNM8bJwQ",
+      "platform": "youtube",
+      "platformAccountId": "UC38hqpIRVeK7d00iNM8bJwQ",
+      "name": "TLS Computer Classes",
+      "username": "tlscomputer",
+      "followers": null,
+      "postCount": 109,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Combines systematic Hindi long-form courses with short-form tips, consistently publishing around Excel functions, PivotTables, Word formatting, office automation, and practical Windows tips, while maintaining the learner community through live streams, channel milestones, and holiday interactions.",
+        "zh-CN": "以印地语长视频系统课程和短视频技巧相结合，围绕 Excel 函数、数据透视表、Word 排版、办公自动化与 Windows 实用技巧持续输出，并通过直播、频道里程碑与节日互动维护学员社群。"
+      },
+      "industries": [
+        "isic5:Q",
+        "isic5:K"
       ]
     },
     {

@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-361 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+363 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -225,6 +225,7 @@
 | Amanda \| Mom Life &amp; Home | 媒体与内容 | 7,651 | 198 | 以第一人称生活叙事建立信任，围绕 motherhood、家居布置、低负担食谱与好物测评持续输出；高频使用品牌合作与折扣码实现UGC变现，同时通过创作教程、成长故事和社群互动扩大影响力并导流至副账号。 | [查看报告](https://viewbrand.net/reports/instagram/56606263491/report) |
 | Metricool | 媒体与内容 | 5,639 | 2 | 以社交媒体经理的共鸣式吐槽、节日与行业节点玩梗、职业情绪支持类短帖维持高频互动，穿插产品功能更新（TikTok 热门音乐排期、Instagram Reels 热门音频排期、Grok 连接器）与行业研究/大师课/峰会等内容引流，整体语气轻松、共情、以“我们懂你”的社群口吻强化品牌亲和力。 | [查看报告](https://viewbrand.net/reports/x/838688884062097408/report) |
 | ニワ師｜なすびのお庭🍆 毎日ゲーム1本制作中 | 媒体与内容 | 4,714 | 179 | 以高频发布短小、题材猎奇且操作简单的浏览器游戏为主线，通过日英双语帖文与标签扩大触达；对重点作品进行上线预告、进度播报、活动运营与完结复盘，并借助配信者联动和玩家扩散带动参与。 | [查看报告](https://viewbrand.net/reports/x/1233328703091773440/report) |
+| Hello! Creatividad | 媒体与内容 | 3,796 | 3 | 通过展示企业培训、创意制作和公益传播项目，呈现从创意概念、内容生产到活动落地的服务能力，并强调学习、创造力与社会责任。 | [查看报告](https://viewbrand.net/reports/instagram/5500968483/report) |
 | 公关界的007 | 媒体与内容 | 3,725 | 7 | 围绕品牌营销案例进行专业拆解与点评，覆盖体育赛事营销、电商大促、联名跨界、危机公关等热点场景，以“案例+方法论”的评鉴式内容建立行业影响力与专业背书。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/557716c9a75c9554fbbdd387/report) |
 | 孜孜运营日记 | 媒体与内容 | 3,580 | 683 | 以单篇图文拆解一位博主，围绕起号、涨粉、内容形式、vlog与plog表达、构图教程、好物分享等具体案例，提炼可模仿的运营经验；标题多用结果数字与反差提问吸引点击，内容强调普通人可学习的方法。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/68c64e16000000001a00f3c1/report) |
 | APPSO | 媒体与内容 | 2,919 | 19 | 以快讯和热点解读跟进 AI 新品与行业动态，结合现场体验、对比实测和教程内容，并通过 AIDONE、OpenClaw 龙虾会等线下活动与社群互动，强化“灵感指南”的实用属性。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/5bcedd9338ba63000104ad62/report) |
@@ -274,6 +275,7 @@
 | PewDiePie | 媒体与内容 | — | 22.6万 | 以游戏内容维持核心受众，通过反应类、挑战类和 vlog 内容扩展娱乐与生活话题；频繁与品牌合作进行广告植入，并推广自有周边与游戏产品；利用家庭、宠物、旅行等个人生活叙事增强粉丝黏性。 | [查看报告](https://viewbrand.net/reports/youtube/UC-lHJZR3Gqxm24_Vd_AJ5Yw/report) |
 | Code Bullet | 媒体与内容 | — | — | 以“AI学习玩游戏”为核心系列，结合强化学习、遗传算法与神经网络等主题，通过挑战、复刻、限时开发与短视频花絮制造娱乐性与话题性，并穿插算法科普与频道互动内容。 | [查看报告](https://viewbrand.net/reports/youtube/UC0e3QhIYukixgh5VVpKHH9Q/report) |
 | Not Just Bikes | 媒体与内容 | — | — | 通过实地拍摄与案例对比，围绕骑行基础设施、公共交通、道路安全、汽车依赖与郊区财政等议题输出解释性长视频与短片段，并借助系列化内容与跨城市比较强化城市主义观点。 | [查看报告](https://viewbrand.net/reports/youtube/UC0intLFzLaudFG-xAvUEO-A/report) |
+| Urban Dhaara | 媒体与内容 | — | — | 通过短视频形式介绍账号品牌与文化主题，后续内容可能围绕文化、手工艺或设计展开，但现有证据不足以确定具体方向。 | [查看报告](https://viewbrand.net/reports/youtube/UC1smPNayaymQlDLnfkpGUZw/report) |
 | The Action Lab | 媒体与内容 | — | 4.1万 | 以自制实验装置和极端条件（真空、低温、高压、强光）制造视觉冲击，围绕常见误解与悖论展开讲解；视频中引用论文与模拟工具增强可信度，并通过品牌赞助与自有周边商品实现商业化。 | [查看报告](https://viewbrand.net/reports/youtube/UC1VLQPn9cYSqx8plbk9RxxQ/report) |
 | Mustard | 媒体与内容 | — | — | 围绕经典飞行器、军用航空、航天计划与高速交通工具的历史与工程故事制作长视频与短视频，以悬念式标题和视觉化叙事吸引对科技史与军事史感兴趣的观众。 | [查看报告](https://viewbrand.net/reports/youtube/UC1ZBQ-F-yktYD4m5AzM6pww/report) |
 | History Matters | 媒体与内容 | — | — | 以短动画纪录片形式，围绕“为什么没有/为什么发生”的历史反事实与制度选择问题，提供可复习的入门解释；选题覆盖世界史与欧洲史，并延伸至较少被讨论的历史细节。 | [查看报告](https://viewbrand.net/reports/youtube/UC22BdTgxefuvUivrjesETjg/report) |

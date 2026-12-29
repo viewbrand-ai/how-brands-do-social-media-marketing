@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-81 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+82 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -82,6 +82,7 @@
 | Google DeepMind | 科技与软件 | — | 2,344 | 以研究进展与产品发布为主线，配合演示视频、技术线程、播客访谈和合作公告，持续输出模型能力、基准表现与真实应用案例；同时高频强调安全框架、水印溯源与负责任部署，并通过高校、政府与企业合作扩展科学、教育、医疗与产业落地场景。 | [查看报告](https://viewbrand.net/reports/x/4783690002/report) |
 | Microsoft | 科技与软件 | — | 955 | 以官方品牌口吻持续输出AI与Copilot、Azure云与数据中心、Surface等硬件、量子与科研、行业客户案例及Build/Ignite等活动内容，穿插#Microsoft50历史回顾与轻松互动帖，兼顾企业传播、开发者沟通与公众品牌维护。 | [查看报告](https://viewbrand.net/reports/x/74286565/report) |
 | Hugging Face | 科技与软件 | — | 381 | 以产品与生态更新为主线：持续发布 Hub 上的新模型与数据集、Transformers/Diffusers/Gradio/TRL 等工具库版本与功能、教程课程与直播、黑客松与线下聚会、平台里程碑与安全/政策公告，并用简短互动帖维持社区参与感。 | [查看报告](https://viewbrand.net/reports/x/778764142412984320/report) |
+| TLS Computer Classes | 科技与软件 | — | — | 以印地语长视频系统课程和短视频技巧相结合，围绕 Excel 函数、数据透视表、Word 排版、办公自动化与 Windows 实用技巧持续输出，并通过直播、频道里程碑与节日互动维护学员社群。 | [查看报告](https://viewbrand.net/reports/youtube/UC38hqpIRVeK7d00iNM8bJwQ/report) |
 | Corey Schafer | 科技与软件 | — | 9,669 | 通过系列化课程（Python基础、OOP、Flask/Django/FastAPI Web开发、数据科学工具、终端与开发环境）覆盖不同技能层级；结合真实项目案例与代码仓库链接增强实用性；以Patreon、频道会员等多元方式获取支持。 | [查看报告](https://viewbrand.net/reports/youtube/UCCezIgC97PvUuR4_gbFUs5g/report) |
 | Duolingo | 科技与软件 | — | 2.6万 | 内容策略高度娱乐化、梗化与模因化：以Duo猫头鹰、Lily等角色人格化运营，结合TikTok式短视频热梗、跨圈层IP联动（如Squid Game、Genshin Impact、Roblox、Tinder）、原创音乐/动画系列（Duo Bopz、Duolingo Anime、DuoTV）以及学习科学/学习技巧科普，持续制造社交传播与UGC互动；同时穿插产品功能发布、Duocon活动、招聘与用户见证，形成“品牌娱乐内容+产品教育内容”双轮驱动。 | [查看报告](https://viewbrand.net/reports/youtube/UCG98ruDeyp55THxbpBCIv3g/report) |
 | bitLabs | 科技与软件 | — | — | 以高频短视频发布企业招聘信息并引导至 bitLabs Jobs 平台；用学员与家长评价、CEO 访谈和办公室活动建立信任；以编程微课、软技能与职业建议内容吸引技术求职者；穿插职场梗与节日祝福提升互动与亲和力。 | [查看报告](https://viewbrand.net/reports/youtube/UCita18MXyz3diKgEmb-O9Cg/report) |
