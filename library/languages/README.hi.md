@@ -2,11 +2,11 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · **हिन्दी** · [Bahasa Indonesia](README.id.md)
 
-Duolingo और Ryanair जैसे ब्रांड प्रति पोस्ट औसतन 10,000 से ज़्यादा लाइक कैसे पाते हैं? उनकी कंटेंट रणनीतियों, लोकप्रिय पोस्ट और दर्शकों से जुड़ने के तरीकों से अपनी मार्केटिंग के लिए विचार खोजें। 6 प्लेटफ़ॉर्म पर 1,393 सोशल मीडिया अकाउंट। अपडेट: 2026-12-30।
+Duolingo और Ryanair जैसे ब्रांड प्रति पोस्ट औसतन 10,000 से ज़्यादा लाइक कैसे पाते हैं? उनकी कंटेंट रणनीतियों, लोकप्रिय पोस्ट और दर्शकों से जुड़ने के तरीकों से अपनी मार्केटिंग के लिए विचार खोजें। 6 प्लेटफ़ॉर्म पर 1,401 सोशल मीडिया अकाउंट। अपडेट: 2026-12-31।
 
 **[ब्रांड मार्केटिंग रिपोर्ट देखें](https://viewbrand.net/hi/reports?utm_source=github&utm_medium=readme)** · [लोकप्रिय पोस्ट और कंटेंट के विचार](https://viewbrand.net/hi/posts) · [कंटेंट रणनीति का विश्लेषण](https://viewbrand.net/hi/reports/x/3181020308/report) · [ब्रांड मार्केटिंग रिपोर्ट](https://viewbrand.net/hi/reports)
 
-**उद्योग के अनुसार मार्केटिंग उदाहरण**：[विनिर्माण](../industries/c.md) (486) · [मीडिया एवं प्रकाशन](../industries/j.md) (363) · [खुदरा एवं ईकॉमर्स](../industries/g.md) (113) · [आतिथ्य एवं भोजन](../industries/i.md) (89) · [प्रौद्योगिकी एवं सॉफ्टवेयर](../industries/k.md) (82) · [निर्माण](../industries/f.md) (26) · [परिवहन](../industries/h.md) (23) · [खेल एवं मनोरंजन](../industries/s.md) (22) · [शिक्षा](../industries/q.md) (15) · [अचल संपत्ति](../industries/m.md) (9) · [कृषि](../industries/a.md) (7) · [वित्त एवं बीमा](../industries/l.md) (7) · [पेशेवर सेवाएँ](../industries/n.md) (7) · [सार्वजनिक संस्थान](../industries/p.md) (4) · [स्वास्थ्य एवं देखभाल](../industries/r.md) (3) · [अन्य सेवाएँ](../industries/t.md) (2) · [अभी तक वर्गीकृत नहीं किया गया है](../industries/unclassified.md) (135)
+**उद्योग के अनुसार मार्केटिंग उदाहरण**：[विनिर्माण](../industries/c.md) (488) · [मीडिया एवं प्रकाशन](../industries/j.md) (367) · [खुदरा एवं ईकॉमर्स](../industries/g.md) (115) · [आतिथ्य एवं भोजन](../industries/i.md) (89) · [प्रौद्योगिकी एवं सॉफ्टवेयर](../industries/k.md) (82) · [निर्माण](../industries/f.md) (26) · [परिवहन](../industries/h.md) (23) · [खेल एवं मनोरंजन](../industries/s.md) (22) · [शिक्षा](../industries/q.md) (15) · [अचल संपत्ति](../industries/m.md) (9) · [कृषि](../industries/a.md) (7) · [वित्त एवं बीमा](../industries/l.md) (7) · [पेशेवर सेवाएँ](../industries/n.md) (7) · [सार्वजनिक संस्थान](../industries/p.md) (4) · [स्वास्थ्य एवं देखभाल](../industries/r.md) (3) · [अन्य सेवाएँ](../industries/t.md) (2) · [अभी तक वर्गीकृत नहीं किया गया है](../industries/unclassified.md) (135)
 
 ## अध्ययन करने लायक 30 ब्रांड
 
@@ -106,8 +106,8 @@ Duolingo और Ryanair जैसे ब्रांड प्रति पो�
 | o | मीडिया एवं प्रकाशन | 733 | 1.3K | Maintain a cadence of "publishing at least one app every day" to continuously release lightweight browser games, driving interaction with short, simple gameplay and leaderboards; on the illustration side, use fixed tags and consistent copy to maintain a character pixel art series, and use pixiv and DMs to handle commissions and contact. | [रिपोर्ट देखें](https://viewbrand.net/hi/reports/x/2065354875647791104/report) |
 | Shu | प्रौद्योगिकी एवं सॉफ्टवेयर | 66.9K | 525.4 | कोड स्निपेट, डेमो वीडियो और ब्लॉग लिंक के साथ सिद्धांतों को समझाते हुए, पहले व्यक्ति में तकनीकी अपडेट और स्व-निर्मित टूल (सैटोरी, एसडब्ल्यूआर, सीओबीई, जीपीयू-लेक्सर, आदि) प्रकाशित करता है; डेवलपर समुदाय में प्रभाव बनाने के लिए टीम उत्पाद प्रगति और फ्रंटएंड डिज़ाइन सोच पर रीपोस्ट/टिप्पणियाँ भी करता है। | [रिपोर्ट देखें](https://viewbrand.net/hi/reports/x/517723461/report) |
 | ごだか | मीडिया एवं प्रकाशन | 48.9K | 513.4 | With a core rhythm of introducing one game at a fixed time each day, combined with announcements of new releases, demo playtests, rankings, and archive site updates; the content leans toward fantasy, horror, grotesque, and absurd themes, presented through short copy plus videos/screenshots, and uses polls, questions, and media interviews to expand exposure for its own simulator and archive site. | [रिपोर्ट देखें](https://viewbrand.net/hi/reports/x/1269944722123943937/report) |
+| 逸尘 | मीडिया एवं प्रकाशन | 66.7K | 352.2 | Centered on "Learn in public / Build in public," it connects AI tool practice, content creation, and commercial monetization by open-sourcing self-developed Skills and tools, publishing step-by-step tutorials and hands-on comparisons, and sharing paid community and consulting entry points. | [रिपोर्ट देखें](https://viewbrand.net/hi/reports/x/1897545708770840576/report) |
 | genevieveh@ | प्रौद्योगिकी एवं सॉफ्टवेयर | 9.9K | 319.1 | Core content format is “building it myself”: publishing small apps and visual works made with Gemini, AI Studio, Antigravity, and other tools, along with prompts, workflow breakdowns, and developer guides; pairing new model launches with feature demos and getting-started advice, and interacting with developer communities through hackathons, podcasts, offline events, and community engagement. | [रिपोर्ट देखें](https://viewbrand.net/hi/reports/x/1745194549654228992/report) |
-| KEIAI | मीडिया एवं प्रकाशन | 300 | 278.6 | Centering on short-cycle prototyping and rapid public disclosure, the core rhythm is to provide in-development previews, launch announcements, updates, and multilingual notes for own works (such as "Rakugaki Obake" and "B3F Corridor"), iterate features based on player feedback (maps, leaderboards, background replacement), and also experiment with AI-assisted 3D and external platform releases. | [रिपोर्ट देखें](https://viewbrand.net/hi/reports/x/2107433525595230208/report) |
 
 ### TikTok
 
@@ -126,7 +126,7 @@ Duolingo और Ryanair जैसे ब्रांड प्रति पो�
 <details>
 <summary>प्लेटफ़ॉर्म द्वारा ब्राउज़ करें</summary>
 
-[Facebook (79)](../industries/platforms/facebook.md) · [Instagram (667)](../industries/platforms/instagram.md) · [TikTok (196)](../industries/platforms/tiktok.md) · [X (227)](../industries/platforms/x.md) · [Xiaohongshu (34)](../industries/platforms/xiaohongshu.md) · [YouTube (190)](../industries/platforms/youtube.md)
+[Facebook (79)](../industries/platforms/facebook.md) · [Instagram (671)](../industries/platforms/instagram.md) · [TikTok (196)](../industries/platforms/tiktok.md) · [X (230)](../industries/platforms/x.md) · [Xiaohongshu (34)](../industries/platforms/xiaohongshu.md) · [YouTube (191)](../industries/platforms/youtube.md)
 
 </details>
 

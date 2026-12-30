@@ -2,7 +2,7 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 227 个公开账号，按粉丝规模排列。
+本页列出 230 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -148,6 +148,7 @@
 | Rest of World | 待归类 | 7.3万 | 2 | — | [查看报告](https://viewbrand.net/reports/x/32519755/report) |
 | Sindre Sorhus | 科技与软件 | 6.7万 | 160 | 以高频发布新应用与版本更新为核心，持续推广 Supercharge、Shortcutie、Actions 等自有产品及开源项目（Ky、Ink、type-fest、ESLint 插件）；通过吐槽 Apple 平台设计、征集用户反馈与投票、分享独立开发经验来维持互动；辅以幽默段子和日常内容塑造个人化语气。 | [查看报告](https://viewbrand.net/reports/x/170686450/report) |
 | Shu | 科技与软件 | 6.7万 | 525 | 以第一人称发布技术更新与自研工具（Satori、SWR、COBE、gpu-lexer 等），结合代码片段、演示视频和博客链接讲解原理；同时转发/点评团队产品进展与前端设计思考，形成开发者社区影响力。 | [查看报告](https://viewbrand.net/reports/x/517723461/report) |
+| 逸尘 | 媒体与内容 | 6.7万 | 352 | 以“Learn in public / Build in public”为主线，通过开源自研Skill与工具、发布保姆级教程和实测对比、分享付费社群与咨询入口，把AI工具实践、内容创作与商业变现串联起来。 | [查看报告](https://viewbrand.net/reports/x/1897545708770840576/report) |
 | Scott Tolinski | 待归类 | 6.5万 | 77 | — | [查看报告](https://viewbrand.net/reports/x/18727585/report) |
 | Anthony Fu 🦋 @antfu.me | 待归类 | 6.3万 | 253 | — | [查看报告](https://viewbrand.net/reports/x/894590724322213888/report) |
 | Shreya Shankar | 科技与软件 | 6.1万 | 170 | 以第一人称持续发布研究进展、论文与系统发布、课程与讲座信息，穿插对AI评估实践、AI编程代理体验和学术界议题的观点评论；通过技术细节拆解、经验总结与社区互动建立专业影响力，并用于招生、招聘与项目招募。 | [查看报告](https://viewbrand.net/reports/x/2286218053/report) |
@@ -173,6 +174,7 @@
 | VEED \| AI Video Creation | 科技与软件 | 2.4万 | 55 | 以产品功能发布与 API 上线为核心节奏，围绕 Fabric 说话视频、字幕、口型同步、配音、背景移除、克隆与 OpenEdit 等能力持续输出演示视频；配合限时免费额度、评论关键词领取链接等互动机制拉动转化，并穿插合作伙伴集成、行业活动与招聘等品牌动态。 | [查看报告](https://viewbrand.net/reports/x/268784324/report) |
 | Amplitude | 科技与软件 | 2.3万 | 8 | 以产品功能与 AI 代理能力更新为主线，穿插客户成功案例、行业基准与最佳实践内容引流至博客和活动；通过合作伙伴集成（Slack、Cursor、Figma、Notion、Linear 等）展示生态扩展，并用公司文化、奖项与财报内容强化品牌与雇主形象。 | [查看报告](https://viewbrand.net/reports/x/2361979572/report) |
 | STH | 媒体与内容 | 2.2万 | 37 | 以一手评测和现场报道为核心，围绕交换机、网卡、服务器、CPU/GPU与存储产品输出深度测试内容，并借助展会（OCP、SC、Hot Chips、GTC等）报道与购买指南维持专业读者粘性。 | [查看报告](https://viewbrand.net/reports/x/259018328/report) |
+| 夏木GROW | 媒体与内容 | 2.1万 | 231 | 以高密度实操教程和提示词模板为核心内容，结合热点AI资讯、开源项目拆解与变现案例，引导用户收藏、评论并进入付费教学或陪跑；同时通过抽奖、粉丝案例和运营复盘增强互动与信任。 | [查看报告](https://viewbrand.net/reports/x/1882807091523727360/report) |
 | SparkToro | 媒体与内容 | 2.1万 | 21 | 以产品功能与更新发布、营销方法论与行业研究、Office Hours 网络研讨会及 SparkTogether 活动推广、博客与新闻通讯导流为主，穿插少量轻松互动内容；持续围绕受众研究、内容营销、PR/外联、SEO 与搜索流量变化等主题输出实用建议。 | [查看报告](https://viewbrand.net/reports/x/917075660249563136/report) |
 | Attio | 科技与软件 | 1.8万 | 37 | 通过产品功能发布与更新、AI 能力（AI Attributes、Call Intelligence、Ask Attio、MCP、App SDK）演示、客户案例与 GTM 方法论内容、招聘与品牌活动，持续强化“重新定义 CRM”的品类叙事并推动获客与生态建设。 | [查看报告](https://viewbrand.net/reports/x/1117802033405411329/report) |
 | Swizec Teller | 媒体与内容 | 1.7万 | 18 | 以高频短帖输出工程实践观点与经验总结，围绕 AI/agent 时代的代码评审、自动化合并、团队管理与职业成长持续讨论；通过书籍、博客与 newsletter 引流，用个人生活内容维持人格化互动。 | [查看报告](https://viewbrand.net/reports/x/15353121/report) |
@@ -188,6 +190,7 @@
 | genevieveh@ | 科技与软件 | 9,911 | 319 | 以“亲手构建”为核心内容形式：发布自己用 Gemini、AI Studio、Antigravity 等工具做的小应用与视觉作品，附提示词、工作流拆解和开发者指南；配合新模型发布做功能演示与上手建议，并通过黑客松、播客、线下活动与开发者社群互动。 | [查看报告](https://viewbrand.net/reports/x/1745194549654228992/report) |
 | 熬夜冠军 \| 赛博吃瓜 | 媒体与内容 | 8,340 | 155 | 以短帖、视频截图和清单体制造话题钩子，围绕AI与科技动态、社会职场吐槽、游戏与网络奇闻进行二次解读，结尾常以提问引导评论互动，并穿插工具与副业信息分享。 | [查看报告](https://viewbrand.net/reports/x/1825274289811304448/report) |
 | WTW | 金融与保险 | 7,627 | 2 | 以短帖加外链形式持续发布咨询洞察与活动预告，用 #WTWESG、#EmployeeExperience、#RiskManagement 等标签做主题聚合；通过高管任命、市场负责人公告和获奖信息强化雇主品牌与 OneWTW 文化；借助论坛、网络研讨会与行业会议（如 Airmic）进行线下活动导流。 | [查看报告](https://viewbrand.net/reports/x/3543239896/report) |
+| 木易子 | 媒体与内容 | 7,272 | 44 | 高频发布短评、提问和链接分享，围绕AI工具与会员福利、平台流量与账号运营、明星网红与影视娱乐、裁员职场与生活消费等话题制造讨论；通过“蓝V”“简中区”等圈层称呼和提问式结尾引导评论与互关。 | [查看报告](https://viewbrand.net/reports/x/1932679138990829572/report) |
 | Bee | 科技与软件 | 6,799 | 246 | 以高频、第一时间的模型发布与传闻追踪吸引关注，结合个人实测（3D、代码、创意生成）和配额、订阅、工具链体验给出主观评价；穿插NectarLink版本更新、GitHub星标与用户反馈，并通过提问、投票和社群邀请维持互动。 | [查看报告](https://viewbrand.net/reports/x/2083977068271034368/report) |
 | Metricool | 媒体与内容 | 5,639 | 2 | 以社交媒体经理的共鸣式吐槽、节日与行业节点玩梗、职业情绪支持类短帖维持高频互动，穿插产品功能更新（TikTok 热门音乐排期、Instagram Reels 热门音频排期、Grok 连接器）与行业研究/大师课/峰会等内容引流，整体语气轻松、共情、以“我们懂你”的社群口吻强化品牌亲和力。 | [查看报告](https://viewbrand.net/reports/x/838688884062097408/report) |
 | ニワ師｜なすびのお庭🍆 毎日ゲーム1本制作中 | 媒体与内容 | 4,714 | 179 | 以高频发布短小、题材猎奇且操作简单的浏览器游戏为主线，通过日英双语帖文与标签扩大触达；对重点作品进行上线预告、进度播报、活动运营与完结复盘，并借助配信者联动和玩家扩散带动参与。 | [查看报告](https://viewbrand.net/reports/x/1233328703091773440/report) |

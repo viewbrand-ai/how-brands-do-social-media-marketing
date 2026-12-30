@@ -2,7 +2,7 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 667 个公开账号，按粉丝规模排列。
+本页列出 671 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -327,6 +327,7 @@
 | Eric Ripert | 住宿与餐饮 | 80.7万 | 567 | 以精致菜品特写与后厨幕后内容建立专业权威形象；通过餐厅获奖、媒体采访与电视节目露出强化行业地位；借助 Cayman Cookout 等活动、新书《Mindful Cooking》宣传及 City Harvest 公益合作拓展影响力；穿插旅行探店与日常随笔塑造亲切的个人品牌。 | [查看报告](https://viewbrand.net/reports/instagram/217927995/report) |
 | Magnum Ice Cream | 制造业 | 80.3万 | 3,997 | 以产品口味与新品发布为内容基底，结合巴黎时装周、Coachella、戛纳电影节等场景化营销，并用幽默、ASMR与网络热梗（如冰淇淋可颂）制造互动与传播。 | [查看报告](https://viewbrand.net/reports/instagram/222106572/report) |
 | Petco | 零售与电商 | 79.9万 | 1,671 | 以萌宠短视频和表情包式文案维持高频互动，穿插门店活动（Petcoween、免费 pup cup、生日抽奖）、商品与会员推广（Well &amp; Good、Petco Perks、黑五促销）、宠物健康与安全科普，并通过与 JSX 航空、Padres 棒球队等联名合作强化宠物友好生活方式定位。 | [查看报告](https://viewbrand.net/reports/instagram/22480985/report) |
+| Away | 制造业 | 77.0万 | 2,513 | 以产品发布与设计细节说明建立专业形象，结合旅行故事、用户投稿、品牌活动、达人合作和节日促销持续互动；通过系列化内容与限时优惠推动关注和购买。 | [查看报告](https://viewbrand.net/reports/instagram/1911166915/report) |
 | Columbia Sportswear | 制造业 | 75.0万 | 4,374 | 以产品功能卖点（防晒、防水、保暖、抓地）配合真实户外场景与达人实测内容进行种草；穿插联名与限量系列（Star Wars、Disney、PDX、Bugaboo 复刻）制造话题；用抽奖与线下体验活动（Don't Panic Room、Camp Amaze、HikeFest）驱动互动与社群参与；辅以公共土地保护等品牌立场内容。 | [查看报告](https://viewbrand.net/reports/instagram/28976374/report) |
 | Rapha | 制造业 | 74.9万 | 5,353 | 以产品系列发布（Pro Team、Brevet、Aero、AW26 等）为主线，穿插职业车手与赛事报道（Cape Epic、Unbound、Traka、Tour Divide、Women's 100）、艺术家与工坊联名（David Carson、Yinka Ilori、Hiut Denim、Yarmouth Oilskins）以及 RCC 社群活动，用赛事成绩与骑行故事为服饰性能背书，并引导至官网与会员渠道转化。 | [查看报告](https://viewbrand.net/reports/instagram/10282731/report) |
 | Kia Worldwide | 制造业 | 74.1万 | 2,758 | 以车型视觉内容（EV系列、SUV、PBV等）为日常主线，配合FIFA世界杯、纳达尔网球等体育赞助内容放大传播；通过设计奖项、车展、品牌历史与Moodscape等栏目强化设计驱动与品牌文化叙事；穿插Kia Connect、联名主题等数字化功能推广，并以#MyKia用户投稿形成互动。 | [查看报告](https://viewbrand.net/reports/instagram/955789019/report) |
@@ -587,6 +588,7 @@
 | Miro | 待归类 | 7.4万 | 175 | — | [查看报告](https://viewbrand.net/reports/instagram/263747566/report) |
 | Javier Mariscal | 制造业 | 7.3万 | 174 | 以作品图像与创作过程为主线，持续发布绘画、陶瓷、设计项目及展览信息；通过品牌联名（Swatch、BMW、HEREU等）、媒体采访与纪录片露出扩大影响；借助工作室开放与线上商店引导收藏与到访。 | [查看报告](https://viewbrand.net/reports/instagram/815084975/report) |
 | Fera Pets | 制造业 | 7.2万 | 325 | 以兽医专业背书和“Vet the Label”成分教育建立信任，围绕关节、肠道、过敏、肾脏、口腔、长寿等细分需求持续做产品科普与上新；借助宠物达人赞助内容、优惠码、抽奖与线下展会/零售渠道（Petco等）推动转化；穿插节日关怀、领养公益与团队故事塑造有温度的社区品牌形象。 | [查看报告](https://viewbrand.net/reports/instagram/3400954033/report) |
+| Lua Bela | 零售与电商 | 6.9万 | 12 | 以每日穿搭展示、试穿和搭配建议为核心内容，结合新品、促销、节庆场景与互动提问，引导用户评论或私信询价购买。 | [查看报告](https://viewbrand.net/reports/instagram/490751087/report) |
 | Juan &amp; Ale | 媒体与内容 | 6.8万 | 265 | 以工作室作品发布为主线，穿插 Brosmind TV 周更节目与 Brosmind Friends 访谈引流至 YouTube；用幕后草图、创作过程与手工回归叙事强化作者身份；通过绘本签售、展览、工作坊与品牌联名（Balvi、Bandai Namco、Cadillac F1、Supercell 等）持续曝光并转化商业合作。 | [查看报告](https://viewbrand.net/reports/instagram/21566466/report) |
 | Tender Leaf Toys | 制造业 | 6.1万 | 52 | 以家庭场景化叙事和真实用户照片展示玩具玩法，强调可持续材质与安全工艺；围绕季节、节日与送礼节点推广新品与经典款，配合免费可打印资源、品牌杂志与抽奖活动引导官网与全球经销渠道转化。 | [查看报告](https://viewbrand.net/reports/instagram/2290036591/report) |
 | James Victore | 媒体与内容 | 5.8万 | 406 | 以挑衅式金句与个人故事建立创意权威，围绕新书《Hey, Weirdo!》、限量版画与线上商店做产品化变现；用播客、Substack、直播与线下静修营沉淀社群；同时以反AI、政治与社会议题发声强化立场与话题度。 | [查看报告](https://viewbrand.net/reports/instagram/384497661/report) |
@@ -633,12 +635,14 @@
 | BD Masonry LLC | 建筑 | 2,474 | 417 | 以项目实拍和施工过程短视频为核心内容，配合材料与品牌合作方标注、完工前后对比和季节性预约提醒；穿插家庭、信仰与自我关怀等个人化叙事塑造主理人形象，并通过电话与网站引导咨询转化。 | [查看报告](https://viewbrand.net/reports/instagram/54660809236/report) |
 | Jess B ✨ UGC Creator | 零售与电商 | 2,278 | 283 | 以“忙碌妈妈”的真实日常建立信任，围绕孕期穿搭、Amazon好物、幼儿活动与简易餐食持续输出可收藏、可评论获取链接的内容；穿插UGC创作者成长复盘与数字产品引导，通过评论关键词、私信链接和折扣码完成转化。 | [查看报告](https://viewbrand.net/reports/instagram/28990839472/report) |
 | SparkToro | 待归类 | 2,257 | 21 | — | [查看报告](https://viewbrand.net/reports/instagram/6187608443/report) |
+| NINETYGO\_OFFICIAL | 制造业 | 2,243 | 253 | 以产品系列上新和功能卖点为核心，结合机场、城市、海滨、秋冬旅行等场景化内容；穿插圣诞、新年、感恩节等节日主题与抽奖互动，借助明星、运动员和旅行达人内容扩大触达，并配合 Amazon、JOYBUY 等渠道的折扣码、促销与品牌大使招募推动转化。 | [查看报告](https://viewbrand.net/reports/instagram/16954288911/report) |
 | Maddy \| UGC | 媒体与内容 | 2,165 | 148 | 以自拍口播、产品测评、日常vlog与家庭活动为载体，将品牌产品融入健身、育儿、家居改造和穿搭场景；同时持续输出UGC行业技巧、接单复盘与收入目标，吸引品牌合作并建立创作者社群互动。 | [查看报告](https://viewbrand.net/reports/instagram/39658978101/report) |
 | SocialPilot | 待归类 | 2,050 | 9 | — | [查看报告](https://viewbrand.net/reports/instagram/5473966360/report) |
 | Intercom | 科技与软件 | 1,997 | 32 | 以产品发布与功能更新为核心内容，通过强调“AI 时代帮助台”的行业趋势叙事引出 Intercom 2，并集中展示劳动力管理、实时问题检测、质量与绩效工具等一体化能力，引导用户点击了解详情。 | [查看报告](https://viewbrand.net/reports/instagram/74687238056/report) |
 | AFFLE（アフレ） | 待归类 | 1,660 | 67 | — | [查看报告](https://viewbrand.net/reports/instagram/74532024452/report) |
 | OPTIK MURAH BANDUNG | 零售与电商 | 1,582 | 1 | 以高频单品帖持续上新，统一模板列出镜架型号、尺寸、价格与批发价，并强调可更换镜片（渐进、变色、防蓝光等）、接受处方与当日发货；引导用户通过主页联系方式下单。 | [查看报告](https://viewbrand.net/reports/instagram/9428824899/report) |
 | KMV Projects Ltd | 建筑 | 1,461 | 61 | 以图文和短视频发布具体项目概况、规模、造价、技术工艺与竣工/启用节点，突出设计施工一体化与大型公共工程经验；通过获奖、安全认证、公益捐赠和节日祝福强化企业形象与本地社群联系。 | [查看报告](https://viewbrand.net/reports/instagram/48850327411/report) |
+| Nicole Carlesso \| Averi &amp; Empreendedorismo | 零售与电商 | 1,435 | 155 | 以第一人称生活记录建立个人形象，穿插 Averi 的穿搭展示、商品介绍、门店与购物信息及客户反馈，将个人生活与品牌经营结合。 | [查看报告](https://viewbrand.net/reports/instagram/1644914701/report) |
 | Healthy Weight Association | 待归类 | 1,279 | 13 | — | [查看报告](https://viewbrand.net/reports/instagram/6779085479/report) |
 | Tally | 待归类 | 1,180 | 9 | — | [查看报告](https://viewbrand.net/reports/instagram/66346364688/report) |
 | Viktoriia | 媒体与内容 | 1,015 | 30 | 以暗黑极简、Y2K与高街时尚为视觉基调，围绕护肤仪器、K-beauty面膜、彩妆与设计师单品输出真实体验与美学场景内容，通过品牌合作与联盟推广实现内容变现。 | [查看报告](https://viewbrand.net/reports/instagram/80648287166/report) |

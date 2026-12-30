@@ -2,11 +2,11 @@
 
 [English](README.md) · **简体中文** · [Español](library/languages/README.es.md) · [Português (Brasil)](library/languages/README.pt-BR.md) · [Français](library/languages/README.fr.md) · [Deutsch](library/languages/README.de.md) · [日本語](library/languages/README.ja.md) · [Русский](library/languages/README.ru.md) · [हिन्दी](library/languages/README.hi.md) · [Bahasa Indonesia](library/languages/README.id.md)
 
-Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 1,393 个社媒账号，覆盖 6 个平台，更新于 2026-12-30。
+Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的内容策略、爆款选题与互动打法，把成功案例变成你的营销灵感。收录 1,401 个社媒账号，覆盖 6 个平台，更新于 2026-12-31。
 
 **[查看品牌营销报告](https://viewbrand.net/reports?utm_source=github&utm_medium=readme)** · [爆款帖子与选题](https://viewbrand.net/posts) · [内容策略拆解](https://viewbrand.net/reports/x/3181020308/report) · [品牌营销报告](https://viewbrand.net/reports)
 
-**按行业看营销案例**：[制造业](library/industries/c.zh-CN.md) (486) · [媒体与内容](library/industries/j.zh-CN.md) (363) · [零售与电商](library/industries/g.zh-CN.md) (113) · [住宿与餐饮](library/industries/i.zh-CN.md) (89) · [科技与软件](library/industries/k.zh-CN.md) (82) · [建筑](library/industries/f.zh-CN.md) (26) · [交通运输](library/industries/h.zh-CN.md) (23) · [体育与娱乐](library/industries/s.zh-CN.md) (22) · [教育](library/industries/q.zh-CN.md) (15) · [房地产](library/industries/m.zh-CN.md) (9) · [农林渔业](library/industries/a.zh-CN.md) (7) · [金融与保险](library/industries/l.zh-CN.md) (7) · [专业服务](library/industries/n.zh-CN.md) (7) · [公共机构](library/industries/p.zh-CN.md) (4) · [医疗健康](library/industries/r.zh-CN.md) (3) · [其他服务](library/industries/t.zh-CN.md) (2) · [待归类](library/industries/unclassified.zh-CN.md) (135)
+**按行业看营销案例**：[制造业](library/industries/c.zh-CN.md) (488) · [媒体与内容](library/industries/j.zh-CN.md) (367) · [零售与电商](library/industries/g.zh-CN.md) (115) · [住宿与餐饮](library/industries/i.zh-CN.md) (89) · [科技与软件](library/industries/k.zh-CN.md) (82) · [建筑](library/industries/f.zh-CN.md) (26) · [交通运输](library/industries/h.zh-CN.md) (23) · [体育与娱乐](library/industries/s.zh-CN.md) (22) · [教育](library/industries/q.zh-CN.md) (15) · [房地产](library/industries/m.zh-CN.md) (9) · [农林渔业](library/industries/a.zh-CN.md) (7) · [金融与保险](library/industries/l.zh-CN.md) (7) · [专业服务](library/industries/n.zh-CN.md) (7) · [公共机构](library/industries/p.zh-CN.md) (4) · [医疗健康](library/industries/r.zh-CN.md) (3) · [其他服务](library/industries/t.zh-CN.md) (2) · [待归类](library/industries/unclassified.zh-CN.md) (135)
 
 ## 30 个值得拆解的品牌
 
@@ -106,8 +106,8 @@ Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的�
 | o | 媒体与内容 | 733 | 1,264 | 以“每天至少发布一个应用”为节奏持续推出轻量浏览器游戏，用短小玩法与排行榜驱动互动；插画侧以固定标签和统一文案维持角色像素画系列，并通过pixiv与DM承接作品与联络。 | [查看报告](https://viewbrand.net/reports/x/2065354875647791104/report) |
 | Shu | 科技与软件 | 6.7万 | 525 | 以第一人称发布技术更新与自研工具（Satori、SWR、COBE、gpu-lexer 等），结合代码片段、演示视频和博客链接讲解原理；同时转发/点评团队产品进展与前端设计思考，形成开发者社区影响力。 | [查看报告](https://viewbrand.net/reports/x/517723461/report) |
 | ごだか | 媒体与内容 | 4.9万 | 513 | 以每日固定时段介绍一款游戏为核心节奏，配合新作发售、体验版试玩、排行榜与档案站更新公告；内容偏好奇幻、恐怖、猎奇与荒诞题材，通过短文案加视频/截图呈现，并借助投票、提问与媒体采访扩大自有模拟器与档案站的曝光。 | [查看报告](https://viewbrand.net/reports/x/1269944722123943937/report) |
+| 逸尘 | 媒体与内容 | 6.7万 | 352 | 以“Learn in public / Build in public”为主线，通过开源自研Skill与工具、发布保姆级教程和实测对比、分享付费社群与咨询入口，把AI工具实践、内容创作与商业变现串联起来。 | [查看报告](https://viewbrand.net/reports/x/1897545708770840576/report) |
 | genevieveh@ | 科技与软件 | 9,911 | 319 | 以“亲手构建”为核心内容形式：发布自己用 Gemini、AI Studio、Antigravity 等工具做的小应用与视觉作品，附提示词、工作流拆解和开发者指南；配合新模型发布做功能演示与上手建议，并通过黑客松、播客、线下活动与开发者社群互动。 | [查看报告](https://viewbrand.net/reports/x/1745194549654228992/report) |
-| KEIAI | 媒体与内容 | 300 | 279 | 以短周期原型开发与快速公开为核心节奏，围绕自有作品（如「らくがきおばけ」「B3F連絡通路」）做开发中预告、上线公告、更新与多语言化说明，并借助玩家反馈迭代功能（地图、排行榜、背景替换），同时尝试AI辅助3D与外部平台发布。 | [查看报告](https://viewbrand.net/reports/x/2107433525595230208/report) |
 
 ### TikTok
 
@@ -126,7 +126,7 @@ Duolingo、Ryanair 等品牌，如何做到每帖均赞过万？拆解他们的�
 <details>
 <summary>按平台浏览</summary>
 
-[Facebook (79)](library/industries/platforms/facebook.zh-CN.md) · [Instagram (667)](library/industries/platforms/instagram.zh-CN.md) · [TikTok (196)](library/industries/platforms/tiktok.zh-CN.md) · [X (227)](library/industries/platforms/x.zh-CN.md) · [小红书 (34)](library/industries/platforms/xiaohongshu.zh-CN.md) · [YouTube (190)](library/industries/platforms/youtube.zh-CN.md)
+[Facebook (79)](library/industries/platforms/facebook.zh-CN.md) · [Instagram (671)](library/industries/platforms/instagram.zh-CN.md) · [TikTok (196)](library/industries/platforms/tiktok.zh-CN.md) · [X (230)](library/industries/platforms/x.zh-CN.md) · [小红书 (34)](library/industries/platforms/xiaohongshu.zh-CN.md) · [YouTube (191)](library/industries/platforms/youtube.zh-CN.md)
 
 </details>
 

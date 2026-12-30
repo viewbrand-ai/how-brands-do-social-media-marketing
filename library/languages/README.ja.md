@@ -2,11 +2,11 @@
 
 [English](../../README.md) · [简体中文](../../README.zh-CN.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語** · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md)
 
-DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平均1万件以上のいいねを獲得できるのでしょうか。コンテンツ戦略、ヒット投稿、ユーザーとの交流施策を読み解き、自社のマーケティングに役立つヒントを探しましょう。6プラットフォームの1,393アカウントを掲載。更新日：2026-12-30。
+DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平均1万件以上のいいねを獲得できるのでしょうか。コンテンツ戦略、ヒット投稿、ユーザーとの交流施策を読み解き、自社のマーケティングに役立つヒントを探しましょう。6プラットフォームの1,401アカウントを掲載。更新日：2026-12-31。
 
 **[ブランドのマーケティングレポートを見る](https://viewbrand.net/ja/reports?utm_source=github&utm_medium=readme)** · [ヒット投稿と企画のヒント](https://viewbrand.net/ja/posts) · [コンテンツ戦略を分析](https://viewbrand.net/ja/reports/x/3181020308/report) · [ブランドマーケティングレポート](https://viewbrand.net/ja/reports)
 
-**業界別のマーケティング事例**：[製造業](../industries/c.md) (486) · [メディアと出版](../industries/j.md) (363) · [小売と e コマース](../industries/g.md) (113) · [宿泊・飲食](../industries/i.md) (89) · [テクノロジーとソフトウェア](../industries/k.md) (82) · [建設](../industries/f.md) (26) · [交通機関](../industries/h.md) (23) · [スポーツ＆エンターテイメント](../industries/s.md) (22) · [教育](../industries/q.md) (15) · [不動産](../industries/m.md) (9) · [農業](../industries/a.md) (7) · [金融と保険](../industries/l.md) (7) · [専門サービス](../industries/n.md) (7) · [公的機関](../industries/p.md) (4) · [医療・ヘルスケア](../industries/r.md) (3) · [その他のサービス](../industries/t.md) (2) · [未分類](../industries/unclassified.md) (135)
+**業界別のマーケティング事例**：[製造業](../industries/c.md) (488) · [メディアと出版](../industries/j.md) (367) · [小売と e コマース](../industries/g.md) (115) · [宿泊・飲食](../industries/i.md) (89) · [テクノロジーとソフトウェア](../industries/k.md) (82) · [建設](../industries/f.md) (26) · [交通機関](../industries/h.md) (23) · [スポーツ＆エンターテイメント](../industries/s.md) (22) · [教育](../industries/q.md) (15) · [不動産](../industries/m.md) (9) · [農業](../industries/a.md) (7) · [金融と保険](../industries/l.md) (7) · [専門サービス](../industries/n.md) (7) · [公的機関](../industries/p.md) (4) · [医療・ヘルスケア](../industries/r.md) (3) · [その他のサービス](../industries/t.md) (2) · [未分類](../industries/unclassified.md) (135)
 
 ## 詳しく研究したい30のブランド
 
@@ -106,8 +106,8 @@ DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平�
 | o | メディアと出版 | 733 | 1.3K | Maintain a cadence of "publishing at least one app every day" to continuously release lightweight browser games, driving interaction with short, simple gameplay and leaderboards; on the illustration side, use fixed tags and consistent copy to maintain a character pixel art series, and use pixiv and DMs to handle commissions and contact. | [レポートを見る](https://viewbrand.net/ja/reports/x/2065354875647791104/report) |
 | Shu | テクノロジーとソフトウェア | 66.9K | 525.4 | 技術アップデートと自作ツール (Satori、SWR、COBE、gpu-lexer など) を一人称で公開し、コード スニペット、デモ ビデオ、ブログ リンクで原則を説明します。また、開発者コミュニティでの影響力を築くために、チームの製品の進捗状況やフロントエンドの設計思考について再投稿/コメントします。 | [レポートを見る](https://viewbrand.net/ja/reports/x/517723461/report) |
 | ごだか | メディアと出版 | 48.9K | 513.4 | With a core rhythm of introducing one game at a fixed time each day, combined with announcements of new releases, demo playtests, rankings, and archive site updates; the content leans toward fantasy, horror, grotesque, and absurd themes, presented through short copy plus videos/screenshots, and uses polls, questions, and media interviews to expand exposure for its own simulator and archive site. | [レポートを見る](https://viewbrand.net/ja/reports/x/1269944722123943937/report) |
+| 逸尘 | メディアと出版 | 66.7K | 352.2 | Centered on "Learn in public / Build in public," it connects AI tool practice, content creation, and commercial monetization by open-sourcing self-developed Skills and tools, publishing step-by-step tutorials and hands-on comparisons, and sharing paid community and consulting entry points. | [レポートを見る](https://viewbrand.net/ja/reports/x/1897545708770840576/report) |
 | genevieveh@ | テクノロジーとソフトウェア | 9.9K | 319.1 | Core content format is “building it myself”: publishing small apps and visual works made with Gemini, AI Studio, Antigravity, and other tools, along with prompts, workflow breakdowns, and developer guides; pairing new model launches with feature demos and getting-started advice, and interacting with developer communities through hackathons, podcasts, offline events, and community engagement. | [レポートを見る](https://viewbrand.net/ja/reports/x/1745194549654228992/report) |
-| KEIAI | メディアと出版 | 300 | 278.6 | Centering on short-cycle prototyping and rapid public disclosure, the core rhythm is to provide in-development previews, launch announcements, updates, and multilingual notes for own works (such as "Rakugaki Obake" and "B3F Corridor"), iterate features based on player feedback (maps, leaderboards, background replacement), and also experiment with AI-assisted 3D and external platform releases. | [レポートを見る](https://viewbrand.net/ja/reports/x/2107433525595230208/report) |
 
 ### TikTok
 
@@ -126,7 +126,7 @@ DuolingoやRyanairなどのブランドは、どうすれば投稿あたり平�
 <details>
 <summary>プラットフォーム別に閲覧する</summary>
 
-[Facebook (79)](../industries/platforms/facebook.md) · [Instagram (667)](../industries/platforms/instagram.md) · [TikTok (196)](../industries/platforms/tiktok.md) · [X (227)](../industries/platforms/x.md) · [小紅書（RED） (34)](../industries/platforms/xiaohongshu.md) · [YouTube (190)](../industries/platforms/youtube.md)
+[Facebook (79)](../industries/platforms/facebook.md) · [Instagram (671)](../industries/platforms/instagram.md) · [TikTok (196)](../industries/platforms/tiktok.md) · [X (230)](../industries/platforms/x.md) · [小紅書（RED） (34)](../industries/platforms/xiaohongshu.md) · [YouTube (191)](../industries/platforms/youtube.md)
 
 </details>
 

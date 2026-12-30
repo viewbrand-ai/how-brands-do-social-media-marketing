@@ -2,7 +2,7 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 190 个公开账号，按粉丝规模排列。
+本页列出 191 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -81,6 +81,7 @@
 | Xyla Foxlin | 制造业 | — | — | 以长视频完整记录建造过程、短视频展示高光与幕后花絮，穿插月度回顾、直播问答与慈善活动；通过品牌赞助与自有商店、联名套件实现商业化，并借助航空议题与公共活动扩展影响力。 | [查看报告](https://viewbrand.net/reports/youtube/UCEn3fRj2e0mpqYsijxnzayg/report) |
 | Rijksmuseum | 体育与娱乐 | — | — | 通过系列化栏目（如Rijksmuseum in 60 seconds、Symbols、Women of the Rijksmuseum、Storage Stars、Podcast、Rijksmuseum Creative绘画课程）持续输出艺术鉴赏、艺术史解读、修复研究与创意教学，兼顾短视频与长视频，服务公众艺术教育与博物馆品牌传播。 | [查看报告](https://viewbrand.net/reports/youtube/UCEXuPfYt1M3e8DT1LDeSfVg/report) |
 | RMTransit | 交通运输 | — | — | 以城市/系统案例评测、交通工程与规划概念科普、政策与建设议题评论为主线，配合直播问答、创作者幕后与观众互动内容，通过短视频片段引流至长视频深度解析。 | [查看报告](https://viewbrand.net/reports/youtube/UCf4iKXL_SJQ5d0qsKkboRRQ/report) |
+| RescueTales USA | 媒体与内容 | — | — | 以情感化动物救援叙事为主线，结合猫狗等宠物、鹿狐熊等野生动物及冬季场景，使用悬念式标题和短视频形式吸引动物爱好者；同时穿插动物伙伴的轻松搞笑内容，并明确标注故事为AI生成的虚构作品。 | [查看报告](https://viewbrand.net/reports/youtube/UCfDO8AK1kv5PzJHBoXJv8NA/report) |
 | Zee Music Company | 媒体与内容 | — | 2,325 | 以新片歌曲首发与短视频切片高频分发为核心，围绕电影原声、艺人阵容与节日节点（排灯节、兄妹节、Chhath等）组织内容；通过完整MV、8K重制、全专辑与播放列表聚合延长内容生命周期，并在文案中统一引导订阅与流媒体平台收听。 | [查看报告](https://viewbrand.net/reports/youtube/UCFFbwnve3yF62-tVXkTyHqg/report) |
 | NileRed | 媒体与内容 | — | — | 通过短视频和长视频结合的方式，围绕化学实验、元素性质、材料合成与日常化学现象展开内容，以视觉冲击和好奇心驱动吸引观众，同时融入化学原理讲解以降低理解门槛。 | [查看报告](https://viewbrand.net/reports/youtube/UCFhXFikryT4aFcLkLw2LBLA/report) |
 | Booking Tours | 交通运输 | — | — | 通过YouTube发布品牌宣传与旅游服务相关视频，并在简介中集中展示电话、邮箱、官网及Facebook等联系方式，引导客户直接咨询与预订。 | [查看报告](https://viewbrand.net/reports/youtube/UCfIGkov3DuHJJmFAs2ezHJg/report) |

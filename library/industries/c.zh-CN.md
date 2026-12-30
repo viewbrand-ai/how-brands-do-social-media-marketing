@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-486 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+488 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -229,6 +229,7 @@
 | HP | 制造业 | 81.7万 | 1,531 | 以产品种草与购买引导（返校季、节日礼品、促销节点）为主线，配合创作者场景化演示、PC使用技巧与清洁维护内容；通过体育赞助（法拉利F1、皇马、雷克瑟姆）和CES/HP Imagine等活动制造话题，并用幽默互动、怀旧档案与环保议题塑造品牌人格。 | [查看报告](https://viewbrand.net/reports/tiktok/6668017157539037190/report) |
 | Skullcandy | 制造业 | 80.8万 | 3,936 | 以产品发布与配色/联名上新为主线，配合开箱、卖点科普与用户测评；通过滑板赛事（Crusher Cup）、音乐节（Kilby Block Party）、艺术家联名（Jae Tips、Baker Skateboards、Peanuts）与公益合作（TWLOHA）制造话题；用促销码、抽奖、评论互动与 Soundlab 会员早鸟机制驱动转化。 | [查看报告](https://viewbrand.net/reports/instagram/10846752/report) |
 | Magnum Ice Cream | 制造业 | 80.3万 | 3,997 | 以产品口味与新品发布为内容基底，结合巴黎时装周、Coachella、戛纳电影节等场景化营销，并用幽默、ASMR与网络热梗（如冰淇淋可颂）制造互动与传播。 | [查看报告](https://viewbrand.net/reports/instagram/222106572/report) |
+| Away | 制造业 | 77.0万 | 2,513 | 以产品发布与设计细节说明建立专业形象，结合旅行故事、用户投稿、品牌活动、达人合作和节日促销持续互动；通过系列化内容与限时优惠推动关注和购买。 | [查看报告](https://viewbrand.net/reports/instagram/1911166915/report) |
 | Columbia Sportswear | 制造业 | 75.0万 | 4,374 | 以产品功能卖点（防晒、防水、保暖、抓地）配合真实户外场景与达人实测内容进行种草；穿插联名与限量系列（Star Wars、Disney、PDX、Bugaboo 复刻）制造话题；用抽奖与线下体验活动（Don't Panic Room、Camp Amaze、HikeFest）驱动互动与社群参与；辅以公共土地保护等品牌立场内容。 | [查看报告](https://viewbrand.net/reports/instagram/28976374/report) |
 | Rapha | 制造业 | 74.9万 | 5,353 | 以产品系列发布（Pro Team、Brevet、Aero、AW26 等）为主线，穿插职业车手与赛事报道（Cape Epic、Unbound、Traka、Tour Divide、Women's 100）、艺术家与工坊联名（David Carson、Yinka Ilori、Hiut Denim、Yarmouth Oilskins）以及 RCC 社群活动，用赛事成绩与骑行故事为服饰性能背书，并引导至官网与会员渠道转化。 | [查看报告](https://viewbrand.net/reports/instagram/10282731/report) |
 | Kia Worldwide | 制造业 | 74.1万 | 2,758 | 以车型视觉内容（EV系列、SUV、PBV等）为日常主线，配合FIFA世界杯、纳达尔网球等体育赞助内容放大传播；通过设计奖项、车展、品牌历史与Moodscape等栏目强化设计驱动与品牌文化叙事；穿插Kia Connect、联名主题等数字化功能推广，并以#MyKia用户投稿形成互动。 | [查看报告](https://viewbrand.net/reports/instagram/955789019/report) |
@@ -430,6 +431,7 @@
 | Herman Miller Asia | 制造业 | 1.5万 | 30 | 以产品介绍与设计故事为核心内容，围绕 Asari、Aeron、Cosm、Zeph、Fuld、OE1、Byne、Ratio 等系列持续输出功能卖点与设计理念；穿插品牌百年历史、Eames 等设计大师档案与获奖信息强化设计权威；结合海洋塑料回收等可持续议题与本地项目案例（如印度税务公司、亚洲本地化 CK8）贴近区域市场；通过 link in bio 引导至官网转化。 | [查看报告](https://viewbrand.net/reports/instagram/2091067799/report) |
 | Tony's Coffee | 制造业 | 6,516 | 93 | 通过新品与季节限定豆、订阅与礼赠方案、折扣与抽奖活动驱动线上销售；借助本地商户联名、公益捐赠与环保项目强化社区与可持续叙事；以冲煮教程、产地故事和员工/艺术家介绍做内容种草。 | [查看报告](https://viewbrand.net/reports/instagram/23977477/report) |
 | ViyarStone \| Натуральний і штучний камінь | 制造业 | 4,132 | 109 | 以成品案例与材料科普建立专业形象，通过材质对比、真假辨析、破坏性测试与保养指南降低选购门槛；持续展示工厂与安装工艺细节强化品质信任；用设计师/家具商合作内容、工作坊与行业展会活动拓展 B 端渠道；配合折扣促销、抽奖与展厅引流促进转化。 | [查看报告](https://viewbrand.net/reports/instagram/59633034423/report) |
+| NINETYGO\_OFFICIAL | 制造业 | 2,243 | 253 | 以产品系列上新和功能卖点为核心，结合机场、城市、海滨、秋冬旅行等场景化内容；穿插圣诞、新年、感恩节等节日主题与抽奖互动，借助明星、运动员和旅行达人内容扩大触达，并配合 Amazon、JOYBUY 等渠道的折扣码、促销与品牌大使招募推动转化。 | [查看报告](https://viewbrand.net/reports/instagram/16954288911/report) |
 | مطابخ يوسف الحفني | 制造业 | 350 | 53 | 以成品厨房实拍与材质细节展示为核心，配合交付承诺、质保与联系方式引导私信/WhatsApp预约；早期帖子夹杂宗教语录与诵经内容，与当前商业定位不一致，属于历史遗留内容。 | [查看报告](https://viewbrand.net/reports/instagram/7935973190/report) |
 | Штучний Камінь Стільниці Eurolux | 制造业 | 332 | 11 | 以实拍成品案例为核心内容，逐条标注材料品牌与花色（Avant、Vicostone、Caesarstone、Laminar、Tristone、Grandex 等）及厚度、边缘、水槽一体化等工艺细节；穿插新品花色与库存通报、工厂与展厅视频，并持续邀请设计工作室、家具公司、项目机构与施工方合作。 | [查看报告](https://viewbrand.net/reports/instagram/8234750037/report) |
 | Topdon | 制造业 | — | — | 以产品功能演示与维修实操教程建立专业可信度，结合 AI 诊断 Beta 招募、PTEN 奖项与 SEMA/AAPEX 等展会强化行业影响力，穿插黑五促销、赠品活动与节日问候提升互动与转化。 | [查看报告](https://viewbrand.net/reports/facebook/100063549802476/report) |

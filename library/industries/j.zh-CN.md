@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-363 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+367 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -196,6 +196,7 @@
 | SocialBeta | 媒体与内容 | 8.5万 | 111 | 以「品牌案例点评+趋势小报+月度热点盘点」为主线，用短平快的图文/视频拆解品牌创意亮点，覆盖食饮、美妆、服饰、零售电商、互联网平台等多行业；通过系列化栏目（趋势小报、品牌圈热点）建立持续更新节奏，强化行业信息聚合与创意启发价值。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/5f952aa0000000000100618e/report) |
 | Association for Computing Machinery | 媒体与内容 | 7.3万 | 17 | 以计算史与图灵奖人物纪念建立专业权威与社区认同；以奖项、选举、CEO 任命等组织动态强化机构形象；以会议报名、读书会、播客、Newsletter 订阅引导参与和内容分发；围绕 AI 治理、软件工程、网络安全、可访问性等议题输出观点与政策讨论，并借纪念月活动呈现多元与全球社区。 | [查看报告](https://viewbrand.net/reports/x/115763683/report) |
 | Juan &amp; Ale | 媒体与内容 | 6.8万 | 265 | 以工作室作品发布为主线，穿插 Brosmind TV 周更节目与 Brosmind Friends 访谈引流至 YouTube；用幕后草图、创作过程与手工回归叙事强化作者身份；通过绘本签售、展览、工作坊与品牌联名（Balvi、Bandai Namco、Cadillac F1、Supercell 等）持续曝光并转化商业合作。 | [查看报告](https://viewbrand.net/reports/instagram/21566466/report) |
+| 逸尘 | 媒体与内容 | 6.7万 | 352 | 以“Learn in public / Build in public”为主线，通过开源自研Skill与工具、发布保姆级教程和实测对比、分享付费社群与咨询入口，把AI工具实践、内容创作与商业变现串联起来。 | [查看报告](https://viewbrand.net/reports/x/1897545708770840576/report) |
 | TechCrunch | 媒体与内容 | 6.2万 | 384 | 以展会现场（CES、GTC、Google I/O、WWDC、Disrupt）实拍与产品上手演示为核心内容，配合播客片段剪辑（Equity、Build Mode）输出创投与创业方法论，用短平快的科技新闻快讯维持高频更新并引导至官网与播客订阅。 | [查看报告](https://viewbrand.net/reports/tiktok/7114731194958840878/report) |
 | James Victore | 媒体与内容 | 5.8万 | 406 | 以挑衅式金句与个人故事建立创意权威，围绕新书《Hey, Weirdo!》、限量版画与线上商店做产品化变现；用播客、Substack、直播与线下静修营沉淀社群；同时以反AI、政治与社会议题发声强化立场与话题度。 | [查看报告](https://viewbrand.net/reports/instagram/384497661/report) |
 | Earf聊运营 | 媒体与内容 | 5.8万 | 1,043 | 围绕运营岗位的实战方法与职业发展持续输出，内容覆盖内容选题与爆款拆解、账号冷启动与流量转化、SOP与复盘、作品集与面试求职、新人成长与职场沟通，常以反常识观点和具体方法切入。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/67e9fa4a000000000e01d23c/report) |
@@ -212,6 +213,7 @@
 | Ryan Florence | 媒体与内容 | 3.0万 | 124 | 以第一人称记录“AI 代理替代传统开发流程”的实验过程（FFXI 机器人、自研游戏引擎、Claude/Grok 协作），用具体成果与反直觉结论制造讨论；穿插信仰、家庭、体育与流行文化内容维持人格化表达，并对 AI 行业与开发者文化发表尖锐评论。 | [查看报告](https://viewbrand.net/reports/x/1661132710679826432/report) |
 | 少数派sspai | 媒体与内容 | 2.7万 | 35 | 以实用教程与产品体验建立专业感，通过 App 清单、系统技巧和硬件评测持续输出；同时借助共创大会、众测招募、会员周边与线下活动强化社区运营和品牌商业化。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/63f5d65d000000001001d8d4/report) |
 | STH | 媒体与内容 | 2.2万 | 37 | 以一手评测和现场报道为核心，围绕交换机、网卡、服务器、CPU/GPU与存储产品输出深度测试内容，并借助展会（OCP、SC、Hot Chips、GTC等）报道与购买指南维持专业读者粘性。 | [查看报告](https://viewbrand.net/reports/x/259018328/report) |
+| 夏木GROW | 媒体与内容 | 2.1万 | 231 | 以高密度实操教程和提示词模板为核心内容，结合热点AI资讯、开源项目拆解与变现案例，引导用户收藏、评论并进入付费教学或陪跑；同时通过抽奖、粉丝案例和运营复盘增强互动与信任。 | [查看报告](https://viewbrand.net/reports/x/1882807091523727360/report) |
 | SparkToro | 媒体与内容 | 2.1万 | 21 | 以产品功能与更新发布、营销方法论与行业研究、Office Hours 网络研讨会及 SparkTogether 活动推广、博客与新闻通讯导流为主，穿插少量轻松互动内容；持续围绕受众研究、内容营销、PR/外联、SEO 与搜索流量变化等主题输出实用建议。 | [查看报告](https://viewbrand.net/reports/x/917075660249563136/report) |
 | Swizec Teller | 媒体与内容 | 1.7万 | 18 | 以高频短帖输出工程实践观点与经验总结，围绕 AI/agent 时代的代码评审、自动化合并、团队管理与职业成长持续讨论；通过书籍、博客与 newsletter 引流，用个人生活内容维持人格化互动。 | [查看报告](https://viewbrand.net/reports/x/15353121/report) |
 | Renee Ricci \| The 40+ Edit | 媒体与内容 | 1.7万 | 29 | 以个人真实经历（40岁后重启、围绝经期、GLP-1减重、职场妈妈）建立信任，围绕护肤美妆、家居软装、健康养生三条内容线持续输出，穿插品牌合作与优惠码，并逐步增加创作者变现经验分享以强化专业形象。 | [查看报告](https://viewbrand.net/reports/instagram/34441432/report) |
@@ -223,6 +225,7 @@
 | 新智元 | 媒体与内容 | 1.0万 | 18 | 以高频快讯+爆款标题覆盖 AI 全赛道：型号追踪与榜单一手信息、头部公司资本与人物动态、AI 攻克科学难题的叙事、安全/封号/失控等争议事件；辅以 PPT/图片卡与竖屏视频轻量成稿，靠“突发/首破/碾压/官宣”式表述拉动曝光与互动（帖内既有 5–500+ 不等的点赞波动），并借国内团队与国产模型/算力话题贴近中文受众。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/66b9ce3a000000001d03021e/report) |
 | 熬夜冠军 \| 赛博吃瓜 | 媒体与内容 | 8,340 | 155 | 以短帖、视频截图和清单体制造话题钩子，围绕AI与科技动态、社会职场吐槽、游戏与网络奇闻进行二次解读，结尾常以提问引导评论互动，并穿插工具与副业信息分享。 | [查看报告](https://viewbrand.net/reports/x/1825274289811304448/report) |
 | Amanda \| Mom Life &amp; Home | 媒体与内容 | 7,651 | 198 | 以第一人称生活叙事建立信任，围绕 motherhood、家居布置、低负担食谱与好物测评持续输出；高频使用品牌合作与折扣码实现UGC变现，同时通过创作教程、成长故事和社群互动扩大影响力并导流至副账号。 | [查看报告](https://viewbrand.net/reports/instagram/56606263491/report) |
+| 木易子 | 媒体与内容 | 7,272 | 44 | 高频发布短评、提问和链接分享，围绕AI工具与会员福利、平台流量与账号运营、明星网红与影视娱乐、裁员职场与生活消费等话题制造讨论；通过“蓝V”“简中区”等圈层称呼和提问式结尾引导评论与互关。 | [查看报告](https://viewbrand.net/reports/x/1932679138990829572/report) |
 | Metricool | 媒体与内容 | 5,639 | 2 | 以社交媒体经理的共鸣式吐槽、节日与行业节点玩梗、职业情绪支持类短帖维持高频互动，穿插产品功能更新（TikTok 热门音乐排期、Instagram Reels 热门音频排期、Grok 连接器）与行业研究/大师课/峰会等内容引流，整体语气轻松、共情、以“我们懂你”的社群口吻强化品牌亲和力。 | [查看报告](https://viewbrand.net/reports/x/838688884062097408/report) |
 | ニワ師｜なすびのお庭🍆 毎日ゲーム1本制作中 | 媒体与内容 | 4,714 | 179 | 以高频发布短小、题材猎奇且操作简单的浏览器游戏为主线，通过日英双语帖文与标签扩大触达；对重点作品进行上线预告、进度播报、活动运营与完结复盘，并借助配信者联动和玩家扩散带动参与。 | [查看报告](https://viewbrand.net/reports/x/1233328703091773440/report) |
 | Hello! Creatividad | 媒体与内容 | 3,796 | 3 | 通过展示企业培训、创意制作和公益传播项目，呈现从创意概念、内容生产到活动落地的服务能力，并强调学习、创造力与社会责任。 | [查看报告](https://viewbrand.net/reports/instagram/5500968483/report) |
@@ -307,6 +310,7 @@
 | AMARAVATI TV | 媒体与内容 | — | — | 以短视频、直播与现场报道形式持续追踪阿马拉瓦蒂基建项目与政治人物动态，配合农民诉求、选举与政务争议等民生政治话题，辅以宗教节庆和突发社会新闻扩大本地受众覆盖。 | [查看报告](https://viewbrand.net/reports/youtube/UCEG0MWHjHNd8E3TdfrW10zg/report) |
 | Steve Mould | 媒体与内容 | — | 3.7万 | 以“反直觉现象+可视化实验”为核心选题，用短视频抛出疑问、长视频深入解释；围绕光学、流体、材料、生物力学等主题反复展开，并借助赞助与自有商品、书籍实现商业化。 | [查看报告](https://viewbrand.net/reports/youtube/UCEIwxahdLz7bap-VDs9h35A/report) |
 | MinuteEarth | 媒体与内容 | — | — | 用提问式标题和短小动画解释日常与反直觉科学问题，覆盖生物、地质、天文、天气与人体等主题，并通过Shorts与长视频结合扩大触达。 | [查看报告](https://viewbrand.net/reports/youtube/UCeiYXex_fwgYDonaTcSIk6w/report) |
+| RescueTales USA | 媒体与内容 | — | — | 以情感化动物救援叙事为主线，结合猫狗等宠物、鹿狐熊等野生动物及冬季场景，使用悬念式标题和短视频形式吸引动物爱好者；同时穿插动物伙伴的轻松搞笑内容，并明确标注故事为AI生成的虚构作品。 | [查看报告](https://viewbrand.net/reports/youtube/UCfDO8AK1kv5PzJHBoXJv8NA/report) |
 | Zee Music Company | 媒体与内容 | — | 2,325 | 以新片歌曲首发与短视频切片高频分发为核心，围绕电影原声、艺人阵容与节日节点（排灯节、兄妹节、Chhath等）组织内容；通过完整MV、8K重制、全专辑与播放列表聚合延长内容生命周期，并在文案中统一引导订阅与流媒体平台收听。 | [查看报告](https://viewbrand.net/reports/youtube/UCFFbwnve3yF62-tVXkTyHqg/report) |
 | NileRed | 媒体与内容 | — | — | 通过短视频和长视频结合的方式，围绕化学实验、元素性质、材料合成与日常化学现象展开内容，以视觉冲击和好奇心驱动吸引观众，同时融入化学原理讲解以降低理解门槛。 | [查看报告](https://viewbrand.net/reports/youtube/UCFhXFikryT4aFcLkLw2LBLA/report) |
 | Nintendo of America | 媒体与内容 | — | — | 以官方频道集中发布Switch/Switch 2游戏预告与发售信息，通过Nintendo Direct、Indie World、Treehouse Live等栏目化直播制造集中曝光；持续更新Splatoon 3北美联赛等电竞赛事内容；用短视频做角色、场景与节日话题的轻量互动，强化第一方IP与第三方合作游戏的联合推广。 | [查看报告](https://viewbrand.net/reports/youtube/UCGIY_O-8vW4rfX98KlMkvRg/report) |

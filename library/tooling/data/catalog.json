@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observedAt": "2026-12-30T06:35:27.154293+08:00",
+  "observedAt": "2026-12-31T06:34:12.161620+08:00",
   "source": "https://viewbrand.net/v2/public/accounts",
   "accounts": [
     {
@@ -9216,6 +9216,24 @@
       ]
     },
     {
+      "key": "instagram-1911166915",
+      "platform": "instagram",
+      "platformAccountId": "1911166915",
+      "name": "Away",
+      "username": "away",
+      "followers": 770463.0,
+      "postCount": 84,
+      "averageLikes": 2513.095238095238,
+      "strategy": {
+        "en": "Establish a professional image through product launches and design detail explanations, and continuously engage through travel stories, user submissions, brand events, influencer collaborations, and holiday promotions; drive follows and purchases through serialized content and limited-time offers.",
+        "zh-CN": "以产品发布与设计细节说明建立专业形象，结合旅行故事、用户投稿、品牌活动、达人合作和节日促销持续互动；通过系列化内容与限时优惠推动关注和购买。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "tiktok-6927680531289146374",
       "platform": "tiktok",
       "platformAccountId": "6927680531289146374",
@@ -16162,6 +16180,23 @@
       ]
     },
     {
+      "key": "instagram-490751087",
+      "platform": "instagram",
+      "platformAccountId": "490751087",
+      "name": "Lua Bela",
+      "username": "luabelaboutique",
+      "followers": 68950.0,
+      "postCount": 84,
+      "averageLikes": 12.25,
+      "strategy": {
+        "en": "Use daily outfit displays, try-ons, and styling suggestions as core content, combined with new arrivals, promotions, festive occasions, and interactive questions to guide users to comment or message for prices and purchases.",
+        "zh-CN": "以每日穿搭展示、试穿和搭配建议为核心内容，结合新品、促销、节庆场景与互动提问，引导用户评论或私信询价购买。"
+      },
+      "industries": [
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-21566466",
       "platform": "instagram",
       "platformAccountId": "21566466",
@@ -16212,6 +16247,25 @@
       },
       "industries": [
         "isic5:K"
+      ]
+    },
+    {
+      "key": "x-1897545708770840576",
+      "platform": "x",
+      "platformAccountId": "1897545708770840576",
+      "name": "逸尘",
+      "username": "gengdaJ",
+      "followers": 66696.0,
+      "postCount": 210,
+      "averageLikes": 352.1904761904762,
+      "strategy": {
+        "en": "Centered on \"Learn in public / Build in public,\" it connects AI tool practice, content creation, and commercial monetization by open-sourcing self-developed Skills and tools, publishing step-by-step tutorials and hands-on comparisons, and sharing paid community and consulting entry points.",
+        "zh-CN": "以“Learn in public / Build in public”为主线，通过开源自研Skill与工具、发布保姆级教程和实测对比、分享付费社群与咨询入口，把AI工具实践、内容创作与商业变现串联起来。"
+      },
+      "industries": [
+        "isic5:K",
+        "isic5:J",
+        "isic5:N"
       ]
     },
     {
@@ -17389,6 +17443,25 @@
       ]
     },
     {
+      "key": "x-1882807091523727360",
+      "platform": "x",
+      "platformAccountId": "1882807091523727360",
+      "name": "夏木GROW",
+      "username": "Tanghulu188",
+      "followers": 21083.0,
+      "postCount": 210,
+      "averageLikes": 231.2904761904762,
+      "strategy": {
+        "en": "Uses high-density practical tutorials and prompt templates as core content, combined with trending AI news, open-source project breakdowns, and monetization case studies, to guide users to save and comment and to enter paid instruction or coaching; it also builds engagement and trust through giveaways, follower case studies, and operational retrospectives.",
+        "zh-CN": "以高密度实操教程和提示词模板为核心内容，结合热点AI资讯、开源项目拆解与变现案例，引导用户收藏、评论并进入付费教学或陪跑；同时通过抽奖、粉丝案例和运营复盘增强互动与信任。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:K",
+        "isic5:M"
+      ]
+    },
+    {
       "key": "x-917075660249563136",
       "platform": "x",
       "platformAccountId": "917075660249563136",
@@ -17939,6 +18012,24 @@
       ]
     },
     {
+      "key": "x-1932679138990829572",
+      "platform": "x",
+      "platformAccountId": "1932679138990829572",
+      "name": "木易子",
+      "username": "yy_yyds1234",
+      "followers": 7272.0,
+      "postCount": 200,
+      "averageLikes": 44.44,
+      "strategy": {
+        "en": "Post high-frequency short comments, questions, and link shares, creating discussion around AI tools and membership benefits, platform traffic and account operations, celebrities, influencers and film/entertainment, layoffs and workplace issues, and consumer life; use in-group terms such as \"Blue V\" and \"Simplified Chinese-speaking sphere\" and question-style endings to encourage comments and mutual follows.",
+        "zh-CN": "高频发布短评、提问和链接分享，围绕AI工具与会员福利、平台流量与账号运营、明星网红与影视娱乐、裁员职场与生活消费等话题制造讨论；通过“蓝V”“简中区”等圈层称呼和提问式结尾引导评论与互关。"
+      },
+      "industries": [
+        "isic5:J",
+        "isic5:K"
+      ]
+    },
+    {
       "key": "x-2083977068271034368",
       "platform": "x",
       "platformAccountId": "2083977068271034368",
@@ -18340,6 +18431,24 @@
       "industries": []
     },
     {
+      "key": "instagram-16954288911",
+      "platform": "instagram",
+      "platformAccountId": "16954288911",
+      "name": "NINETYGO_OFFICIAL",
+      "username": "ninetygotravel",
+      "followers": 2243.0,
+      "postCount": 83,
+      "averageLikes": 253.10843373493975,
+      "strategy": {
+        "en": "Focus on new product series launches and functional selling points, combined with scenario-based content such as airports, cities, seaside and autumn/winter travel; intersperse Christmas, New Year, Thanksgiving and other holiday themes and giveaway interactions, leverage celebrities, athletes and travel influencers to expand reach, and drive conversions with discount codes, promotions and brand ambassador recruitment across Amazon, JOYBUY and other channels.",
+        "zh-CN": "以产品系列上新和功能卖点为核心，结合机场、城市、海滨、秋冬旅行等场景化内容；穿插圣诞、新年、感恩节等节日主题与抽奖互动，借助明星、运动员和旅行达人内容扩大触达，并配合 Amazon、JOYBUY 等渠道的折扣码、促销与品牌大使招募推动转化。"
+      },
+      "industries": [
+        "isic5:C",
+        "isic5:G"
+      ]
+    },
+    {
       "key": "instagram-39658978101",
       "platform": "instagram",
       "platformAccountId": "39658978101",
@@ -18471,6 +18580,23 @@
       },
       "industries": [
         "isic5:F"
+      ]
+    },
+    {
+      "key": "instagram-1644914701",
+      "platform": "instagram",
+      "platformAccountId": "1644914701",
+      "name": "Nicole Carlesso | Averi & Empreendedorismo",
+      "username": "nicolepcarlesso",
+      "followers": 1435.0,
+      "postCount": 94,
+      "averageLikes": 155.01063829787233,
+      "strategy": {
+        "en": "Build a personal image through first-person life documentation, interspersing Averi styling showcases, product introductions, store and shopping information, and customer feedback, combining personal life with brand operations.",
+        "zh-CN": "以第一人称生活记录建立个人形象，穿插 Averi 的穿搭展示、商品介绍、门店与购物信息及客户反馈，将个人生活与品牌经营结合。"
+      },
+      "industries": [
+        "isic5:G"
       ]
     },
     {
@@ -21201,6 +21327,23 @@
       "industries": [
         "isic5:C",
         "isic5:G"
+      ]
+    },
+    {
+      "key": "youtube-UCfDO8AK1kv5PzJHBoXJv8NA",
+      "platform": "youtube",
+      "platformAccountId": "UCfDO8AK1kv5PzJHBoXJv8NA",
+      "name": "RescueTales USA",
+      "username": "RescueTalesUSA7",
+      "followers": null,
+      "postCount": 38,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Use emotionally driven animal rescue narratives as the main line, combining pets such as cats and dogs, wildlife such as deer, foxes, and bears, and winter scenes, and use suspenseful titles and short-video formats to attract animal lovers; meanwhile intersperse lighthearted humorous content about animal companions, and clearly label the stories as AI-generated fictional works.",
+        "zh-CN": "以情感化动物救援叙事为主线，结合猫狗等宠物、鹿狐熊等野生动物及冬季场景，使用悬念式标题和短视频形式吸引动物爱好者；同时穿插动物伙伴的轻松搞笑内容，并明确标注故事为AI生成的虚构作品。"
+      },
+      "industries": [
+        "isic5:J"
       ]
     },
     {
