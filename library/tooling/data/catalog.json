@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observedAt": "2026-12-31T06:34:12.161620+08:00",
+  "observedAt": "2027-01-01T06:32:01.510346+08:00",
   "source": "https://viewbrand.net/v2/public/accounts",
   "accounts": [
     {
@@ -18969,6 +18969,23 @@
       },
       "industries": [
         "isic5:J",
+        "isic5:K"
+      ]
+    },
+    {
+      "key": "x-49821410",
+      "platform": "x",
+      "platformAccountId": "49821410",
+      "name": "ifu25",
+      "username": "ifu25",
+      "followers": 208.0,
+      "postCount": 45,
+      "averageLikes": 0.4444444444444444,
+      "strategy": {
+        "en": "Uses short posts to record AI product experiences, model releases and subscription usage, shares self-built small tools and network/VPS configuration experience, interspersed with questions, promotional links and personal daily life.",
+        "zh-CN": "以短帖记录 AI 产品体验、模型发布与订阅使用情况，分享自建小工具和网络/VPS 配置经验，穿插提问、推广链接及个人日常。"
+      },
+      "industries": [
         "isic5:K"
       ]
     },

@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-82 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+83 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -76,6 +76,7 @@
 | Socialinsider | 科技与软件 | 1,614 | 1 | 以高频短帖分享博客/报告链接为主，内容覆盖各平台（Facebook、Instagram、TikTok、X、LinkedIn、YouTube）的基准研究、指标与ROI、受众与竞品分析、内容与增长策略，并穿插产品功能、免费计算器、社群与 newsletter 推广及社媒经理梗图互动。 | [查看报告](https://viewbrand.net/reports/x/782557032704532480/report) |
 | Attio | 科技与软件 | 903 | 421 | 通过融资与增长动态展示产品定位和商业进展，突出 AI 原生 CRM 与可扩展平台叙事，强化企业级营收团队心智。 | [查看报告](https://viewbrand.net/reports/instagram/12520767279/report) |
 | 东坡聊AI | 科技与软件 | 217 | 25 | 围绕Claude Code、Codex、OpenAI、Anthropic等AI产品与人物访谈做深度拆解，结合自身大厂工程与带团队经历输出职场发展、面试与成长方法，并穿插习惯养成、睡眠运动等生活方式内容，塑造长期主义与终身成长的专业个人IP。 | [查看报告](https://viewbrand.net/reports/xiaohongshu/5fddc0a70000000001005c3b/report) |
+| ifu25 | 科技与软件 | 208 | 0 | 以短帖记录 AI 产品体验、模型发布与订阅使用情况，分享自建小工具和网络/VPS 配置经验，穿插提问、推广链接及个人日常。 | [查看报告](https://viewbrand.net/reports/x/49821410/report) |
 | Mark Zuckerberg | 科技与软件 | — | — | 以高频、短平快的产品发布与战略长文（财报电话会转录、开源模型公告）传递 Meta 在 AI、智能眼镜、元宇宙方向的进展；穿插柔道/MMA、跑步、农场、家庭节日等个人化内容拉近距离；通过开源（Llama、SAM 等）与超级智能愿景塑造行业话语权。 | [查看报告](https://viewbrand.net/reports/facebook/4/report) |
 | Salem Academy | 科技与软件 | — | — | 以家长为主要沟通对象，通过免费体验课、限时折扣与互动问答引流；用学生作品、证书颁发、家长与学员反馈构建信任；穿插编程知识科普与节日问候维持日常活跃，并强调AI时代编程学习的长期价值。 | [查看报告](https://viewbrand.net/reports/facebook/61579346324009/report) |
 | OpenAI | 科技与软件 | — | 1.2万 | 以产品发布与模型迭代为主线，配合 Codex/ChatGPT 功能更新、企业级方案与定价调整；穿插安全对齐、网络安全防御、生命科学与数学科研突破等议题，通过播客、直播预告和开发者活动形成持续曝光。 | [查看报告](https://viewbrand.net/reports/x/4398626122/report) |
