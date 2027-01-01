@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "observedAt": "2027-01-01T06:32:01.510346+08:00",
+  "observedAt": "2027-01-02T06:31:48.402132+08:00",
   "source": "https://viewbrand.net/v2/public/accounts",
   "accounts": [
     {
@@ -17480,6 +17480,24 @@
       ]
     },
     {
+      "key": "x-2095309499787800577",
+      "platform": "x",
+      "platformAccountId": "2095309499787800577",
+      "name": "赵赵",
+      "username": "ZhaoZhaovfbc",
+      "followers": 19033.0,
+      "postCount": 210,
+      "averageLikes": 42.77142857142857,
+      "strategy": {
+        "en": "Maintain exposure through high-frequency short posts and revenue-progress narratives; around top-ups and ready-made accounts for AI memberships such as GPT, Claude, and Gemini, post product quotes, inventory, and after-sales notices; intersperse side-hustle tutorials, agent recruitment, giveaways, and community operations; and use personal experience and price information to guide private messages and in-store orders.",
+        "zh-CN": "以高频短帖和收入进展叙事维持曝光，围绕GPT、Claude、Gemini等AI会员代充与成品号做产品报价、库存与售后通知，穿插副业教程、代理招募、抽奖与社群运营，用个人经历和价格信息引导私信与进店下单。"
+      },
+      "industries": [
+        "isic5:G",
+        "isic5:K"
+      ]
+    },
+    {
       "key": "tiktok-6637216774470516742",
       "platform": "tiktok",
       "platformAccountId": "6637216774470516742",
@@ -20303,6 +20321,23 @@
       },
       "industries": [
         "isic5:C",
+        "isic5:J"
+      ]
+    },
+    {
+      "key": "youtube-UCAcrJDgQZAbwnCEFdueGUBQ",
+      "platform": "youtube",
+      "platformAccountId": "UCAcrJDgQZAbwnCEFdueGUBQ",
+      "name": "chems",
+      "username": "chems",
+      "followers": null,
+      "postCount": 126,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Selects topics around specific tanks, special mechanics, and version changes, combining exaggerated titles, gameplay footage, and opinion commentary to continuously cover new tank reviews, strength discussions, criticism of developer updates, bug and mechanics analysis, and event guides.",
+        "zh-CN": "以具体坦克、特殊机制和版本变化为选题，结合夸张标题、实战片段与观点评论，持续覆盖新车评测、强度讨论、开发者更新批评、漏洞与机制分析以及活动攻略。"
+      },
+      "industries": [
         "isic5:J"
       ]
     },
@@ -23894,6 +23929,24 @@
       ]
     },
     {
+      "key": "youtube-UCUMAP6ENB2EIq04ZKMw4EqA",
+      "platform": "youtube",
+      "platformAccountId": "UCUMAP6ENB2EIq04ZKMw4EqA",
+      "name": "Traders Paradise Live",
+      "username": "tradersparadiselive",
+      "followers": null,
+      "postCount": 108,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Daily US-session and European-session gold and crypto market livestreams serve as the core content, supported by short videos that spread trading mindset, strategies, and tournament information; community operations and commercial conversion are driven through the trading tournament, VIP channel, and broker tutorials, while personal trading P&L reviews and lifestyle content are interspersed to strengthen the persona.",
+        "zh-CN": "以每日美盘/欧盘黄金与加密市场直播为核心内容，配合短视频传播交易心态、策略与赛事信息；通过交易锦标赛、VIP频道和经纪商教程进行社群运营与商业转化，并穿插个人交易盈亏复盘与生活化内容增强人设。"
+      },
+      "industries": [
+        "isic5:L",
+        "isic5:J"
+      ]
+    },
+    {
       "key": "youtube-UCworsKCR-Sx6R6-BnIjS2MA",
       "platform": "youtube",
       "platformAccountId": "UCworsKCR-Sx6R6-BnIjS2MA",
@@ -24734,6 +24787,23 @@
       "industries": [
         "isic5:C",
         "isic5:J"
+      ]
+    },
+    {
+      "key": "youtube-UCK_3TyIuB9t7MlBSvOiUAaw",
+      "platform": "youtube",
+      "platformAccountId": "UCK_3TyIuB9t7MlBSvOiUAaw",
+      "name": "YOLO WoT",
+      "username": "YOLOWoT",
+      "followers": null,
+      "postCount": 108,
+      "averageLikes": null,
+      "strategy": {
+        "en": "Name videos after specific tanks, combine battle clips, highlight kills, ammo rack explosions, and humorous titles, publish long-form and short-form videos in parallel, and solicit replay material from players.",
+        "zh-CN": "以具体坦克命名视频，结合战斗片段、精彩击杀、弹药架爆炸和幽默标题，通过长视频与短视频并行发布，并征集玩家回放素材。"
+      },
+      "industries": [
+        "isic5:S"
       ]
     },
     {

@@ -2,7 +2,7 @@
 
 [返回首页](../../../README.zh-CN.md)
 
-本页列出 191 个公开账号，按粉丝规模排列。
+本页列出 194 个公开账号，按粉丝规模排列。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -54,6 +54,7 @@
 | Computerphile | 媒体与内容 | — | 5,321 | 以固定学者阵容（Mike Pound、Matt Godbolt、Steve Bagley、Richard Clegg 等）分系列讲解底层原理，配合论文与开源代码链接、Jane Street 赞助与实习推广，并用 A/B 标题测试与短视频切片扩大触达；选题紧跟 AI 安全、量子计算与安全漏洞等热点。 | [查看报告](https://viewbrand.net/reports/youtube/UC9-y-6csu5WGm29I7JiwpnA/report) |
 | Wendover Productions | 交通运输 | — | 5.2万 | 以每期一个具体问题切入，结合公开数据与参考文献做结构化拆解；选题围绕航空、铁路、航运、供应链、企业商业模式与地缘政治，通过 Nebula、赞助与周边实现商业化。 | [查看报告](https://viewbrand.net/reports/youtube/UC9RM-iSvTu1uPJb8X5yp3EQ/report) |
 | T-Series Bhakti Sagar | 媒体与内容 | — | 1,058 | 以官方音乐厂牌身份持续发布和汇编灵修音乐视频与短视频，围绕排灯节、九夜节、太阳节、湿婆节等印度教节庆推出专题歌单与合集，并邀请知名歌手演绎，通过YouTube订阅引导与社交平台联动扩大传播。 | [查看报告](https://viewbrand.net/reports/youtube/UCaayLD9i5x4MmIoVZxXSv_g/report) |
+| chems | 媒体与内容 | — | — | 以具体坦克、特殊机制和版本变化为选题，结合夸张标题、实战片段与观点评论，持续覆盖新车评测、强度讨论、开发者更新批评、漏洞与机制分析以及活动攻略。 | [查看报告](https://viewbrand.net/reports/youtube/UCAcrJDgQZAbwnCEFdueGUBQ/report) |
 | TheUnlockr | 媒体与内容 | — | — | 以“Real-World Test”和“Day in the Life”等生活化场景测评手机、耳机、笔记本等消费电子；结合CES等展会报道和科普视频解释技术原理；穿插智能家居、电动车、咖啡店经营等生活方式内容，并利用短视频快速展示新品亮点。 | [查看报告](https://viewbrand.net/reports/youtube/UCaDBRJTQhIg_QhCkW7SxWGQ/report) |
 | Away | 制造业 | — | — | 以短视频和品牌视频为主，通过产品上新与补货信息、打包与出行建议、耐用性演示、名人及品牌联名幕后内容，强化旅行生活方式品牌形象并引导购买。 | [查看报告](https://viewbrand.net/reports/youtube/UCaSFHpHr7VnjEok_9verRpA/report) |
 | NASA Goddard | 专业服务 | — | 1,283 | 围绕戈达德中心参与的任务与设施，持续发布科学可视化、任务解读、术语科普、幕后探访和里程碑式影像，以短视频与长视频结合的方式向公众传播NASA的科研与工程成果。 | [查看报告](https://viewbrand.net/reports/youtube/UCAY-SMFNfynqz1bdoaV8BeQ/report) |
@@ -107,6 +108,7 @@
 | Ruggable Washable Rugs | 制造业 | — | — | 以产品功能演示（组装、清洗、材质、尺寸）建立可洗地毯的实用认知，以设计师/名人联名系列与幕后设计故事强化设计感与品牌调性，并用短视频与广告片做季节主题和促销式曝光。 | [查看报告](https://viewbrand.net/reports/youtube/UCjPLGXPlp5Z7pxXESmdznWQ/report) |
 | Like Nastya | 零售与电商 | — | 46.8万 | 以高频短视频与长视频并行更新，围绕Nastya与朋友/家人的情景故事展开；穿插热门舞蹈与音乐单曲发布维持流行度；通过Disney、Mattel、L.O.L. Surprise、Littlest Pet Shop等品牌合作与自有周边商店实现商业化；以线下见面会、演唱会与联名产品拓展IP影响力。 | [查看报告](https://viewbrand.net/reports/youtube/UCJplp5SjeGSdVdwsfb9Q7lQ/report) |
 | Tips Official | 媒体与内容 | — | 906 | 以长视频/直播音频合辑（Jukebox、LIVE）批量分发自有曲库中的90年代宝莱坞金曲，按爱情、婚礼、舞曲、怀旧等场景打包；用Shorts做艺人庆生、电影周年纪念与节日话题的轻量互动引流；通过多语种、多地区子频道矩阵与订阅引导实现曲库复用和跨频道导流。 | [查看报告](https://viewbrand.net/reports/youtube/UCJrDMFOdv1I2k8n9oK_V21w/report) |
+| YOLO WoT | 体育与娱乐 | — | — | 以具体坦克命名视频，结合战斗片段、精彩击杀、弹药架爆炸和幽默标题，通过长视频与短视频并行发布，并征集玩家回放素材。 | [查看报告](https://viewbrand.net/reports/youtube/UCK_3TyIuB9t7MlBSvOiUAaw/report) |
 | The Engineering Mindset | 待归类 | — | 2.5万 | — | [查看报告](https://viewbrand.net/reports/youtube/UCk0fGHsCEzGig-rSzkfCjMw/report) |
 | ✿ Kids Diana Show | 媒体与内容 | — | 2.3万 | 以家庭角色和魔法/玩具情景剧承载教育主题，采用短视频引流加长合集沉淀的发布结构；围绕安全、好习惯、科学启蒙、童话冒险、宠物与旅行等高频题材系列化生产，并配合品牌合作内容。 | [查看报告](https://viewbrand.net/reports/youtube/UCk8GzjMOrta8yxDcKfylJYw/report) |
 | Google | 媒体与内容 | — | 1,417 | 通过 I/O 与 Made by Google 等大型主题演讲发布核心产品与 AI 能力，配合短视频演示具体功能与使用场景；以体育、节日 Doodle、文化与社会议题内容扩大触达，并用播客、教程与无障碍版本覆盖开发者、学生和多元用户群体。 | [查看报告](https://viewbrand.net/reports/youtube/UCK8sQmJBp8GCxrOtXWBpyEA/report) |
@@ -168,6 +170,7 @@
 | James Bruton | 制造业 | — | — | 以第一人称项目式视频记录从设计、3D打印、电子搭建到测试迭代的完整过程，强调试错与开源分享；通过系列化栏目（如openDog、Really Useful Robot）持续更新，穿插物理原理讲解、Arduino/ROS教程、跨界合作与少量品牌赞助内容。 | [查看报告](https://viewbrand.net/reports/youtube/UCUbDcUPed50Y_7KmfCXKohA/report) |
 | Half as Interesting | 媒体与内容 | — | 1.3万 | 围绕“看似平常却鲜为人知”的选题，以标题悬念和清单式结构吸引观看；通过赞助口播与跨频道导流实现商业化，并定期发布“年度错误”类内容强化社区互动。 | [查看报告](https://viewbrand.net/reports/youtube/UCuCkxoKLYO_EQ2GeFtbM_bw/report) |
 | minutephysics | 媒体与内容 | — | — | 以短视频与系列化动画（如狭义相对论系列、十秒解释系列）拆解物理、天文、数学与日常科学现象，并借助跨界合作与流行文化引用扩大科普触达。 | [查看报告](https://viewbrand.net/reports/youtube/UCUHW94eEFW7hkUMVaZz4eDg/report) |
+| Traders Paradise Live | 媒体与内容 | — | — | 以每日美盘/欧盘黄金与加密市场直播为核心内容，配合短视频传播交易心态、策略与赛事信息；通过交易锦标赛、VIP频道和经纪商教程进行社群运营与商业转化，并穿插个人交易盈亏复盘与生活化内容增强人设。 | [查看报告](https://viewbrand.net/reports/youtube/UCUMAP6ENB2EIq04ZKMw4EqA/report) |
 | DIY Perks | 待归类 | — | 11.0万 | — | [查看报告](https://viewbrand.net/reports/youtube/UCUQo7nzH1sXVpzL92VesANw/report) |
 | The Thought Emporium | 媒体与内容 | — | — | 通过长视频项目记录与短视频片段结合，展示从零搭建实验装置、基因改造微生物与细胞、辐射探测与成像、卫星信号接收等真实实验过程；以猎奇标题和幽默叙事降低门槛，并穿插直播教学与访谈拓展生物黑客社群话题。 | [查看报告](https://viewbrand.net/reports/youtube/UCV5vCi3jPJdURZwAOO_FNfQ/report) |
 | Sixty Symbols | 媒体与内容 | — | — | 以学者访谈和短篇讲解为主要形式，结合黑洞、宇宙学、量子物理、望远镜与诺贝尔奖等热点选题，穿插科研方法、教育话题与实验演示，面向大众传播物理与天文知识。 | [查看报告](https://viewbrand.net/reports/youtube/UCvBqzzvUBLCs8Y7Axb-jZew/report) |

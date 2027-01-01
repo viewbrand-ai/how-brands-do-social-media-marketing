@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-367 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+369 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -299,6 +299,7 @@
 | City Planner Plays | 媒体与内容 | — | — | 以系列化游玩（如Cities: Skylines 2、Manor Lords、Anno 117、Tropico等）展示规划思路与问题解决过程；结合版本更新、DLC与模组进行评测和教程；通过社区活动（如PC赠送、社区建造比赛）增强互动。 | [查看报告](https://viewbrand.net/reports/youtube/UC8WAaaW2FnctRI9coYJoUdA/report) |
 | Computerphile | 媒体与内容 | — | 5,321 | 以固定学者阵容（Mike Pound、Matt Godbolt、Steve Bagley、Richard Clegg 等）分系列讲解底层原理，配合论文与开源代码链接、Jane Street 赞助与实习推广，并用 A/B 标题测试与短视频切片扩大触达；选题紧跟 AI 安全、量子计算与安全漏洞等热点。 | [查看报告](https://viewbrand.net/reports/youtube/UC9-y-6csu5WGm29I7JiwpnA/report) |
 | T-Series Bhakti Sagar | 媒体与内容 | — | 1,058 | 以官方音乐厂牌身份持续发布和汇编灵修音乐视频与短视频，围绕排灯节、九夜节、太阳节、湿婆节等印度教节庆推出专题歌单与合集，并邀请知名歌手演绎，通过YouTube订阅引导与社交平台联动扩大传播。 | [查看报告](https://viewbrand.net/reports/youtube/UCaayLD9i5x4MmIoVZxXSv_g/report) |
+| chems | 媒体与内容 | — | — | 以具体坦克、特殊机制和版本变化为选题，结合夸张标题、实战片段与观点评论，持续覆盖新车评测、强度讨论、开发者更新批评、漏洞与机制分析以及活动攻略。 | [查看报告](https://viewbrand.net/reports/youtube/UCAcrJDgQZAbwnCEFdueGUBQ/report) |
 | TheUnlockr | 媒体与内容 | — | — | 以“Real-World Test”和“Day in the Life”等生活化场景测评手机、耳机、笔记本等消费电子；结合CES等展会报道和科普视频解释技术原理；穿插智能家居、电动车、咖啡店经营等生活方式内容，并利用短视频快速展示新品亮点。 | [查看报告](https://viewbrand.net/reports/youtube/UCaDBRJTQhIg_QhCkW7SxWGQ/report) |
 | Tom Scott | 媒体与内容 | — | 13.3万 | 以第一人称出镜和实地拍摄为主，每期聚焦一个具体地点、设施或现象，通过采访现场人员、引用资料与演示来拆解原理；内容横跨英国本土系列与全球探访，兼顾科普、历史与语言话题，并在描述中标注赞助、更正与来源。 | [查看报告](https://viewbrand.net/reports/youtube/UCBa659QWEk1AI4Tg--mrJ2A/report) |
 | Cocomelon - Nursery Rhymes | 媒体与内容 | — | 1.6万 | 以每周更新的儿歌与短片为主轴，围绕颜色、字母、数字、动物认知及吃饭、洗澡、睡前等日常场景设计重复易记的旋律；用JJ、Cody、Nina等角色和节日主题（万圣节、生日、返校）强化陪伴感，并通过多语言版本、流媒体音乐、学习应用与院线电影做跨渠道分发。 | [查看报告](https://viewbrand.net/reports/youtube/UCbCmjCuTUZos6Inko4u57UQ/report) |
@@ -359,6 +360,7 @@
 | Objectivity | 媒体与内容 | — | — | 以编号系列视频持续挖掘档案藏品，围绕单件物品展开历史与科学解读；邀请科学传播者与专家对谈，穿插幕后与特辑内容，强化科学史叙事与知识普及。 | [查看报告](https://viewbrand.net/reports/youtube/UCtwKon9qMt5YLVgQt1tvJKg/report) |
 | Half as Interesting | 媒体与内容 | — | 1.3万 | 围绕“看似平常却鲜为人知”的选题，以标题悬念和清单式结构吸引观看；通过赞助口播与跨频道导流实现商业化，并定期发布“年度错误”类内容强化社区互动。 | [查看报告](https://viewbrand.net/reports/youtube/UCuCkxoKLYO_EQ2GeFtbM_bw/report) |
 | minutephysics | 媒体与内容 | — | — | 以短视频与系列化动画（如狭义相对论系列、十秒解释系列）拆解物理、天文、数学与日常科学现象，并借助跨界合作与流行文化引用扩大科普触达。 | [查看报告](https://viewbrand.net/reports/youtube/UCUHW94eEFW7hkUMVaZz4eDg/report) |
+| Traders Paradise Live | 媒体与内容 | — | — | 以每日美盘/欧盘黄金与加密市场直播为核心内容，配合短视频传播交易心态、策略与赛事信息；通过交易锦标赛、VIP频道和经纪商教程进行社群运营与商业转化，并穿插个人交易盈亏复盘与生活化内容增强人设。 | [查看报告](https://viewbrand.net/reports/youtube/UCUMAP6ENB2EIq04ZKMw4EqA/report) |
 | The Thought Emporium | 媒体与内容 | — | — | 通过长视频项目记录与短视频片段结合，展示从零搭建实验装置、基因改造微生物与细胞、辐射探测与成像、卫星信号接收等真实实验过程；以猎奇标题和幽默叙事降低门槛，并穿插直播教学与访谈拓展生物黑客社群话题。 | [查看报告](https://viewbrand.net/reports/youtube/UCV5vCi3jPJdURZwAOO_FNfQ/report) |
 | Sixty Symbols | 媒体与内容 | — | — | 以学者访谈和短篇讲解为主要形式，结合黑洞、宇宙学、量子物理、望远镜与诺贝尔奖等热点选题，穿插科研方法、教育话题与实验演示，面向大众传播物理与天文知识。 | [查看报告](https://viewbrand.net/reports/youtube/UCvBqzzvUBLCs8Y7Axb-jZew/report) |
 | Vlad and Niki | 媒体与内容 | — | 25.9万 | 以固定儿童角色与家庭场景持续产出短剧与合集长视频，围绕玩具、游戏、节日与生活好习惯等主题构建系列化内容；穿插品牌玩具、儿童智能设备与游戏应用的商业合作，并借助自有App、线下活动与多语言频道矩阵扩展IP影响力。 | [查看报告](https://viewbrand.net/reports/youtube/UCvlE5gTbOvjiolFlEm-c_Ow/report) |

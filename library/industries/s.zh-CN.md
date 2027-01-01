@@ -2,7 +2,7 @@
 
 [返回行业目录](../../README.zh-CN.md)
 
-22 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
+23 个账号。比较粉丝规模、每帖均赞和报告中的具体内容做法。
 
 | 账号 | 行业 | 粉丝 | 每帖均赞 | 内容打法 | 深入查看 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -28,5 +28,6 @@
 | Tate | 体育与娱乐 | 7.2万 | 986 | 以展览开幕与倒计时、艺术家与策展人讲解、幕后修复与布展、创意工作者二次创作、流行文化话题联动和青年社群活动为主要内容形式，持续引导关注者了解展览信息并加入Tate Collective购票。 | [查看报告](https://viewbrand.net/reports/tiktok/6702487473698407429/report) |
 | Rijksmuseum | 体育与娱乐 | — | — | 通过系列化栏目（如Rijksmuseum in 60 seconds、Symbols、Women of the Rijksmuseum、Storage Stars、Podcast、Rijksmuseum Creative绘画课程）持续输出艺术鉴赏、艺术史解读、修复研究与创意教学，兼顾短视频与长视频，服务公众艺术教育与博物馆品牌传播。 | [查看报告](https://viewbrand.net/reports/youtube/UCEXuPfYt1M3e8DT1LDeSfVg/report) |
 | Equinox | 体育与娱乐 | — | — | 以人物纪实与教练/会员故事建立情感认同，突出团体健身课程与私教专业度；穿插时尚服饰系列与品牌宣言式短片强化高端生活方式定位，并借多元与公益主题内容扩展品牌价值表达。 | [查看报告](https://viewbrand.net/reports/youtube/UCGXZecwt15mkwMBD8myH4Cw/report) |
+| YOLO WoT | 体育与娱乐 | — | — | 以具体坦克命名视频，结合战斗片段、精彩击杀、弹药架爆炸和幽默标题，通过长视频与短视频并行发布，并征集玩家回放素材。 | [查看报告](https://viewbrand.net/reports/youtube/UCK_3TyIuB9t7MlBSvOiUAaw/report) |
 
 均赞按各账号已收录且有点赞数据的帖子计算，采集时期与帖子数量因账号而异。粉丝规模排序用于浏览；不同平台的表现请分别查看。报告策略摘要来自已保存分析，缺少摘要时显示 —。

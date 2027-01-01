@@ -2,7 +2,7 @@
 
 [Back to industries](../../README.md)
 
-22 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
+23 accounts. Compare audience size, saved-post likes, and specific content approaches from the reports.
 
 | Account | Industry | Followers | Avg. likes / post | Content approach | Explore |
 | --- | --- | ---: | ---: | --- | --- |
@@ -28,5 +28,6 @@
 | Tate | Sports &amp; entertainment | 72K | 985.6 | The main content formats are exhibition openings and countdowns, artist and curator walkthroughs, behind-the-scenes restoration and installation, creative workers' secondary creations, pop culture topic tie-ins, and youth community activities, continuously guiding followers to learn about exhibition information and join Tate Collective to purchase tickets. | [View report](https://viewbrand.net/en/reports/tiktok/6702487473698407429/report) |
 | Rijksmuseum | Sports &amp; entertainment | — | — | Through serialized programs (such as Rijksmuseum in 60 seconds, Symbols, Women of the Rijksmuseum, Storage Stars, Podcast, Rijksmuseum Creative drawing courses), it continuously produces art appreciation, art history interpretation, conservation research, and creative teaching, balancing short and long videos to serve public art education and museum brand communication. | [View report](https://viewbrand.net/en/reports/youtube/UCEXuPfYt1M3e8DT1LDeSfVg/report) |
 | Equinox | Sports &amp; entertainment | — | — | Build emotional connection through human-interest documentaries and coach/member stories, highlighting the professionalism of group fitness classes and personal training; intersperse fashion apparel collections and brand-manifesto-style short films to reinforce the high-end lifestyle positioning, and use diversity and public welfare-themed content to expand the brand's value expression. | [View report](https://viewbrand.net/en/reports/youtube/UCGXZecwt15mkwMBD8myH4Cw/report) |
+| YOLO WoT | Sports &amp; entertainment | — | — | Name videos after specific tanks, combine battle clips, highlight kills, ammo rack explosions, and humorous titles, publish long-form and short-form videos in parallel, and solicit replay material from players. | [View report](https://viewbrand.net/en/reports/youtube/UCK_3TyIuB9t7MlBSvOiUAaw/report) |
 
 Average likes use saved posts with known like counts. Collection periods and post counts differ by account. Audience-size ordering is a browsing aid; compare performance within each platform. Strategy summaries come from saved analyses; missing summaries appear as —.

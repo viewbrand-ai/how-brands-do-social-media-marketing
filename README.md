@@ -2,11 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md) · [Español](library/languages/README.es.md) · [Português (Brasil)](library/languages/README.pt-BR.md) · [Français](library/languages/README.fr.md) · [Deutsch](library/languages/README.de.md) · [日本語](library/languages/README.ja.md) · [Русский](library/languages/README.ru.md) · [हिन्दी](library/languages/README.hi.md) · [Bahasa Indonesia](library/languages/README.id.md)
 
-How do brands like Duolingo and Ryanair average over 10,000 likes per post? Explore their content strategies, breakout posts, and engagement tactics to find ideas for your own marketing. 1,402 social accounts across 6 platforms, updated 2027-01-01.
+How do brands like Duolingo and Ryanair average over 10,000 likes per post? Explore their content strategies, breakout posts, and engagement tactics to find ideas for your own marketing. 1,406 social accounts across 6 platforms, updated 2027-01-02.
 
 **[Explore brand marketing reports](https://viewbrand.net/en/reports?utm_source=github&utm_medium=readme)** · [Breakout posts & content ideas](https://viewbrand.net/en/posts) · [Content strategy breakdown](https://viewbrand.net/en/reports/x/3181020308/report) · [Brand marketing reports](https://viewbrand.net/en/reports)
 
-**Explore marketing examples by industry**：[Manufacturing](library/industries/c.md) (488) · [Media &amp; publishing](library/industries/j.md) (367) · [Retail &amp; ecommerce](library/industries/g.md) (115) · [Hospitality &amp; dining](library/industries/i.md) (89) · [Technology &amp; software](library/industries/k.md) (83) · [Construction](library/industries/f.md) (26) · [Transportation](library/industries/h.md) (23) · [Sports &amp; entertainment](library/industries/s.md) (22) · [Education](library/industries/q.md) (15) · [Real estate](library/industries/m.md) (9) · [Agriculture](library/industries/a.md) (7) · [Finance &amp; insurance](library/industries/l.md) (7) · [Professional services](library/industries/n.md) (7) · [Public institutions](library/industries/p.md) (4) · [Health &amp; care](library/industries/r.md) (3) · [Other services](library/industries/t.md) (2) · [Not yet classified](library/industries/unclassified.md) (135)
+**Explore marketing examples by industry**：[Manufacturing](library/industries/c.md) (488) · [Media &amp; publishing](library/industries/j.md) (369) · [Retail &amp; ecommerce](library/industries/g.md) (116) · [Hospitality &amp; dining](library/industries/i.md) (89) · [Technology &amp; software](library/industries/k.md) (83) · [Construction](library/industries/f.md) (26) · [Transportation](library/industries/h.md) (23) · [Sports &amp; entertainment](library/industries/s.md) (23) · [Education](library/industries/q.md) (15) · [Real estate](library/industries/m.md) (9) · [Agriculture](library/industries/a.md) (7) · [Finance &amp; insurance](library/industries/l.md) (7) · [Professional services](library/industries/n.md) (7) · [Public institutions](library/industries/p.md) (4) · [Health &amp; care](library/industries/r.md) (3) · [Other services](library/industries/t.md) (2) · [Not yet classified](library/industries/unclassified.md) (135)
 
 ## 30 brands worth a closer look
 
@@ -126,7 +126,7 @@ How do brands like Duolingo and Ryanair average over 10,000 likes per post? Expl
 <details>
 <summary>Browse by platform</summary>
 
-[Facebook (79)](library/industries/platforms/facebook.md) · [Instagram (671)](library/industries/platforms/instagram.md) · [TikTok (196)](library/industries/platforms/tiktok.md) · [X (231)](library/industries/platforms/x.md) · [小红书 (34)](library/industries/platforms/xiaohongshu.md) · [YouTube (191)](library/industries/platforms/youtube.md)
+[Facebook (79)](library/industries/platforms/facebook.md) · [Instagram (671)](library/industries/platforms/instagram.md) · [TikTok (196)](library/industries/platforms/tiktok.md) · [X (232)](library/industries/platforms/x.md) · [小红书 (34)](library/industries/platforms/xiaohongshu.md) · [YouTube (194)](library/industries/platforms/youtube.md)
 
 </details>
 
